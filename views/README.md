@@ -1,6 +1,6 @@
 # Event Radar 分类浏览总导航
 
-> 更新时间: `2026-12-10T02:15:42+08:00` | 归档总天数: **2** | 有效事件总数: **1131**
+> 更新时间: `2026-12-10T02:20:12+08:00` | 归档总天数: **2** | 有效事件总数: **1131**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 📊 交互式分行业多空情绪面板：本地打开 [`views/dashboard.html`](dashboard.html) 或访问仓库 GitHub Pages（`docs/index.html`）。
 > 🕸️ 产业链全景推演 Demo（原油 → 普拉司塑胶 → 下游制造）：本地打开 [`views/chain.html`](chain.html) 或访问 GitHub Pages（`docs/chain.html`）。
