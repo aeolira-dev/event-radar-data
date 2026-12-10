@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Event Radar · 能源化工链</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>🧬</text></svg>" />
+  <style>
+    :root {
+      --bg: #faf8f3;
+      --paper: #f3efe6;
+      --card: #ffffff;
+      --card-glass: rgba(255, 255, 255, 0.96);
+      --border: #e6dfd3;
+      --border-strong: #d4cab9;
+      --text: #1a1d21;
+      --text-2: #474d56;
+      --muted: #7c7a74;
+      --accent: #b85d3b;
+      --accent-2: #2563eb;
+      --accent-soft: rgba(184, 93, 59, 0.11);
+      --blue-soft: rgba(37, 99, 235, 0.10);
+      --bull: #2a9d56;
+      --bull-soft: rgba(42, 157, 86, 0.13);
+      --bear: #d6453d;
+      --bear-soft: rgba(214, 69, 61, 0.13);
+      --warn: #c98a1c;
+      --warn-soft: rgba(201, 138, 28, 0.14);
+      --orb-anchor: #1f2937;
+      --orb-quiet: #c0b9ad;
+      --orb-ring: #ffffff;
+      --dot-color: rgba(168, 154, 134, 0.28);
+      --edge-idle: rgba(140, 131, 118, 0.20);
+      --edge-active: rgba(42, 157, 86, 0.45);
+      --edge-up: #d97706;
+      --edge-down: #2a9d56;
+      --pill-bg: #ffffff;
+      --pill-border: rgba(26, 29, 33, 0.08);
+      --shadow-sm: 0 2px 8px rgba(32, 26, 18, 0.05);
+      --shadow-md: 0 12px 32px rgba(32, 26, 18, 0.10);
+      --serif: "Songti SC", "Noto Serif SC", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    :root[data-theme="dark"] {
+      --bg: #0e1218;
+      --paper: #141a23;
+      --card: #18202c;
+      --card-glass: rgba(24, 32, 44, 0.96);
+      --border: #263143;
+      --border-strong: #374761;
+      --text: #f3f5f8;
+      --text-2: #c5cedb;
+      --muted: #8b96a8;
+      --accent: #e07a52;
+      --accent-2: #60a5fa;
+      --accent-soft: rgba(224, 122, 82, 0.16);
+      --blue-soft: rgba(96, 165, 250, 0.16);
+      --bull: #4ade80;
+      --bull-soft: rgba(74, 222, 128, 0.15);
+      --bear: #f87171;
+      --bear-soft: rgba(248, 113, 113, 0.15);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.16);
+      --orb-anchor: #3b82f6;
+      --orb-quiet: #4e5d73;
+      --orb-ring: #18202c;
+      --dot-color: rgba(148, 163, 184, 0.16);
+      --edge-idle: rgba(148, 163, 184, 0.16);
+      --edge-active: rgba(74, 222, 128, 0.44);
+      --edge-up: #fbbf24;
+      --edge-down: #4ade80;
+      --pill-bg: #1c2533;
+      --pill-border: rgba(148, 163, 184, 0.18);
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.48);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--sans); font-size: 14px; line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page { max-width: 1400px; margin: 0 auto; padding: 14px 18px 68px; display: flex; flex-direction: column; gap: 18px; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .grp { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    .muted { color: var(--muted); }
+
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 15.5px; }
+    .brand-mark {
+      width: 28px; height: 28px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center;
+      background: var(--text); color: var(--bg); font-size: 14px;
+    }
+    .nav-btn, a.nav-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--text-2);
+      text-decoration: none; cursor: pointer; transition: all 0.14s ease; box-shadow: var(--shadow-sm);
+    }
+    .nav-btn:hover, a.nav-btn:hover { border-color: var(--accent); color: var(--text); }
+    .nav-btn.primary, span.nav-btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .nav-btn.on { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+    .subnav {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 8px 14px; border-radius: 13px; background: var(--card); border: 1px solid var(--border); font-size: 12.5px;
+    }
+    .crumb a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .crumb a:hover { text-decoration: underline; }
+    .sib-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 4px 11px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--paper); color: var(--text-2);
+      text-decoration: none; font-size: 12px; font-weight: 600;
+    }
+    .sib-pill:hover { border-color: var(--accent); color: var(--text); }
+    .sib-pill.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+    .section-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 20px; box-shadow: var(--shadow-sm);
+    }
+    h1.chain-h1 { margin: 0; font-family: var(--serif); font-size: clamp(22px, 2.8vw, 31px); font-weight: 800; line-height: 1.25; }
+    h2 { margin: 0; font-size: 16px; font-weight: 800; }
+    .sub { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 600; background: var(--paper); color: var(--text-2); white-space: nowrap;
+    }
+    .badge.bull { background: var(--bull-soft); color: var(--bull); }
+    .badge.bear { background: var(--bear-soft); color: var(--bear); }
+    .badge.warn { background: var(--warn-soft); color: var(--warn); }
+    .badge.info { background: var(--blue-soft); color: var(--accent-2); }
+    .badge.warm { background: var(--accent-soft); color: var(--accent); }
+
+    /* Intro Guide & Live Market Strip */
+    .flow-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
+    .flow-step {
+      padding: 6px 12px; border-radius: 10px; background: var(--paper); border: 1px solid var(--border);
+      font-size: 12.5px; font-weight: 600; color: var(--text);
+    }
+    .flow-arrow { color: var(--accent); font-weight: 800; font-size: 13px; }
+    .quotes-strip {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border);
+    }
+    .q-tile {
+      display: flex; flex-direction: column; gap: 2px; min-width: 138px;
+      padding: 8px 12px; border-radius: 12px; background: var(--paper); border: 1px solid var(--border);
+    }
+    .q-tile-name { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .q-tile-val { font-size: 14.5px; font-weight: 800; display: flex; align-items: baseline; gap: 6px; }
+    .q-up { color: var(--bull); }
+    .q-dn { color: var(--bear); }
+
+    .guide-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 16px; margin-top: 16px; }
+    @media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr; } }
+    .guide-box {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 9px;
+    }
+    .guide-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: var(--text-2); }
+    .driver-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 640px) { .driver-grid { grid-template-columns: 1fr; } }
+    .driver-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 11px;
+      padding: 10px 12px; display: flex; flex-direction: column; gap: 4px;
+    }
+    .driver-card strong { font-size: 13px; }
+    .driver-card p { margin: 0; font-size: 12px; color: var(--text-2); line-height: 1.5; }
+    .driver-watch { font-size: 11.5px; color: var(--accent); font-weight: 600; margin-top: auto; padding-top: 3px; }
+
+    /* Process Routes Compare (if present, e.g., Crude Oil 4 routes) */
+    .pr-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    @media (max-width: 1050px) { .pr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) { .pr-grid { grid-template-columns: 1fr; } }
+    .pr-card { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--text-2); }
+
+    /* Timeline & Interactive SVG Map */
+    .tl-bar {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 10px 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px;
+    }
+    .seg { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--paper); border: 1px solid var(--border); gap: 2px; }
+    .seg button { border: 0; background: transparent; color: var(--muted); padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .seg button.active { background: var(--card); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .tl-dots { display: flex; align-items: center; gap: 6px; overflow-x: auto; flex: 1 1 240px; }
+    .tl-pill { padding: 4px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--paper); color: var(--text-2); font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .tl-pill.in-win { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+    .tl-pill.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .tl-slider-wrap { display: flex; align-items: center; gap: 10px; }
+    .tl-slider-wrap input[type="range"] { flex: 1; accent-color: var(--accent); cursor: pointer; height: 4px; }
+
+    .map-shell {
+      position: relative; background: var(--bg); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: var(--shadow-md); overflow: hidden; height: clamp(500px, 66vh, 660px);
+      user-select: none; touch-action: none;
+    }
+    #node-map { width: 100%; height: 100%; display: block; cursor: grab; }
+    #node-map.panning { cursor: grabbing; }
+    .hud-tl { position: absolute; top: 12px; left: 14px; z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+    .hud-pill { pointer-events: auto; display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border-radius: 999px; background: var(--card-glass); border: 1px solid var(--border); font-size: 12px; color: var(--text-2); box-shadow: var(--shadow-sm); }
+    .legend-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .hud-tr { position: absolute; top: 12px; right: 14px; z-index: 6; display: flex; align-items: center; gap: 7px; }
+    .map-search { width: 195px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--card-glass); color: var(--text); font-size: 12.5px; outline: none; }
+    .zoom-grp { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--card-glass); border: 1px solid var(--border); gap: 2px; }
+    .zoom-btn { width: 27px; height: 27px; border-radius: 50%; border: 0; background: transparent; color: var(--text-2); font-size: 14px; font-weight: 700; cursor: pointer; }
+    .zoom-btn:hover { background: var(--paper); color: var(--text); }
+    .route-dock-wrap { position: absolute; bottom: 14px; left: 14px; right: 14px; z-index: 6; display: flex; justify-content: center; pointer-events: none; }
+    .route-dock { pointer-events: auto; display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 999px; background: var(--card-glass); border: 1px solid var(--border); box-shadow: var(--shadow-md); overflow-x: auto; max-width: 100%; }
+    .r-pill { padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid transparent; background: transparent; color: var(--text-2); cursor: pointer; white-space: nowrap; }
+    .r-pill:hover { background: var(--paper); color: var(--text); }
+    .r-pill.active { background: var(--text); color: var(--bg); }
+
+    .hover-card {
+      position: absolute; z-index: 40; width: 332px; max-width: calc(100% - 28px);
+      background: var(--card); border: 1px solid var(--border-strong); border-radius: 14px;
+      padding: 12px 14px; box-shadow: 0 18px 42px rgba(26, 22, 16, 0.16); pointer-events: none;
+      display: flex; flex-direction: column; gap: 7px; visibility: hidden; opacity: 0;
+    }
+    .hover-card.show { visibility: visible; opacity: 1; }
+    .hc-price { padding: 6px 9px; border-radius: 9px; background: var(--paper); border: 1px solid var(--border); font-size: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+    .hc-ev { font-size: 12px; color: var(--text-2); line-height: 1.45; padding-left: 8px; border-left: 2px solid var(--border-strong); }
+
+    @keyframes dashflow { to { stroke-dashoffset: -28; } }
+    @keyframes orbPulse { 0%, 100% { transform: scale(1); opacity: 0.28; } 50% { transform: scale(1.42); opacity: 0.07; } }
+    .edge-path { fill: none; stroke-linecap: round; transition: opacity 0.2s ease, stroke-width 0.2s ease; }
+    .edge-path.animated { animation: dashflow 1.8s linear infinite; }
+    .edge-path.dimmed { opacity: 0.05 !important; }
+    .edge-rel-g { pointer-events: none; transition: opacity 0.16s ease; }
+    .node-g { cursor: pointer; transition: opacity 0.2s ease; }
+    .node-g.dimmed { opacity: 0.18; }
+    .node-g.ghost { opacity: 0.14; }
+    .node-g.hidden-quiet { display: none; }
+    .node-g .pulse-ring { transform-box: fill-box; transform-origin: center; animation: orbPulse 2.8s ease-in-out infinite; }
+    .node-g:hover .orb-rim { stroke: var(--accent); stroke-width: 2; }
+    .node-g.selected .orb-rim { stroke: var(--text); stroke-width: 2.2; }
+
+    .inspector {
+      position: absolute; top: 54px; right: 14px; bottom: 64px; width: 400px; max-width: calc(100% - 28px);
+      z-index: 16; background: var(--card-glass); border: 1px solid var(--border-strong); border-radius: 16px;
+      box-shadow: var(--shadow-md); display: flex; flex-direction: column; overflow: hidden;
+      transform: translateX(440px); opacity: 0; pointer-events: none; transition: transform 0.22s ease, opacity 0.18s ease;
+    }
+    .inspector.open { transform: translateX(0); opacity: 1; pointer-events: auto; }
+    .insp-head { padding: 13px 15px 10px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; gap: 8px; }
+    .insp-body { flex: 1; overflow-y: auto; padding: 13px 15px 16px; display: flex; flex-direction: column; gap: 12px; }
+    .insp-close { width: 27px; height: 27px; border-radius: 50%; border: 1px solid var(--border); background: var(--paper); color: var(--text-2); cursor: pointer; }
+    .insp-sec-title { font-size: 11.5px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+    .jump-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .jump-chip { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--paper); color: var(--text); font-size: 11.5px; font-weight: 600; cursor: pointer; }
+    .jump-chip:hover { border-color: var(--accent); background: var(--accent-soft); }
+
+    /* Stage-by-Stage Encyclopedia Handbook */
+    .stage-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+    .stage-tab {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--paper); color: var(--text-2); font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .stage-tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .stage-block { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .stage-block-head { display: flex; align-items: center; gap: 9px; padding-bottom: 6px; border-bottom: 1px dashed var(--border-strong); }
+    .stage-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .ency-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .ency-grid { grid-template-columns: 1fr; } }
+    .ency-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 9px;
+      transition: border-color 0.14s ease;
+    }
+    .ency-card:hover { border-color: var(--accent); }
+    .ency-kv { font-size: 12.5px; color: var(--text-2); line-height: 1.5; }
+    .ency-kv strong { color: var(--text); }
+    .player-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
+    .p-chip { padding: 2px 8px; border-radius: 6px; background: var(--card); border: 1px solid var(--border); font-size: 11.5px; color: var(--text-2); }
+
+    /* Master Table & Stream */
+    .tbl-wrap { margin-top: 12px; overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+    table.tbl { width: 100%; border-collapse: collapse; min-width: 760px; }
+    table.tbl th { background: var(--paper); color: var(--muted); font-size: 12px; font-weight: 700; text-align: left; padding: 10px 13px; border-bottom: 1px solid var(--border); }
+    table.tbl tr.n-row { cursor: pointer; }
+    table.tbl tr.n-row td { padding: 11px 13px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    table.tbl tr.n-row:hover td { background: var(--paper); }
+    table.tbl tr.n-row.open td { background: var(--accent-soft); }
+    .ev-card { padding: 9px 11px; border-radius: 10px; background: var(--card); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 4px; }
+    .ev-card a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 12.5px; line-height: 1.45; }
+    .ev-card a:hover { color: var(--accent); text-decoration: underline; }
+    .ev-meta { font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 7px; }
+    .node-chip { border: 0; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--accent-soft); color: var(--accent); cursor: pointer; }
+    .empty { padding: 20px; text-align: center; color: var(--muted); font-size: 13px; }
+    .footer { text-align: center; font-size: 12px; color: var(--muted); }
+    @media (max-width: 760px) {
+      .hud-tl { display: none; }
+      .hover-card { display: none !important; }
+      .inspector { top: auto; left: 10px; right: 10px; bottom: 58px; width: auto; max-width: none; height: 55%; transform: translateY(115%); }
+      .inspector.open { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">🧬</span>
+        <span>Event Radar</span>
+      </div>
+      <div class="grp">
+        <a class="nav-btn" href="../index.html">📊 情绪看板</a>
+        <a class="nav-btn" href="../tracker.html">🧭 宏观与行业星图</a>
+        <a class="nav-btn primary" href="../chains.html">🧬 产业链专题库</a>
+        <button class="nav-btn" type="button" onclick="toggleTheme()" title="切换浅色 / 深色">🌓</button>
+      </div>
+    </header>
+
+    <!-- Breadcrumb + Same-Category Sub-Chain Switcher -->
+    <nav class="subnav" aria-label="产业链分类导航">
+      <div id="crumb-box" class="crumb"></div>
+      <div id="siblings-box" class="grp" style="gap:6px;"></div>
+    </nav>
+
+    <!-- Section 1: Dedicated Chain Introduction & Live Market Strip -->
+    <section class="section-card" id="intro-section"></section>
+
+    <!-- Section 2: Timeline + Interactive Chain Constellation Map -->
+    <section class="tl-bar">
+      <div class="row">
+        <div class="grp">
+          <div class="seg">
+            <button id="gran-daily" type="button" onclick="setGran('daily')">按日</button>
+            <button id="gran-session" type="button" onclick="setGran('session')">按时段</button>
+          </div>
+          <div class="seg">
+            <button id="win-frame" type="button" onclick="setWin('frame')">仅看当期</button>
+            <button id="win-all" type="button" onclick="setWin('all')">累计至当期</button>
+          </div>
+          <button id="play-btn" class="nav-btn" type="button" onclick="togglePlay()">▶ 回放</button>
+        </div>
+        <div id="tl-dots" class="tl-dots"></div>
+        <div class="grp">
+          <span id="pit-summary" class="badge warm"></span>
+          <button id="quiet-btn" class="nav-btn" type="button" onclick="toggleQuiet()">隐藏静默节点</button>
+          <button id="company-btn" class="nav-btn" type="button" onclick="toggleCompanyNoise()">含个股公告</button>
+        </div>
+      </div>
+      <div class="tl-slider-wrap">
+        <span id="tl-start" class="mono muted" style="font-size:11.5px;"></span>
+        <input id="tl-slider" type="range" min="0" max="0" value="0" oninput="onSlider()" />
+        <span id="tl-end" class="mono muted" style="font-size:11.5px;"></span>
+      </div>
+    </section>
+
+    <section class="map-shell" id="map-shell">
+      <div class="hud-tl">
+        <div class="hud-pill">
+          <span><span class="legend-dot" style="background:var(--bull);"></span> 偏多 (+)</span>
+          <span><span class="legend-dot" style="background:var(--bear);"></span> 风险 (−)</span>
+          <span><span class="legend-dot" style="background:var(--warn);"></span> 分歧 (±)</span>
+          <span><span class="legend-dot" style="background:var(--orb-anchor);"></span> 中性</span>
+        </div>
+        <div class="hud-pill muted">左→右按上中下游传导 · 悬停看行情与要闻 · 点击查看环节百科</div>
+      </div>
+      <div class="hud-tr">
+        <input id="search-box" class="map-search" type="search" placeholder="🔍 搜本链节点/厂商/新闻..." oninput="onSearch()" />
+        <div class="zoom-grp">
+          <button class="zoom-btn" type="button" onclick="zoomBy(1.18)">+</button>
+          <button class="zoom-btn" type="button" onclick="zoomBy(0.85)">−</button>
+          <button class="zoom-btn" type="button" onclick="resetView()">⌖</button>
+          <button class="zoom-btn" type="button" onclick="resetPositions()">↺</button>
+        </div>
+      </div>
+      <svg id="node-map" viewBox="0 -38 1360 740" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <pattern id="canvas-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.05" fill="var(--dot-color)" />
+          </pattern>
+          <filter id="pill-shadow" x="-18%" y="-25%" width="136%" height="165%">
+            <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#1a1814" flood-opacity="0.10" />
+          </filter>
+          <marker id="arr-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--edge-up)" />
+          </marker>
+          <marker id="arr-down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--edge-down)" />
+          </marker>
+          <marker id="arr-active" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--edge-active)" />
+          </marker>
+        </defs>
+        <rect x="-600" y="-400" width="2600" height="1600" fill="url(#canvas-dots)" />
+        <g id="viewport">
+          <g id="stage-headers-layer"></g>
+          <g id="edges-layer"></g>
+          <g id="rels-layer"></g>
+          <g id="nodes-layer"></g>
+        </g>
+      </svg>
+      <div id="hover-card" class="hover-card" aria-hidden="true"></div>
+      <aside id="inspector-panel" class="inspector" aria-label="环节百科与事件溯源">
+        <div class="insp-head">
+          <div>
+            <div class="grp" style="gap:6px;"><h2 id="insp-title"></h2><span id="insp-status" class="badge"></span></div>
+            <div id="insp-sub" class="sub"></div>
+          </div>
+          <button class="insp-close" type="button" onclick="selectNode(null)">✕</button>
+        </div>
+        <div id="insp-body" class="insp-body"></div>
+      </aside>
+      <div class="route-dock-wrap"><div id="route-dock" class="route-dock"></div></div>
+    </section>
+
+    <!-- Section 3: Stage-by-Stage Industry Chain Encyclopedia Handbook -->
+    <section class="section-card">
+      <div class="row">
+        <div>
+          <h2>📚 产业链上中下游深度拆解手册</h2>
+          <div class="sub">逐环介绍核心壁垒/瓶颈、价值量定位、海内外代表环节、关键跟踪指标与当期实时催化（纯客观行业百科，不构成个股投资建议）</div>
+        </div>
+      </div>
+      <div id="stage-tabs" class="stage-tabs"></div>
+      <div id="ency-root"></div>
+    </section>
+
+    <!-- Section 4: Master Impact Summary Table -->
+    <section class="section-card">
+      <div class="row">
+        <div>
+          <h2>📊 本链各环节影响权重汇总表</h2>
+          <div class="sub">按当期确定性影响权重排序；点击任意行可在上方星图定位</div>
+        </div>
+        <div class="grp">
+          <button id="only-active-btn" class="nav-btn" type="button" onclick="toggleOnlyActive()">仅看有动态</button>
+          <button class="nav-btn" type="button" onclick="exportCsv()">⬇ 导出 CSV</button>
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th style="width:190px;">环节 / 阶段</th>
+              <th style="width:110px;">影响权重</th>
+              <th style="width:195px;">实时参考行情 / 指标</th>
+              <th style="width:120px;">方向状态</th>
+              <th>最新高权重动态</th>
+            </tr>
+          </thead>
+          <tbody id="master-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Event Stream -->
+    <section class="section-card">
+      <div class="row" style="margin-bottom:10px;">
+        <h2>🌊 本产业链高权重催化流水</h2>
+        <div id="bottom-meta" class="muted" style="font-size:12.5px;"></div>
+      </div>
+      <div id="bottom-body"></div>
+    </section>
+
+    <div class="footer">Event Radar · 零外部 CDN · 严格 PIT 不可变 JSONL 派生 · 所有代表环节均为通用公开行业百科参考</div>
+  </div>
+
+  <script>
+    const PAGE = {"schema_version":"chain-subpage-v1","generated_at":"2026-12-10T13:30:32+08:00","siblings":[{"id":"crude_oil_plastics","icon":"🛢️","short_name":"能源化工链"},{"id":"metals_gold_chain","icon":"🥇","short_name":"黄金与有色链"}],"chain":{"id":"crude_oil_plastics","kind":"chain","icon":"🛢️","version":"tracker-v1","category_id":"energy_materials","category":"能源与大宗周期","category_icon":"🛢️","featured_anchor":"原油 · 煤化工 · 合成树脂","parent_macro_nodes":["crude_oil","chemicals_materials","coal_power","global_shipping"],"parent_sectors":["石油石化","基础化工","煤炭","交通运输"],"name":"能源化工链（原油/煤炭 → 工艺路线 → 合成树脂 → 终端制造）","short_name":"能源化工链","commodity_group":"能源化工与材料","subtitle":"以国际原油、国内煤炭与轻烃为成本起点，贯穿四大工艺路线、合成树脂与聚酯链至下游终端制造的宏观级专题图谱","reference_market":"Brent / SC原油 / 焦煤 / 集运欧线 / PP·PE·PVC·PTA·苯乙烯期货 / 石化·化工 ETF","default_route":"all","default_hide_quiet":false,"intro":{"tagline":"从国际原油、煤炭与轻烃出发，看懂四大化工工艺成本博弈与塑胶/化纤全产业链传导","summary":"化工品的核心盈利来自「工艺路线成本差（油头 vs 煤头 vs 乙烷裂解 vs PDH 丙烷脱氢）」与「下游库存周期顺价能力」。当国际原油因 OPEC+ 配额或中东霍尔木兹航运风险大幅波动时，煤制烯烃（CTO）和轻烃乙烷裂解的成本剪刀差迅速走阔；中游通用树脂（PP/PE/PVC/ABS/PC/EVA）与聚酯 PTA 的装置检修、社会库存和下游白电/汽车/光伏/包装订单决定涨价能否顺利兑现。","value_chain_flow":"布伦特原油 · 原料煤 · 乙烷/丙烷 · VLCC油运 → 油头大炼化 / 煤制CTO / 乙烷裂解C2 / PDH丙烷脱氢 → 合成树脂 (PP/PE/ABS/PVC/PC/EVA) & PTA → 改性塑料 / 制品加工 / 涤纶长丝 / 光伏胶膜 → 白电·汽车·光伏·包装终端","core_bottlenecks":["油煤气剪刀差定价：布伦特原油突破高区间时，煤制烯烃 CTO 与轻烃乙烷裂解路线迎来显著超额利润","PDH 丙烷脱氢是 PP 供给边际调节阀：开工率紧贴现金流盈亏线，停车检修往往触发阶段性现货反弹","霍尔木兹海峡与 VLCC/VLEC 航运风险：同时扰动原油到岸成本与美湾乙烷/中东丙烷轻烃进口","中游顺价取决于终端开工率：白色家电排产、汽车产销、光伏胶膜需求与出口包装决定树脂去库速度"],"key_drivers":[{"title":"国际原油、OPEC+ 与地缘航运溢价","desc":"布伦特原油、美国 EIA 库存以及霍尔木兹海峡油轮动态，是全链成本底盘与炼化裂解价差的第一驱动。","watch_signal":"布伦特/SC 原油期货、EIA 周度原油库存、集运/油运运价指数"},{"title":"四大工艺路线价差与装置检修","desc":"油头石脑油、煤制烯烃 CTO、乙烷裂解 C2 与 PDH 丙烷脱氢四线成本竞合，装置停车检修决定边际供给。","watch_signal":"油煤价差、丙烷 CP 价格、PDH 与大炼化开工率及大型乙烯项目调整"},{"title":"合成树脂现货期货与社会库存","desc":"大商所 PP/PE/PVC/苯乙烯、郑商所 PTA 期货及华东华南现货基差，直观反映中游博弈强弱。","watch_signal":"PP/PE/PVC/PTA 主力合约走势、石化两油库存与贸易商补库节奏"},{"title":"终端制造业与国补需求开关","desc":"白电排产、汽车与新能源车产销、光伏组件装机与出口包装决定化工品涨价能否顺利向下游传导。","watch_signal":"家电国补以旧换新、乘联会车市产销、光伏排产与出口订单"}]},"stages":[{"index":0,"id":"feedstock","name":"0 · 源头原料与运价锚","short_name":"源头锚","color":"#f59e0b","description":"原油、煤炭、轻烃进口原料与 VLCC 航运成本，决定全链成本底盘与路线替代剪刀差"},{"index":1,"id":"process","name":"1 · 采掘与四大工艺路线","short_name":"工艺路线","color":"#3b82f6","description":"油头大炼化、煤制烯烃 CTO、乙烷裂解 C2、PDH 丙烷脱氢四大工艺产能与盈利博弈"},{"index":2,"id":"resin","name":"2 · 合成树脂与基础化工层","short_name":"树脂与聚酯","color":"#10b981","description":"大宗通用树脂与聚酯主力品种（PP / PE / ABS / PVC / PC·MDI / EVA / PTA）"},{"index":3,"id":"converter","name":"3 · 改性 / 制品 / 化纤胶膜","short_name":"中游加工","color":"#8b5cf6","description":"连接大宗化工原料与终端需求的加工层：改性材料、塑料制品加工、涤纶长丝与光伏胶膜"},{"index":4,"id":"demand","name":"4 · 终端制造与政策需求","short_name":"终端需求","color":"#06b6d4","description":"白色家电、汽车与新能源车、光伏组件、快消包装与出口订单的真实拉动开关"}],"routes":[{"id":"all","name":"全部路径","short_name":"全部","desc":"展示原油/煤炭至终端制造全链 25 个标准化宏观与行业环节"},{"id":"pp","name":"PP 聚丙烯路径","short_name":"PP 聚丙烯","desc":"原油/煤炭/丙烷 → 油头·煤头·PDH 三线竞合 → PP 拉丝/共聚 → 改性/制品加工 → 家电/汽车/包装"},{"id":"pe","name":"PE 聚乙烯路径","short_name":"PE 聚乙烯","desc":"原油/煤炭/乙烷 → 油头·煤头·乙烷裂解 → PE 现货 → 改性/薄膜加工 → 包装/农膜/管材"},{"id":"abs_pc","name":"ABS / PC 工程塑料","short_name":"ABS · PC","desc":"原油/煤炭 → 大炼化/苯乙烯/万华一体化 → ABS/PC·MDI → 改性/制品外壳 → 白电/汽车"},{"id":"pvc","name":"PVC 聚氯乙烯","short_name":"PVC 建材","desc":"动力煤/原盐/原油 → 煤炭保供·大炼化 → 电石法/乙烯法 PVC → 管材型材加工"},{"id":"eva_pta","name":"EVA / PTA 新材料化纤","short_name":"EVA · PTA","desc":"原油/乙烷 → 炼化/乙烷裂解 → EVA 粒子与 PX/PTA → 光伏胶膜/涤纶长丝 → 光伏装机/纺服"},{"id":"routes_compare","name":"四大工艺路线对比","short_name":"路线成本对比","desc":"聚焦油头 vs 煤制 CTO vs 乙烷裂解 vs PDH 丙烷脱氢原料与核心塑胶竞品"}],"process_routes":[{"id":"route_oil","name":"油头石脑油大炼化","badge":"基准定价锚","feedstock_node":"brent_crude","process_node":"oil_refining","output_nodes":["spot_pp","spot_pe","spot_abs","spot_pta"],"cost_formula_note":"石脑油裂解成本 80%+ 挂钩布伦特/SC 原油与油运到岸价","breakeven_note":"原油温和 + 下游顺价时加工费最佳；原油单边急涨易阶段性挤压裂解价差","strength":"一体化规模大（4000万吨级）、芳烃/烯烃全副产对冲，决定国内石化出厂挂牌价","vulnerability":"高油价且下游拒买时加工费承压，被迫检修降负挺价"},{"id":"route_cto","name":"煤制烯烃 CTO / MTO","badge":"高油价替代赢家","feedstock_node":"thermal_coal","process_node":"cto_coal_chem","output_nodes":["spot_pp","spot_pe","spot_pvc"],"cost_formula_note":"坑口原料煤长协锁底，产品售价跟随油头聚烯烃体系","breakeven_note":"对应原油盈亏平衡线约 ~48 美元/桶；油煤价差越宽单吨超额利润越高","strength":"现金流安全垫居全球成本曲线最左侧，高油价周期具备全力满产与抢份额优势","vulnerability":"原油暴跌或国内煤价飙升收窄剪刀差；高耗水/碳排放受环保政策约束"},{"id":"route_ethane","name":"轻烃乙烷裂解 C2","badge":"超高乙烯收率","feedstock_node":"us_ngl_ethane","process_node":"ethane_cracker","output_nodes":["spot_pe","spot_eva"],"cost_formula_note":"美湾页岩气副产乙烷海运进口，乙烯收率约 78%（远超石脑油 ~32%）","breakeven_note":"油气比价走阔时盈利领先石脑油路线；高度依赖美湾出口终端与关税豁免","strength":"高收率低能耗，对 PE 与光伏级 EVA 原料形成显著成本优势","vulnerability":"核心命门在中美贸易关税摩擦、专属 VLEC 船运力与美湾乙烷报价跳涨"},{"id":"route_pdh","name":"PDH 丙烷脱氢 C3","badge":"PP 边际调节阀","feedstock_node":"us_ngl_ethane","process_node":"pdh_propane","output_nodes":["spot_pp"],"cost_formula_note":"1.2 吨进口 CP 丙烷 ≈ 1 吨丙烯 → 聚丙烯 PP，加工链路最短","breakeven_note":"长期贴近现金流盈亏线（开工率常在 65%-80% 剧烈摇摆）","strength":"产品单一纯度高、启停灵活，是观察 PP 现货供给拐点的最敏感先行指标","vulnerability":"丙烷偏贵且 PP 难顺价时最先现金流倒挂，主动停车检修反而收紧现货供应"}],"nodes":[{"id":"brent_crude","name":"布伦特 / WTI / SC 原油","short_name":"布伦特原油","sw_sector":"石油石化","cluster":"石油石化","stage":0,"tier":"core","order":10,"kind":"feedstock","routes":["all","pp","pe","abs_pc","pvc","eva_pta","routes_compare"],"symbol":"BRENT / WTI / SC","etf_symbol":"561360.SH","spot_ref":"参考锚 ~75 美元/桶","quote_label":"BRENT / WTI / SC","live_quote":{"key":"BRENT","label":"布伦特原油","price":89.94,"change_pct":0.27,"unit":"美元/桶","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"美元/桶","pricing_power":0.92,"lead_time_note":"全链总起点（T+0 定价）","inventory_cycle":"周度 EIA 商业库存","role":"全球能化总成本锚：OPEC+ 产量配额、EIA 周度库存、霍尔木兹地缘与美元流动性共振定价，决定石脑油及下游树脂成本重心。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["每周三晚 EIA 美国商业原油库存变动","OPEC+ 产量会议与沙特官价（OSP）","中东/霍尔木兹航道冲突与油轮遇袭预警"],"regime_notes":{"tight_or_up":"油价走强推升全链成本底，石脑油路线承压而煤化工/乙烷替代剪刀差走阔","loose_or_down":"油价回落释放炼化与改性塑料成本红利，边际油田趋于控产","watch":"窄幅震荡区间，紧盯 EIA 周库存与中东地缘脉冲是否持续"}},{"id":"thermal_coal","name":"国内动力煤 / 原料煤","short_name":"原料煤锚","sw_sector":"煤炭","cluster":"煤炭","stage":0,"tier":"core","order":20,"kind":"feedstock","routes":["all","pp","pe","abs_pc","pvc","routes_compare"],"symbol":"Q5500 坑口/港口","etf_symbol":"515220.SH","spot_ref":"参考锚 ~820 元/吨","quote_label":"Q5500 坑口/港口","live_quote":{"key":"COAL","label":"焦煤期货连续","price":1503.5,"change_pct":0.37,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.72,"lead_time_note":"1-2 周传导至煤化工","inventory_cycle":"港口/电厂周度库存","role":"中国煤化工独有的低波动成本锚：坑口长协保供稳定，当原油急涨而煤价平稳时，煤制 PP/PE/PVC 盈利剪刀差剧烈扩张。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["秦皇岛 Q5500 现货与坑口长协价差","西北煤化工集群原料煤到厂成本","安监/主产区降雨对煤矿开工影响"],"regime_notes":{"tight_or_up":"煤价偏强抬升煤化工成本底线，采掘盈利增厚","loose_or_down":"煤价回落直接增厚煤制烯烃 CTO 与电石法 PVC 利润垫","watch":"长协保供稳价主导，国内化工用煤供应充裕"}},{"id":"us_ngl_ethane","name":"进口乙烷 / CP 丙烷轻烃","short_name":"乙烷 / 丙烷","sw_sector":"石油石化","cluster":"石油石化","stage":0,"tier":"core","order":30,"kind":"feedstock","routes":["all","pp","pe","eva_pta","routes_compare"],"symbol":"US Ethane / Saudi CP","etf_symbol":"159870.SZ","spot_ref":"美乙烷 ~22¢/gal · 丙烷 CP","quote_label":"US Ethane / Saudi CP","live_quote":{"key":"LPG_FUT","label":"LPG 丙烷连续","price":5612.0,"change_pct":0.45,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"美元/吨","pricing_power":0.68,"lead_time_note":"1-2 周船期传导至轻烃/PDH","inventory_cycle":"月度 CP 官价 + 港口罐容","role":"乙烷裂解（C2）与丙烷脱氢 PDH（C3）的核心进口原料，同时受页岩气产出、沙特阿美月度 CP 官价与中美关税政策约束。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["沙特阿美月底公布的次月丙烷/丁烷 CP 官价","美国天然气与乙烷库存及美湾出口终端运力","中美轻烃/石化原料关税与豁免清单动态"],"regime_notes":{"tight_or_up":"轻烃原料涨价直接挤压国内 PDH 与乙烷裂解单吨价差","loose_or_down":"美湾乙烷/丙烷过剩低价，轻烃化工迎来超额成本红利","watch":"紧盯月底 CP 官价与美湾出口装船节奏"}},{"id":"vlcc_shipping","name":"VLCC 油运与霍尔木兹航道","short_name":"VLCC 油运","sw_sector":"交通运输","cluster":"交通运输","stage":0,"tier":"core","order":40,"kind":"logistics","routes":["all","pp","pe","abs_pc","eva_pta","routes_compare"],"symbol":"600026.SH / TD3C","etf_symbol":"516910.SH","spot_ref":"TD3C 中东-中国航线","quote_label":"600026.SH / TD3C","live_quote":{"key":"SCFI","label":"集运欧线期货","price":3453.0,"change_pct":2.05,"unit":"点","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"WS 点 / 美元/天","pricing_power":0.7,"lead_time_note":"1-3 天传导至到岸成本","inventory_cycle":"即时运力与保费","role":"地缘冲突与绕航放大器：油轮供给刚性，霍尔木兹/红海油轮遇袭或航道封锁时，运价与保险费弹性常高于原油本身。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["霍尔木兹海峡/红海通航流量与油轮安全事件","TD3C 中东-中国超大型油轮日租金变化","美国对制裁油轮清单的扩围动作"],"regime_notes":{"tight_or_up":"航道风险与绕航拉长吨海里需求，船东挺价且国内原油到岸价抬升","loose_or_down":"航道流量回升、地缘缓和，运价回吐战争溢价","watch":"运力紧平衡，高度关注中东航道突发安全快讯"}},{"id":"cnooc","name":"上游油气采掘 · 中国海油 / 三桶油","short_name":"上游采掘","sw_sector":"石油石化","cluster":"石油石化","stage":1,"tier":"sector","order":50,"kind":"process","routes":["all","routes_compare"],"symbol":"600938.SH / 601857.SH","etf_symbol":"561360.SH","spot_ref":"桶油完全成本 ~29 美元","quote_label":"600938.SH / 601857.SH","live_quote":{"key":"SC_CRUDE","label":"上海 SC 原油连续","price":580.4,"change_pct":0.14,"unit":"元/桶","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"美元/桶","pricing_power":0.85,"lead_time_note":"T+0 同步原油价格","inventory_cycle":"年度增储上产指引","role":"高油价最直接的确定性盈利环节：超低桶油成本带来丰厚现金流安全垫与资本开支能力。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["布伦特油价中枢与单桶实现油价","国内海洋油气产量增速与资本开支计划","油服/海工装备订单落地节奏"],"regime_notes":{"tight_or_up":"高油价直接放大单桶净利，现金流与高股息弹性充分释放","loose_or_down":"低油价压缩弹性，但低桶油成本线仍保盈利底","watch":"维持稳产增储与高股息回报节奏"}},{"id":"shenhua","name":"煤炭保供长协 · 中国神华 / 陕煤","short_name":"煤炭保供","sw_sector":"煤炭","cluster":"煤炭","stage":1,"tier":"sector","order":60,"kind":"process","routes":["all","pvc","routes_compare"],"symbol":"601088.SH / 601225.SH","etf_symbol":"515220.SH","spot_ref":"煤电运一体化长协","quote_label":"601088.SH / 601225.SH","live_quote":{"key":"ETF_515220.SH","label":"煤炭 ETF (515220.SH)","price":1.172,"change_pct":0.34,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.78,"lead_time_note":"平滑煤化工原料波动","inventory_cycle":"年度长协比例锁定","role":"煤炭供给压舱石，通过煤电运一体化平滑周期波动，为西北煤化工与电石法 PVC 提供稳定底座。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["年度长协履约价与现货煤价差","煤矿安全核查与核增产能审批"],"regime_notes":{"tight_or_up":"煤价坚挺增厚现货敞口收益，现金流充裕","loose_or_down":"高长协比例托底业绩与分红稳定性","watch":"盈利高度稳健，长协定价主导运行"}},{"id":"oil_refining","name":"油头大炼化 · 荣盛 / 恒力 / 中石化","short_name":"油头大炼化","sw_sector":"石油石化","cluster":"石油石化","stage":1,"tier":"sector","order":70,"kind":"process","routes":["all","pp","pe","abs_pc","pvc","eva_pta","routes_compare"],"symbol":"002493.SZ / 600346.SH","etf_symbol":"159870.SZ","spot_ref":"石脑油裂解 + 芳烃一体化","quote_label":"002493.SZ / 600346.SH","live_quote":{"key":"SC_CRUDE","label":"上海 SC 原油连续","price":580.4,"change_pct":0.14,"unit":"元/桶","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨加工费","pricing_power":0.56,"lead_time_note":"3-7 天传导至塑胶挂牌价","inventory_cycle":"原油在途 + 成品油/烯烃库","role":"4000 万吨级民营与央企大炼化：决定国内石化出厂挂牌价。原油单边急涨时短期挤压裂解价差，温和油价+下游顺价时盈利最佳。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["石脑油裂解价差与汽柴油/芳烃副产盈利","华东/华南大炼化集中检修计划与负荷调整","中石化/中石油聚烯烃每日出厂挂牌价变动"],"regime_notes":{"tight_or_up":"装置集中检修收紧烯烃现货供应；若因原油急涨挤压加工费，大厂多挺价或降负","loose_or_down":"原油回落改善裂解毛利，装置倾向高负荷满产","watch":"按裂解价差与成品库存动态微调开工率"}},{"id":"cto_coal_chem","name":"煤制烯烃 CTO · 宝丰能源 / 华鲁","short_name":"煤化工 CTO","sw_sector":"基础化工","cluster":"基础化工","stage":1,"tier":"sector","order":80,"kind":"process","routes":["all","pp","pe","pvc","routes_compare"],"symbol":"600989.SH / 600426.SH","etf_symbol":"159870.SZ","spot_ref":"盈亏平衡 ~48 美元/桶原油","quote_label":"600989.SH / 600426.SH","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨单吨净利","pricing_power":0.64,"lead_time_note":"5-10 天煤制货源冲击现货","inventory_cycle":"高周转满产直发","role":"高油价最大结构性受益路线：原料锚在煤炭、售价锚在油头聚烯烃，油煤价差越宽单吨超额利润越丰厚，低价煤制 PP/PE 直供华东华南。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["油煤价差（布油折算 vs 坑口煤）走阔幅度","内蒙古/宁夏大型 CTO 新产能投产与满产率","绿氢耦合煤化工等降碳扩产项目进度"],"regime_notes":{"tight_or_up":"油煤剪刀差拉大，煤制 PP/PE 成本优势扩大，满产抢占油头市场份额","loose_or_down":"油价暴跌或煤价大涨收窄替代利润垫","watch":"成本曲线居行业最左侧，淡季仍维持高开工"}},{"id":"ethane_cracker","name":"乙烷轻烃裂解 C2 · 卫星化学","short_name":"乙烷裂解 C2","sw_sector":"基础化工","cluster":"基础化工","stage":1,"tier":"sector","order":90,"kind":"process","routes":["all","pe","eva_pta","routes_compare"],"symbol":"002648.SZ","etf_symbol":"159870.SZ","spot_ref":"乙烯收率 ~78% · 美乙烷路线","quote_label":"002648.SZ","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨乙烯价差","pricing_power":0.6,"lead_time_note":"5-10 天直供 PE / EVA","inventory_cycle":"VLEC 船期 + 乙烯装置负荷","role":"全球成本曲线左侧另一极：高乙烯收率在「高油价+低乙烷」组合下盈利领跑石脑油，但需紧盯大型乙烯项目资本开支调整与中美关税。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["油气比价与美湾乙烷现货到岸成本","国内大型乙烯项目审批、调整或延期动态","中美关税对进口乙烷与 VLEC 航运影响"],"regime_notes":{"tight_or_up":"大型乙烯项目砍减或检修缓和远期过剩预期；高油低气时单吨净利突出","loose_or_down":"美乙烷涨价或关税摩擦直接抬升原料成本","watch":"重点紧盯美湾乙烷船货与国内新乙烯项目投产节奏"}},{"id":"pdh_propane","name":"PDH 丙烷脱氢 C3 · 东华能源","short_name":"PDH 丙烷脱氢","sw_sector":"石油石化","cluster":"石油石化","stage":1,"tier":"sector","order":100,"kind":"process","routes":["all","pp","routes_compare"],"symbol":"002221.SZ","etf_symbol":"159870.SZ","spot_ref":"高敏边际产能（开工 65-80%）","quote_label":"002221.SZ","live_quote":{"key":"LPG_FUT","label":"LPG 丙烷连续","price":5612.0,"change_pct":0.45,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨 PDH 价差","pricing_power":0.35,"lead_time_note":"3-7 天停车直接收紧 PP","inventory_cycle":"极低耐受度 · 倒挂即停","role":"丙烯/聚丙烯行业最敏感的边际调节阀：一旦 CP 丙烷偏贵导致价差倒挂，PDH 装置率先降负停车检修，直接为 PP 现货价格托底。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["PDH 实时单吨加工利润是否跌破现金流线","华东/华南 PDH 装置行业开工率周度变化","集中停车检修公告（PP 短期反弹先行信号）"],"regime_notes":{"tight_or_up":"PDH 集中降负停车立刻收紧华东/华南丙烯与 PP 现货供给","loose_or_down":"丙烷回落+PP 走强驱动前期停车装置重启复产","watch":"长期贴近盈亏线运行，开工率随 CP 丙烷报价剧烈摇摆"}},{"id":"spot_pp","name":"PP 聚丙烯 · 期货与基准现货","short_name":"PP 聚丙烯","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":110,"kind":"resin","routes":["all","pp","routes_compare"],"symbol":"DCE PP 主力 / 华东华南现货","etf_symbol":"159870.SZ","spot_ref":"基准现货 ~7,650 元/吨","quote_label":"DCE PP 主力 / 华东华南现货","live_quote":{"key":"PP_FUT","label":"聚丙烯 PP 连续","price":9271.0,"change_pct":0.87,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.5,"lead_time_note":"行业参考：数日内反映至下游制品厂","inventory_cycle":"石化两油库存 + 社会库存","role":"核心大宗通用合成树脂：汇聚油头、煤头、PDH 三大路线供给，下游直连改性塑料、汽车/家电件与日用包装。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["大商所 PP 主力合约与华东/华南现货基差","石化两油库存去化节奏","油头/煤头/PDH 检修集中度与新产能投产节奏"],"regime_notes":{"tight_or_up":"成本推动或集中检修叠加补库，现货重心上移","loose_or_down":"原料坍塌或新产能压制，现货让利去库","watch":"紧盯石化出厂挂牌价与下游制品开工率"}},{"id":"spot_pe","name":"PE 聚乙烯 · 期货与基准现货","short_name":"PE 聚乙烯","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":120,"kind":"resin","routes":["all","pe","routes_compare"],"symbol":"DCE L 主力 / 华东华南现货","etf_symbol":"159870.SZ","spot_ref":"基准现货 ~8,350 元/吨","quote_label":"DCE L 主力 / 华东华南现货","live_quote":{"key":"PE_FUT","label":"塑料 PE 连续","price":8660.0,"change_pct":-0.25,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.48,"lead_time_note":"行业参考：数日内反映至吹膜/包装厂","inventory_cycle":"石化库 + 农膜/包装旺季","role":"最大宗通用塑料单品（LDPE/LLDPE/HDPE）：成本强绑定乙烯（油头+煤头+乙烷裂解），广泛应用于包装薄膜、农膜与管材。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["大商所塑料 L 主力合约与 LLDPE/HDPE 现货价差","进口到港量与石化库存","农膜春秋旺季及快递包装需求启动节奏"],"regime_notes":{"tight_or_up":"油价与旺季共振带动石化上调挂牌价，贸易商适度补库","loose_or_down":"油价回落叠加新乙烯产能释放，现货贴水去库","watch":"供需弱平衡，包装农膜按刚需节奏拿货"}},{"id":"spot_abs","name":"ABS 工程塑料 · 基准现货","short_name":"ABS 工程塑料","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":130,"kind":"resin","routes":["all","abs_pc"],"symbol":"华东/华南 ABS 基准","etf_symbol":"159870.SZ","spot_ref":"基准现货 ~11,200 元/吨","quote_label":"华东/华南 ABS 基准","live_quote":{"key":"EB_FUT","label":"苯乙烯连续","price":8742.0,"change_pct":-0.46,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.52,"lead_time_note":"行业参考：联动白电/电子排产","inventory_cycle":"白电排产强联动","role":"家电与消费电子外壳的实时晴雨表：原料为苯乙烯+丁二烯+丙烯腈，高度联动国内白色家电排产与改性塑料厂需求。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["上游苯乙烯/丁二烯现货成本变化","白电（空调/冰箱/洗衣机）月度排产计划","ABS 行业开工率与新增产能消化进度"],"regime_notes":{"tight_or_up":"家电以旧换新排产旺盛叠加苯乙烯成本支撑，现货顺畅提价","loose_or_down":"苯乙烯高企但下单偏弱时成本倒挂，ABS 厂倾向降负荷保价","watch":"高度跟踪白电排产与现货成交放量情况"}},{"id":"spot_pvc","name":"PVC 聚氯乙烯 · 煤电石/乙烯双线","short_name":"PVC 聚氯乙烯","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":140,"kind":"resin","routes":["all","pvc","routes_compare"],"symbol":"DCE V 主力 / 华南华东现货","etf_symbol":"159870.SZ","spot_ref":"基准现货 ~5,500 元/吨","quote_label":"DCE V 主力 / 华南华东现货","live_quote":{"key":"PVC_FUT","label":"PVC 连续","price":4941.0,"change_pct":-1.65,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.42,"lead_time_note":"行业参考：联动地产建材与出口窗口","inventory_cycle":"高社会库存 + 出口窗口","role":"中国特色煤化工塑胶代表（国内 ~75% 为电石法煤制路线、~25% 为乙烯法），对煤炭/烧碱联动、国内地产建材与印度/东南亚出口套利极度敏感。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["华南/华东 PVC 社会库存去化速度","氯碱综合盈利（烧碱补 PVC 亏损效应）","印度/东南亚 PVC 出口套利窗口与反倾销政策"],"regime_notes":{"tight_or_up":"氯碱检修叠加出口放量或政策稳地产，现货去库反弹","loose_or_down":"社会库存高企且地产管材需求弱，价格贴近电石法成本线震荡","watch":"紧盯烧碱价格、电石开工与印度进口需求"}},{"id":"spot_pc_mdi","name":"PC 聚碳酸酯 / MDI · 聚氨酯链","short_name":"PC · MDI","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":150,"kind":"resin","routes":["all","abs_pc"],"symbol":"600309.SH · 聚碳酸酯/MDI","etf_symbol":"159870.SZ","spot_ref":"全球 MDI 寡头 + PC 工程塑料","quote_label":"600309.SH · 聚碳酸酯/MDI","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.88,"lead_time_note":"行业参考：月度挂牌价定价","inventory_cycle":"寡头控盘 · 强顺价","role":"高壁垒化工定价权标杆：MDI 全球寡头格局 + PC 工程塑料（汽车灯罩/电子件/耐力板），具备石油+煤炭双气头一体化优势。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["万华化学月度聚合/纯 MDI 挂牌价","欧洲巴斯夫/科思创等海外装置不可抗力与检修","双酚 A → PC 工程塑料价差与汽车/家电需求"],"regime_notes":{"tight_or_up":"海外装置扰动或下游回暖叠加寡头挺价，毛利与开工率双升","loose_or_down":"原料波动短暂扰动价差，强定价权可通过月度挂牌价逐步传导","watch":"紧盯月度挂牌价与欧洲装置运行动态"}},{"id":"spot_eva","name":"EVA / POE 光伏粒子 · 联泓新科","short_name":"EVA · POE 粒子","sw_sector":"基础化工","cluster":"基础化工","stage":2,"tier":"sector","order":160,"kind":"resin","routes":["all","eva_pta"],"symbol":"003022.SZ · 光伏级 EVA","etf_symbol":"159870.SZ","spot_ref":"光伏级 EVA ~11,500 元/吨","quote_label":"003022.SZ · 光伏级 EVA","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨","pricing_power":0.64,"lead_time_note":"1-2 周直连光伏胶膜厂","inventory_cycle":"强跟随组件月度排产","role":"乙烯下游高弹性特种塑胶粒子：景气度由光伏组件月度排产主导，抢装期价格弹性远高于普通聚烯烃，淡季可转产发泡/电缆料保现金流。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["光伏组件月度排产环比变动","光伏级 EVA 与发泡级 EVA 价差及转产切换","国产 POE 工业化量产与进口替代进度"],"regime_notes":{"tight_or_up":"组件排产上修引发粒子紧缺，加工费快速走阔","loose_or_down":"光伏去库期粒子回落，装置灵活切回发泡/电缆料","watch":"核心紧盯组件排产与光伏级粒子出厂价"}},{"id":"spot_pta","name":"PX → PTA 聚酯链（瓶片/长丝）","short_name":"PX · PTA 链","sw_sector":"石油石化","cluster":"石油石化","stage":2,"tier":"sector","order":170,"kind":"resin","routes":["all","eva_pta"],"symbol":"CZCE TA 主力 / 生意社 PTA 指数","etf_symbol":"159870.SZ","spot_ref":"PTA 加工费 ~380 元/吨","quote_label":"CZCE TA 主力 / 生意社 PTA 指数","live_quote":{"key":"PTA_FUT","label":"PTA 连续","price":6084.0,"change_pct":0.33,"unit":"元/吨","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨 / 指数","pricing_power":0.44,"lead_time_note":"1-5 天直连江浙聚酯","inventory_cycle":"高频期现与加工费锚定","role":"原油芳烃直连主干道：高度跟随原油波动，连接大炼化 PX 与瓶片（PET 塑胶瓶）/江浙涤纶长丝产业集群。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["生意社 PTA 指数与郑商所 TA 主力合约走势","PTA 现货加工费是否跌破 300 元/吨现金流检修线","下游聚酯及江浙织机综合开工率"],"regime_notes":{"tight_or_up":"原油上行叠加聚酯旺季补库，PX/PTA 同步走强","loose_or_down":"加工费击穿现金流线，老旧装置快速检修去库","watch":"紧盯 PTA 加工费与聚酯开工率剪刀差"}},{"id":"kingfa","name":"改性塑料龙头 · 金发科技 / 普利特","short_name":"改性塑料龙头","sw_sector":"基础化工","cluster":"基础化工","stage":3,"tier":"sector","order":180,"kind":"converter","routes":["all","pp","pe","abs_pc"],"symbol":"600143.SH / 002324.SZ","etf_symbol":"159870.SZ","spot_ref":"采购 PP/PE/ABS/PC 配方改性","quote_label":"600143.SH / 002324.SZ","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"毛利率 %","pricing_power":0.66,"lead_time_note":"1-3 周传导 · 季度调价顺价","inventory_cycle":"1~2 个月原料+成品周转","role":"连接基础合成树脂与汽车/家电/机器人的中游改性龙头：原料跌价期毛利率显著扩张，急涨期短期承压后通过配方壁垒顺价。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["PP/ABS 现货拐点（原料下行=改性毛利扩张窗口）","新能源车单车改性料用量与机器人 PEEK 订单","下游主机厂调价传导节奏"],"regime_notes":{"tight_or_up":"上游树脂急涨短期挤压季度毛利，龙头优先保大客户并推进顺价","loose_or_down":"基础树脂跌价 + 汽车/家电放量迎来毛利与订单双击","watch":"配方护城河平滑周期，跟踪大宗树脂拐点"}},{"id":"plastic_processing","name":"塑料制品与薄膜注塑加工业","short_name":"塑料制品加工","sw_sector":"基础化工","cluster":"基础化工","stage":3,"tier":"sector","order":190,"kind":"converter","routes":["all","pp","pe","abs_pc","pvc"],"symbol":"国内塑料制品 / 包装膜加工","etf_symbol":"159870.SZ","spot_ref":"全国注塑/吹膜/管材开工率","quote_label":"国内塑料制品 / 包装膜加工","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"开工率 / 库存","pricing_power":0.26,"lead_time_note":"行业参考：直观反映终端真实拿货意愿","inventory_cycle":"低库存按单周转","role":"连接大宗合成树脂与终端消费的通用加工行业：涵盖注塑成型、包装吹膜、管材型材与再生料替代，上游若脱离需求硬拉涨价，制品厂会通过去库或切回料形成负反馈。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["上游涨价时下游是否真实放量接货（辨别真顺价 vs 虚涨）","全国注塑/吹膜/管材行业平均开工率","原生料与再生回料价差（价差过大引发替代）"],"regime_notes":{"tight_or_up":"上游硬涨但终端不给涨价时易触发去库与降负","loose_or_down":"原料跌至合理区间且订单回暖，补库与开工意愿回升","watch":"按单采购为主，跟踪行业开工率与社零快递需求"}},{"id":"tongkun","name":"涤纶长丝龙头 · 桐昆 / 新凤鸣","short_name":"涤纶长丝","sw_sector":"石油石化","cluster":"石油石化","stage":3,"tier":"sector","order":200,"kind":"converter","routes":["all","eva_pta"],"symbol":"601233.SH / 603225.SH","etf_symbol":"159870.SZ","spot_ref":"POY / FDY 长丝价差","quote_label":"601233.SH / 603225.SH","live_quote":{"key":"ETF_159870.SZ","label":"基础化工 ETF (159870.SZ)","price":0.654,"change_pct":0.93,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/吨价差","pricing_power":0.58,"lead_time_note":"1-5 天承接 PTA 波动","inventory_cycle":"长丝 POY 库存天数","role":"国内聚酯长丝高集中度寡头（CR6 主导），具备协同自律挺价能力，对江浙织机开工与纺服补库周期高度敏感。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["江浙织机开工率与 POY/FDY 产销率","头部大厂联合减产/保价自律动态","上游 PTA 与乙二醇原料走势"],"regime_notes":{"tight_or_up":"旺季织机高开工叠加行业协同挺价，现金流与去库双升","loose_or_down":"原油急涨叠加织造淡季导致库存积压，倒逼联合减产","watch":"监测江浙织机开工与长丝库存天数"}},{"id":"first_eva","name":"光伏胶膜龙头 · 福斯特","short_name":"光伏胶膜","sw_sector":"电力设备","cluster":"电力设备","stage":3,"tier":"sector","order":210,"kind":"converter","routes":["all","eva_pta"],"symbol":"603806.SH","etf_symbol":"516160.SH","spot_ref":"全球光伏胶膜市占 ~50%","quote_label":"603806.SH","live_quote":{"key":"ETF_516160.SH","label":"电力设备 ETF (516160.SH)","price":1.837,"change_pct":1.05,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"元/平米","pricing_power":0.68,"lead_time_note":"1-2 周承接 EVA/POE 粒子","inventory_cycle":"粒子安全库存 + 组件账期","role":"光伏胶膜绝对霸主：粒子成本占比超 80%，装机旺季粒子温和涨价可赚低价库存增值与顺价利润。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["EVA/POE 粒子价格拐点与胶膜月度调价","N 型组件对 POE/EPE 高毛利胶膜渗透率"],"regime_notes":{"tight_or_up":"装机排产上行叠加粒子平稳，满产交付并扩大份额","loose_or_down":"组件厂压价或粒子急涨短期压缩加工毛利","watch":"锚定组件月度排产与粒子备库节奏"}},{"id":"appliances","name":"白色家电 · 美的 / 海尔 / 格力","short_name":"白色家电","sw_sector":"家用电器","cluster":"家用电器","stage":4,"tier":"sector","order":220,"kind":"demand","routes":["all","pp","abs_pc"],"symbol":"000333.SZ / 600690.SH","etf_symbol":"159996.SZ","spot_ref":"ABS / PP / MDI 核心消费大户","quote_label":"000333.SZ / 600690.SH","live_quote":{"key":"ETF_159996.SZ","label":"家用电器 ETF (159996.SZ)","price":1.421,"change_pct":0.78,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"月度排产同比 %","pricing_power":0.82,"lead_time_note":"2-4 周拉动 ABS/改性下单","inventory_cycle":"月度空调/冰箱排产计划","role":"塑胶外壳与聚氨酯保温层核心终端引擎：国内「以旧换新/国补」与海外补库直接撬动排产，决定 ABS、改性 PP 与 MDI 需求弹性。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["产业在线月度空调/冰箱/洗衣机排产同比","国内消费品以旧换新补贴延续与核销节奏","欧美及新兴市场白电出口订单"],"regime_notes":{"tight_or_up":"以旧换新与出海排产饱满，向上游 ABS/改性厂大规模拉货","loose_or_down":"内需透支或出口放缓导致排产下修，压制 ABS/PP 补库","watch":"紧盯国补政策节奏与月度排产数据"}},{"id":"auto_ev","name":"汽车与新能源车 · 比亚迪 / 轮胎","short_name":"汽车 / 新能源","sw_sector":"汽车","cluster":"汽车","stage":4,"tier":"sector","order":230,"kind":"demand","routes":["all","pp","abs_pc"],"symbol":"002594.SZ / 601058.SH","etf_symbol":"516110.SH","spot_ref":"改性 PP/ABS + 合成橡胶","quote_label":"002594.SZ / 601058.SH","live_quote":{"key":"ETF_516110.SH","label":"汽车 ETF (516110.SH)","price":1.013,"change_pct":0.9,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"月度产销同比 %","pricing_power":0.74,"lead_time_note":"2-4 周拉动车用改性料","inventory_cycle":"乘联会周度/月度零售","role":"单车用塑量持续提升（轻量化以塑代钢）：且高油价反而刺激新能源车渗透率提升，反向拉动车用改性塑料、工程塑胶与轮胎需求。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["乘联会月度乘用车零售与新能源渗透率","汽车以旧换新置换补贴与出口增速","整车厂价格战对上游零部件/改性厂年降压力"],"regime_notes":{"tight_or_up":"产销与出口高增直接拉动车用改性 PP/ABS 与轮胎刚性需求","loose_or_down":"整车价格战加剧时向改性塑料供应商压价降本","watch":"跟踪乘联会销量数据与车企排产节奏"}},{"id":"solar_install","name":"光伏组件装机与排产需求","short_name":"光伏装机","sw_sector":"电力设备","cluster":"电力设备","stage":4,"tier":"sector","order":240,"kind":"demand","routes":["all","eva_pta"],"symbol":"光伏装机 GW / 组件排产","etf_symbol":"516160.SH","spot_ref":"决定 EVA/POE 粒子景气开关","quote_label":"光伏装机 GW / 组件排产","live_quote":{"key":"ETF_516160.SH","label":"电力设备 ETF (516160.SH)","price":1.837,"change_pct":1.05,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"GW / 月","pricing_power":0.48,"lead_time_note":"2-4 周拉动胶膜与 EVA 粒子","inventory_cycle":"组件库存与反内卷限产","role":"EVA/POE 粒子与光伏胶膜的终极需求开关，受国内能源局装机政策、行业「反内卷」产能自律与海外能源替代三重驱动。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["能源局月度光伏新增装机与海上光伏政策","行业协会反内卷自律控产落地情况","全球高油/高电价刺激的海外光储抢装"],"regime_notes":{"tight_or_up":"装机放量或反内卷稳价见效，组件排产上修点燃 EVA 补库","loose_or_down":"过剩控产期排产保守，向上游胶膜与粒子压价","watch":"紧盯月度组件排产环比与政策催化"}},{"id":"packaging_textile","name":"包装薄膜、纺服与外贸出口链","short_name":"包装与纺服出口","sw_sector":"轻工制造","cluster":"轻工制造","stage":4,"tier":"sector","order":250,"kind":"demand","routes":["all","pp","pe","eva_pta"],"symbol":"社零 / 快递 / 纺服出口","etf_symbol":"159928.SZ","spot_ref":"PE 薄膜 + PP 包装 + 长丝底盘","quote_label":"社零 / 快递 / 纺服出口","live_quote":{"key":"ETF_159928.SZ","label":"纺织服饰 ETF (159928.SZ)","price":0.746,"change_pct":1.63,"unit":"元","as_of":"2026-12-10T13:30:12+08:00","source":"public_quote"},"l0_quote_hint":"","unit":"社零 / 出口同比 %","pricing_power":0.42,"lead_time_note":"1-2 周直连 PE/PP/长丝刚需","inventory_cycle":"电商大促 + 外贸抢运周期","role":"通用塑胶 PE/PP 薄膜与涤纶长丝最庞大的消费底盘，直接反映国内社零快递包裹量与外贸出口冷暖。","bottleneck":"","cost_share":"","global_players":[],"cn_players":[],"track_metrics":[],"watch_points":["社零消费与快递业务量月度增速","纺织服装与塑料制品海关出口同比","跨境关税与东南亚订单转移节奏"],"regime_notes":{"tight_or_up":"内需回暖或外贸抢运，包装与织造厂提前备货 PE/长丝","loose_or_down":"外需转弱叠加工费微薄，中小包材厂按单零散采购","watch":"跟踪社零、快递单量与海关出口月度数据"}}],"edges":[{"source":"brent_crude","target":"cnooc","coupling":0.95,"relation":"profit_lift","relation_label":"盈利直连","mechanism":"售价直连原油 · 桶油成本约 $29"},{"source":"brent_crude","target":"vlcc_shipping","coupling":0.78,"relation":"logistics","relation_label":"中东地缘/航距共振推升运价","mechanism":"中东地缘/航距共振推升运价"},{"source":"brent_crude","target":"oil_refining","coupling":0.94,"relation":"cost_push","relation_label":"石脑油原油成本占比 >80%","mechanism":"石脑油原油成本占比 >80%"},{"source":"brent_crude","target":"cto_coal_chem","coupling":0.86,"relation":"substitute_benefit","relation_label":"高油价拉宽油煤盈利剪刀差","mechanism":"高油价拉宽油煤盈利剪刀差"},{"source":"brent_crude","target":"ethane_cracker","coupling":0.76,"relation":"substitute_benefit","relation_label":"高油价扩大乙烷裂解超额收益","mechanism":"高油价扩大乙烷裂解超额收益"},{"source":"brent_crude","target":"spot_pta","coupling":0.84,"relation":"cost_push","relation_label":"芳烃/PX 紧跟原油定价","mechanism":"芳烃/PX 紧跟原油定价"},{"source":"thermal_coal","target":"shenhua","coupling":0.88,"relation":"profit_lift","relation_label":"煤炭售价直连","mechanism":"煤炭售价直连"},{"source":"thermal_coal","target":"cto_coal_chem","coupling":0.84,"relation":"cost_push","relation_label":"煤制甲醇/烯烃核心原料成本","mechanism":"煤制甲醇/烯烃核心原料成本"},{"source":"thermal_coal","target":"spot_pvc","coupling":0.86,"relation":"cost_push","relation_label":"成本传导","mechanism":"国内 75% 电石法 PVC 核心煤电成本"},{"source":"thermal_coal","target":"spot_pc_mdi","coupling":0.42,"relation":"cost_push","relation_label":"煤气化合成气辅助成本","mechanism":"煤气化合成气辅助成本"},{"source":"us_ngl_ethane","target":"ethane_cracker","coupling":0.92,"relation":"cost_push","relation_label":"美湾乙烷进口船货成本命门","mechanism":"美湾乙烷进口船货成本命门"},{"source":"us_ngl_ethane","target":"pdh_propane","coupling":0.94,"relation":"cost_push","relation_label":"成本传导","mechanism":"CP 丙烷决定 PDH 盈亏生死线"},{"source":"vlcc_shipping","target":"oil_refining","coupling":0.56,"relation":"cost_push","relation_label":"中东原油到岸海运费抬升","mechanism":"中东原油到岸海运费抬升"},{"source":"oil_refining","target":"spot_pp","coupling":0.86,"relation":"cost_push","relation_label":"石化出厂挂牌价定价核心","mechanism":"石化出厂挂牌价定价核心"},{"source":"oil_refining","target":"spot_pe","coupling":0.88,"relation":"cost_push","relation_label":"油头乙烯直供 PE 现货","mechanism":"油头乙烯直供 PE 现货"},{"source":"oil_refining","target":"spot_abs","coupling":0.78,"relation":"cost_push","relation_label":"苯乙烯/丁二烯传导至 ABS","mechanism":"苯乙烯/丁二烯传导至 ABS"},{"source":"oil_refining","target":"spot_pvc","coupling":0.54,"relation":"cost_push","relation_label":"乙烯法 PVC 边际成本锚","mechanism":"乙烯法 PVC 边际成本锚"},{"source":"oil_refining","target":"spot_pta","coupling":0.82,"relation":"cost_push","relation_label":"成本传导","mechanism":"大炼化 PX 一体化直供 PTA"},{"source":"cto_coal_chem","target":"spot_pp","coupling":0.78,"relation":"substitute_benefit","relation_label":"低成本煤制 PP 货源投放","mechanism":"低成本煤制 PP 货源投放"},{"source":"cto_coal_chem","target":"spot_pe","coupling":0.74,"relation":"substitute_benefit","relation_label":"煤制 PE 成本锚压制油头","mechanism":"煤制 PE 成本锚压制油头"},{"source":"ethane_cracker","target":"spot_pe","coupling":0.72,"relation":"substitute_benefit","relation_label":"轻烃低价乙烯直供 PE","mechanism":"轻烃低价乙烯直供 PE"},{"source":"ethane_cracker","target":"spot_eva","coupling":0.64,"relation":"cost_push","relation_label":"乙烯原料供应 EVA 装置","mechanism":"乙烯原料供应 EVA 装置"},{"source":"pdh_propane","target":"spot_pp","coupling":0.76,"relation":"cost_push","relation_label":"成本传导","mechanism":"PDH 检修停车直接收紧 PP 现货"},{"source":"spot_pp","target":"kingfa","coupling":0.86,"relation":"cost_push","relation_label":"改性塑料最大宗基础原料","mechanism":"改性塑料最大宗基础原料"},{"source":"spot_pe","target":"kingfa","coupling":0.68,"relation":"cost_push","relation_label":"PE 改性料核心成本","mechanism":"PE 改性料核心成本"},{"source":"spot_abs","target":"kingfa","coupling":0.82,"relation":"cost_push","relation_label":"成本传导","mechanism":"家电/汽车改性 ABS 核心成本"},{"source":"spot_pc_mdi","target":"kingfa","coupling":0.66,"relation":"cost_push","relation_label":"成本传导","mechanism":"高端 PC/ABS 合金料供应"},{"source":"spot_pp","target":"plastic_processing","coupling":0.92,"relation":"cost_push","relation_label":"聚丙烯树脂向制品加工传导","mechanism":"聚丙烯树脂向制品加工传导"},{"source":"spot_pe","target":"plastic_processing","coupling":0.86,"relation":"cost_push","relation_label":"聚乙烯向薄膜与注塑加工传导","mechanism":"聚乙烯向薄膜与注塑加工传导"},{"source":"spot_abs","target":"plastic_processing","coupling":0.9,"relation":"cost_push","relation_label":"成本传导","mechanism":"ABS 工程塑料向家电电子外壳传导"},{"source":"spot_pvc","target":"plastic_processing","coupling":0.62,"relation":"cost_push","relation_label":"PVC 向管材与型材加工传导","mechanism":"PVC 向管材与型材加工传导"},{"source":"spot_pta","target":"tongkun","coupling":0.92,"relation":"cost_push","relation_label":"成本传导","mechanism":"PTA 占涤纶长丝成本 ~85%"},{"source":"spot_eva","target":"first_eva","coupling":0.9,"relation":"cost_push","relation_label":"成本传导","mechanism":"EVA 粒子占胶膜成本 >80%"},{"source":"kingfa","target":"auto_ev","coupling":0.84,"relation":"demand_pull","relation_label":"车用改性塑料/轻量化件直供","mechanism":"车用改性塑料/轻量化件直供"},{"source":"kingfa","target":"appliances","coupling":0.82,"relation":"demand_pull","relation_label":"白电改性外壳料供货","mechanism":"白电改性外壳料供货"},{"source":"spot_pc_mdi","target":"appliances","coupling":0.72,"relation":"demand_pull","relation_label":"冰箱冷柜保温层 MDI 刚需","mechanism":"冰箱冷柜保温层 MDI 刚需"},{"source":"plastic_processing","target":"appliances","coupling":0.74,"relation":"demand_pull","relation_label":"家电与电子配件注塑交付","mechanism":"家电与电子配件注塑交付"},{"source":"plastic_processing","target":"packaging_textile","coupling":0.78,"relation":"demand_pull","relation_label":"日用包装/快递膜/容器直供","mechanism":"日用包装/快递膜/容器直供"},{"source":"tongkun","target":"packaging_textile","coupling":0.84,"relation":"demand_pull","relation_label":"涤纶长丝直供纺织服装集群","mechanism":"涤纶长丝直供纺织服装集群"},{"source":"first_eva","target":"solar_install","coupling":0.9,"relation":"demand_pull","relation_label":"光伏胶膜直供组件封装","mechanism":"光伏胶膜直供组件封装"}],"stats":{"latest_date":"2026-12-10","date_count":2,"scanned_events":1752,"stale_skipped":202,"raw_matched_events":95,"dedup_merged":14,"events_count":81,"macro_industry_count":60,"company_routine_count":21,"l2_records":0},"daily_frames":[{"id":"2026-12-09","label":"2026-12-09（全天 UTC+8）","short_label":"12-09","date":"2026-12-09","end_at":"2026-12-09T23:59:59+08:00","count":9,"core_count":3},{"id":"2026-12-10","label":"2026-12-10（全天 UTC+8）","short_label":"12-10","date":"2026-12-10","end_at":"2026-12-10T23:59:59+08:00","count":72,"core_count":57}],"session_frames":[{"id":"2026-12-09#03_afternoon","label":"2026-12-09 12:00–15:00 午后盘面","short_label":"12-09 午后","date":"2026-12-09","end_at":"2026-12-09T14:59:59+08:00","count":4,"core_count":0},{"id":"2026-12-09#04_postclose","label":"2026-12-09 15:00–24:00 盘后晚间","short_label":"12-09 盘后","date":"2026-12-09","end_at":"2026-12-09T23:59:59+08:00","count":5,"core_count":3},{"id":"2026-12-10#01_overnight","label":"2026-12-10 00:00–08:00 凌晨外盘","short_label":"12-10 凌晨","date":"2026-12-10","end_at":"2026-12-10T07:59:59+08:00","count":32,"core_count":25},{"id":"2026-12-10#02_morning","label":"2026-12-10 08:00–12:00 盘前早盘","short_label":"12-10 早盘","date":"2026-12-10","end_at":"2026-12-10T11:59:59+08:00","count":19,"core_count":16},{"id":"2026-12-10#03_afternoon","label":"2026-12-10 12:00–15:00 午后盘面","short_label":"12-10 午后","date":"2026-12-10","end_at":"2026-12-10T14:59:59+08:00","count":21,"core_count":16}],"events":[{"event_id":"ev_48f3fd2ecf5b7c63","date":"2026-12-09","bucket_id":"2026-12-09#03_afternoon","captured_at":"2026-12-09T13:13:34+08:00","published_at":"2026-12-09T12:40:34+08:00","source":"flash:eastmoney","url":"https://finance.eastmoney.com/a/202612093951028240.html","title":"中国石油等在新疆成立综合能源公司","summary":"中国石油等在新疆成立综合能源公司","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["cnooc"],"signal_tags":[],"metrics":["5000万元"],"price_hints":[],"impact_weight":0.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney"]},{"event_id":"ev_a12e2a6aef7a5681","date":"2026-12-09","bucket_id":"2026-12-09#03_afternoon","captured_at":"2026-12-09T13:54:50+08:00","published_at":"2026-12-09T13:35:10+08:00","source":"flash:sina","url":"https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2717178.d.html","title":"阿布扎比国家石油公司（ADNOC）： 该项目旨在每天处理和输送超过 1.15 亿英制加仑的海水。","summary":"阿布扎比国家石油公司宣布项目旨在每天处理和输送超过1.15亿英制加仑海水。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["cnooc"],"signal_tags":[],"metrics":["每天超过1.15亿英制加仑","1.15亿"],"price_hints":[],"impact_weight":1.0,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:sina"]},{"event_id":"ev_7871c9a4413d3b78","date":"2026-12-09","bucket_id":"2026-12-09#03_afternoon","captured_at":"2026-12-09T13:54:50+08:00","published_at":"2026-12-09T13:34:55+08:00","source":"flash:sina","url":"https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6336048.d.html","title":"阿布扎比国家石油公司（ADNOC）：清洁能源驱动的该项目将使注水能耗降低多达30%。","summary":"阿布扎比国家石油公司表示，清洁能源驱动的项目将使注水能耗降低多达30%。","polarity":"positive","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["cnooc"],"signal_tags":[],"metrics":["30%"],"price_hints":["30%"],"impact_weight":1.0,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:sina"]},{"event_id":"ev_bd339edbf0eb4fb2","date":"2026-12-09","bucket_id":"2026-12-09#03_afternoon","captured_at":"2026-12-09T13:54:50+08:00","published_at":"2026-12-09T13:34:43+08:00","source":"flash:sina","url":"https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5598581.d.html","title":"阿布扎比国家石油公司（ADNOC）： ADNOC与TAQA实现可持续供水项目首次供水。","summary":"阿布扎比国家石油公司与TAQA的可持续供水项目实现首次供水。","polarity":"positive","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["cnooc"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":0.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:sina"]},{"event_id":"ev_bba0f7f244767853","date":"2026-12-09","bucket_id":"2026-12-09#04_postclose","captured_at":"2026-12-09T16:31:42+08:00","published_at":"2026-12-09T16:27:27+08:00","source":"flash:wallstreetcn_global","url":"https://wallstreetcn.com/livenews/3212657","title":"马斯克转发中美太阳能数据对比帖，称“中国真了不起”","summary":"马斯克转发中美太阳能数据并称中国了不起，透露特斯拉和SpaceX拟将太阳能年产能提升至100吉瓦。","polarity":"positive","confirmation_level":"official","event_type":"other","is_unexpected":true,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":["2026年前9个月","接近5倍","5.6倍"],"price_hints":[],"impact_weight":9.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_global"]},{"event_id":"ev_48757e985fb020f9","date":"2026-12-09","bucket_id":"2026-12-09#04_postclose","captured_at":"2026-12-09T16:31:42+08:00","published_at":"2026-12-09T16:21:53+08:00","source":"flash:eastmoney","url":"https://finance.eastmoney.com/a/202612093951139974.html","title":"天顺风能：子公司签订6艘油轮建造合同 金额约21.4-23.5亿元","summary":"天顺风能全资子公司与希腊船东签订6艘7.4万吨成品油/原油两用油轮建造合同，金额约21.4-23.5亿元，2028-2029年分批交付。","polarity":"positive","confirmation_level":"official","event_type":"major_order","is_unexpected":true,"impact_scope":"company","is_company_routine":true,"matched_nodes":["brent_crude","vlcc_shipping"],"signal_tags":[],"metrics":["6艘","74,000DWT","3.2-3.5亿美元"],"price_hints":["3.2-3.5亿美元","3.2—3.5亿美元"],"impact_weight":9.0,"l2":[],"price_hints_by_node":{},"source_count":3,"sources":["flash:cls","flash:eastmoney","flash:sina"]},{"event_id":"ev_58ae92d113243d96","date":"2026-12-09","bucket_id":"2026-12-09#04_postclose","captured_at":"2026-12-09T16:31:42+08:00","published_at":"2026-12-09T16:27:49+08:00","source":"flash:sina","url":"https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2377802.d.html","title":"兰石重装公司承制上海石化核心塔器完工交付","summary":"兰石重装承制的上海石化乙烯塔、1#丙烯塔、2#丙烯塔三台核心塔器全部完工交付。","polarity":"positive","confirmation_level":"official","event_type":"major_order","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["ethane_cracker","oil_refining","pdh_propane"],"signal_tags":[],"metrics":["8米","115米","3000吨"],"price_hints":[],"impact_weight":4.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:sina"]},{"event_id":"ev_b1fe9a672d0949e2","date":"2026-12-09","bucket_id":"2026-12-09#04_postclose","captured_at":"2026-12-09T16:31:42+08:00","published_at":"2026-12-09T07:35:32+00:00","source":"rss:bloomberg_markets","url":"https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video","title":"Hormuz Energy Shock Hit EU Jobs, says EU Commissioner","summary":"Hormuz Energy Shock Hit EU Jobs, says EU Commissioner","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":true,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["vlcc_shipping"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":8.5,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:bloomberg_markets"]},{"event_id":"ev_2ecc3da1077a983f","date":"2026-12-09","bucket_id":"2026-12-09#04_postclose","captured_at":"2026-12-09T16:31:42+08:00","published_at":"2026-12-09T07:34:15+00:00","source":"rss:bloomberg_markets","url":"https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery","title":"Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery","summary":"Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["oil_refining"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":4.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:bloomberg_markets"]},{"event_id":"ev_c1bbd1c51725048a","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T01:00:00+08:00","source":"rss:eia_press","url":"/pressroom/releases/press595.php","title":"EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade","summary":"EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade","polarity":"neutral","confirmation_level":"official","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["supply_tight","inventory_build","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":46.0,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:eia_press"]},{"event_id":"ev_cd436f5b21e60f42","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:27:39+08:00","source":"flash:cls","url":"https://api3.cls.cn/share/article/2557866?os=web&sv=7.7.5","title":"伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸","summary":"伊朗革命卫队称两艘油轮在霍尔木兹海峡以东进行船对船原油过驳时爆炸起火。","polarity":"negative","confirmation_level":"official","event_type":"risk_negative","is_unexpected":true,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude","vlcc_shipping"],"signal_tags":["supply_tight","policy_geo","risk"],"metrics":["两艘油轮","9日"],"price_hints":[],"impact_weight":32.6,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:cls"]},{"event_id":"ev_e56637e3279aa812","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:02+08:00","source":"flash:wallstreetcn_commodity","url":"https://wallstreetcn.com/livenews/3212880","title":"美国EIA汽油库存变动 441.5万桶，前值 113.8万桶。","summary":"美国EIA汽油库存变动为增加441.5万桶，前值为增加113.8万桶。","polarity":"negative","confirmation_level":"official","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["policy_geo"],"metrics":["441.5万桶","113.8万桶"],"price_hints":["441.5万桶","113.8万桶"],"impact_weight":17.6,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_commodity"]},{"event_id":"ev_8c75291abb9cb156","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:09+08:00","source":"flash:wallstreetcn_astock","url":"https://wallstreetcn.com/livenews/3212881","title":"美国原油库存连增五周","summary":"EIA数据显示美国上周原油库存增加236万桶，高于预期，连续第五周增长；西海岸原油库存创历史新低，馏分油库存创2025年1月以来最大单周增幅。","polarity":"mixed","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["inventory_build","policy_geo"],"metrics":["236万桶","67万桶","81.740万桶"],"price_hints":["236万桶","67万桶"],"impact_weight":16.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_astock"]},{"event_id":"ev_15a2f44a1fab61f5","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:02+08:00","source":"flash:wallstreetcn_commodity","url":"https://wallstreetcn.com/livenews/3212879","title":"美国EIA原油库存变动 236.1万桶，前值 328.8万桶。","summary":"美国EIA原油库存变动增加236.1万桶，前值为增加328.8万桶。","polarity":"neutral","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["policy_geo","inventory_build"],"metrics":["236.1万桶","328.8万桶","131.3万桶"],"price_hints":["236.1万桶","328.8万桶"],"impact_weight":32.5,"l2":[],"price_hints_by_node":{},"source_count":2,"sources":["flash:eastmoney_commodity","flash:wallstreetcn_commodity"]},{"event_id":"ev_4b346fa4d18f2d76","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:02+08:00","source":"flash:wallstreetcn_commodity","url":"https://wallstreetcn.com/livenews/3212878","title":"美国EIA精炼厂设备利用率变化 -0.1%，前值 0.3%。","summary":"美国EIA数据显示精炼厂设备利用率变化为-0.1%，前值为0.3%。","polarity":"neutral","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude","oil_refining"],"signal_tags":["policy_geo"],"metrics":["-0.1%","0.3%"],"price_hints":["-0.1%","0.3%"],"impact_weight":16.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_commodity"]},{"event_id":"ev_d0c2a8cc2563f28f","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:02+08:00","source":"flash:wallstreetcn_commodity","url":"https://wallstreetcn.com/livenews/3212877","title":"美国EIA精炼油库存变动 589.4万桶，前值 119.3万桶。","summary":"美国EIA精炼油库存增加589.4万桶，前值为增加119.3万桶。","polarity":"negative","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["inventory_build","policy_geo"],"metrics":["589.4万桶","119.3万桶"],"price_hints":["589.4万桶","119.3万桶"],"impact_weight":16.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_commodity"]},{"event_id":"ev_0a30b636c41e715b","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:30:02+08:00","source":"flash:wallstreetcn_commodity","url":"https://wallstreetcn.com/livenews/3212876","title":"美国EIA库欣地区原油库存变动 -53.2万桶，前值 -59万桶。","summary":"美国EIA库欣地区原油库存减少53.2万桶，前值为减少59万桶。","polarity":"mixed","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["inventory_draw","policy_geo"],"metrics":["-53.2万桶","-59万桶","53.2万桶"],"price_hints":["-53.2万桶","-59万桶"],"impact_weight":14.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_commodity"]},{"event_id":"ev_8dd9bf3d8995003e","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T17:19:01+08:00","source":"flash:eastmoney_macro","url":"https://finance.eastmoney.com/a/202612093951180579.html","title":"港交所取消恒大汽车上市地位","summary":"港交所宣布自2026年12月14日上午9时起取消中国恒大新能源汽车集团有限公司的上市地位。","polarity":"negative","confirmation_level":"official","event_type":"risk_negative","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["auto_ev"],"signal_tags":["risk"],"metrics":["2026年12月14日上午9时","《上市规则》第6.01A(1)条","12月9日"],"price_hints":[],"impact_weight":2.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney_macro"]},{"event_id":"ev_066db8ef53cd72bf","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T19:47:51+08:00","source":"flash:wallstreetcn_astock","url":"https://wallstreetcn.com/livenews/3212778","title":"荣盛石化：公司及子公司拟使用不超过45亿元自有资金进行委托理财及证券投资，主要投资于安全性高、流动性好、风险较低的金融产品，额度自董事会审议通过之日起12个月内","summary":"荣盛石化及子公司拟使用不超过45亿元自有资金进行委托理财及证券投资，额度12个月内可滚动使用。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["oil_refining"],"signal_tags":[],"metrics":["45亿元","12个月"],"price_hints":[],"impact_weight":16.3,"l2":[],"price_hints_by_node":{},"source_count":2,"sources":["flash:wallstreetcn_astock","rss:gnews_crude_petrochem"]},{"event_id":"ev_d688e9f4b5b5669e","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:00:00+08:00","source":"cninfo:announcements","url":"https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225717601&stockCode=900948","title":"伊泰Ｂ股(900948.SH)：内蒙古伊泰煤炭股份有限公司关于放弃对内蒙古伊泰广联煤化有限责任公司70%股权行使优先购买权暨关联交易的公告","summary":"伊泰B股公告放弃对伊泰广联煤化70%股权的优先购买权，构成关联交易。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["shenhua","thermal_coal"],"signal_tags":[],"metrics":["70%"],"price_hints":["70%"],"impact_weight":2.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["cninfo:announcements"]},{"event_id":"ev_9f0ea44efb381ac4","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:00:00+08:00","source":"cninfo:announcements","url":"https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225717600&stockCode=900948","title":"伊泰Ｂ股(900948.SH)：内蒙古伊泰煤炭股份有限公司关于预计2027-2029年度日常关联交易上限的公告","summary":"伊泰B股公告预计2027-2029年度日常关联交易上限。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["shenhua","thermal_coal"],"signal_tags":[],"metrics":["2027-2029年度"],"price_hints":[],"impact_weight":2.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["cninfo:announcements"]},{"event_id":"ev_df979077e6f3a923","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:00:00+08:00","source":"cninfo:announcements","url":"https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225717602&stockCode=900948","title":"伊泰Ｂ股(900948.SH)：内蒙古伊泰煤炭股份有限公司关于与内蒙古伊泰财务有限公司续签《金融服务框架协议》暨关联交易的公告","summary":"伊泰Ｂ股公告与关联方内蒙古伊泰财务有限公司续签《金融服务框架协议》","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["shenhua","thermal_coal"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":1.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["cninfo:announcements"]},{"event_id":"ev_4758c8a5ce4f61b3","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:00:00+08:00","source":"cninfo:announcements","url":"https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225717598&stockCode=900948","title":"伊泰Ｂ股(900948.SH)：内蒙古伊泰煤炭股份有限公司第十届董事会第四次会议决议公告","summary":"伊泰B股公告第十届董事会第四次会议决议，未披露具体议案内容。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["shenhua","thermal_coal"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":1.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["cninfo:announcements"]},{"event_id":"ev_42e6c95189d9b0b8","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:44:03+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sQ1pxaTM5Ujg0a1NSZEJGUHdQbHd0aFJkU3h0bFZvd1ZoODZVY0Q1OHBGT2E0VlpRQVVjYk9tSXhvWDdvYTFGZ3o1ZnlxQlNWMDVPaUxNU2I3R2pHcW10cS1IcE4?oc=5","title":"美国至12月4日当周EIA原油库存236.1万桶 预期131.3万桶 - 证券之星","summary":"美国至12月4日当周EIA原油库存236.1万桶 预期131.3万桶 - 证券之星","polarity":"neutral","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["policy_geo"],"metrics":["236.1万桶","131.3万桶"],"price_hints":["236.1万桶","131.3万桶"],"impact_weight":33.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_aa64e017954e8a1a","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T01:11:16+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XaTd2UnFoempPWlN3YTlka093NlY1UjQ4SGx0Q2p0RC1md0RoTGdxU2hlNnRHdHBjOG1qbXBEVlFfYml3cks2TQ?oc=5","title":"美国商业原油库存大幅下降！上周大降1112万桶 远超市场预期 - 财联社","summary":"美国商业原油库存大幅下降！上周大降1112万桶 远超市场预期 - 财联社","polarity":"negative","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["inventory_draw"],"metrics":["1112万桶"],"price_hints":["1112万桶"],"impact_weight":33.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_dfdd723d62f00d08","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T17:37:12+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE96QngtWXNDTW93bzBZWjEtNXpTOW8teTdycWcyMDFiQnp0TGJzTENnbTJsdmZSQnlGMGlMUDlqSklHTjJIdk5rQ3RMOGt0N3VvZ1JxcGQtdEI3clhsaWR0cXhBcG5SMTE4VzlmdFVR?oc=5","title":"聚丙烯：多方博弈加剧现货反弹6.76% 后市高位承压_期市动态 - 中金在线","summary":"聚丙烯：多方博弈加剧现货反弹6.76% 后市高位承压_期市动态 - 中金在线","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["pdh_propane","spot_pp"],"signal_tags":["price_up","price_down","price_quote"],"metrics":["6.76%"],"price_hints":["6.76%"],"impact_weight":16.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_621947bba459a6e8","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T04:09:16+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoUGRudVo4Ymk4SHpnY2FwWGVpdmJ2ek8xQ2dCeDlBUkl3ZlJXRXFGOWV1MmJHT2oxS1lVcjJlNGpRZ2dmOERkUmIwbk9SZE1kSldTbTN5TGZWNDBuSGR5MA?oc=5","title":"国际原油期货结算价收涨近1% - 东方财富网","summary":"国际原油期货结算价收涨近1% - 东方财富网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_up","price_quote"],"metrics":["1%"],"price_hints":["1%"],"impact_weight":16.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_a8224edbec09fc5c","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T22:33:00+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfZHhCUG1iMWxZZ2RKYm1iTlZRY1Z5a1pialdMRG43VkJTZ2J1aXdrSXN0SVhCZVpIR2VfR3hhQWtaaTZUMlBNOWMxTGxXNVBkX1h3?oc=5","title":"WTI原油涨超1% - 大河财立方","summary":"WTI原油涨超1% - 大河财立方","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_up"],"metrics":["1%"],"price_hints":["1%"],"impact_weight":16.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_85bcfcb213ea5645","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T19:02:33+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZHY1MGFSTl9EMzRvZ3BNUW5naHJUWllzdlE3RjU5OVNrdlNQSDZqcmxFaEhZUzNGOGJmcGVsdno5SDd4aVBmVE1Hd3V2M0xmMm5ZeUU3VEpUUQ?oc=5","title":"地缘消息带来的脉冲反弹持续性偏弱，原油供需预期主导定价_外汇动态报道 - 汇通财经","summary":"地缘消息带来的脉冲反弹持续性偏弱，原油供需预期主导定价_外汇动态报道 - 汇通财经","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_up"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_3bc1f51653be5d66","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T20:28:00+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LUtqMlE3ZlAtUjVxOXNfb2dVM2VaQ0VqV3l0OFVNNDl6cHpVczFjY3hrUmliN3BUZmR0NHNGbXRjbTJCYnBpYXZkMnJkTnREYXNLd1J2ekJaNEU?oc=5","title":"印度炼厂加大伊拉克原油采购，霍尔木兹海峡流量回升 - 汇通财经","summary":"印度炼厂加大伊拉克原油采购，霍尔木兹海峡流量回升 - 汇通财经","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude","oil_refining","vlcc_shipping"],"signal_tags":["supply_loose","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_da5ef555b9bb7bee","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T02:06:06+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMickFVX3lxTE45eTJKZmkydkphQUt3Yk53eUNhamVTVTdmM203UlBSak93bHFIci1xNGpuckhxOUFVWTAwTF9odTFnbjNkX3BEZngxSkFZZkNSRXEyX0R0VWdMY0o3NHdndXp5Z1lqUWFpV1ZlZGpiRWR2dw?oc=5","title":"沙特傻眼了，原油疯狂甩卖，中国买家竟集体不接盘！ - 新浪网","summary":"沙特傻眼了，原油疯狂甩卖，中国买家竟集体不接盘！ - 新浪网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_down","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_42b5fbe3e45e90b9","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T15:10:54+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQ1ZjbnZla1Y3MDM2WDRVQ0pPZU5oMERKbDBFS1g0Q0swaDBpUENnZFZqaF9qdzFxdnhuZmNPOE1tRnpSTVJRWVYySmphVmx0RHFLdjlKNjZVSGNQWG5QVC1LWUFwSmlYS0E?oc=5","title":"摩根士丹利下调布伦特原油价格预测 - 大河财立方","summary":"摩根士丹利下调布伦特原油价格预测 - 大河财立方","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_down"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_ea6e28feec3427ac","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:00:10+08:00","source":"flash:eastmoney_commodity","url":"https://finance.eastmoney.com/a/202612093951501853.html","title":"国内部分商品期货夜盘收盘 主力合约几乎全线上涨","summary":"国内部分商品期货夜盘收盘 主力合约几乎全线上涨","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["spot_pta"],"signal_tags":["price_up","price_down","price_quote"],"metrics":["2%","1%"],"price_hints":["2%","1%"],"impact_weight":15.1,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney_commodity"]},{"event_id":"ev_eb0fae2025b256bd","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T20:02:23+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSUdKakh6aXVldWtFZmg0aG5rV0haZDZRMlBDYkhoNjJWVUtMUXZ5UklxOUdPWW9jbHNvc0Q3M2diU0x4YXhETDNUQ1lMTDdWREZCcVVLMHRkU1laQ0lCbnRuVks?oc=5","title":"中石化炼化工程(02386)12月9日斥资约348.34万港元回购60.4万股_经济时评 - 证券之星","summary":"中石化炼化工程(02386)12月9日斥资约348.34万港元回购60.4万股_经济时评 - 证券之星","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":true,"matched_nodes":["oil_refining"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_5be8f212addb7101","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T07:49:00+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxObHVlLUZ2bnJtRUlCQ2dKeEs1NG8xcktMT2Zyd2ZGbUY1NXRFTkhLbzVsanNzT21nT0p5cDdKLTY2ZjZQRjJiWHVRaV9Sb2V4amd2d3dwWWpIQ0cybHB4azRuZ1FnVEt0NWFGOHlkQUI2Vy1aenZHUTJ5R3BfZ3lQVw?oc=5","title":"湖南石化攻关高端聚丙烯生产难题显成效 - 中国石化新闻网","summary":"湖南石化攻关高端聚丙烯生产难题显成效 - 中国石化新闻网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["oil_refining","pdh_propane","spot_pp"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_0ff08e4279c764d1","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:01:19+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HWGhoOTR6N0ctOUxucndxT2otQlpnUWJOaUNUUlNMX3VJem5jY2dPTnNPS3Q4TUZmUjQ2QU9ZTHlIR2c4NExNOUpqLU5CZVVBWjFjQ2Z0RF9PWFEyRkwzYVp1NWI?oc=5","title":"原油市场震荡波动，国内油价调整大概率搁浅 - 中新经纬","summary":"原油市场震荡波动，国内油价调整大概率搁浅 - 中新经纬","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_5e4807fb23cf4fb9","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T23:43:48+08:00","source":"flash:eastmoney_commodity","url":"https://finance.eastmoney.com/a/202612093951525651.html","title":"伊朗称两艘油轮在霍尔木兹海峡转运石油时起火","summary":"伊朗称两艘油轮在霍尔木兹海峡转运石油时起火","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["brent_crude","vlcc_shipping"],"signal_tags":["supply_tight","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney_commodity"]},{"event_id":"ev_0a7a72745a386d6d","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T21:48:03+08:00","source":"flash:eastmoney_commodity","url":"https://finance.eastmoney.com/a/202612093951428229.html","title":"伊朗称一油轮在霍尔木兹海峡以东海域起火","summary":"伊朗称一油轮在霍尔木兹海峡以东海域起火","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["brent_crude","vlcc_shipping"],"signal_tags":["supply_tight","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney_commodity"]},{"event_id":"ev_92ea1c94ef6420f8","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T00:47:00+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmJqVmhROWpOTkstYm04VUI2ajlTbE5NZ29DX043dm9fQVhRbFM2b3haa2kzaE1LT1FLNGNNZEE5NVN1MGZjaGhzSGFPLXYyLWZGcUZDTkRPU3VYbGY0SmN1NFdXSUlwS2JlanRSZ3hNWi1Fb0xXajA1ZGI0ejVOZURWNVVHeW9KNjFEUnB6QQ?oc=5","title":"人民日报评2026国补：以旧换新上线即时零售 红利直达实体店 - 21财经","summary":"人民日报评2026国补：以旧换新上线即时零售 红利直达实体店 - 21财经","polarity":"positive","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":12.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_a0ed4f0f70ea46e7","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-09T12:02:32+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxPQk9mT2w1b2ZweC1RQ3hrc3B6QmI2RjJPbF9wQms5d2UyWWhlbmYyX0lzTGdweWZLU3N4SWQ1bi0ySGFQSktyWmgyXzFYZVVBTV9tMG1hQWxQWVZIYUJTbUUzVkdJT29OWm5sdmtmSnduOUdrNGUxbWcwMjhxUmlscQ?oc=5","title":"以旧换新政策持续激发消费活力（开局之年看规划落实进度条） - 人民日报","summary":"以旧换新政策持续激发消费活力（开局之年看规划落实进度条） - 人民日报","polarity":"positive","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":12.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_165a40b7b4206343","date":"2026-12-10","bucket_id":"2026-12-10#01_overnight","captured_at":"2026-12-10T02:14:19+08:00","published_at":"2026-12-10T03:43:29+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEcWxhYjJZcVk4R01BSEhFVEphNXBCTk94NlF0QmJ4RDN1WHFOdHdpS3lBWWhXWVdnek1XaGV4RzlodXNxb3RKTw?oc=5","title":"全球油市或出现供应过剩！摩根士丹利下调布油价格预测 - 财联社","summary":"摩根士丹利下调布伦特原油价格预测，称全球油市或出现供应过剩。","polarity":"negative","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_down","supply_loose"],"metrics":[],"price_hints":[],"impact_weight":10.5,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_11e3c73f3cd64569","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T09:02:01+08:00","source":"flash:wallstreetcn_astock","url":"https://wallstreetcn.com/livenews/3213103","title":"新规出台，全面规范推进海域分层立体利用","summary":"自然资源部印发通知，完善海域分层立体利用管理制度，明确海上风电、海上光伏等7类用海活动原则上分层立体设权。","polarity":"positive","confirmation_level":"official","event_type":"policy_macro","is_unexpected":true,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":["policy_geo"],"metrics":["5类","7类"],"price_hints":[],"impact_weight":24.9,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:wallstreetcn_astock"]},{"event_id":"ev_4a02bb014b31361b","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T08:58:20+08:00","source":"flash:eastmoney","url":"https://finance.eastmoney.com/a/202612103951931195.html","title":"宏华集团：附属公司拟出售一艘海洋平台供应船 代价总额约1.2亿元","summary":"宏华集团公告，间接全资附属四川宏华拟以约1.20亿元出售海洋平台供应船“勘探301”。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["cnooc"],"signal_tags":[],"metrics":["人民币119,876,692元","人民币1,876,692元","人民币118,000,000元"],"price_hints":[],"impact_weight":1.0,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney"]},{"event_id":"ev_47e8a2a9dd08d13e","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T08:54:11+08:00","source":"flash:cls","url":"https://api3.cls.cn/share/article/2558088?os=web&sv=7.7.5","title":"也门胡塞武装称沙特过去24小时袭击致16死95伤","summary":"也门胡塞武装称沙特过去24小时对也门3省发动68次袭击致16死95伤，并称袭击了沙特境内5处目标包括能源设施。","polarity":"negative","confirmation_level":"media_reported","event_type":"risk_negative","is_unexpected":true,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["vlcc_shipping"],"signal_tags":["supply_tight","policy_geo","risk"],"metrics":["16人死亡","95人受伤","68次袭击"],"price_hints":[],"impact_weight":28.2,"l2":[],"price_hints_by_node":{},"source_count":2,"sources":["flash:cls","flash:eastmoney"]},{"event_id":"ev_e616bb5eb455f89e","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T06:47:00+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMigwFBVV95cUxORFEyRDdncTd4bjExZ1NQcjg2SEt5ZXp6VmNoeDRUckVvLU40enV4QzFFY3l5LXV5a0hZaVY5ZEdkM2RVSDZMU3Y0Y21ybjdSQ2JJdS1HbWl0Ulh1clpEUXFvYmRvZFpvUllmOTBfUWR3RUx2Y0NCNXkwb0xHeDZBTUJVbw?oc=5","title":"17套砍到12套！总投资284亿，这个乙烯项目大调整 - 新浪网","summary":"17套砍到12套！总投资284亿，这个乙烯项目大调整 - 新浪网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["ethane_cracker"],"signal_tags":["supply_tight"],"metrics":["17套","12套","284亿"],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_f44af1b6cafee629","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T06:00:08+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWnBsRkF5SkdTbVhqbEJLcE04ZjdQNDZDRHJMU3VFS3UxUFRRa0FwOHpJbmlRS05GOHFnaHNOeFhyNlc0cEtiY2RiT2lqVklGTlY1QmRLaEZ1QQ?oc=5","title":"12月9日生意社PTA指数为67.09 - 纺织网","summary":"12月9日生意社PTA指数为67.09 - 纺织网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["spot_pta"],"signal_tags":["price_quote"],"metrics":["67.09"],"price_hints":["67.09"],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_068d11f9fa88500d","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T06:32:05+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJZVFVRG94TVlJcmlwdzBpVDk2RVBieVpBMlg5bWZVdHZjZjI3a0xKS2Nldk8yVGl3ejU2Y1oyRXZTdEloajY3VEcyRUdTNE1ZRllIbXgtc3JwdGZ0YkNXcFhVZWtaZw?oc=5","title":"为什么单凭价格无法决定沙特和阿联酋争夺亚洲石油市场的竞争 - Al-Monitor","summary":"为什么单凭价格无法决定沙特和阿联酋争夺亚洲石油市场的竞争 - Al-Monitor","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_e3892648bdecf027","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T06:01:52+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdU1aUWt5UWRBbDNrazRFR1JlVVg3V0xadENlZ19QaHlRa3dJY0dqdjN0UTk1OGR2LWRYOUN5clBLTlVaejVlRk9OblBFeTlIZmR4QnlIWXhwS3Z1M1lpdzFEYkRUaXc1aDBHRXpLT3hZLS1PTW1rVWU0ZlFqVEFLaDl0ZVJKbXlBdXFPSzdTbkVaZmZCdU1BQXFlV1pSSXR4?oc=5","title":"连陆上输油管被烧…中东原油出口陷“3重封锁” - 朝鮮日報中文版","summary":"连陆上输油管被烧…中东原油出口陷“3重封锁” - 朝鮮日報中文版","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["supply_tight","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_fcd0c5b8e95d3319","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T08:57:55+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GbkpOZUFDM1d3VHp5MWFrVkJGa2kyS1hGRUdZblZqeGpEclIyM1pGQTAtWDBjYVJhRkUyaDJueHZrcmFjNDl4WFRJalRhUTRDTzRLOS1DUGRVbmw4a0tPaVFPUWY?oc=5","title":"山西首个大规模新能源离网制氢耦合煤化工示范项目即将转入实施阶段 - 中国煤炭资源网","summary":"山西首个大规模新能源离网制氢耦合煤化工示范项目即将转入实施阶段 - 中国煤炭资源网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["cto_coal_chem","thermal_coal"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_5ac7ac4abef524a4","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T07:15:47+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMib0FVX3lxTFAyQUdVZng5dHB3WDllclNSbUl0c1N4VldOTmE0R3dfSGRXT0lwcmtnQ2tTZVlBY0JhcHllbWxzandxb2hSdlQyYW5xZERaNnBlTTkxZFlKbmVjTlJDZjVPRTl4cWhCSzJBMEZrcU9Gcw?oc=5","title":"全球首艘搭载铝合金B型舱超大型乙烷/乙烯运输船交付 - 上观新闻","summary":"全球首艘搭载铝合金B型舱超大型乙烷/乙烯运输船交付 - 上观新闻","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["ethane_cracker","us_ngl_ethane"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_d20ad644422c6423","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T09:03:53+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVhPSElsM0lic3V5a2xGUS1jMjVFbC0tcTZHZnk3TFdQSWVYem5zSUZsWkNuSktFUjItLUZFTDhsQlRvelF0TUtvTGZvS0hEMnFpdGd4TUZWX210WmM5aEg5ZDV6MFZEZlVtQXdvNFg3V3VGWGp0VkxEWmc1M2FjMlVNcnhDODU4d3RqLQ?oc=5","title":"质量问题削减了美国对委内瑞拉原油的需求 - Sohu","summary":"质量问题削减了美国对委内瑞拉原油的需求 - Sohu","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":13.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_24a124a75aab4d43","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T09:17:27+08:00","published_at":"2026-12-10T07:49:00+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdWwyTmZMdXpEOG5IeEJyenNnekRwYWZGY3cyN09kcGY4OEo5V0xkaktHWG0xODJ2T2RrRE1uLXpMdmtJYzJvYkxTZHBmaFNYRU5TekVNLXd0TDBneS1HbQ?oc=5","title":"工人日报：不能让拆封验货给以旧换新等政策和国补商品交易服务添堵 - ThePaper.cn","summary":"工人日报：不能让拆封验货给以旧换新等政策和国补商品交易服务添堵 - ThePaper.cn","polarity":"positive","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":12.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_7e1efc8eacc294ae","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T10:18:46+08:00","source":"flash:cls","url":"https://api3.cls.cn/share/article/2558205?os=web&sv=7.7.5","title":"晶科能源、天合光能等10家头部企业参与发起的光伏组件质量提升工作正式启动","summary":"中国光伏行业协会宣布启动光伏组件质量提升工作，晶科能源、隆基绿能等10家头部企业参与发起。","polarity":"positive","confirmation_level":"official","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":["10家","2026年","12月10日"],"price_hints":[],"impact_weight":25.7,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:cls"]},{"event_id":"ev_20a72b4c64be2a12","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T09:51:01+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE8xWUxVeUlWSXl1SVM2ME9jTjRKVFV4T25tTXFpcGh1UmFjOEtEZlplenlxa0JUT2NMbExHOEswWkxiS1pMT0hlVXYxNVVIcnNXNE5LWmxhSlhjOG1TcXNtUDFnUzNNWGRtQi1LMw?oc=5","title":"轩锋—美联储加息落地，黄金原油暂时还未破局！_名家点金 - 黄金网","summary":"轩锋—美联储加息落地，黄金原油暂时还未破局！_名家点金 - 黄金网","polarity":"neutral","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":36.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_c7b4a7d3b43af15e","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T09:43:00+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE43S2VNRDlEWTVFd09UTmdMeFRhaEJvXzNZajdtV1I2RlNiamR4S01pYlVJN25FQjVHYmNZTGxzOHlzMDB5U0VRQlZrTDkwdkVVZC1OV0pxb0MtYVYtLVdLbjZxRGs0QQ?oc=5","title":"突发！黄金、白银、原油、美股期货跳水 - 每日经济新闻","summary":"突发！黄金、白银、原油、美股期货跳水 - 每日经济新闻","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":true,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_quote"],"metrics":[],"price_hints":[],"impact_weight":24.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_b3786bddd1a0b403","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T08:30:02+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FLU01cHFmUzFfWS1TYkp2LXpaMk80M0ZWQXAzYVJab0dycDBuX1E4TERUamYxdVlBV3NHdVFEc3g5S00zdzZMQjlvVnZ0QWppcXNNNWxqRFYtUQ?oc=5","title":"12月10日生意社PTA基准价为6842.75元/吨 - 纺织网","summary":"12月10日生意社PTA基准价为6842.75元/吨 - 纺织网","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["spot_pta"],"signal_tags":["price_quote"],"metrics":["6842.75元/吨"],"price_hints":["6842.75元/吨"],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_ad8523b7b7e4b3cf","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T09:24:41+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUno2bG5UQmFTejYyUVNOaVJzWDVYZGs0bzVtTkk0Uk9SQ1hJdjRLNXFqaFRXUlY1N2pzRmJWSUQyUEZsOWVrWkxEZklBUTVoVHFuYXBBYVlWdw?oc=5","title":"原油交易提醒：库存压力施压油价，美原油冲高回落，谨防空头加速破位_外汇动态报道 - 汇通财经","summary":"原油交易提醒：库存压力施压油价，美原油冲高回落，谨防空头加速破位_外汇动态报道 - 汇通财经","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_down"],"metrics":[],"price_hints":[],"impact_weight":15.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_6fbc4821e717b542","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T09:49:21+08:00","source":"flash:eastmoney_commodity","url":"https://finance.eastmoney.com/a/202612103952100870.html","title":"本周国内乙二醇总产量42.92万吨","summary":"本周国内乙二醇总产量42.92万吨，环比降0.68%，其中一体化26.32万吨、煤化工16.60万吨。","polarity":"neutral","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["cto_coal_chem"],"signal_tags":[],"metrics":["42.92万吨","0.29万吨","0.68%"],"price_hints":["0.68%"],"impact_weight":10.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney_commodity"]},{"event_id":"ev_2d0acd17caf98210","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-10T11:05:51+08:00","source":"flash:cls","url":"https://api3.cls.cn/share/article/2558264?os=web&sv=7.7.5","title":"财联社12月10日电，本田11月中国终端汽车销量21,508辆，同比大减57.7%。","summary":"本田11月中国终端汽车销量21,508辆，同比减少57.7%。","polarity":"negative","confirmation_level":"media_reported","event_type":"risk_negative","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["auto_ev"],"signal_tags":["risk"],"metrics":["21,508辆","57.7%"],"price_hints":["57.7%"],"impact_weight":2.7,"l2":[],"price_hints_by_node":{},"source_count":3,"sources":["flash:cls","flash:eastmoney","flash:sina"]},{"event_id":"ev_f32053d05d24a294","date":"2026-12-10","bucket_id":"2026-12-10#02_morning","captured_at":"2026-12-10T11:25:12+08:00","published_at":"2026-12-09T16:29:20+08:00","source":"rss:bloomberg_markets","url":"https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks","title":"Australian Coal Magnate Latimore Wins Race for Whyalla Plant","summary":"澳大利亚煤炭大亨Latimore创立的M Resources被选为南澳Whyalla钢铁厂优先竞标者，击败印度Jindal Steel。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":true,"impact_scope":"company","is_company_routine":true,"matched_nodes":["thermal_coal"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":1.2,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:bloomberg_markets"]},{"event_id":"ev_cd22e92048fecd13","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T12:50:50+08:00","published_at":"2026-12-10T12:24:14+08:00","source":"flash:wallstreetcn_global","url":"https://wallstreetcn.com/livenews/3213196","title":"国家能源局谋划出台新能源一揽子政策 工信部将持续加强光伏产能调控","summary":"国家能源局正谋划出台促进新能源高质量发展一揽子政策，工信部将持续加强光伏产能调控。","polarity":"positive","confirmation_level":"official","event_type":"policy_macro","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":["policy_geo"],"metrics":["2026"],"price_hints":[],"impact_weight":44.4,"l2":[],"price_hints_by_node":{},"source_count":2,"sources":["flash:cls","flash:wallstreetcn_global"]},{"event_id":"ev_6cab3b0430c45cf3","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T12:50:50+08:00","published_at":"2026-12-10T11:58:00+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS210MGR2ejZXZVNFeE9FdlV5aUswcDc5ZzVtYVkzdm1YT09tT0JsNDVTU2htdjhYRy0wcWVzTk5ORG5iUDdNYW1reGdoMVdkcDlXTDhIdlJXbnM3Wk0zRUE1dVJYc0dtRV96WFpZaUE1aC13RjZfY2hTVGZRNXlFVFN3aDUwRGVV?oc=5","title":"国家能源局谋划出台新能源一揽子政策，工信部将持续加强光伏产能调控 - Sohu","summary":"国家能源局谋划出台新能源一揽子政策，工信部表示将持续加强光伏产能调控。","polarity":"mixed","confirmation_level":"official","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":16.0,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_eee7157760b8792d","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T12:50:50+08:00","published_at":"2026-12-10T12:18:16+08:00","source":"rss:bloomberg_markets","url":"https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war","title":"Sinopec Sees Record Drop in Chinese Oil Demand After Iran War","summary":"Sinopec Sees Record Drop in Chinese Oil Demand After Iran War","polarity":"neutral","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"macro","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["price_down","policy_geo"],"metrics":[],"price_hints":[],"impact_weight":12.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:bloomberg_markets"]},{"event_id":"ev_858de6bcd2ce2fb3","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:01:59+08:00","published_at":"2026-12-10T12:57:47+08:00","source":"flash:eastmoney","url":"https://finance.eastmoney.com/a/202612103952176264.html","title":"美的集团子公司新增AI及民用航空器业务","summary":"美的集团全资子公司更名为广东美的创新科技有限公司，经营范围新增人工智能软件、光电子器件及民用航空器维修、零部件设计生产等业务。","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["appliances"],"signal_tags":[],"metrics":["2017年1月"],"price_hints":[],"impact_weight":1.6,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:eastmoney"]},{"event_id":"ev_63a52b87cefc9e01","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:16:46+08:00","published_at":"2026-12-10T13:09:00+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iSU0yOF8xUVNmaGdaQ0NGRWNGRDM5bk11OHhCQ2YyRVNiamRfbXRPdmI0eVRfS1lPNHpmVlpKNmgxVHEzNjNJbFpQaXFYZEU?oc=5","title":"网传家电以旧换新补贴“额度告急” ，商家催着收货？是真的吗？ - 新蓝网","summary":"网传家电以旧换新补贴额度告急，商家催促收货，消息真实性待核实。","polarity":"negative","confirmation_level":"rumor_or_commentary","event_type":"policy_macro","is_unexpected":true,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":11.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_a40a6a71164cd146","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T13:25:02+08:00","source":"flash:cls","url":"https://api3.cls.cn/share/article/2558384?os=web&sv=7.7.5","title":"美容护理板块震荡反弹 朗姿股份涨停","summary":"国家统计局数据显示2026年1—10月社零总额同比增1.0%、化妆品零售额增5.6%，午后美容护理板块反弹，朗姿股份涨停。","polarity":"positive","confirmation_level":"official","event_type":"policy_macro","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["packaging_textile"],"signal_tags":["price_up","policy_geo"],"metrics":["2026年1—10月","社会消费品零售总额同比增长1.0%","化妆品类零售额同比增长5.6%"],"price_hints":["社会消费品零售总额同比增长1.0%","化妆品类零售额同比增长5.6%"],"impact_weight":31.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["flash:cls"]},{"event_id":"ev_f0ebe60a7eec7712","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-08T16:07:17+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMihAFBVV95cUxPeUtfcDZxenY4Vm9pMFoyQW1kRnU4b1otb21RREJWa1dkSFJGMk5ud3pZOFNzWi1IX0k3RlZWWW9XSTMyNUd1YktWaTNKSldveHVxVXBDREtKNnJZemZHUEhYMERkRGRQVDZKVXBZOFo4a1FJVW9FVjNUQ21RUjhFVEtGNXc?oc=5","title":"最新议程 | 2026年中国化学纤维工业协会涤纶长丝及原料分会年会 - 新浪财经","summary":"2026年中国化学纤维工业协会涤纶长丝及原料分会年会最新议程发布。","polarity":"neutral","confirmation_level":"official","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["tongkun"],"signal_tags":[],"metrics":["2026年"],"price_hints":[],"impact_weight":5.8,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_c0770f004571da24","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-09T18:44:31+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE42M0oxaGc4bmpZMDh0NUd6Y0E0cTZRaWJMclRsdHM4VWFQNUd3ZURWSUNWVEw5MWtBdU5ZR0d3UW1VVkJvYkcyem1HQk1ucWVDNVZUMW81Rjl4VE1sOU1UMw?oc=5","title":"同益中：在自产超高分子量聚乙烯纤维产品基础上研发出防弹防刺新产品 - 证券之星","summary":"同益中宣布在自产超高分子量聚乙烯纤维基础上研发出防弹防刺新产品。","polarity":"positive","confirmation_level":"official","event_type":"product_launch","is_unexpected":true,"impact_scope":"company","is_company_routine":true,"matched_nodes":["ethane_cracker","spot_pe"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":5.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_2c8a122f2b64553c","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-09T08:25:04+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xT2U3QnFES2JYT1Y2Y3EzazctYVpCc1BrdEd6UjVKQ0Z3UUpHLWM4N3NNSVgyTmdNT0lBcjl2alNobk45S2VtbU1wWkZTWGU5aFpEUWFKQklVRkNKU2FJRw?oc=5","title":"改性塑料厂商布局半导体领域！江苏博云拟出资2亿元切入第三方集成电路测试 - 东方财富网","summary":"江苏博云拟出资2亿元切入第三方集成电路测试领域。","polarity":"positive","confirmation_level":"official","event_type":"other","is_unexpected":true,"impact_scope":"company","is_company_routine":true,"matched_nodes":["kingfa"],"signal_tags":[],"metrics":["2亿元"],"price_hints":[],"impact_weight":3.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_4ad31ff96ec2923a","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T08:56:44+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YYUlJSVlUZ1NQTHlvNUJIbVJobDd5MWd1cDExRzJsbkgwOXh6WWtXdVBfOUhSZDZGSGMxemRtY245d00xb2VyTDZUSkhuSmUxQUpQUWVnQTNma1Qz?oc=5","title":"中标 | 新疆600MW光伏组件采购：协鑫集成、正泰新能入围 - 国际太阳能光伏网","summary":"新疆600MW光伏组件采购中标结果公布，协鑫集成、正泰新能入围。","polarity":"positive","confirmation_level":"media_reported","event_type":"major_order","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":["600MW"],"price_hints":[],"impact_weight":22.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]},{"event_id":"ev_499986edd7223992","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T13:24:07+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkQ1ZmpfWXU4TGNoNmxZZDdTWEpHNFRCZjdWZy1OZ0w5NHpIaFBCSlRlMGVRSzJZZC1PVVNQVlZXU25GSHoydzg3cWZxU21IdHpON0pKaHZkeFhDMmh0OWkyUFZMaU14dm9kdU5OOFBjQW5Wa04tbVZIeDA1dzVtWGgyaDl4U3ox?oc=5","title":"万华化学：12月9日融券卖出5.22万股，融资融券余额26.88亿元 - Sohu","summary":"万华化学：12月9日融券卖出5.22万股，融资融券余额26.88亿元 - Sohu","polarity":"neutral","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["spot_pc_mdi"],"signal_tags":[],"metrics":["26.88亿元"],"price_hints":[],"impact_weight":13.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_ad2cc2d3db7f5dad","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T10:30:00+08:00","source":"rss:gnews_cn_sectors","url":"https://news.google.com/rss/articles/CBMijAFBVV95cUxQWldqQ2F3bk1sR2ZiODEwa1ZNb2RDWHlwSFdQcGxIaTBOV2tHcVhRNERYSjN3UTJyTnZmMmpOdDQxbkZ6ZFVFcUNOUmdrbHp0MjVLMXdxaXNEZGtTbV8tWjNwUWlOYVVqUUtHVW9GcFBvM0QtNVVDS0tkekk3RlJVaTZjT1F0NGE0ZXBuag?oc=5","title":"2026家电国补进入收官倒计时，多地启动2027年政策调研 - Sohu","summary":"2026年家电国家补贴进入收官倒计时，多地启动2027年政策调研。","polarity":"mixed","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":["2026年","2027年"],"price_hints":[],"impact_weight":12.6,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_sectors"]},{"event_id":"ev_9d2847f88a9ee3db","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T13:19:39+08:00","source":"rss:gnews_crude_petrochem","url":"https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUp4bHc3WnpYS25PdG1jSzltVHBoMV91eHJGWS0wY3BybDdMdWVTZ1VheUkxODVZS3NtcnF1NkZPY0pjSHpYYXAzZGlWU1V4eDlBWWJyMTBDTWRnSGpWNXJrc2hOT0RsNkdfVjc5M2UyVWRoSGtEbVlSeGppUmlfTHJIa3hKWXZSOXhsZTJrdjRuc2Z1akdtUHdQSWRKYVZieW9oWFF3N2JOVUd0YmE3TGdKMVJNRjVPZWFINGwzOA?oc=5","title":"美国原油库存增加，WTI小幅走低至81.50美元下方 - www.tmgm.com","summary":"美国原油库存增加，WTI小幅走低至81.50美元下方。","polarity":"negative","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["brent_crude"],"signal_tags":["inventory_build"],"metrics":["81.50美元"],"price_hints":["81.50美元"],"impact_weight":11.5,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_crude_petrochem"]},{"event_id":"ev_c374091a36f71ac7","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T13:17:00+08:00","source":"rss:gnews_cn_policy","url":"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ibDNXdFdZb2RCWGpLR1ZUVUFRT1hUb1ZILVFGaDV1MGVRMlNscWw1S3RLOE52aVRTaW5PdzdfYWpSZnBBeXctR3dsZGVSdw?oc=5","title":"家电以旧换新补贴“额度告急”？别慌，先看这条丨政策翻译机 - 川观新闻","summary":"川观新闻发布政策解读，回应家电以旧换新补贴额度告急说法。","polarity":"neutral","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["appliances"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":11.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_cn_policy"]},{"event_id":"ev_0bdf83bec743bc7d","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T11:37:08+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qLVlVcDdsZHkyT21EcGNEeGlZRm56VlRhc3ZhUkJIeF9mZUNla2cwRVBKM21BVmlXTHNHWlZXN1ZNejByYVFtSzhEcm55OGw3WkZZNG1TeHIzM3pFWmx4a1NNUkQ3Zm8?oc=5","title":"山西能源监管办加强分布式光伏发电项目并网监管 - 国际新能源网","summary":"山西能源监管办发文加强分布式光伏发电项目并网监管。","polarity":"neutral","confirmation_level":"media_reported","event_type":"policy_macro","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":["policy_geo"],"metrics":[],"price_hints":[],"impact_weight":11.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]},{"event_id":"ev_81e5f6c3563ba996","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T11:37:49+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE56RjRhZ2JkNC13dTJsSG95U013eV9jODB4U0NOUTJmS3RJdEZ2b1UxUlZPam9EcHJlN2ZnX0NNZmlCZTVzREhwVEtkYlV6YmhHeEJUM2JaeEFqY1VXMWhGZ0xQMEJXaGRF?oc=5","title":"江苏扬州旭锦射阳63兆瓦光伏发电110千伏送出工程开工 - 国际新能源网","summary":"江苏扬州旭锦射阳63兆瓦光伏发电项目110千伏送出工程开工。","polarity":"positive","confirmation_level":"media_reported","event_type":"industry_supply","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":["63兆瓦","110千伏"],"price_hints":[],"impact_weight":10.3,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]},{"event_id":"ev_889d6bbdb34bd87a","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T06:41:00+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KTUozbGVzdVZsWHJCNThSaTVPc0oxY2lSNmpjNEZRS3BqRjZkZy1TSV9YVWhfVUtPbjlESkVpNHZKWHpVTHdmWg?oc=5","title":"马斯克赞中国光伏“了不起” 称特斯拉与SpaceX正各自冲刺百吉瓦光伏产能 - 财联社","summary":"马斯克称中国光伏产业了不起，并表示特斯拉与SpaceX正各自冲刺100吉瓦光伏产能。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":true,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":["100吉瓦"],"price_hints":[],"impact_weight":7.4,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]},{"event_id":"ev_b0cf5b4bae17ff82","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T08:02:56+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1mVTFHTEdFekQ4OGZDV29NM0VvbTlJMFgzSkllSEVENFFqajhob1Jla1RUSTlPUEh5ZTF5bkpoOVItX0kwcHlENWI3ckVHUERaMWljaFJuVXdmNlhIUEJES1JkNkJzSXprOFluWFNn?oc=5","title":"聚乙烯吡咯烷酮动力学稳定钙钛矿前驱体胶体及大面积高效光伏组件制备 - 生物通","summary":"研究显示聚乙烯吡咯烷酮可动力学稳定钙钛矿前驱体胶体，并用于制备大面积高效光伏组件。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["ethane_cracker","solar_install","spot_pe"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":4.2,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_95839a2dc3609607","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-09T10:18:19+08:00","source":"rss:gnews_plastics_chem","url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1KVldtRmpWaGVfa0s4QmtXbWltWEg1SkdDbndNVG5XZkMzQm9lSG41OGJ0dnRTczJQYXFMMWlUUlNwLWdmNDZhbTlSRGNuX3dnb3dOWDhTU2s3OG5xU1lLUjhsYml3bEhlVklQS0hR?oc=5","title":"电絮凝耦合聚电解质与曝气强化水中PVC和PS微塑料去除 - 生物通","summary":"研究显示电絮凝耦合聚电解质与曝气可强化水中PVC和PS微塑料的去除。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"industry","is_company_routine":false,"matched_nodes":["spot_pvc"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":4.2,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_plastics_chem"]},{"event_id":"ev_c847217e31d0b061","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T04:57:52+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wREgzUmhHNFVFMmFjSjZVV2Fub201Rk1fcUdSNkFLbW1uREtDN2NTOFZfTldJQlVFUExHdWs4NDRsX25LQlZkdVo4R1JlSFFiMC1MSkkzRlhUZXA0U2VoLWlGQzFtdw?oc=5","title":"浙江新能投资成立两家光伏发电子公司 - 东方财富网","summary":"浙江新能投资成立两家光伏发电子公司。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":false,"impact_scope":"company","is_company_routine":true,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":1.5,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]},{"event_id":"ev_9be643d569abd7fb","date":"2026-12-10","bucket_id":"2026-12-10#03_afternoon","captured_at":"2026-12-10T13:29:01+08:00","published_at":"2026-12-10T12:34:19+08:00","source":"rss:gnews_new_energy_ev","url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNHlnc1loTjZCdWxteVNxcWRNdlNCbS1hREsyZDViSVpqLWhqSWRHdnNBZ1p2c2EyRmtWTGQtdENmU19KaFhiS0dPeS1XYV9pMEZKZ3p1U3JvRXpp?oc=5","title":"出海“入场券”！中建中环光伏组件智能安装机器人通过欧盟CE认证 - 国际太阳能光伏网","summary":"中建中环光伏组件智能安装机器人通过欧盟CE认证，获得出海准入资格。","polarity":"positive","confirmation_level":"media_reported","event_type":"other","is_unexpected":true,"impact_scope":"company","is_company_routine":true,"matched_nodes":["solar_install"],"signal_tags":[],"metrics":[],"price_hints":[],"impact_weight":1.2,"l2":[],"price_hints_by_node":{},"source_count":1,"sources":["rss:gnews_new_energy_ev"]}]}};
+    const CHAIN = PAGE.chain;
+    const SCOPE_ZH = { macro: "宏观", industry: "行业", company: "个股" };
+    const CONF_ZH = { official: "官宣", media_reported: "媒体", rumor_or_commentary: "传闻" };
+
+    const state = {
+      gran: "session",
+      win: "all",
+      frameIdx: 0,
+      routeId: "all",
+      stageFilter: "all",
+      search: "",
+      onlyActive: false,
+      hideQuiet: false,
+      includeCompany: false,
+      selectedId: null,
+      hoverId: null,
+      playing: false,
+      timer: null,
+      comp: null,
+      pos: {},
+      view: { x: 0, y: 0, k: 1 },
+      drag: null,
+    };
+
+    const esc = s => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+    const safeUrl = u => { const s = String(u || "").trim(); return (s.startsWith("http://") || s.startsWith("https://")) ? s : "#"; };
+    const curFrames = () => (state.gran === "session" && CHAIN.session_frames && CHAIN.session_frames.length) ? CHAIN.session_frames : (CHAIN.daily_frames || []);
+
+    function visualWidth(str) {
+      let w = 0;
+      for (const ch of String(str || "")) w += /[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch) ? 12.2 : 7.0;
+      return w;
+    }
+
+    function computeDefaultPositions() {
+      const pos = {};
+      const byStage = {};
+      for (const n of CHAIN.nodes) {
+        if (typeof n.x === "number" && typeof n.y === "number") {
+          pos[n.id] = { x: n.x, y: n.y };
+        } else {
+          const stIdx = typeof n.stage === "number" ? n.stage : 2;
+          (byStage[stIdx] = byStage[stIdx] || []).push(n);
+        }
+      }
+      const stageXs = [155, 435, 715, 995, 1235];
+      for (const [sIdx, list] of Object.entries(byStage)) {
+        const bx = stageXs[Number(sIdx)] || (155 + Number(sIdx) * 265);
+        const step = Math.max(82, Math.min(130, 500 / Math.max(1, list.length)));
+        const startY = 340 - ((list.length - 1) * step) / 2;
+        list.forEach((n, i) => { pos[n.id] = { x: bx + (i % 2 === 0 ? -24 : 24), y: startY + i * step }; });
+      }
+      return pos;
+    }
+
+    function summarizeNodeImpact(st) {
+      if (st.rawTotal <= 0 || st.events.length === 0) {
+        return { score: 0, signedLabel: "", orbText: "", regime: "静默", shortTag: "", cls: "", orb: "var(--orb-quiet)", ring: "none" };
+      }
+      const score = Math.min(99, Math.max(1, Math.round(21.5 * Math.log1p(st.rawTotal / 26))));
+      const bull = st.bullW, bear = st.bearW;
+      if (bull >= 18 && bull > bear * 1.25) return { score, signedLabel: `+${score}`, orbText: `${score}`, regime: "偏多催化", shortTag: "偏多催化", cls: "bull", orb: "var(--bull)", ring: score >= 55 ? "pulse" : "soft" };
+      if (bear >= 18 && bear > bull * 1.25) return { score, signedLabel: `-${score}`, orbText: `${score}`, regime: "风险 / 承压", shortTag: "风险承压", cls: "bear", orb: "var(--bear)", ring: score >= 55 ? "pulse" : "soft" };
+      if (bull >= 18 && bear >= 18) return { score, signedLabel: `±${score}`, orbText: `${score}`, regime: "多空分歧", shortTag: "多空博弈", cls: "warn", orb: "var(--warn)", ring: score >= 55 ? "pulse" : "soft" };
+      return { score, signedLabel: `${score}`, orbText: `${score}`, regime: "中性关注", shortTag: "中性关注", cls: "info", orb: "var(--orb-anchor)", ring: score >= 55 ? "soft" : "none" };
+    }
+
+    function computeState() {
+      const frames = curFrames();
+      const idx = Math.max(0, Math.min(state.frameIdx, frames.length - 1));
+      const frame = frames[idx] || null;
+      const inRange = CHAIN.events.filter(ev => {
+        if (!frame) return true;
+        if (state.win === "frame") return state.gran === "session" ? ev.bucket_id === frame.id : ev.date === frame.date;
+        return ev.captured_at <= frame.end_at;
+      });
+      const routineHidden = inRange.filter(ev => ev.is_company_routine && !state.includeCompany).length;
+      const events = inRange.filter(ev => state.includeCompany || !ev.is_company_routine).sort((a, b) =>
+        (b.impact_weight - a.impact_weight) || b.captured_at.localeCompare(a.captured_at)
+      );
+      const nodeMap = Object.fromEntries(CHAIN.nodes.map(n => [n.id, n]));
+      const byNode = {};
+      for (const n of CHAIN.nodes) {
+        byNode[n.id] = { node: n, events: [], priceHints: [], rawTotal: 0, bullW: 0, bearW: 0 };
+      }
+      for (const ev of events) {
+        const w = Number(ev.impact_weight) || 10;
+        const perNode = (ev.price_hints_by_node && Object.keys(ev.price_hints_by_node).length > 0) ? ev.price_hints_by_node : null;
+        for (const nid of ev.matched_nodes) {
+          const st = byNode[nid];
+          if (!st) continue;
+          st.events.push(ev);
+          st.rawTotal += w;
+          if (ev.polarity === "positive") st.bullW += w;
+          else if (ev.polarity === "negative") st.bearW += w;
+          else if (ev.polarity === "mixed") { st.bullW += w * 0.45; st.bearW += w * 0.45; }
+          const hints = perNode ? (perNode[nid] || []) : (ev.price_hints || []);
+          for (const ph of hints) {
+            if (!st.priceHints.includes(ph) && st.priceHints.length < 3) st.priceHints.push(ph);
+          }
+        }
+      }
+      for (const st of Object.values(byNode)) {
+        st.events.sort((a, b) => (b.impact_weight - a.impact_weight) || b.captured_at.localeCompare(a.captured_at));
+        st.impact = summarizeNodeImpact(st);
+        const lq = st.node.live_quote;
+        if (lq && lq.price != null) {
+          const pctStr = lq.change_pct != null ? ` (${lq.change_pct >= 0 ? "+" : ""}${lq.change_pct}%)` : "";
+          st.priceDisplay = `${lq.label} ${lq.price}${lq.unit ? " " + lq.unit : ""}${pctStr}`;
+          st.priceSource = "公开参考行情";
+        } else if (st.priceHints.length > 0) {
+          st.priceDisplay = st.priceHints.slice(0, 2).join(" · ");
+          st.priceSource = "当期新闻提及";
+        } else if (st.node.l0_quote_hint) {
+          st.priceDisplay = st.node.l0_quote_hint;
+          st.priceSource = "快讯现货参考";
+        } else {
+          st.priceDisplay = "";
+          st.priceSource = "";
+        }
+      }
+      const ranked = Object.values(byNode).filter(x => x.impact.score > 0).sort((a, b) => b.impact.score - a.impact.score);
+      const topIds = new Set(ranked.slice(0, 3).map(x => x.node.id));
+      for (const st of Object.values(byNode)) st.isHot = topIds.has(st.node.id);
+      return { frames, idx, frame, events, routineHidden, nodeMap, byNode, ranked };
+    }
+
+    function renderStaticChrome() {
+      const cat = CHAIN.category || CHAIN.commodity_group || "行业专题";
+      document.getElementById("crumb-box").innerHTML = `<a href="../chains.html">🧬 产业链专题库</a> &rsaquo; <span>${esc(CHAIN.category_icon || "")} ${esc(cat)}</span> &rsaquo; <strong>${esc(CHAIN.icon || "")} ${esc(CHAIN.short_name)}</strong>`;
+
+      const siblings = (PAGE.siblings || []);
+      document.getElementById("siblings-box").innerHTML = siblings.map(s =>
+        `<a class="sib-pill ${s.id === CHAIN.id ? "active" : ""}" href="./${esc(s.id)}.html">${esc(s.icon)} ${esc(s.short_name)}</a>`
+      ).join("") + `<a class="sib-pill" href="../chains.html">全部专题 →</a>`;
+
+      const intro = CHAIN.intro || {};
+      const flowParts = String(intro.value_chain_flow || "").split("→").map(x => x.trim()).filter(Boolean);
+      const quotesSeen = new Set();
+      const liveQuotes = [];
+      for (const n of CHAIN.nodes) {
+        const lq = n.live_quote;
+        if (lq && lq.price != null) {
+          const k = lq.key || lq.label;
+          if (!quotesSeen.has(k)) { quotesSeen.add(k); liveQuotes.push(lq); }
+        }
+      }
+
+      const prHtml = (CHAIN.process_routes && CHAIN.process_routes.length) ? `
+        <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+          <strong style="font-size:13.5px;">⚗️ 核心工艺路线横向成本博弈对比</strong>
+          <div class="pr-grid">
+            ${CHAIN.process_routes.map(pr => `
+              <div class="pr-card">
+                <div class="row" style="gap:5px;"><strong style="color:var(--text);font-size:13px;">${esc(pr.name)}</strong><span class="badge warm">${esc(pr.badge || "")}</span></div>
+                <div><strong>成本公式：</strong>${esc(pr.cost_formula_note || "")}</div>
+                <div><strong>优势：</strong>${esc(pr.strength || "")}</div>
+                <div><strong>风险点：</strong>${esc(pr.vulnerability || "")}</div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      ` : "";
+
+      document.getElementById("intro-section").innerHTML = `
+        <div class="row" style="align-items:flex-start;">
+          <div style="flex:1;min-width:260px;">
+            <div class="grp" style="margin-bottom:6px;">
+              <span class="badge warm">${esc(CHAIN.category_icon || "🧬")} ${esc(cat)}</span>
+              ${CHAIN.featured_anchor ? `<span class="badge info">${esc(CHAIN.featured_anchor)}</span>` : ""}
+              ${(CHAIN.parent_sectors || []).map(s => `<span class="badge">${esc(s)}</span>`).join("")}
+            </div>
+            <h1 class="chain-h1">${esc(CHAIN.icon || "🧬")} ${esc(CHAIN.name)}</h1>
+            ${intro.tagline ? `<div style="font-size:14px;font-weight:700;color:var(--accent);margin-top:5px;">${esc(intro.tagline)}</div>` : ""}
+          </div>
+          <div class="grp" style="flex-shrink:0;">
+            <a class="nav-btn" href="../tracker.html?view=${esc(CHAIN.id)}">🧭 在星图总览打开</a>
+          </div>
+        </div>
+        <p style="margin:10px 0 0;color:var(--text-2);font-size:13.5px;line-height:1.68;">${esc(intro.summary || CHAIN.subtitle || "")}</p>
+        ${flowParts.length ? `
+          <div class="flow-steps">
+            ${flowParts.map((part, idx) => `${idx > 0 ? `<span class="flow-arrow">→</span>` : ""}<span class="flow-step">${esc(part)}</span>`).join("")}
+          </div>
+        ` : ""}
+        ${liveQuotes.length ? `
+          <div class="quotes-strip">
+            ${liveQuotes.map(q => {
+              const pct = q.change_pct;
+              const pctHtml = pct != null ? `<span class="mono ${pct >= 0 ? "q-up" : "q-dn"}" style="font-size:12px;font-weight:700;">${pct >= 0 ? "+" : ""}${pct}%</span>` : "";
+              return `<div class="q-tile"><span class="q-tile-name">${esc(q.label)}</span><div class="q-tile-val"><span class="mono">${esc(q.price)}</span><span class="muted" style="font-size:11px;">${esc(q.unit || "")}</span>${pctHtml}</div></div>`;
+            }).join("")}
+          </div>
+        ` : ""}
+        ${((intro.core_bottlenecks && intro.core_bottlenecks.length) || (intro.key_drivers && intro.key_drivers.length)) ? `
+          <div class="guide-grid">
+            ${intro.core_bottlenecks && intro.core_bottlenecks.length ? `
+              <div class="guide-box">
+                <strong style="font-size:13.5px;">🔒 产业链核心卡脖子瓶颈与价值传导逻辑</strong>
+                <ul class="guide-list">${intro.core_bottlenecks.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+              </div>
+            ` : ""}
+            ${intro.key_drivers && intro.key_drivers.length ? `
+              <div class="guide-box">
+                <strong style="font-size:13.5px;">🎯 核心跟踪驱动与观察指标</strong>
+                <div class="driver-grid">
+                  ${intro.key_drivers.map(d => `
+                    <div class="driver-card">
+                      <strong>${esc(d.title)}</strong>
+                      <p>${esc(d.desc)}</p>
+                      ${d.watch_signal ? `<div class="driver-watch">盯盘锚点：${esc(d.watch_signal)}</div>` : ""}
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            ` : ""}
+          </div>
+        ` : ""}
+        ${prHtml}
+      `;
+    }
+
+    function applyViewportTransform() {
+      document.getElementById("viewport").setAttribute("transform", `translate(${state.view.x.toFixed(1)}, ${state.view.y.toFixed(1)}) scale(${state.view.k.toFixed(3)})`);
+    }
+
+    function edgeCurve(p1, p2) {
+      const dx = p2.x - p1.x, dy = p2.y - p1.y;
+      const mx = (p1.x + p2.x) / 2, my = (p1.y + p2.y) / 2;
+      const dist = Math.hypot(dx, dy) || 1;
+      const arch = Math.min(44, dist * 0.12) * (dy >= 0 ? -1 : 1);
+      const cx = mx - (dy / dist) * arch * 0.28;
+      const cy = my + (dx / dist) * arch * 0.36 - Math.min(18, dist * 0.04);
+      const lx = 0.25 * p1.x + 0.5 * cx + 0.25 * p2.x;
+      const ly = 0.25 * p1.y + 0.5 * cy + 0.25 * p2.y;
+      return { d: `M ${p1.x.toFixed(1)} ${p1.y.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`, lx, ly };
+    }
+
+    function updateEdgeGeometry() {
+      for (let i = 0; i < CHAIN.edges.length; i++) {
+        const e = CHAIN.edges[i];
+        const p1 = state.pos[e.source], p2 = state.pos[e.target];
+        if (!p1 || !p2) continue;
+        const c = edgeCurve(p1, p2);
+        const pel = document.getElementById("edge-" + i);
+        if (pel) pel.setAttribute("d", c.d);
+        const rel = document.getElementById("rel-" + i);
+        if (rel) rel.setAttribute("transform", `translate(${c.lx.toFixed(1)}, ${c.ly.toFixed(1)})`);
+      }
+    }
+
+    function applyGraphHighlight() {
+      const { byNode } = state.comp;
+      const focusId = state.hoverId || state.selectedId;
+      const q = state.search.trim().toLowerCase();
+      const inRoute = new Set(CHAIN.nodes.filter(n => state.routeId === "all" || (n.routes || ["all"]).includes(state.routeId)).map(n => n.id));
+      const upSet = new Set(), downSet = new Set();
+      if (focusId) {
+        for (const e of CHAIN.edges) {
+          if (e.target === focusId) upSet.add(e.source);
+          if (e.source === focusId) downSet.add(e.target);
+        }
+      }
+      const searchHits = new Set();
+      if (q) {
+        for (const n of CHAIN.nodes) {
+          const st = byNode[n.id];
+          const hay = `${n.name} ${n.short_name} ${n.role} ${(n.global_players||[]).join(" ")} ${(n.cn_players||[]).join(" ")} ${st.priceDisplay} ${st.events.slice(0,5).map(e=>e.summary).join(" ")}`.toLowerCase();
+          if (hay.includes(q)) searchHits.add(n.id);
+        }
+      }
+      const hiddenNodes = new Set();
+      for (const el of document.querySelectorAll("#nodes-layer .node-g")) {
+        const id = el.getAttribute("data-nid");
+        const st = byNode[id];
+        const hideThis = state.hideQuiet && st && st.impact.score === 0 && state.selectedId !== id && !searchHits.has(id);
+        if (hideThis) hiddenNodes.add(id);
+        el.classList.toggle("hidden-quiet", hideThis);
+        const onRoute = inRoute.has(id);
+        const isSel = state.selectedId === id;
+        const isFocus = focusId === id;
+        const isRel = upSet.has(id) || downSet.has(id);
+        const isGhost = !onRoute && !isFocus && !isRel;
+        const isDim = focusId ? (!isFocus && !isRel) : (q ? !searchHits.has(id) : false);
+        el.classList.toggle("selected", isSel);
+        el.classList.toggle("ghost", isGhost);
+        el.classList.toggle("dimmed", !isGhost && isDim);
+      }
+      for (let i = 0; i < CHAIN.edges.length; i++) {
+        const e = CHAIN.edges[i];
+        const pel = document.getElementById("edge-" + i);
+        const rel = document.getElementById("rel-" + i);
+        if (!pel) continue;
+        if (hiddenNodes.has(e.source) || hiddenNodes.has(e.target)) {
+          pel.setAttribute("opacity", "0");
+          if (rel) rel.setAttribute("opacity", "0");
+          continue;
+        }
+        const bothOnRoute = inRoute.has(e.source) && inRoute.has(e.target);
+        const srcActive = byNode[e.source] && byNode[e.source].impact.score >= 30;
+        const dstActive = byNode[e.target] && byNode[e.target].impact.score > 0;
+        const isUp = focusId && e.target === focusId;
+        const isDown = focusId && e.source === focusId;
+        pel.classList.remove("animated", "dimmed");
+        if (isUp) {
+          pel.setAttribute("stroke", "var(--edge-up)"); pel.setAttribute("stroke-width", "2.5"); pel.setAttribute("stroke-dasharray", "6 5"); pel.setAttribute("opacity", "0.95"); pel.setAttribute("marker-end", "url(#arr-up)"); pel.classList.add("animated");
+          if (rel) rel.setAttribute("opacity", "1");
+        } else if (isDown) {
+          pel.setAttribute("stroke", "var(--edge-down)"); pel.setAttribute("stroke-width", "2.5"); pel.setAttribute("stroke-dasharray", "6 5"); pel.setAttribute("opacity", "0.95"); pel.setAttribute("marker-end", "url(#arr-down)"); pel.classList.add("animated");
+          if (rel) rel.setAttribute("opacity", "1");
+        } else if (focusId) {
+          pel.setAttribute("stroke", "var(--edge-idle)"); pel.setAttribute("stroke-width", "1"); pel.setAttribute("stroke-dasharray", "3 5"); pel.removeAttribute("marker-end"); pel.classList.add("dimmed");
+          if (rel) rel.setAttribute("opacity", "0");
+        } else if (state.routeId !== "all" && bothOnRoute) {
+          pel.setAttribute("stroke", srcActive ? "var(--edge-down)" : "var(--edge-active)"); pel.setAttribute("stroke-width", srcActive ? "2.2" : "1.5"); pel.setAttribute("stroke-dasharray", "6 5"); pel.setAttribute("opacity", srcActive ? "0.84" : "0.42"); pel.setAttribute("marker-end", srcActive ? "url(#arr-down)" : "url(#arr-active)");
+          if (srcActive) pel.classList.add("animated");
+          if (rel) rel.setAttribute("opacity", "0");
+        } else if (srcActive && dstActive) {
+          pel.setAttribute("stroke", "var(--edge-active)"); pel.setAttribute("stroke-width", "1.7"); pel.setAttribute("stroke-dasharray", "5 5"); pel.setAttribute("opacity", "0.40"); pel.setAttribute("marker-end", "url(#arr-active)"); pel.classList.add("animated");
+          if (rel) rel.setAttribute("opacity", "0");
+        } else {
+          pel.setAttribute("stroke", "var(--edge-idle)"); pel.setAttribute("stroke-width", "1.1"); pel.setAttribute("stroke-dasharray", "3 5"); pel.setAttribute("opacity", state.routeId !== "all" ? "0.05" : "0.24"); pel.removeAttribute("marker-end");
+          if (rel) rel.setAttribute("opacity", "0");
+        }
+      }
+    }
+
+    function renderGraph() {
+      const { byNode } = state.comp;
+      // Subtle stage column labels at top of SVG canvas
+      const stageXs = {};
+      for (const n of CHAIN.nodes) {
+        const p = state.pos[n.id];
+        if (!p) continue;
+        (stageXs[n.stage] = stageXs[n.stage] || []).push(p.x);
+      }
+      document.getElementById("stage-headers-layer").innerHTML = (CHAIN.stages || []).map(st => {
+        const xs = stageXs[st.index] || [];
+        if (!xs.length) return "";
+        const avgX = xs.reduce((a, b) => a + b, 0) / xs.length;
+        return `<g transform="translate(${avgX.toFixed(1)}, 22)">
+          <rect x="-78" y="-12" width="156" height="22" rx="11" fill="var(--pill-bg)" stroke="var(--border)" stroke-width="1" opacity="0.92" />
+          <circle cx="-64" cy="-1" r="4" fill="${esc(st.color || "#64748b")}" />
+          <text x="4" y="3" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-2)">${esc(st.short_name || st.name)}</text>
+        </g>`;
+      }).join("");
+
+      let eHtml = "", rHtml = "";
+      for (let i = 0; i < CHAIN.edges.length; i++) {
+        const e = CHAIN.edges[i];
+        const p1 = state.pos[e.source], p2 = state.pos[e.target];
+        if (!p1 || !p2) continue;
+        const c = edgeCurve(p1, p2);
+        eHtml += `<path id="edge-${i}" class="edge-path" d="${c.d}" />`;
+        const relText = e.relation_label || "传导关联";
+        const rw = Math.max(54, visualWidth(relText) + 14);
+        rHtml += `<g id="rel-${i}" class="edge-rel-g" opacity="0" transform="translate(${c.lx.toFixed(1)}, ${c.ly.toFixed(1)})">
+          <rect x="${(-rw / 2).toFixed(1)}" y="-10" width="${rw.toFixed(1)}" height="20" rx="10" fill="var(--pill-bg)" stroke="var(--border-strong)" stroke-width="1" />
+          <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text-2)">${esc(relText)}</text>
+        </g>`;
+      }
+      document.getElementById("edges-layer").innerHTML = eHtml;
+      document.getElementById("rels-layer").innerHTML = rHtml;
+
+      document.getElementById("nodes-layer").innerHTML = CHAIN.nodes.map(n => {
+        const p = state.pos[n.id] || { x: 680, y: 340 };
+        const st = byNode[n.id];
+        const sc = st.impact.score;
+        const orbR = sc >= 70 ? 15 : (sc >= 35 ? 12.5 : (sc > 0 ? 10 : 7.5));
+        const rightStr = st.impact.signedLabel;
+        const nameW = visualWidth(n.short_name);
+        const rightW = rightStr ? visualWidth(rightStr) + 10 : 0;
+        const pillW = Math.max(76, 22 + nameW + rightW + 10);
+        const pillY = -(orbR + 34);
+        const rightColor = st.impact.cls === "bear" ? "var(--bear)" : (st.impact.cls === "bull" ? "var(--bull)" : (st.impact.cls === "warn" ? "var(--warn)" : "var(--accent)"));
+
+        return `<g class="node-g" data-nid="${esc(n.id)}" transform="translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})"
+          onmouseenter="onNodeHover('${esc(n.id)}', event)" onmousemove="moveHoverCard(event)" onmouseleave="onNodeLeave()">
+          ${st.impact.ring === "pulse" || st.isHot ? `<circle class="pulse-ring" cx="0" cy="0" r="${orbR + 9.5}" fill="${st.impact.orb}" />` : ""}
+          <circle class="orb-rim" cx="0" cy="0" r="${orbR + 3.2}" fill="var(--orb-ring)" filter="url(#pill-shadow)" />
+          <circle cx="0" cy="0" r="${orbR}" fill="${st.impact.orb}" />
+          ${sc > 0 ? `<text x="0" y="3.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="var(--mono)" fill="#ffffff" pointer-events="none">${esc(st.impact.orbText)}</text>` : ""}
+          <g transform="translate(0, ${pillY})">
+            <rect class="pill-rect" x="${(-pillW / 2).toFixed(1)}" y="0" width="${pillW.toFixed(1)}" height="25" rx="12.5" fill="var(--pill-bg)" stroke="var(--pill-border)" stroke-width="1" filter="url(#pill-shadow)" />
+            <circle cx="${(-pillW / 2 + 11).toFixed(1)}" cy="12.5" r="3.5" fill="${st.impact.orb}" />
+            <text x="${(-pillW / 2 + 20).toFixed(1)}" y="16.5" font-size="11.8" font-weight="700" fill="var(--text)">${esc(n.short_name)}</text>
+            ${rightStr ? `<text x="${(pillW / 2 - 9).toFixed(1)}" y="16.5" text-anchor="end" font-size="11.2" font-weight="800" font-family="var(--mono)" fill="${rightColor}">${esc(rightStr)}</text>` : ""}
+          </g>
+        </g>`;
+      }).join("");
+
+      document.getElementById("route-dock").innerHTML = (CHAIN.routes || []).map(r =>
+        `<button type="button" class="r-pill ${r.id === state.routeId ? "active" : ""}" onclick="setRoute('${esc(r.id)}')">${esc(r.short_name || r.name)}</button>`
+      ).join("");
+
+      applyViewportTransform();
+      applyGraphHighlight();
+    }
+
+    function positionHoverCard(clientX, clientY) {
+      const card = document.getElementById("hover-card");
+      const shell = document.getElementById("map-shell");
+      const rect = shell.getBoundingClientRect();
+      const cw = 332, ch = card.offsetHeight || 225;
+      let left = (clientX - rect.left) + 26;
+      let top = (clientY - rect.top) - 22;
+      if (left + cw > rect.width - 12) left = (clientX - rect.left) - cw - 26;
+      if (left < 12) left = 12;
+      if (top + ch > rect.height - 62) top = rect.height - ch - 66;
+      if (top < 50) top = 50;
+      card.style.left = left.toFixed(0) + "px";
+      card.style.top = top.toFixed(0) + "px";
+    }
+
+    function onNodeHover(nid, ev) {
+      if (state.drag) return;
+      state.hoverId = nid;
+      applyGraphHighlight();
+      const st = state.comp.byNode[nid];
+      if (!st || state.selectedId === nid) return;
+      const card = document.getElementById("hover-card");
+      const priceHtml = st.priceDisplay ? `<div class="hc-price"><span class="muted">${esc(st.priceSource)}</span><strong class="mono" style="color:var(--accent);">${esc(st.priceDisplay)}</strong></div>` : "";
+      const topEvs = st.events.slice(0, 3);
+      const evHtml = topEvs.length
+        ? topEvs.map(e => `<div class="hc-ev"><span class="mono muted" style="font-size:11px;margin-right:5px;">${esc(e.captured_at.slice(5, 16).replace("T"," "))}</span>${esc(e.summary)}</div>`).join("")
+        : `<div class="muted" style="font-size:12px;">当前时间窗暂无直接命中事件。</div>`;
+      card.innerHTML = `
+        <div class="row" style="gap:6px;"><strong style="font-size:13.5px;">${esc(st.node.name)}</strong><span class="badge ${st.impact.cls}">${st.impact.score > 0 ? `权重 ${esc(st.impact.signedLabel)}` : "静默"}</span></div>
+        ${priceHtml}
+        <div style="font-size:12px;color:var(--text-2);">${esc(st.node.bottleneck || st.node.role)}</div>
+        <div style="display:flex;flex-direction:column;gap:5px;">${evHtml}</div>
+      `;
+      card.classList.add("show");
+      if (ev) positionHoverCard(ev.clientX, ev.clientY);
+    }
+    function moveHoverCard(ev) { const c = document.getElementById("hover-card"); if (c.classList.contains("show")) positionHoverCard(ev.clientX, ev.clientY); }
+    function onNodeLeave() { if (state.drag) return; state.hoverId = null; applyGraphHighlight(); document.getElementById("hover-card").classList.remove("show"); }
+
+    function renderInspector() {
+      const panel = document.getElementById("inspector-panel");
+      if (!state.selectedId || !state.comp.byNode[state.selectedId]) { panel.classList.remove("open"); return; }
+      document.getElementById("hover-card").classList.remove("show");
+      const { byNode } = state.comp;
+      const st = byNode[state.selectedId];
+      const n = st.node;
+      const ups = CHAIN.edges.filter(e => e.target === n.id);
+      const downs = CHAIN.edges.filter(e => e.source === n.id);
+      document.getElementById("insp-title").textContent = n.name;
+      const stEl = document.getElementById("insp-status");
+      stEl.className = `badge ${st.impact.cls}`;
+      stEl.textContent = st.impact.score > 0 ? `影响权重 ${st.impact.signedLabel} · ${st.impact.regime}` : "静默";
+      document.getElementById("insp-sub").textContent = `${n.sw_sector || ""}${n.etf_symbol ? ` · 参考 ETF ${n.etf_symbol}` : ""}`;
+
+      document.getElementById("insp-body").innerHTML = `
+        ${st.priceDisplay ? `<div class="hc-price"><span class="muted">${esc(st.priceSource)}</span><strong class="mono" style="color:var(--accent);">${esc(st.priceDisplay)}</strong></div>` : ""}
+        <div style="font-size:12.5px;color:var(--text-2);line-height:1.55;">${esc(n.role)}</div>
+        ${n.bottleneck ? `<div class="ency-kv"><strong>🔒 核心壁垒/瓶颈：</strong>${esc(n.bottleneck)}</div>` : ""}
+        ${n.cost_share ? `<div class="ency-kv"><strong>⚖️ 价值量定位：</strong>${esc(n.cost_share)}</div>` : ""}
+        ${(n.global_players && n.global_players.length) ? `<div><div class="insp-sec-title">🌍 全球代表环节（行业百科参考）</div><div class="player-chips">${n.global_players.map(p => `<span class="p-chip">${esc(p)}</span>`).join("")}</div></div>` : ""}
+        ${(n.cn_players && n.cn_players.length) ? `<div><div class="insp-sec-title">🇨🇳 国内 / A股映射环节（非个股推荐）</div><div class="player-chips">${n.cn_players.map(p => `<span class="p-chip">${esc(p)}</span>`).join("")}</div></div>` : ""}
+        <div>
+          <div class="insp-sec-title">上游传导来源</div>
+          <div class="jump-chips">${ups.length ? ups.map(e => byNode[e.source] ? `<button type="button" class="jump-chip" onclick="selectNode('${esc(e.source)}')">← ${esc(byNode[e.source].node.short_name)} <span class="muted">${esc(e.relation_label)}</span></button>` : "").join("") : `<span class="muted" style="font-size:12px;">本环节为产业链上游起点</span>`}</div>
+        </div>
+        <div>
+          <div class="insp-sec-title">下游传导去向</div>
+          <div class="jump-chips">${downs.length ? downs.map(e => byNode[e.target] ? `<button type="button" class="jump-chip" onclick="selectNode('${esc(e.target)}')">→ ${esc(byNode[e.target].node.short_name)} <span class="muted">${esc(e.relation_label)}</span></button>` : "").join("") : `<span class="muted" style="font-size:12px;">本环节为终端应用/政策层</span>`}</div>
+        </div>
+        <div>
+          <div class="insp-sec-title">当期相关催化（共 ${st.events.length} 条）</div>
+          <div style="display:flex;flex-direction:column;gap:7px;">
+            ${st.events.length ? st.events.slice(0, 18).map(ev => `
+              <div class="ev-card">
+                <a href="${esc(safeUrl(ev.url))}" target="_blank" rel="noopener noreferrer">${esc(ev.summary)}</a>
+                <div class="ev-meta"><span class="mono">${esc(ev.captured_at.slice(0, 16).replace("T"," "))}</span><span>${esc(SCOPE_ZH[ev.impact_scope] || "行业")}</span><span>${esc(CONF_ZH[ev.confirmation_level] || "媒体")}</span><span>${esc(ev.source)}</span></div>
+              </div>
+            `).join("") : `<div class="empty" style="padding:12px;">当前时间窗暂无直接命中事件。</div>`}
+          </div>
+        </div>
+      `;
+      panel.classList.add("open");
+    }
+
+    function renderEncyclopedia() {
+      const { byNode } = state.comp;
+      const stages = CHAIN.stages || [];
+      document.getElementById("stage-tabs").innerHTML = [
+        `<button type="button" class="stage-tab ${state.stageFilter === "all" ? "active" : ""}" onclick="setStageFilter('all')">全部阶段 (${CHAIN.nodes.length} 环节)</button>`,
+        ...stages.map(s => {
+          const cnt = CHAIN.nodes.filter(n => n.stage === s.index).length;
+          return `<button type="button" class="stage-tab ${state.stageFilter === String(s.index) ? "active" : ""}" onclick="setStageFilter('${s.index}')"><span class="stage-dot" style="background:${esc(s.color || "#64748b")};"></span>${esc(s.name)} (${cnt})</button>`;
+        })
+      ].join("");
+
+      const visibleStages = stages.filter(s => state.stageFilter === "all" || String(s.index) === state.stageFilter);
+      document.getElementById("ency-root").innerHTML = visibleStages.map(s => {
+        const nodes = CHAIN.nodes.filter(n => n.stage === s.index);
+        return `
+          <div class="stage-block">
+            <div class="stage-block-head">
+              <span class="stage-dot" style="background:${esc(s.color || "#64748b")};"></span>
+              <strong style="font-size:14.5px;">${esc(s.name)}</strong>
+              <span class="muted" style="font-size:12.5px;">${esc(s.description || "")}</span>
+            </div>
+            <div class="ency-grid">
+              ${nodes.map(n => {
+                const st = byNode[n.id];
+                const topEv = st.events[0];
+                return `
+                  <article class="ency-card">
+                    <div class="row" style="gap:6px;">
+                      <div class="grp" style="gap:6px;">
+                        <strong style="font-size:14.5px;">${esc(n.name)}</strong>
+                        ${n.sw_sector ? `<span class="badge">${esc(n.sw_sector)}</span>` : ""}
+                      </div>
+                      <span class="badge ${st.impact.cls}">${st.impact.score > 0 ? `影响权重 ${esc(st.impact.signedLabel)}` : "静默"}</span>
+                    </div>
+                    ${st.priceDisplay ? `<div class="hc-price"><span class="muted">${esc(st.priceSource)}</span><strong class="mono" style="color:var(--accent);">${esc(st.priceDisplay)}</strong></div>` : ""}
+                    <div class="ency-kv">${esc(n.role)}</div>
+                    ${n.bottleneck ? `<div class="ency-kv"><strong>🔒 核心壁垒：</strong>${esc(n.bottleneck)}</div>` : ""}
+                    ${n.cost_share ? `<div class="ency-kv"><strong>⚖️ 价值量/传导：</strong>${esc(n.cost_share)}</div>` : ""}
+                    ${(n.global_players && n.global_players.length) ? `<div class="ency-kv"><strong>🌍 全球代表：</strong><div class="player-chips">${n.global_players.map(p => `<span class="p-chip">${esc(p)}</span>`).join("")}</div></div>` : ""}
+                    ${(n.cn_players && n.cn_players.length) ? `<div class="ency-kv"><strong>🇨🇳 国内映射：</strong><div class="player-chips">${n.cn_players.map(p => `<span class="p-chip">${esc(p)}</span>`).join("")}</div></div>` : ""}
+                    ${(n.track_metrics && n.track_metrics.length) ? `<div class="ency-kv"><strong>📏 追踪指标：</strong>${esc(n.track_metrics.join(" · "))}</div>` : ""}
+                    ${topEv ? `
+                      <div class="ev-card">
+                        <a href="${esc(safeUrl(topEv.url))}" target="_blank" rel="noopener noreferrer">${esc(topEv.summary)}</a>
+                        <div class="ev-meta"><span class="mono">${esc(topEv.captured_at.slice(5, 16).replace("T"," "))}</span><span>${esc(topEv.source)}</span><span>共 ${st.events.length} 条相关动态</span></div>
+                      </div>
+                    ` : ""}
+                    <div style="display:flex;justify-content:flex-end;margin-top:auto;">
+                      <button type="button" class="nav-btn" style="padding:4px 11px;font-size:11.5px;" onclick="focusOnMap('${esc(n.id)}')">🧭 在星图定位与看全部动态</button>
+                    </div>
+                  </article>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderTable() {
+      const { byNode } = state.comp;
+      document.getElementById("only-active-btn").classList.toggle("on", state.onlyActive);
+      document.getElementById("quiet-btn").classList.toggle("on", state.hideQuiet);
+      document.getElementById("quiet-btn").textContent = state.hideQuiet ? "已隐藏静默节点 ✓" : "隐藏静默节点";
+      document.getElementById("company-btn").classList.toggle("on", state.includeCompany);
+      document.getElementById("company-btn").textContent = state.includeCompany ? "已含个股公告 ✓" : "含个股公告";
+
+      const stageNameMap = Object.fromEntries((CHAIN.stages || []).map(s => [s.index, s.short_name || s.name]));
+      const q = state.search.trim().toLowerCase();
+      const rows = CHAIN.nodes.map(n => byNode[n.id]).filter(st => {
+        const n = st.node;
+        if (state.routeId !== "all" && !(n.routes || ["all"]).includes(state.routeId)) return false;
+        if ((state.onlyActive || state.hideQuiet) && st.impact.score === 0) return false;
+        if (q) {
+          const hay = `${n.name} ${n.short_name} ${n.role} ${(n.global_players||[]).join(" ")} ${(n.cn_players||[]).join(" ")} ${st.priceDisplay} ${st.events.slice(0,5).map(e=>e.summary).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).sort((a, b) => b.impact.score - a.impact.score);
+
+      const tbody = document.getElementById("master-tbody");
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="5"><div class="empty">当前筛选条件下暂无节点。</div></td></tr>`;
+        return;
+      }
+      tbody.innerHTML = rows.map(st => {
+        const n = st.node;
+        const wColor = st.impact.cls === "bear" ? "var(--bear)" : (st.impact.cls === "bull" ? "var(--bull)" : (st.impact.cls === "warn" ? "var(--warn)" : "var(--text)"));
+        const fact = st.events[0] ? `<span class="mono muted" style="margin-right:6px;font-size:11.5px;">${esc(st.events[0].captured_at.slice(5, 16).replace("T"," "))}</span>${esc(st.events[0].summary)}` : `<span class="muted">${esc(n.role)}</span>`;
+        return `<tr class="n-row ${state.selectedId === n.id ? "open" : ""}" onclick="focusOnMap('${esc(n.id)}')">
+          <td><div style="font-weight:700;">${esc(n.short_name)}</div><div class="muted" style="font-size:11.5px;">${esc(stageNameMap[n.stage] || "")} · ${esc(n.sw_sector || "")}</div></td>
+          <td><strong class="mono" style="color:${wColor};font-size:14px;">${st.impact.score > 0 ? esc(st.impact.signedLabel) : "—"}</strong></td>
+          <td>${st.priceDisplay ? `<span class="mono" style="font-size:12px;font-weight:700;color:var(--accent);">${esc(st.priceDisplay)}</span>` : `<span class="muted">—</span>`}</td>
+          <td><span class="badge ${st.impact.cls}">${esc(st.impact.regime)}</span></td>
+          <td style="font-size:12.5px;color:var(--text-2);">${fact}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function renderBottom() {
+      const { events, nodeMap } = state.comp;
+      const q = state.search.trim().toLowerCase();
+      const filtered = events.filter(ev => {
+        if (state.routeId !== "all" && !ev.matched_nodes.some(id => ((nodeMap[id] || {}).routes || ["all"]).includes(state.routeId))) return false;
+        if (q && !`${ev.summary} ${ev.source}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById("bottom-meta").textContent = `按影响权重排序 · 共 ${filtered.length} 条`;
+      const body = document.getElementById("bottom-body");
+      if (!filtered.length) { body.innerHTML = `<div class="empty">当前时间窗暂无命中催化动态。</div>`; return; }
+      body.innerHTML = `<div style="display:flex;flex-direction:column;gap:8px;">${filtered.slice(0, 45).map(ev => `
+        <div class="ev-card" style="background:var(--paper);">
+          <div class="row">
+            <div class="grp" style="gap:6px;">
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--accent);">${esc(ev.captured_at.slice(0, 16).replace("T"," "))}</span>
+              <span class="badge">${esc(SCOPE_ZH[ev.impact_scope] || "行业")}</span>
+              <span class="badge">${esc(CONF_ZH[ev.confirmation_level] || "媒体")}</span>
+              ${ev.source_count > 1 ? `<span class="badge info">跨源×${ev.source_count}</span>` : ""}
+            </div>
+            <div class="grp" style="gap:5px;">
+              ${ev.matched_nodes.map(id => nodeMap[id] ? `<button type="button" class="node-chip" onclick="focusOnMap('${esc(id)}')">${esc(nodeMap[id].short_name)}</button>` : "").join("")}
+            </div>
+          </div>
+          <a href="${esc(safeUrl(ev.url))}" target="_blank" rel="noopener noreferrer" style="font-size:13.5px;">${esc(ev.summary)}</a>
+          <div class="muted" style="font-size:11.5px;">来源：${esc(ev.source)}</div>
+        </div>
+      `).join("")}</div>`;
+    }
+
+    function renderAll() {
+      state.comp = computeState();
+      const { frames, idx, frame, events, routineHidden, ranked } = state.comp;
+      document.getElementById("gran-daily").classList.toggle("active", state.gran === "daily");
+      document.getElementById("gran-session").classList.toggle("active", state.gran === "session");
+      document.getElementById("win-frame").classList.toggle("active", state.win === "frame");
+      document.getElementById("win-all").classList.toggle("active", state.win === "all");
+      document.getElementById("play-btn").textContent = state.playing ? "⏸ 暂停" : "▶ 回放";
+      if (frame) {
+        document.getElementById("pit-summary").textContent = `活跃 ${ranked.length}/${CHAIN.nodes.length} 环节 · ${events.length} 条催化${routineHidden > 0 ? ` · 折叠 ${routineHidden} 条个股公告` : ""}`;
+        document.getElementById("tl-dots").innerHTML = frames.map((f, i) => `<button type="button" class="tl-pill ${i === idx ? "active" : (state.win === "all" && i < idx ? "in-win" : "")}" onclick="jumpFrame(${i})">${esc(f.short_label)}</button>`).join("");
+        const sl = document.getElementById("tl-slider");
+        sl.max = String(Math.max(0, frames.length - 1));
+        sl.value = String(idx);
+        document.getElementById("tl-start").textContent = frames[0].short_label;
+        document.getElementById("tl-end").textContent = frames[frames.length - 1].short_label;
+      } else {
+        document.getElementById("pit-summary").textContent = "暂无归档时间切片";
+      }
+      renderGraph();
+      renderInspector();
+      renderEncyclopedia();
+      renderTable();
+      renderBottom();
+    }
+
+    function clientToSvg(clientX, clientY) {
+      const svg = document.getElementById("node-map");
+      const ctm = svg.getScreenCTM();
+      let sx = 0, sy = 0;
+      if (ctm && typeof DOMPoint !== "undefined") {
+        const pt = new DOMPoint(clientX, clientY).matrixTransform(ctm.inverse());
+        sx = pt.x; sy = pt.y;
+      } else {
+        const rect = svg.getBoundingClientRect();
+        sx = ((clientX - rect.left) / Math.max(1, rect.width)) * 1360;
+        sy = -38 + ((clientY - rect.top) / Math.max(1, rect.height)) * 740;
+      }
+      return { sx, sy, wx: (sx - state.view.x) / state.view.k, wy: (sy - state.view.y) / state.view.k };
+    }
+
+    function bindMapInteractions() {
+      const svg = document.getElementById("node-map");
+      svg.addEventListener("pointerdown", e => {
+        if (e.button !== 0) return;
+        const nodeG = e.target.closest(".node-g");
+        const pt = clientToSvg(e.clientX, e.clientY);
+        document.getElementById("hover-card").classList.remove("show");
+        if (nodeG) {
+          const nid = nodeG.getAttribute("data-nid");
+          const p = state.pos[nid];
+          state.drag = { type: "node", nid, nodeG, startClientX: e.clientX, startClientY: e.clientY, offX: p.x - pt.wx, offY: p.y - pt.wy, moved: false };
+          svg.setPointerCapture(e.pointerId);
+        } else {
+          state.drag = { type: "pan", startClientX: e.clientX, startClientY: e.clientY, startVx: state.view.x, startVy: state.view.y, startSx: pt.sx, startSy: pt.sy, moved: false };
+          svg.classList.add("panning");
+          svg.setPointerCapture(e.pointerId);
+        }
+      });
+      svg.addEventListener("pointermove", e => {
+        if (!state.drag) return;
+        if (Math.hypot(e.clientX - state.drag.startClientX, e.clientY - state.drag.startClientY) > 5) state.drag.moved = true;
+        const pt = clientToSvg(e.clientX, e.clientY);
+        if (state.drag.type === "node" && state.drag.moved) {
+          const nx = Math.max(40, Math.min(1320, pt.wx + state.drag.offX));
+          const ny = Math.max(52, Math.min(648, pt.wy + state.drag.offY));
+          state.pos[state.drag.nid] = { x: nx, y: ny };
+          state.drag.nodeG.setAttribute("transform", `translate(${nx.toFixed(1)}, ${ny.toFixed(1)})`);
+          updateEdgeGeometry();
+        } else if (state.drag.type === "pan" && state.drag.moved) {
+          state.view.x = state.drag.startVx + (pt.sx - state.drag.startSx);
+          state.view.y = state.drag.startVy + (pt.sy - state.drag.startSy);
+          applyViewportTransform();
+        }
+      });
+      const finish = e => {
+        if (!state.drag) return;
+        const d = state.drag; state.drag = null; svg.classList.remove("panning");
+        try { svg.releasePointerCapture(e.pointerId); } catch (_) {}
+        if (!d.moved) {
+          if (d.type === "node") selectNode(state.selectedId === d.nid ? null : d.nid);
+          else if (d.type === "pan" && state.selectedId) selectNode(null);
+        }
+      };
+      svg.addEventListener("pointerup", finish);
+      svg.addEventListener("pointercancel", finish);
+      svg.addEventListener("wheel", e => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.1 : 0.91;
+        const pt = clientToSvg(e.clientX, e.clientY);
+        const nk = Math.max(0.55, Math.min(2.4, state.view.k * factor));
+        state.view.x = pt.sx - pt.wx * nk; state.view.y = pt.sy - pt.wy * nk; state.view.k = nk;
+        applyViewportTransform();
+      }, { passive: false });
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && state.selectedId) selectNode(null); });
+    }
+
+    function stopPlay() { state.playing = false; if (state.timer) { clearInterval(state.timer); state.timer = null; } }
+    function setGran(g) { stopPlay(); state.gran = g; state.frameIdx = Math.max(0, curFrames().length - 1); renderAll(); }
+    function setWin(w) { state.win = w; renderAll(); }
+    function jumpFrame(i) { const fs = curFrames(); if (!fs.length) return; state.frameIdx = Math.max(0, Math.min(i, fs.length - 1)); renderAll(); }
+    function onSlider() { stopPlay(); jumpFrame(Number(document.getElementById("tl-slider").value) || 0); }
+    function togglePlay() {
+      const fs = curFrames(); if (fs.length <= 1) return;
+      if (state.playing) { stopPlay(); renderAll(); return; }
+      state.playing = true; if (state.frameIdx >= fs.length - 1) state.frameIdx = 0;
+      renderAll();
+      state.timer = setInterval(() => {
+        if (state.frameIdx >= curFrames().length - 1) { stopPlay(); renderAll(); return; }
+        state.frameIdx += 1; renderAll();
+      }, 1150);
+    }
+    function setRoute(rid) { state.routeId = rid; renderGraph(); renderTable(); renderBottom(); }
+    function setStageFilter(sf) { state.stageFilter = sf; renderEncyclopedia(); }
+    function onSearch() { state.search = document.getElementById("search-box").value; applyGraphHighlight(); renderTable(); renderBottom(); }
+    function toggleOnlyActive() { state.onlyActive = !state.onlyActive; renderTable(); }
+    function toggleQuiet() { state.hideQuiet = !state.hideQuiet; applyGraphHighlight(); renderTable(); }
+    function toggleCompanyNoise() { state.includeCompany = !state.includeCompany; renderAll(); }
+    function selectNode(nid) { state.selectedId = nid; applyGraphHighlight(); renderInspector(); renderTable(); }
+    function focusOnMap(nid) { selectNode(nid); document.getElementById("map-shell").scrollIntoView({ behavior: "smooth", block: "center" }); }
+    function zoomBy(f) { const cx = 680, cy = 340, wx = (cx - state.view.x) / state.view.k, wy = (cy - state.view.y) / state.view.k, nk = Math.max(0.55, Math.min(2.4, state.view.k * f)); state.view.x = cx - wx * nk; state.view.y = cy - wy * nk; state.view.k = nk; applyViewportTransform(); }
+    function resetView() { state.view = { x: 0, y: 0, k: 1 }; applyViewportTransform(); }
+    function resetPositions() { state.pos = computeDefaultPositions(); resetView(); renderGraph(); }
+    function toggleTheme() { const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", next); try { localStorage.setItem("er_tracker_theme", next); } catch (_) {} }
+    function exportCsv() {
+      const { frame, byNode } = state.comp;
+      const q = v => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+      const lines = [["时间锚点","环节","申万行业","影响权重","方向状态","实时参考行情","核心瓶颈","最新动态"].map(q).join(",")];
+      for (const n of CHAIN.nodes) {
+        const st = byNode[n.id];
+        if (!st) continue;
+        lines.push([frame ? frame.label : "", n.name, n.sw_sector, st.impact.signedLabel || "0", st.impact.regime, st.priceDisplay, n.bottleneck || "", st.events[0] ? st.events[0].summary : ""].map(q).join(","));
+      }
+      const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a"); a.href = url; a.download = `event-radar-chain-${CHAIN.id}-${frame ? frame.date : "snapshot"}.csv`;
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    try {
+      const saved = localStorage.getItem("er_tracker_theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    } catch (_) {}
+
+    const dLen = (CHAIN.daily_frames || []).length, sLen = (CHAIN.session_frames || []).length;
+    state.gran = (dLen <= 3 && sLen >= 2) ? "session" : "daily";
+    state.frameIdx = Math.max(0, curFrames().length - 1);
+    state.pos = computeDefaultPositions();
+    renderStaticChrome();
+    bindMapInteractions();
+    renderAll();
+  </script>
+</body>
+</html>
