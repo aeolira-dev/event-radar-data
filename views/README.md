@@ -1,12 +1,22 @@
 # Event Radar 分类浏览总导航
 
-> 更新时间: `2026-12-10T16:04:37+08:00` | 归档总天数: **2** | 有效事件总数: **2380**
+> 更新时间: `2026-12-10T16:10:29+08:00` | 归档总天数: **2** | 有效事件总数: **2380**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
-> 行业分类采用 **申万 2021 版 31 个一级行业（SW L1）** 标准，重宏观/行业催化、轻个股杂讯。
-> 🧭 交互式宏观与行业节点星图（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
-> 📊 交互式宏观风向与各行业好坏消息冷暖榜（`docs/dashboard.html`）：本地打开 [`views/dashboard.html`](dashboard.html)。
-> 💰 全物品价格海报墙与历史走势/参考区间详情页（`docs/prices.html` & `docs/prices/<id>.html`）：本地打开 [`views/prices.html`](prices.html)。
-> 🧬 特定行业产业链深度介绍专题库（如英伟达 AI 算力链、原油化工链、有色黄金链、新能源智驾链）：本地打开 [`views/chains.html`](chains.html) 或访问 `docs/chains.html`。
+> 🌐 26 节点宏观·民生全景星图（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
+> 🏷️ 万物价格墙 & 生活单品「一路往回找」供应链拆解页（`docs/prices.html` & `docs/prices/<id>.html`）：本地打开 [`views/prices.html`](prices.html)。
+> 🧬 特定行业产业链深度介绍手册（`docs/chains.html` & `docs/chains/<id>.html`）：本地打开 [`views/chains.html`](chains.html)。
+> 🌡️ 宏观风向与各行业每日冷暖榜（`docs/dashboard.html`）：本地打开 [`views/dashboard.html`](dashboard.html)。
+
+## 0. 生活日常商品价格拆解与微观供应链（总览区间 → 品牌/部位 → 往回找上游）
+
+| 分类 | 生活单品拆解页 | 公开参考区间 | 已拆解细项（品牌/部位） |
+|---|---|---|---|
+| 数码科技与 AI 服务 | [🤖 AI 大模型服务与订阅](prices/ai_pricing.html) | `免费 ~ ¥145 / 月` | DeepSeek · OpenAI · Google Gemini |
+| 数码科技与 AI 服务 | [📱 智能手机](prices/smartphone.html) | `¥1,500 ~ ¥9,999 / 台` | Apple iPhone · 华为 · 小米 |
+| 吃喝菜篮子 | [🥩 牛肉](prices/beef.html) | `¥28 ~ ¥180 / 斤` | 牛腩 · 牛腱子 · 眼肉/西冷牛排 · 肥牛卷 |
+| 吃喝菜篮子 | [🐷 猪肉](prices/pork.html) | `¥11 ~ ¥28 / 斤` | 五花肉 · 前后腿肉 · 排骨 |
+| 出行能源与穿戴 | [⛽ 汽油与出行能源](prices/gasoline_mobility.html) | `¥7.0 ~ ¥8.6 / 升` | 92 号汽油 · 95 号汽油 · 电车充电对照 |
+| 出行能源与穿戴 | [💍 黄金与金饰](prices/gold_jewelry.html) | `原料金价 + ¥10 ~ ¥260 / 克溢价` | 品牌金店首饰 · 水贝批发金 · 银行投资金条 |
 
 ## 1. 按特定行业产业链专题浏览（独立深度介绍专页）
 

@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>苹果期货 AP · Event Radar 价格详情</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>💰</text></svg>" />
+  <style>
+    :root, :root[data-theme="light"] {
+      --bg: #f6f4ef;
+      --paper: #efeae1;
+      --card: #ffffff;
+      --border: rgba(28, 25, 20, 0.09);
+      --border-strong: rgba(28, 25, 20, 0.17);
+      --text: #1c1914;
+      --text-2: #575249;
+      --muted: #8a8377;
+      --accent: #c95628;
+      --accent-soft: rgba(201, 86, 40, 0.11);
+      --accent-2: #1d5b96;
+      --blue-soft: rgba(29, 91, 150, 0.11);
+      --bull: #15803d;
+      --bull-soft: rgba(21, 128, 61, 0.11);
+      --bear: #c2392d;
+      --bear-soft: rgba(194, 57, 45, 0.11);
+      --warn: #b4690e;
+      --warn-soft: rgba(180, 105, 14, 0.12);
+      --shadow-sm: 0 2px 8px rgba(28, 25, 20, 0.045);
+      --shadow-md: 0 14px 32px rgba(28, 25, 20, 0.09);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    :root[data-theme="dark"] {
+      --bg: #121417;
+      --paper: #191d22;
+      --card: #1f242b;
+      --border: rgba(244, 240, 232, 0.09);
+      --border-strong: rgba(244, 240, 232, 0.18);
+      --text: #f1ede6;
+      --text-2: #b9b2a7;
+      --muted: #827c72;
+      --accent: #e0764a;
+      --accent-soft: rgba(224, 118, 74, 0.16);
+      --accent-2: #62a5e8;
+      --blue-soft: rgba(98, 165, 232, 0.15);
+      --bull: #34d399;
+      --bull-soft: rgba(52, 211, 153, 0.16);
+      --bear: #f87171;
+      --bear-soft: rgba(248, 113, 113, 0.16);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.16);
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 18px 40px rgba(0, 0, 0, 0.48);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--sans); font-size: 14px; line-height: 1.55;
+      -webkit-font-smoothing: antialiased; padding-bottom: 56px;
+    }
+    .page { max-width: 1320px; margin: 0 auto; padding: 14px 18px 0; display: flex; flex-direction: column; gap: 15px; }
+    .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    .muted { color: var(--muted); }
+    .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .grp { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 2px; }
+    .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 15px; }
+    .brand-mark {
+      width: 28px; height: 28px; border-radius: 9px;
+      background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 15px;
+    }
+    .nav-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--card); color: var(--text-2);
+      font-size: 12.5px; font-weight: 600; text-decoration: none; cursor: pointer;
+      box-shadow: var(--shadow-sm); transition: all 0.14s ease;
+    }
+    .nav-btn:hover { border-color: var(--border-strong); color: var(--text); transform: translateY(-1px); }
+    .nav-btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .nav-btn.on { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+    .sibling-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .sib-pill {
+      padding: 4px 11px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text-2); font-size: 12px; font-weight: 600;
+      text-decoration: none; transition: all 0.13s ease;
+    }
+    .sib-pill:hover { border-color: var(--accent); color: var(--text); }
+    .sib-pill.cur { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+    .section-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 20px; box-shadow: var(--shadow-sm);
+    }
+    h1 { margin: 0; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -0.02em; }
+    h2 { margin: 0; font-size: 16px; font-weight: 800; }
+    .sub { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+    /* Hero Card */
+    .hero-card {
+      position: relative; overflow: hidden;
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 22px; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .hero-card::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: var(--item-accent, var(--accent));
+    }
+    .hero-price { font-family: var(--mono); font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; }
+    .chg-badge {
+      padding: 4px 11px; border-radius: 999px; font-family: var(--mono);
+      font-size: 14px; font-weight: 800; background: var(--paper); color: var(--text-2);
+    }
+    .chg-badge.up { background: var(--bull-soft); color: var(--bull); }
+    .chg-badge.dn { background: var(--bear-soft); color: var(--bear); }
+
+    .kpi-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+    @media (max-width: 960px) { .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 540px) { .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .kpi-box {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 12px;
+      padding: 9px 11px; display: flex; flex-direction: column; gap: 2px;
+    }
+    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .kpi-val { font-family: var(--mono); font-size: 16px; font-weight: 800; }
+    .c-bull { color: var(--bull); }
+    .c-bear { color: var(--bear); }
+    .c-warn { color: var(--warn); }
+
+    /* Interactive Chart Box */
+    .seg {
+      display: inline-flex; flex-wrap: wrap; background: var(--paper); border: 1px solid var(--border);
+      border-radius: 999px; padding: 2px; gap: 2px;
+    }
+    .seg button {
+      border: 0; background: transparent; color: var(--text-2);
+      padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .seg button.active { background: var(--text); color: var(--bg); }
+    .chart-stage { position: relative; margin-top: 10px; width: 100%; }
+    #price-svg { width: 100%; height: auto; display: block; touch-action: pan-y; cursor: crosshair; }
+    .chart-tip {
+      position: absolute; pointer-events: none; z-index: 20; display: none;
+      background: var(--card); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 9px 12px; box-shadow: var(--shadow-md); min-width: 195px; max-width: 280px;
+      font-size: 12px; line-height: 1.5;
+    }
+    .chart-tip.show { display: block; }
+
+    /* 4-Card Objective Validation Grid */
+    .val-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    @media (max-width: 860px) { .val-grid { grid-template-columns: 1fr; } }
+    .val-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 15px 17px; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .range-row {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 11px;
+      padding: 8px 11px; display: flex; flex-direction: column; gap: 5px;
+    }
+    .gauge-track {
+      position: relative; height: 7px; border-radius: 999px;
+      background: linear-gradient(90deg, var(--blue-soft), var(--card), var(--accent-soft));
+      border: 1px solid var(--border);
+    }
+    .gauge-dot {
+      position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%;
+      background: var(--item-accent, var(--accent)); border: 2px solid var(--card);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.28); transform: translate(-50%, -50%);
+    }
+    .driver-list { margin: 0; padding-left: 18px; color: var(--text-2); font-size: 13px; display: flex; flex-direction: column; gap: 5px; }
+    .guide-box {
+      padding: 9px 12px; border-radius: 11px; background: var(--accent-soft);
+      border: 1px solid var(--border); font-size: 12.5px; color: var(--text);
+    }
+    .rel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+    .rel-chip {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 11px;
+      padding: 8px 10px; text-decoration: none; color: inherit;
+      display: flex; flex-direction: column; gap: 2px; transition: border-color 0.13s ease;
+    }
+    .rel-chip:hover { border-color: var(--accent); }
+
+    /* Related News Stream */
+    .search-box {
+      background: var(--paper); border: 1px solid var(--border); color: var(--text);
+      border-radius: 999px; padding: 6px 13px; font-size: 12.5px; min-width: 190px; outline: none;
+    }
+    .search-box:focus { border-color: var(--accent); background: var(--card); }
+    .ev-list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+    .ev-item {
+      border: 1px solid var(--border); border-radius: 13px; padding: 11px 14px;
+      background: var(--paper); display: flex; flex-direction: column; gap: 6px;
+    }
+    .ev-title { font-weight: 600; font-size: 13.5px; color: var(--text); text-decoration: none; line-height: 1.45; }
+    .ev-title:hover { color: var(--accent); text-decoration: underline; }
+    .ev-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+    .pill {
+      padding: 2px 8px; border-radius: 999px; background: var(--card); border: 1px solid var(--border);
+      font-size: 11px; color: var(--text-2); font-weight: 600;
+    }
+    .pill.t1 { background: var(--blue-soft); color: var(--accent-2); border-color: transparent; }
+    .pill.t2 { background: var(--bull-soft); color: var(--bull); border-color: transparent; }
+    .pill.t3 { background: transparent; color: var(--muted); border-style: dashed; border-color: var(--border-strong); }
+    .pill.lag { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 600; background: var(--paper); color: var(--text-2);
+    }
+    .badge.warm { background: var(--accent-soft); color: var(--accent); }
+    .badge.warn { background: var(--warn-soft); color: var(--warn); }
+    .badge.info { background: var(--blue-soft); color: var(--accent-2); }
+    .badge.bull { background: var(--bull-soft); color: var(--bull); }
+    .empty { padding: 26px 12px; text-align: center; color: var(--muted); font-size: 13px; }
+    .footer { text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">🏷️</span>
+        <span>Event Radar</span>
+        <span id="crumb-cat" class="badge">价格详情</span>
+      </div>
+      <div class="grp">
+        <a class="nav-btn" href="../index.html">🌐 全景星图</a>
+        <a class="nav-btn primary" href="../prices.html">🏷️ 万物价格墙</a>
+        <a class="nav-btn" href="../chains.html">🧬 产业链手册</a>
+        <a class="nav-btn" href="../dashboard.html">🌡️ 每日冷暖榜</a>
+        <button class="nav-btn" type="button" onclick="toggleTheme()" title="切换浅色纸面 / 深色炭黑">🌓</button>
+      </div>
+    </header>
+
+    <div class="sibling-bar" id="sibling-bar"></div>
+
+    <!-- Hero Price & Objective Return KPI Strip -->
+    <section class="hero-card" id="hero-card">
+      <div class="row" style="align-items:flex-start;">
+        <div style="display:flex;flex-direction:column;gap:6px;max-width:740px;">
+          <div class="grp" style="gap:8px;">
+            <span id="h-icon" style="font-size:26px;"></span>
+            <h1 id="h-name"></h1>
+            <span id="h-zone" class="badge"></span>
+          </div>
+          <div id="h-meta" class="muted mono" style="font-size:12px;"></div>
+          <div id="h-life" class="guide-box" style="display:none;margin:2px 0;"></div>
+          <div id="h-intro" style="font-size:13.5px;color:var(--text-2);line-height:1.6;"></div>
+        </div>
+        <div style="text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:5px;">
+          <div class="grp" style="gap:8px;align-items:baseline;">
+            <span id="h-price" class="hero-price"></span>
+            <span id="h-chg" class="chg-badge"></span>
+          </div>
+          <div id="h-unit" class="muted" style="font-size:12px;"></div>
+        </div>
+      </div>
+      <div id="kpi-strip" class="kpi-strip"></div>
+    </section>
+
+    <!-- Flagship Zero-CDN Interactive Historical Price Trend Chart -->
+    <section class="section-card">
+      <div class="row">
+        <div>
+          <h2>📈 历史价格走势与事件催化叠加图</h2>
+          <div id="chart-sub" class="sub">悬停或拖动查看每日 OHLC 报价、20 日均线与当日关联资讯事件节点</div>
+        </div>
+        <div class="grp">
+          <div class="seg" title="切换历史窗口">
+            <button id="rng-30" type="button" onclick="setRange(22)">近 30 日</button>
+            <button id="rng-90" type="button" onclick="setRange(63)">近 90 日</button>
+            <button id="rng-180" type="button" onclick="setRange(126)">近 180 日</button>
+          </div>
+          <button id="ma-btn" class="nav-btn on" type="button" onclick="toggleMa()">MA20 均线</button>
+          <button id="ev-btn" class="nav-btn on" type="button" onclick="toggleEvMarks()">📰 事件标记</button>
+        </div>
+      </div>
+      <div class="chart-stage" id="chart-stage">
+        <svg id="price-svg" viewBox="0 0 920 320" preserveAspectRatio="xMidYMid meet"></svg>
+        <div id="chart-tip" class="chart-tip"></div>
+      </div>
+    </section>
+
+    <!-- 4-Card Objective Price Position & Fundamental Cross-Check -->
+    <section class="val-grid">
+      <div class="val-card">
+        <div>
+          <h2>📏 多周期参考价格区间（客观历史位置）</h2>
+          <div class="sub">对比当前实时价在 30 / 90 / 180 日历史高低区间内的精确分位，不作主观涨跌预测</div>
+        </div>
+        <div id="multi-range-box" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+
+      <div class="val-card">
+        <div>
+          <h2>⚖️ 价格结构 × 资讯催化客观校验</h2>
+          <div class="sub">结合均线偏离、近30日极性催化分布与产业链观察框架</div>
+        </div>
+        <div id="obj-summary" class="guide-box"></div>
+        <div id="watch-guide" style="font-size:13px;color:var(--text-2);line-height:1.6;"></div>
+      </div>
+
+      <div class="val-card">
+        <div>
+          <h2>🔍 核心定价驱动因子</h2>
+          <div class="sub">决定该物品中长期供需平衡与价格中枢的关键跟踪维度</div>
+        </div>
+        <ul id="driver-list" class="driver-list"></ul>
+      </div>
+
+      <div class="val-card">
+        <div>
+          <h2>🔗 关联产业链专页与上下游物品</h2>
+          <div class="sub">一键跳转到关联产业链百科或对比上下游/跨市场基准物品价格</div>
+        </div>
+        <div id="linked-chains-box" class="grp"></div>
+        <div id="related-items-box" class="rel-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dedicated Item-Specific Related News Stream -->
+    <section class="section-card">
+      <div class="row" style="margin-bottom:10px;">
+        <div>
+          <h2 id="news-title">📰 关联资讯与催化追踪</h2>
+          <div id="news-sub" class="sub">自动从不可篡改 PIT 归档中筛出与该物品高度相关的资讯，默认按源头发布时间倒序</div>
+        </div>
+        <div class="grp">
+          <div class="seg">
+            <button id="nsort-published" type="button" onclick="setNewsSort('published')">🕒 按发布时间</button>
+            <button id="nsort-captured" type="button" onclick="setNewsSort('captured')">📥 按捕获时间</button>
+            <button id="nsort-weight" type="button" onclick="setNewsSort('weight')">⚖️ 按影响权重</button>
+          </div>
+          <div class="seg">
+            <button id="ntier-all" type="button" onclick="setNewsTier('all')">全部信源</button>
+            <button id="ntier-direct" type="button" onclick="setNewsTier('direct')">🏛️ 一手+专线</button>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="margin-bottom:4px;">
+        <div class="seg">
+          <button id="npol-all" type="button" onclick="setNewsPol('all')">全部极性</button>
+          <button id="npol-positive" type="button" onclick="setNewsPol('positive')">🟢 偏多</button>
+          <button id="npol-negative" type="button" onclick="setNewsPol('negative')">🔴 偏空</button>
+        </div>
+        <input id="news-search" class="search-box" type="search" placeholder="🔍 筛选本物品相关资讯..." oninput="renderNews()" />
+      </div>
+      <div id="news-stage" class="ev-list"></div>
+    </section>
+
+    <div id="footer-meta" class="footer"></div>
+  </div>
+
+  <script>
+    const DETAIL = {"generated_at":"2026-12-10T16:10:28+08:00","item":{"id":"ap_fut","quote_key":"AP_FUT","name":"苹果期货 AP","short_name":"苹果 (国民水果)","symbol_code":"CZCE AP0","category_id":"agri_livelihood","category":"吃穿住行农副源头","category_icon":"🌾","icon":"🍎","unit":"元/吨","exchange":"郑州商品交易所","accent":"#dc2626","life_link":"红富士等国民水果产区批发基准：期货价 ÷ 2000 ≈ 每斤入库果源头价","intro":"以陕西、山东等主产区红富士为交割基准的水果期货，直观折射极端天气（倒春寒/冰雹）、冷库储存费和水果零售价的波动逻辑。","pricing_drivers":["春季花期霜冻/倒春寒、夏季冰雹与秋季着色期的天气变化","新季苹果优果率与全国冷库入库总量","柑橘、梨、香蕉等当季替代水果的丰产与比价","春节、清明、端午等节假日礼盒与电商走货节奏"],"watch_guide":"每逢春季陕西/山东传出花期冻害，产区优果率下降，下半年超市好果子往往就会明显贵上一截。","linked_chains":[],"linked_products":[],"related_ids":["sr_fut","c_fut"],"sw_sectors":["农林牧渔"],"analytics":{"price":4805.0,"change_pct":-0.6,"as_of":"2026-12-10T15:51:22+08:00","bars_count":180,"ret_5d":-10.2,"ret_30d":-18.57,"ret_90d":-34.85,"ret_180d":-35.56,"ma20":5661.35,"ma20_diff_pct":-15.13,"range_30d":{"low":4784.0,"high":6328.0,"mid":5556.0,"percentile":1.4,"bars":22,"from":"2026-11-11","to":"2026-12-10"},"range_90d":{"low":4784.0,"high":7631.0,"mid":6207.5,"percentile":0.7,"bars":63,"from":"2026-09-07","to":"2026-12-10"},"range_180d":{"low":4784.0,"high":7950.0,"mid":6367.0,"percentile":0.7,"bars":126,"from":"2026-06-09","to":"2026-12-10"},"zone_label":"低位区","zone_cls":"bull","sparkline":[7520.0,7465.0,7436.0,7388.0,7286.0,7150.0,7183.0,7104.0,7084.0,7112.0,7076.0,6986.0,6952.0,6854.0,6898.0,6929.0,6740.0,6744.0,6242.0,6121.0,5998.0,5881.0,5846.0,5984.0,5704.0,5725.0,5542.0,5478.0,5582.0,5527.0,5887.0,5757.0,5586.0,5647.0,5841.0,6004.0,5860.0,5901.0,5964.0,6201.0,6244.0,6179.0,6116.0,6006.0,5656.0,5666.0,6043.0,5994.0,5989.0,6282.0,6272.0,6139.0,5399.0,5370.0,5351.0,5165.0,4890.0,4868.0,4793.0,4805.0]},"objective_summary":"当前位于近90日区间（4784.0 ~ 7631.0）第 0.7% 分位（低位区）；较 20 日均线（5661.35）偏离 -15.13%；近30日归档中暂无直接高相关催化，可结合宏观利率与关联链条交叉观察。","events_count":0,"pos_count":0,"neg_count":0,"latest_event":null,"bars":[{"d":"2026-03-19","o":10110.0,"h":10650.0,"l":10092.0,"c":10611.0},{"d":"2026-03-20","o":10587.0,"h":10743.0,"l":10531.0,"c":10721.0},{"d":"2026-03-23","o":10644.0,"h":10710.0,"l":10070.0,"c":10144.0},{"d":"2026-03-24","o":10100.0,"h":10128.0,"l":9884.0,"c":10072.0},{"d":"2026-03-25","o":10000.0,"h":10048.0,"l":9900.0,"c":9978.0},{"d":"2026-03-26","o":9974.0,"h":10023.0,"l":9850.0,"c":9946.0},{"d":"2026-03-27","o":9922.0,"h":10095.0,"l":9922.0,"c":9967.0},{"d":"2026-03-30","o":9915.0,"h":9984.0,"l":9812.0,"c":9863.0},{"d":"2026-03-31","o":9888.0,"h":9900.0,"l":9658.0,"c":9826.0},{"d":"2026-04-01","o":9840.0,"h":9963.0,"l":9792.0,"c":9860.0},{"d":"2026-04-02","o":9800.0,"h":9910.0,"l":9688.0,"c":9844.0},{"d":"2026-04-03","o":9853.0,"h":9928.0,"l":9827.0,"c":9880.0},{"d":"2026-04-07","o":9781.0,"h":9800.0,"l":9406.0,"c":9519.0},{"d":"2026-04-08","o":9470.0,"h":9690.0,"l":9455.0,"c":9598.0},{"d":"2026-04-09","o":8049.0,"h":8218.0,"l":8044.0,"c":8195.0},{"d":"2026-04-10","o":8230.0,"h":8255.0,"l":8120.0,"c":8234.0},{"d":"2026-04-13","o":8202.0,"h":8275.0,"l":7977.0,"c":8071.0},{"d":"2026-04-14","o":8060.0,"h":8127.0,"l":8060.0,"c":8108.0},{"d":"2026-04-15","o":8130.0,"h":8192.0,"l":8028.0,"c":8172.0},{"d":"2026-04-16","o":8140.0,"h":8231.0,"l":8122.0,"c":8223.0},{"d":"2026-04-17","o":8210.0,"h":8226.0,"l":8060.0,"c":8103.0},{"d":"2026-04-20","o":8093.0,"h":8093.0,"l":7854.0,"c":7865.0},{"d":"2026-04-21","o":7950.0,"h":8096.0,"l":7823.0,"c":7855.0},{"d":"2026-04-22","o":7819.0,"h":7908.0,"l":7800.0,"c":7839.0},{"d":"2026-04-23","o":7838.0,"h":7855.0,"l":7653.0,"c":7667.0},{"d":"2026-04-24","o":7688.0,"h":7728.0,"l":7656.0,"c":7689.0},{"d":"2026-04-27","o":7689.0,"h":7720.0,"l":7620.0,"c":7672.0},{"d":"2026-04-28","o":7700.0,"h":7704.0,"l":7537.0,"c":7553.0},{"d":"2026-04-29","o":7565.0,"h":7624.0,"l":7545.0,"c":7615.0},{"d":"2026-04-30","o":7600.0,"h":7750.0,"l":7564.0,"c":7605.0},{"d":"2026-05-06","o":7588.0,"h":7600.0,"l":7505.0,"c":7553.0},{"d":"2026-05-07","o":7554.0,"h":7666.0,"l":7554.0,"c":7591.0},{"d":"2026-05-08","o":7591.0,"h":7654.0,"l":7580.0,"c":7630.0},{"d":"2026-05-11","o":7600.0,"h":7706.0,"l":7508.0,"c":7580.0},{"d":"2026-05-12","o":7630.0,"h":7700.0,"l":7607.0,"c":7664.0},{"d":"2026-05-13","o":7676.0,"h":7715.0,"l":7557.0,"c":7617.0},{"d":"2026-05-14","o":7617.0,"h":7668.0,"l":7589.0,"c":7646.0},{"d":"2026-05-15","o":7646.0,"h":7695.0,"l":7605.0,"c":7659.0},{"d":"2026-05-18","o":7652.0,"h":7658.0,"l":7370.0,"c":7428.0},{"d":"2026-05-19","o":7420.0,"h":7455.0,"l":7356.0,"c":7390.0},{"d":"2026-05-20","o":7398.0,"h":7428.0,"l":7347.0,"c":7393.0},{"d":"2026-05-21","o":7383.0,"h":7547.0,"l":7383.0,"c":7490.0},{"d":"2026-05-22","o":7510.0,"h":7575.0,"l":7464.0,"c":7560.0},{"d":"2026-05-25","o":7541.0,"h":7630.0,"l":7490.0,"c":7526.0},{"d":"2026-05-26","o":7520.0,"h":7615.0,"l":7520.0,"c":7591.0},{"d":"2026-05-27","o":7585.0,"h":7630.0,"l":7556.0,"c":7608.0},{"d":"2026-05-28","o":7588.0,"h":7611.0,"l":7503.0,"c":7513.0},{"d":"2026-05-29","o":7513.0,"h":7545.0,"l":7480.0,"c":7505.0},{"d":"2026-06-01","o":7492.0,"h":7538.0,"l":7441.0,"c":7478.0},{"d":"2026-06-02","o":7480.0,"h":7711.0,"l":7480.0,"c":7603.0},{"d":"2026-06-03","o":7603.0,"h":7774.0,"l":7570.0,"c":7701.0},{"d":"2026-06-04","o":7720.0,"h":7799.0,"l":7584.0,"c":7632.0},{"d":"2026-06-05","o":7632.0,"h":7680.0,"l":7596.0,"c":7655.0},{"d":"2026-06-08","o":7645.0,"h":7675.0,"l":7445.0,"c":7456.0},{"d":"2026-06-09","o":7470.0,"h":7487.0,"l":7381.0,"c":7388.0},{"d":"2026-06-10","o":7380.0,"h":7429.0,"l":7306.0,"c":7400.0},{"d":"2026-06-11","o":7376.0,"h":7680.0,"l":7366.0,"c":7678.0},{"d":"2026-06-12","o":7695.0,"h":7722.0,"l":7620.0,"c":7698.0},{"d":"2026-06-15","o":7700.0,"h":7700.0,"l":7590.0,"c":7596.0},{"d":"2026-06-16","o":7579.0,"h":7651.0,"l":7560.0,"c":7589.0},{"d":"2026-06-17","o":7580.0,"h":7660.0,"l":7560.0,"c":7608.0},{"d":"2026-06-18","o":7608.0,"h":7643.0,"l":7580.0,"c":7618.0},{"d":"2026-06-22","o":7602.0,"h":7628.0,"l":7452.0,"c":7505.0},{"d":"2026-06-23","o":7493.0,"h":7587.0,"l":7405.0,"c":7574.0},{"d":"2026-06-24","o":7570.0,"h":7578.0,"l":7488.0,"c":7515.0},{"d":"2026-06-25","o":7500.0,"h":7501.0,"l":7412.0,"c":7453.0},{"d":"2026-06-26","o":7420.0,"h":7730.0,"l":7393.0,"c":7660.0},{"d":"2026-06-29","o":7663.0,"h":7718.0,"l":7618.0,"c":7672.0},{"d":"2026-06-30","o":7698.0,"h":7745.0,"l":7631.0,"c":7724.0},{"d":"2026-07-01","o":7730.0,"h":7790.0,"l":7651.0,"c":7689.0},{"d":"2026-07-02","o":7690.0,"h":7803.0,"l":7677.0,"c":7750.0},{"d":"2026-07-03","o":7740.0,"h":7762.0,"l":7691.0,"c":7706.0},{"d":"2026-07-06","o":7689.0,"h":7725.0,"l":7601.0,"c":7686.0},{"d":"2026-07-07","o":7686.0,"h":7742.0,"l":7673.0,"c":7701.0},{"d":"2026-07-08","o":7700.0,"h":7700.0,"l":7525.0,"c":7578.0},{"d":"2026-07-09","o":7592.0,"h":7785.0,"l":7564.0,"c":7641.0},{"d":"2026-07-10","o":7675.0,"h":7737.0,"l":7646.0,"c":7714.0},{"d":"2026-07-13","o":7699.0,"h":7700.0,"l":7540.0,"c":7564.0},{"d":"2026-07-14","o":7564.0,"h":7605.0,"l":7534.0,"c":7543.0},{"d":"2026-07-15","o":7543.0,"h":7565.0,"l":7486.0,"c":7531.0},{"d":"2026-07-16","o":7520.0,"h":7554.0,"l":7482.0,"c":7521.0},{"d":"2026-07-17","o":7542.0,"h":7585.0,"l":7466.0,"c":7480.0},{"d":"2026-07-20","o":7480.0,"h":7498.0,"l":7401.0,"c":7430.0},{"d":"2026-07-21","o":7441.0,"h":7557.0,"l":7441.0,"c":7531.0},{"d":"2026-07-22","o":7570.0,"h":7648.0,"l":7531.0,"c":7603.0},{"d":"2026-07-23","o":7619.0,"h":7693.0,"l":7606.0,"c":7670.0},{"d":"2026-07-24","o":7694.0,"h":7800.0,"l":7634.0,"c":7765.0},{"d":"2026-07-27","o":7820.0,"h":7910.0,"l":7653.0,"c":7727.0},{"d":"2026-07-28","o":7727.0,"h":7758.0,"l":7560.0,"c":7689.0},{"d":"2026-07-29","o":7683.0,"h":7726.0,"l":7666.0,"c":7698.0},{"d":"2026-07-30","o":7709.0,"h":7746.0,"l":7672.0,"c":7740.0},{"d":"2026-07-31","o":7750.0,"h":7884.0,"l":7720.0,"c":7827.0},{"d":"2026-08-03","o":7759.0,"h":7835.0,"l":7729.0,"c":7775.0},{"d":"2026-08-04","o":7772.0,"h":7842.0,"l":7700.0,"c":7780.0},{"d":"2026-08-05","o":7810.0,"h":7823.0,"l":7743.0,"c":7773.0},{"d":"2026-08-06","o":7758.0,"h":7815.0,"l":7710.0,"c":7778.0},{"d":"2026-08-07","o":7772.0,"h":7800.0,"l":7741.0,"c":7792.0},{"d":"2026-08-10","o":7792.0,"h":7928.0,"l":7634.0,"c":7736.0},{"d":"2026-08-11","o":7737.0,"h":7782.0,"l":7715.0,"c":7754.0},{"d":"2026-08-12","o":7754.0,"h":7844.0,"l":7741.0,"c":7819.0},{"d":"2026-08-13","o":7813.0,"h":7885.0,"l":7787.0,"c":7873.0},{"d":"2026-08-14","o":7885.0,"h":7893.0,"l":7810.0,"c":7829.0},{"d":"2026-08-17","o":7850.0,"h":7905.0,"l":7836.0,"c":7885.0},{"d":"2026-08-18","o":7904.0,"h":7950.0,"l":7836.0,"c":7868.0},{"d":"2026-08-19","o":7880.0,"h":7915.0,"l":7767.0,"c":7807.0},{"d":"2026-08-20","o":7793.0,"h":7832.0,"l":7725.0,"c":7755.0},{"d":"2026-08-21","o":7750.0,"h":7750.0,"l":7602.0,"c":7666.0},{"d":"2026-08-24","o":7670.0,"h":7720.0,"l":7477.0,"c":7489.0},{"d":"2026-08-25","o":7470.0,"h":7500.0,"l":7382.0,"c":7390.0},{"d":"2026-08-26","o":7408.0,"h":7453.0,"l":7369.0,"c":7372.0},{"d":"2026-08-27","o":7372.0,"h":7486.0,"l":7360.0,"c":7462.0},{"d":"2026-08-28","o":7462.0,"h":7778.0,"l":7428.0,"c":7778.0},{"d":"2026-08-31","o":7760.0,"h":7788.0,"l":7702.0,"c":7741.0},{"d":"2026-09-01","o":7402.0,"h":7460.0,"l":7342.0,"c":7398.0},{"d":"2026-09-02","o":7400.0,"h":7428.0,"l":7344.0,"c":7367.0},{"d":"2026-09-03","o":7374.0,"h":7418.0,"l":7336.0,"c":7396.0},{"d":"2026-09-04","o":7396.0,"h":7425.0,"l":7369.0,"c":7375.0},{"d":"2026-09-07","o":7375.0,"h":7478.0,"l":7362.0,"c":7433.0},{"d":"2026-09-08","o":7448.0,"h":7498.0,"l":7438.0,"c":7475.0},{"d":"2026-09-09","o":7478.0,"h":7631.0,"l":7478.0,"c":7546.0},{"d":"2026-09-10","o":7540.0,"h":7571.0,"l":7504.0,"c":7520.0},{"d":"2026-09-11","o":7520.0,"h":7550.0,"l":7443.0,"c":7465.0},{"d":"2026-09-14","o":7483.0,"h":7535.0,"l":7419.0,"c":7436.0},{"d":"2026-09-15","o":7441.0,"h":7451.0,"l":7362.0,"c":7388.0},{"d":"2026-09-16","o":7388.0,"h":7424.0,"l":7275.0,"c":7286.0},{"d":"2026-09-17","o":7260.0,"h":7260.0,"l":7046.0,"c":7150.0},{"d":"2026-09-18","o":7165.0,"h":7288.0,"l":7127.0,"c":7183.0},{"d":"2026-09-21","o":7157.0,"h":7199.0,"l":7083.0,"c":7104.0},{"d":"2026-09-22","o":7081.0,"h":7100.0,"l":7004.0,"c":7084.0},{"d":"2026-09-23","o":7084.0,"h":7144.0,"l":7063.0,"c":7112.0},{"d":"2026-09-24","o":7100.0,"h":7182.0,"l":7060.0,"c":7076.0},{"d":"2026-09-28","o":7080.0,"h":7096.0,"l":6918.0,"c":6986.0},{"d":"2026-09-29","o":6986.0,"h":7003.0,"l":6891.0,"c":6952.0},{"d":"2026-09-30","o":6952.0,"h":6952.0,"l":6765.0,"c":6854.0},{"d":"2026-10-08","o":6920.0,"h":6927.0,"l":6724.0,"c":6898.0},{"d":"2026-10-09","o":6898.0,"h":6997.0,"l":6810.0,"c":6929.0},{"d":"2026-10-12","o":6977.0,"h":6979.0,"l":6719.0,"c":6740.0},{"d":"2026-10-13","o":6707.0,"h":6773.0,"l":6626.0,"c":6744.0},{"d":"2026-10-14","o":6744.0,"h":6744.0,"l":6240.0,"c":6242.0},{"d":"2026-10-15","o":6213.0,"h":6280.0,"l":6113.0,"c":6121.0},{"d":"2026-10-16","o":6122.0,"h":6184.0,"l":5992.0,"c":5998.0},{"d":"2026-10-19","o":6020.0,"h":6065.0,"l":5827.0,"c":5881.0},{"d":"2026-10-20","o":5888.0,"h":5967.0,"l":5811.0,"c":5846.0},{"d":"2026-10-21","o":5900.0,"h":6050.0,"l":5847.0,"c":5984.0},{"d":"2026-10-22","o":5984.0,"h":5996.0,"l":5585.0,"c":5704.0},{"d":"2026-10-23","o":5695.0,"h":5789.0,"l":5656.0,"c":5725.0},{"d":"2026-10-26","o":5712.0,"h":5747.0,"l":5503.0,"c":5542.0},{"d":"2026-10-27","o":5542.0,"h":5575.0,"l":5367.0,"c":5478.0},{"d":"2026-10-28","o":5509.0,"h":5641.0,"l":5450.0,"c":5582.0},{"d":"2026-10-29","o":5543.0,"h":5586.0,"l":5463.0,"c":5527.0},{"d":"2026-10-30","o":5505.0,"h":5888.0,"l":5365.0,"c":5887.0},{"d":"2026-11-02","o":5858.0,"h":5858.0,"l":5680.0,"c":5757.0},{"d":"2026-11-03","o":5725.0,"h":5798.0,"l":5581.0,"c":5586.0},{"d":"2026-11-04","o":5550.0,"h":5725.0,"l":5543.0,"c":5647.0},{"d":"2026-11-05","o":5642.0,"h":5848.0,"l":5576.0,"c":5841.0},{"d":"2026-11-06","o":5857.0,"h":6078.0,"l":5815.0,"c":6004.0},{"d":"2026-11-09","o":5980.0,"h":5980.0,"l":5838.0,"c":5860.0},{"d":"2026-11-10","o":5845.0,"h":5975.0,"l":5826.0,"c":5901.0},{"d":"2026-11-11","o":5883.0,"h":6015.0,"l":5820.0,"c":5964.0},{"d":"2026-11-12","o":5988.0,"h":6230.0,"l":5944.0,"c":6201.0},{"d":"2026-11-13","o":6226.0,"h":6297.0,"l":6195.0,"c":6244.0},{"d":"2026-11-16","o":6226.0,"h":6226.0,"l":6114.0,"c":6179.0},{"d":"2026-11-17","o":6169.0,"h":6193.0,"l":6025.0,"c":6116.0},{"d":"2026-11-18","o":6096.0,"h":6196.0,"l":6006.0,"c":6006.0},{"d":"2026-11-19","o":5970.0,"h":5984.0,"l":5644.0,"c":5656.0},{"d":"2026-11-20","o":5642.0,"h":5735.0,"l":5617.0,"c":5666.0},{"d":"2026-11-23","o":5700.0,"h":6062.0,"l":5700.0,"c":6043.0},{"d":"2026-11-24","o":6075.0,"h":6088.0,"l":5930.0,"c":5994.0},{"d":"2026-11-25","o":5982.0,"h":6055.0,"l":5910.0,"c":5989.0},{"d":"2026-11-26","o":6010.0,"h":6328.0,"l":5976.0,"c":6282.0},{"d":"2026-11-27","o":6300.0,"h":6328.0,"l":6239.0,"c":6272.0},{"d":"2026-11-30","o":6273.0,"h":6300.0,"l":6090.0,"c":6139.0},{"d":"2026-12-01","o":5382.0,"h":5405.0,"l":5344.0,"c":5399.0},{"d":"2026-12-02","o":5402.0,"h":5551.0,"l":5300.0,"c":5370.0},{"d":"2026-12-03","o":5406.0,"h":5423.0,"l":5305.0,"c":5351.0},{"d":"2026-12-04","o":5301.0,"h":5327.0,"l":5124.0,"c":5165.0},{"d":"2026-12-07","o":5140.0,"h":5154.0,"l":4879.0,"c":4890.0},{"d":"2026-12-08","o":4890.0,"h":4940.0,"l":4784.0,"c":4868.0},{"d":"2026-12-09","o":4856.0,"h":4879.0,"l":4788.0,"c":4793.0},{"d":"2026-12-10","o":4793.0,"h":4805.0,"l":4793.0,"c":4805.0}],"events":[]},"siblings":[{"id":"lh_fut","icon":"🐷","short_name":"生猪 (猪肉源头)"},{"id":"jd_fut","icon":"🥚","short_name":"鸡蛋 (菜篮子)"},{"id":"c_fut","icon":"🌽","short_name":"玉米 (能量饲料)"},{"id":"m_fut","icon":"🫘","short_name":"豆粕 (蛋白饲料)"},{"id":"y_fut","icon":"🫗","short_name":"豆油 (家用食用油)"},{"id":"p_fut","icon":"🌴","short_name":"棕榈油 (食品/零食油)"},{"id":"sr_fut","icon":"🍬","short_name":"白糖 (饮料/奶茶甜味)"},{"id":"cf_fut","icon":"👕","short_name":"棉花 (纯棉衣服源头)"},{"id":"ap_fut","icon":"🍎","short_name":"苹果 (国民水果)"},{"id":"ru_fut","icon":"🛞","short_name":"天然橡胶 (轮胎原料)"},{"id":"rb_fut","icon":"🏗️","short_name":"螺纹钢 (盖房钢筋)"}],"related":[{"id":"sr_fut","icon":"🍬","short_name":"白糖 (饮料/奶茶甜味)","unit":"元/吨","price":5188.0,"change_pct":0.58,"pct90":32.6},{"id":"c_fut","icon":"🌽","short_name":"玉米 (能量饲料)","unit":"元/吨","price":2148.0,"change_pct":0.94,"pct90":15.4}]};
+    const ITEM = DETAIL.item;
+    const TIER_META = {
+      tier1_official: { icon: "🏛️", label: "一手官方", cls: "t1" },
+      tier2_wire: { icon: "📡", label: "财经专线", cls: "t2" },
+      tier3_aggregator: { icon: "🔗", label: "第三方聚合", cls: "t3" }
+    };
+    const CONF_ZH = { official: "官宣", media_reported: "媒体", rumor_or_commentary: "传闻" };
+    const POL_ICON = { positive: "🟢", negative: "🔴", mixed: "🟡", neutral: "⚪" };
+    const state = { rangeBars: 63, showMa: true, showEvents: true, newsSort: "published", newsTier: "all", newsPol: "all" };
+
+    try {
+      const saved = localStorage.getItem("er_tracker_theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    } catch (_e) {}
+
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute("data-theme");
+      const next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("er_tracker_theme", next); } catch (_e) {}
+    }
+
+    const esc = s => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+    const safeUrl = u => { const s = String(u || "").trim(); return /^https?:\/\//i.test(s) ? s : "#"; };
+
+    function fmtNum(v) {
+      if (v == null || Number.isNaN(Number(v))) return "—";
+      const n = Number(v);
+      if (Math.abs(n) >= 10000) return n.toLocaleString("en-US", { maximumFractionDigits: 1 });
+      if (Math.abs(n) >= 100) return n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+      if (Math.abs(n) >= 10) return n.toFixed(2);
+      return n.toFixed(4).replace(/0+$/, "").replace(/\.$/, "");
+    }
+    function fmtPct(v) {
+      if (v == null || Number.isNaN(Number(v))) return "—";
+      const n = Number(v);
+      return `${n >= 0 ? "+" : ""}${n.toFixed(2)}%`;
+    }
+    function pctCls(v) {
+      if (v == null) return "muted";
+      return v > 0 ? "c-bull" : (v < 0 ? "c-bear" : "");
+    }
+    function fmtShortTs(iso) { return iso ? String(iso).slice(5, 16).replace("T", " ") : "-"; }
+    function fmtLag(m) {
+      const n = Number(m || 0);
+      if (n < 30) return "";
+      const h = Math.floor(n / 60), r = n % 60;
+      return h > 0 ? (r > 0 ? `延迟 ${h}h${r}m` : `延迟 ${h}h`) : `延迟 ${n}m`;
+    }
+
+    function setRange(n) { state.rangeBars = n; renderChart(); }
+    function toggleMa() { state.showMa = !state.showMa; renderChart(); }
+    function toggleEvMarks() { state.showEvents = !state.showEvents; renderChart(); }
+    function setNewsSort(s) { state.newsSort = s; renderNews(); }
+    function setNewsTier(t) { state.newsTier = t; renderNews(); }
+    function setNewsPol(p) { state.newsPol = p; renderNews(); }
+
+    let chartGeom = null;
+
+    function renderChart() {
+      [22, 63, 126].forEach(n => {
+        const id = n === 22 ? "rng-30" : (n === 63 ? "rng-90" : "rng-180");
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle("active", state.rangeBars === n);
+      });
+      document.getElementById("ma-btn").classList.toggle("on", state.showMa);
+      document.getElementById("ev-btn").classList.toggle("on", state.showEvents);
+
+      const svg = document.getElementById("price-svg");
+      const allBars = ITEM.bars || [];
+      if (allBars.length < 2) {
+        svg.innerHTML = `<text x="460" y="160" text-anchor="middle" fill="var(--muted)" font-size="14">暂无足够历史日线数据（请运行 build-views --refresh-quotes 获取近 180 日行情）</text>`;
+        chartGeom = null;
+        return;
+      }
+
+      // Compute MA20 on full history before slicing so early bars in 30D/90D have accurate MA20
+      const maFull = allBars.map((_, i) => {
+        const start = Math.max(0, i - 19);
+        let sum = 0;
+        for (let k = start; k <= i; k++) sum += Number(allBars[k].c);
+        return sum / (i - start + 1);
+      });
+
+      const sliceStart = Math.max(0, allBars.length - state.rangeBars);
+      const bars = allBars.slice(sliceStart);
+      const maVals = maFull.slice(sliceStart);
+
+      const W = 920, H = 320;
+      const padL = 68, padR = 26, padT = 22, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+
+      const highs = bars.map(b => Number(b.h));
+      const lows = bars.map(b => Number(b.l));
+      const pHigh = Math.max(...highs), pLow = Math.min(...lows);
+      const padSpan = (pHigh - pLow) * 0.08 || Math.max(pHigh * 0.02, 0.01);
+      const yMax = pHigh + padSpan, yMin = Math.max(0, pLow - padSpan);
+      const ySpan = (yMax - yMin) || 1;
+
+      const xOf = idx => padL + (bars.length > 1 ? (idx / (bars.length - 1)) * plotW : plotW / 2);
+      const yOf = val => padT + (1 - (val - yMin) / ySpan) * plotH;
+
+      // Map matched events by calendar date to nearest bar
+      const evByDate = {};
+      for (const ev of (ITEM.events || [])) {
+        const d = String(ev.date || ev.published_at || "").slice(0, 10);
+        if (!d) continue;
+        if (!evByDate[d]) evByDate[d] = [];
+        evByDate[d].push(ev);
+      }
+
+      const gridLines = [];
+      for (let g = 0; g <= 4; g++) {
+        const v = yMin + (g / 4) * ySpan;
+        const y = yOf(v);
+        gridLines.push(`<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-width="1"/>`);
+        gridLines.push(`<text x="${padL - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="var(--muted)" font-size="11" font-family="var(--mono)">${esc(fmtNum(v))}</text>`);
+      }
+
+      // Period High / Low dashed reference guides
+      const yHi = yOf(pHigh), yLo = yOf(pLow);
+      const guides = `
+        <line x1="${padL}" y1="${yHi.toFixed(1)}" x2="${W - padR}" y2="${yHi.toFixed(1)}" stroke="var(--accent)" stroke-dasharray="4 4" stroke-width="1" opacity="0.55"/>
+        <text x="${W - padR - 4}" y="${(yHi - 5).toFixed(1)}" text-anchor="end" fill="var(--accent)" font-size="10.5" font-family="var(--mono)">区间高 ${esc(fmtNum(pHigh))}</text>
+        <line x1="${padL}" y1="${yLo.toFixed(1)}" x2="${W - padR}" y2="${yLo.toFixed(1)}" stroke="var(--accent-2)" stroke-dasharray="4 4" stroke-width="1" opacity="0.55"/>
+        <text x="${W - padR - 4}" y="${(yLo + 13).toFixed(1)}" text-anchor="end" fill="var(--accent-2)" font-size="10.5" font-family="var(--mono)">区间低 ${esc(fmtNum(pLow))}</text>
+      `;
+
+      // X-axis date ticks (up to 6 evenly spaced)
+      const xTicks = [];
+      const tickCount = Math.min(6, bars.length);
+      for (let t = 0; t < tickCount; t++) {
+        const idx = Math.round((t / Math.max(1, tickCount - 1)) * (bars.length - 1));
+        const x = xOf(idx);
+        xTicks.push(`<text x="${x.toFixed(1)}" y="${H - 10}" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="var(--mono)">${esc(bars[idx].d.slice(5))}</text>`);
+      }
+
+      const closePts = bars.map((b, i) => `${xOf(i).toFixed(1)},${yOf(Number(b.c)).toFixed(1)}`).join(" ");
+      const areaPts = `${xOf(0).toFixed(1)},${(padT + plotH).toFixed(1)} ${closePts} ${xOf(bars.length - 1).toFixed(1)},${(padT + plotH).toFixed(1)}`;
+      const maPts = maVals.map((v, i) => `${xOf(i).toFixed(1)},${yOf(v).toFixed(1)}`).join(" ");
+      const lastX = xOf(bars.length - 1), lastY = yOf(Number(bars[bars.length - 1].c));
+
+      // Event catalyst markers overlaid on matching bar dates
+      const markers = [];
+      if (state.showEvents) {
+        bars.forEach((b, i) => {
+          const evs = evByDate[b.d];
+          if (!evs || !evs.length) return;
+          const topEv = evs[0];
+          const col = topEv.polarity === "positive" ? "var(--bull)" : (topEv.polarity === "negative" ? "var(--bear)" : "var(--warn)");
+          markers.push(`<circle cx="${xOf(i).toFixed(1)}" cy="${yOf(Number(b.c)).toFixed(1)}" r="5" fill="${col}" stroke="var(--card)" stroke-width="2" />`);
+        });
+      }
+
+      svg.innerHTML = `
+        <defs>
+          <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="${esc(ITEM.accent)}" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="${esc(ITEM.accent)}" stop-opacity="0.01" />
+          </linearGradient>
+        </defs>
+        ${gridLines.join("")}
+        ${guides}
+        <polygon points="${areaPts}" fill="url(#areaGrad)" />
+        ${state.showMa ? `<polyline points="${maPts}" fill="none" stroke="var(--warn)" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.88" />` : ""}
+        <polyline points="${closePts}" fill="none" stroke="${esc(ITEM.accent)}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        ${markers.join("")}
+        <circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="4.5" fill="${esc(ITEM.accent)}" stroke="var(--card)" stroke-width="2" />
+        ${xTicks.join("")}
+        <g id="crosshair" style="display:none;">
+          <line id="ch-v" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="var(--muted)" stroke-dasharray="3 3" stroke-width="1" />
+          <circle id="ch-dot" cx="0" cy="0" r="5" fill="${esc(ITEM.accent)}" stroke="var(--card)" stroke-width="2" />
+        </g>
+      `;
+
+      chartGeom = { bars, maVals, evByDate, padL, padR, padT, plotW, plotH, W, H, xOf, yOf };
+      document.getElementById("chart-sub").textContent =
+        `区间 ${bars[0].d} ~ ${bars[bars.length - 1].d}（共 ${bars.length} 个交易日）· 高 ${fmtNum(pHigh)} / 低 ${fmtNum(pLow)} · 移动光标查看每日 OHLC 与当日催化`;
+    }
+
+    function bindChartHover() {
+      const svg = document.getElementById("price-svg");
+      const tip = document.getElementById("chart-tip");
+      const stage = document.getElementById("chart-stage");
+
+      function onMove(evt) {
+        if (!chartGeom) return;
+        const rect = svg.getBoundingClientRect();
+        const relX = ((evt.clientX - rect.left) / Math.max(1, rect.width)) * chartGeom.W;
+        const t = Math.max(0, Math.min(1, (relX - chartGeom.padL) / Math.max(1, chartGeom.plotW)));
+        const idx = Math.round(t * (chartGeom.bars.length - 1));
+        const b = chartGeom.bars[idx];
+        const prev = idx > 0 ? chartGeom.bars[idx - 1] : null;
+        const dayChg = (prev && Number(prev.c) > 0) ? ((Number(b.c) - Number(prev.c)) / Number(prev.c) * 100) : null;
+        const ma = chartGeom.maVals[idx];
+        const cx = chartGeom.xOf(idx), cy = chartGeom.yOf(Number(b.c));
+
+        const ch = document.getElementById("crosshair");
+        if (ch) {
+          ch.style.display = "block";
+          document.getElementById("ch-v").setAttribute("x1", cx.toFixed(1));
+          document.getElementById("ch-v").setAttribute("x2", cx.toFixed(1));
+          document.getElementById("ch-dot").setAttribute("cx", cx.toFixed(1));
+          document.getElementById("ch-dot").setAttribute("cy", cy.toFixed(1));
+        }
+
+        const evs = chartGeom.evByDate[b.d] || [];
+        const evHtml = evs.length ? `<div style="margin-top:6px;padding-top:5px;border-top:1px dashed var(--border);">
+          <div class="muted" style="font-size:11px;font-weight:700;">📰 当日关联资讯 (${evs.length})</div>
+          ${evs.slice(0, 2).map(e => `<div style="font-size:11.5px;margin-top:2px;">${POL_ICON[e.polarity] || "⚪"} ${esc(e.summary.slice(0, 48))}${e.summary.length > 48 ? "…" : ""}</div>`).join("")}
+        </div>` : "";
+
+        tip.innerHTML = `
+          <div class="row" style="margin-bottom:4px;"><strong class="mono">${esc(b.d)}</strong><span class="mono ${pctCls(dayChg)}" style="font-weight:700;">${esc(fmtPct(dayChg))}</span></div>
+          <div class="mono" style="display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;font-size:11.5px;">
+            <span>收 <strong>${esc(fmtNum(b.c))}</strong></span>
+            <span>开 ${esc(fmtNum(b.o))}</span>
+            <span>高 ${esc(fmtNum(b.h))}</span>
+            <span>低 ${esc(fmtNum(b.l))}</span>
+          </div>
+          ${state.showMa ? `<div class="mono muted" style="font-size:11px;margin-top:3px;">MA20: ${esc(fmtNum(ma))}</div>` : ""}
+          ${evHtml}
+        `;
+        tip.classList.add("show");
+        const stageRect = stage.getBoundingClientRect();
+        const pxX = evt.clientX - stageRect.left;
+        const leftPos = (pxX > stageRect.width * 0.62) ? Math.max(8, pxX - 230) : Math.min(stageRect.width - 220, pxX + 14);
+        tip.style.left = `${leftPos}px`;
+        tip.style.top = "10px";
+      }
+
+      svg.addEventListener("pointermove", onMove);
+      svg.addEventListener("pointerleave", () => {
+        const ch = document.getElementById("crosshair");
+        if (ch) ch.style.display = "none";
+        tip.classList.remove("show");
+      });
+    }
+
+    function renderNews() {
+      ["published", "captured", "weight"].forEach(s => {
+        const el = document.getElementById("nsort-" + s);
+        if (el) el.classList.toggle("active", state.newsSort === s);
+      });
+      ["all", "direct"].forEach(t => {
+        const el = document.getElementById("ntier-" + t);
+        if (el) el.classList.toggle("active", state.newsTier === t);
+      });
+      ["all", "positive", "negative"].forEach(p => {
+        const el = document.getElementById("npol-" + p);
+        if (el) el.classList.toggle("active", state.newsPol === p);
+      });
+
+      const q = (document.getElementById("news-search").value || "").trim().toLowerCase();
+      let list = (ITEM.events || []).filter(ev => {
+        if (state.newsTier === "direct" && ev.source_tier === "tier3_aggregator") return false;
+        if (state.newsPol !== "all" && ev.polarity !== state.newsPol) return false;
+        if (q && !`${ev.summary} ${ev.title} ${ev.source} ${ev.origin_publisher || ""}`.toLowerCase().includes(q)) return false;
+        return true;
+      }).slice();
+
+      list.sort((a, b) => {
+        if (state.newsSort === "published") return (b.published_at || b.captured_at).localeCompare(a.published_at || a.captured_at);
+        if (state.newsSort === "captured") return b.captured_at.localeCompare(a.captured_at);
+        return (b.impact_weight - a.impact_weight) || (b.published_at || "").localeCompare(a.published_at || "");
+      });
+
+      document.getElementById("news-title").textContent = `📰 ${ITEM.short_name} 关联资讯与催化追踪（${list.length} 条）`;
+      const stage = document.getElementById("news-stage");
+      if (!list.length) {
+        stage.innerHTML = `<div class="empty">当前筛选条件下暂无关联资讯（可切换至「全部信源」或「全部极性」）。</div>`;
+        return;
+      }
+
+      stage.innerHTML = list.slice(0, 50).map(ev => {
+        const icon = POL_ICON[ev.polarity] || "⚪";
+        const ti = TIER_META[ev.source_tier] || TIER_META.tier2_wire;
+        const tierTxt = (ev.source_tier === "tier3_aggregator" && ev.origin_publisher)
+          ? `${ti.icon} ${ti.label}·${ev.origin_publisher}` : `${ti.icon} ${ti.label}`;
+        const lagStr = fmtLag(ev.publish_lag_min);
+        const nums = (ev.key_numbers || []).map(n => `<span class="pill">🔢 ${esc(n)}</span>`).join("");
+        const pubDisp = fmtShortTs(ev.published_at);
+        const capDisp = fmtShortTs(ev.captured_at);
+        return `<div class="ev-item">
+          <a class="ev-title" href="${esc(safeUrl(ev.url))}" target="_blank" rel="noopener noreferrer">${icon} ${esc(ev.summary || ev.title)}</a>
+          <div class="ev-meta">
+            <span class="pill ${ti.cls}">${esc(tierTxt)}</span>
+            ${lagStr ? `<span class="pill lag">⏱ ${esc(lagStr)}</span>` : ""}
+            <span class="pill">${esc(CONF_ZH[ev.confirmation_level] || "媒体")}</span>
+            ${ev.source_count > 1 ? `<span class="pill">${ev.source_count}源报道</span>` : ""}
+            ${nums}
+            <span>🕒 <strong class="mono">${esc(pubDisp)}</strong> 发布 · 📥 捕获 ${esc(capDisp)} (UTC+8) · ${esc(ev.source)}</span>
+          </div>
+        </div>`;
+      }).join("");
+    }
+
+    function init() {
+      document.documentElement.style.setProperty("--item-accent", ITEM.accent || "#c95628");
+      document.getElementById("crumb-cat").textContent = `${ITEM.category_icon} ${ITEM.category}`;
+
+      // Sibling navigation bar
+      const sibHtml = [`<a class="sib-pill" href="../prices.html">← 返回价格墙</a>`];
+      for (const s of (DETAIL.siblings || [])) {
+        sibHtml.push(`<a class="sib-pill ${s.id === ITEM.id ? "cur" : ""}" href="./${encodeURIComponent(s.id)}.html">${esc(s.icon)} ${esc(s.short_name)}</a>`);
+      }
+      document.getElementById("sibling-bar").innerHTML = sibHtml.join("");
+
+      const a = ITEM.analytics || {};
+      document.getElementById("h-icon").textContent = ITEM.icon;
+      document.getElementById("h-name").textContent = ITEM.name;
+      const zEl = document.getElementById("h-zone");
+      zEl.textContent = a.range_90d ? `90日 ${a.zone_label} (${a.range_90d.percentile}%)` : a.zone_label;
+      zEl.className = `badge ${a.zone_cls || ""}`;
+      document.getElementById("h-meta").textContent = `${ITEM.symbol_code} · ${ITEM.exchange} · 数据更新 ${a.as_of ? String(a.as_of).slice(0, 16).replace("T", " ") : "-"} (UTC+8)`;
+      const lifeEl = document.getElementById("h-life");
+      if (ITEM.life_link && lifeEl) {
+        lifeEl.style.display = "block";
+        lifeEl.innerHTML = `<strong>💡 跟普通人生活的关系：</strong>${esc(ITEM.life_link)}`;
+      }
+      document.getElementById("h-intro").textContent = ITEM.intro || "";
+      document.getElementById("h-price").textContent = `${fmtNum(a.price)}${ITEM.unit === "%" ? "%" : ""}`;
+      const chgEl = document.getElementById("h-chg");
+      chgEl.textContent = fmtPct(a.change_pct);
+      chgEl.className = `chg-badge ${a.change_pct == null ? "" : (a.change_pct > 0 ? "up" : (a.change_pct < 0 ? "dn" : ""))}`;
+      document.getElementById("h-unit").textContent = `计价单位：${ITEM.unit || "点数"} · 历史 K 线 ${a.bars_count || 0} 个交易日`;
+
+      const kpis = [
+        { lbl: "5 日涨跌", val: fmtPct(a.ret_5d), cls: pctCls(a.ret_5d) },
+        { lbl: "30 日涨跌", val: fmtPct(a.ret_30d), cls: pctCls(a.ret_30d) },
+        { lbl: "90 日涨跌", val: fmtPct(a.ret_90d), cls: pctCls(a.ret_90d) },
+        { lbl: "180 日涨跌", val: fmtPct(a.ret_180d), cls: pctCls(a.ret_180d) },
+        { lbl: "90 日区间分位", val: a.range_90d ? `${a.range_90d.percentile}%` : "—", cls: "" },
+        { lbl: "较 MA20 偏离", val: fmtPct(a.ma20_diff_pct), cls: pctCls(a.ma20_diff_pct) }
+      ];
+      document.getElementById("kpi-strip").innerHTML = kpis.map(k => `
+        <div class="kpi-box"><div class="kpi-lbl">${esc(k.lbl)}</div><div class="kpi-val ${k.cls}">${esc(k.val)}</div></div>
+      `).join("");
+
+      // Multi-horizon reference range meters
+      const ranges = [
+        ["近 30 日参考区间", a.range_30d],
+        ["近 90 日参考区间", a.range_90d],
+        ["近 180 日参考区间", a.range_180d]
+      ];
+      document.getElementById("multi-range-box").innerHTML = ranges.map(([lbl, r]) => {
+        if (!r) return `<div class="range-row"><div class="row"><span style="font-size:12.5px;font-weight:700;">${esc(lbl)}</span><span class="muted">数据积累中</span></div></div>`;
+        return `<div class="range-row">
+          <div class="row"><span style="font-size:12.5px;font-weight:700;">${esc(lbl)} <span class="muted mono" style="font-weight:500;font-size:11px;">(${esc(r.from)} ~ ${esc(r.to)})</span></span><span class="badge warm">分位 ${r.percentile}%</span></div>
+          <div class="gauge-track"><span class="gauge-dot" style="left:${Math.max(4, Math.min(96, r.percentile))}%;"></span></div>
+          <div class="row mono muted" style="font-size:11.5px;"><span>低 ${esc(fmtNum(r.low))}</span><span>中枢 ${esc(fmtNum(r.mid))}</span><span>高 ${esc(fmtNum(r.high))}</span></div>
+        </div>`;
+      }).join("");
+
+      document.getElementById("obj-summary").textContent = ITEM.objective_summary || "";
+      document.getElementById("watch-guide").innerHTML = ITEM.watch_guide
+        ? `<strong>🧭 客观观察框架：</strong>${esc(ITEM.watch_guide)}` : "";
+      document.getElementById("driver-list").innerHTML = (ITEM.pricing_drivers || []).map(d => `<li>${esc(d)}</li>`).join("");
+
+      const prodBtns = (ITEM.linked_products || []).map(p =>
+        `<a class="nav-btn primary" href="./${encodeURIComponent(p.id)}.html">${esc(p.icon)} 下游生活商品：${esc(p.short_name)} →</a>`
+      );
+      const chainBtns = (ITEM.linked_chains || []).map(c =>
+        `<a class="nav-btn on" href="../chains/${encodeURIComponent(c.id)}.html">${esc(c.icon)} ${esc(c.short_name)}专页 →</a>`
+      );
+      chainBtns.push(`<a class="nav-btn" href="../dashboard.html">🌡️ 每日冷暖榜</a>`);
+      document.getElementById("linked-chains-box").innerHTML = [...prodBtns, ...chainBtns].join("");
+
+      const rels = DETAIL.related || [];
+      document.getElementById("related-items-box").innerHTML = rels.length ? rels.map(r => {
+        const cls = r.change_pct == null ? "muted" : (r.change_pct > 0 ? "c-bull" : (r.change_pct < 0 ? "c-bear" : "muted"));
+        return `<a class="rel-chip" href="./${encodeURIComponent(r.id)}.html">
+          <div style="font-size:12.5px;font-weight:700;">${esc(r.icon)} ${esc(r.short_name)}</div>
+          <div class="row mono" style="font-size:12px;"><strong>${esc(fmtNum(r.price))}</strong><span class="${cls}">${esc(fmtPct(r.change_pct))}</span></div>
+          <div class="muted" style="font-size:11px;">${r.pct90 != null ? `90日分位 ${r.pct90}%` : esc(r.unit || "")}</div>
+        </a>`;
+      }).join("") : `<span class="muted" style="font-size:12.5px;">暂无其他关联物品。</span>`;
+
+      document.getElementById("footer-meta").textContent =
+        `Event Radar · ${ITEM.name} 价格与资讯详情 · 零外部 CDN · 客观历史区间统计不构成投资建议 · 生成于 ${DETAIL.generated_at}`;
+
+      renderChart();
+      bindChartHover();
+      renderNews();
+    }
+
+    init();
+  </script>
+</body>
+</html>
