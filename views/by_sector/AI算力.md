@@ -1,10 +1,29 @@
 # 行业分类日报 · AI算力
 
-> 基准行业 ETF: `515070.SH` · 累计有效事件 **210** 条（本页展示最近 **200** 条，0 大模型消耗纯规则派生）
+> 基准行业 ETF: `515070.SH` · 累计有效事件 **229** 条（本页展示最近 **200** 条，0 大模型消耗纯规则派生）
 
 [⬅️ 返回分类总导航](../README.md)
 
 ## 2026-12-10
+- 🟢 **[行业供需·官宣]** [博通CEO称2027财年LPS机房建设稳步推进，AI算力需求超供给，将推200T交换机Tomahawk 7](https://api3.cls.cn/share/article/2558269?os=web&sv=7.7.5) | 数值: `2027财年, 200T, 2026财年第四季度` `#财报电话会` `#AI算力需求` `#交换机` `#供给紧张` （`flash:cls` · `11:25:12`）
+- 🟢 **[other·官宣]** [博通CEO陈福阳在财报电话会上表示，已与全球五家顶级前沿大模型企业全部合作，XPU正快速抢占商用GPU市场份额。](https://api3.cls.cn/share/article/2558267?os=web&sv=7.7.5) | 数值: `五家美国企业, 超过80%的AI算力负载, 2026财年第四季度及全年` `#XPU` `#定制AI芯片` `#GPU替代` `#大模型算力` （`flash:cls` · `11:25:12`）
+- 🟢 **[行业供需·媒体]** [CPO概念回暖，安孚科技涨停；多家光模块龙头称订单长期确定，2027年订单覆盖全年，部分客户给出2028年指引，模块供应偏紧。](https://api3.cls.cn/share/article/2558236?os=web&sv=7.7.5) | 数值: `涨超4%, 2027年, 2028年` `#CPO` `#光模块` `#订单确定性` `#供应偏紧` （`flash:cls` · `11:25:12`）
+- 🟢 **[other·官宣]** [博通CEO陈福阳在2026财年Q4及全年财报电话会上表示，AI算力需求持续强劲，前沿大模型厂商自研定制芯片是长期趋势。](https://api3.cls.cn/share/article/2558219?os=web&sv=7.7.5) `#AI算力需求` `#定制芯片` `#财报电话会` `#供给不足` （`flash:cls` · `11:25:12`）
+- 🟢 **[⚡突发·新品发布·官宣]** [小米大模型负责人罗福莉发文介绍循环语言模型MiMiMo技术论文，称可大幅提升参数效率和Token效率。](https://wallstreetcn.com/livenews/3213161) `#大模型` `#循环语言模型` `#参数效率` `#Token效率` （`flash:wallstreetcn_global` · `11:25:12`）
+- 🟢 **[政策宏观·官宣]** [美国副总统万斯表示必须保护开源软件和人工智能。](https://wallstreetcn.com/livenews/3213151) `#开源软件` `#人工智能` `#政策表态` （`flash:wallstreetcn_global` · `11:25:12`）
+- ⚪ **[other·媒体]** [商米科技继续拉升 近一个月累计涨超380%](https://finance.eastmoney.com/a/202612103952151757.html) | 数值: `380%, 19%, 17.86%` `#AI算力` （`flash:eastmoney` · `11:25:12`）
+- ⚪ **[other·媒体]** [博通CEO陈福阳：2027财年全年各个LPS机房建设正稳步推进 可以匹配我们的业绩预期](https://finance.eastmoney.com/a/202612103952148596.html) `#AI算力` （`flash:eastmoney` · `11:25:12`）
+- 🟢 **[other·官宣]** [博通CEO在财报电话会上称，XPU正快速抢占商用GPU份额，并已与五家前沿大模型客户全部合作。](https://finance.eastmoney.com/a/202612103952146728.html) | 数值: `五家, 超过80%, 2026财年第四季度及全年` `#XPU` `#定制AI芯片` `#抢占GPU份额` `#财报电话会` （`flash:eastmoney` · `11:25:12`）
+- 🟢 **[行业供需·媒体]** [倪光南院士在RISC-V产业发展大会表示，端侧AI进入规模化拐点，国产RISC-V芯片经机器人6个月验证，有望替代跨国芯片成为主控。](https://finance.eastmoney.com/a/202612103952143572.html) | 数值: `5年增长超过10倍, 2026年Q1出货量同比增长78%, 6个月` `#RISC-V` `#端侧AI` `#国产替代` `#机器人主控` `#芯片验证` （`flash:eastmoney` · `11:25:12`）
+- 🟢 **[行业供需·媒体]** [倪光南称端侧AI进入规模化拐点，2026Q1出货同比增78%；国产RISC-V芯片经6个月机器人验证，可替代跨国芯片并有望成主控。](https://finance.sina.cn/7x24/2026-12-10/detail-inkcrfum6064209.d.html) | 数值: `5年, 10倍, 2026年Q1` `#RISC-V` `#端侧AI` `#机器人主控` `#国产替代` `#芯片验证` （`flash:sina` · `11:25:12`）
+- 🔴 **[⚡突发·风险排雷·官宣]** [英伟达延期提交10-Q，披露台湾芯片交付或面临重大罚款，并将CEO黄仁勋年薪降至1美元。](https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video) | 数值: `$1` `#10-Q延期` `#潜在罚款` `#台湾芯片交付` `#CEO降薪` （`rss:bloomberg_tech` · `11:25:12`）
+- 🔴 **[风险排雷·官宣]** [惠誉警告AI基础设施债务融资快速扩张，可能加剧金融市场损失蔓延风险。](https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns) `#债务融资` `#金融风险` `#信用风险` `#AI基础设施` （`rss:bloomberg_tech` · `11:25:12`）
+- ⚪ **[政策宏观·媒体]** [美国国会民主党人计划设立人工智能联合专门委员会，以推动AI行业监管护栏。](https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails) `#AI监管` `#政策计划` `#美国国会` （`rss:bloomberg_tech` · `11:25:12`）
+- ⚪ **[other·媒体]** [Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) | 数值: `$189million` `#AI算力` （`rss:cnbc_tech` · `11:25:12`）
+- ⚪ **[other·媒体]** [The political economy of multi-agent governance - Anthropic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5) `#AI算力` （`rss:gnews_semiconductor_ai` · `11:25:12`）
+- 🟢 **[other·官宣]** [B.AI宣布与百度智能云合作，共同加速下一代AI应用及自主智能体发展，结合云技术与Web3智能体结算网络。](https://www.odaily.news/zh-CN/newsflash/545142) | 数值: `12月9日` `#合作` `#AI智能体` `#Web3` `#云服务` （`rss:odaily` · `11:25:12`）
+- ⚪ **[other·媒体]** [美国参议院民主党党团投票支持成立AI联合特别委员会，拟赋予其立法权](https://www.odaily.news/zh-CN/newsflash/545138) `#AI算力` （`rss:odaily` · `11:25:12`）
+- ⚪ **[other·媒体]** [UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) | 数值: `2%, $45billion` `#加密与流动性` `#AI算力` （`rss:coindesk` · `11:25:12`）
 - 🟢 **[重大订单·官宣]** [博通CEO在财报会表示，2027财年预计向四家前沿模型客户交付四款不同XPU大规模量产版本，2028财年至少五款。](https://api3.cls.cn/share/article/2558106?os=web&sv=7.7.5) | 数值: `2027财年, 四家, 四款` `#XPU定制芯片` `#大规模量产` `#前沿模型客户` `#AI加速需求` （`flash:cls` · `09:17:27`）
 - ⚪ **[高管变动·官宣]** [AMD宣布管理层调整，李飞飞任研究院执行副总裁兼首席科学家，整合先进技术与AI模型研究。](https://api3.cls.cn/share/article/2558062?os=web&sv=7.7.5) | 数值: `12月8日, 11月` `#高管变动` `#AI研究` `#组织架构` `#收购整合` （`flash:cls` · `09:17:27`）
 - 🟢 **[政策宏观·媒体]** [四季度以来外资机构加码中国资产，部分进入A股前十大股东，调研聚焦半导体、算力、机器人、医疗器械等。](https://wallstreetcn.com/livenews/3213054) `#外资加仓` `#外资调研` `#硬科技` `#高股息` `#出海` （`flash:wallstreetcn_astock` · `09:17:27`）
@@ -188,22 +207,3 @@
 - ⚪ **[新品发布·媒体]** [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research) （`rss:nvidia` · `13:13:34`）
 - ⚪ **[行业供需·媒体]** [America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers](https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers) （`rss:nvidia` · `13:13:34`）
 - ⚪ **[风险排雷·媒体]** [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) （`rss:openai` · `13:13:34`）
-- ⚪ **[重大订单·媒体]** [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) （`rss:openai` · `13:13:34`）
-- ⚪ **[⚡突发·新品发布·媒体]** [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) （`rss:openai` · `13:13:34`）
-- ⚪ **[政策宏观·媒体]** [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) | 数值: `50%` （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) （`rss:openai` · `13:13:34`）
-- ⚪ **[other·媒体]** [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) （`rss:openai` · `13:13:34`）
-- ⚪ **[新品发布·媒体]** [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) （`rss:openai` · `13:13:34`）
-- ⚪ **[other·媒体]** [OpenAI and Cisco introduce Shirudo](https://openai.com/index/introducing-shirudo) （`rss:openai` · `13:13:34`）
-- ⚪ **[other·媒体]** [Connected intelligence for in-house legal](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) （`rss:openai` · `13:13:34`）
-- ⚪ **[other·媒体]** [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation) （`rss:openai` · `13:13:34`）
-- ⚪ **[other·媒体]** [Anthropic restricts Claude AI models from being used to break cryptography](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) （`rss:cnbc_tech` · `13:13:34`）
-- ⚪ **[other·媒体]** [Chinese CEO charged with conspiracy to divert Nvidia tech to China](https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html) （`rss:cnbc_tech` · `13:13:34`）
-- ⚪ **[other·媒体]** [Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC](https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html) （`rss:cnbc_tech` · `13:13:34`）
-- ⚪ **[other·媒体]** [Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'](https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html) （`rss:cnbc_tech` · `13:13:34`）
-- ⚪ **[other·媒体]** [Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) （`rss:cnbc_tech` · `13:13:34`）
