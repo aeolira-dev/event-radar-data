@@ -1,6 +1,6 @@
 # Event Radar 分类浏览总导航
 
-> 更新时间: `2026-12-10T16:34:25+08:00` | 归档总天数: **2** | 有效事件总数: **2605**
+> 更新时间: `2026-12-10T16:37:57+08:00` | 归档总天数: **2** | 有效事件总数: **2605**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 🌐 26 节点宏观·民生全景星图（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
 > 🏷️ 万物价格墙 & 生活单品「一路往回找」供应链拆解页（`docs/prices.html` & `docs/prices/<id>.html`）：本地打开 [`views/prices.html`](prices.html)。
@@ -11,12 +11,12 @@
 
 | 分类 | 生活单品拆解页 | 公开参考区间 | 已拆解细项（品牌/部位） |
 |---|---|---|---|
-| 数码科技与 AI 服务 | [🤖 AI 大模型服务与订阅](prices/ai_pricing.html) | `免费 ~ ¥145 / 月` | DeepSeek · OpenAI · Google Gemini |
-| 数码科技与 AI 服务 | [📱 智能手机](prices/smartphone.html) | `¥1,500 ~ ¥9,999 / 台` | Apple iPhone · 华为 · 小米 |
-| 吃喝菜篮子 | [🥩 牛肉](prices/beef.html) | `¥28 ~ ¥180 / 斤` | 牛腩 · 牛腱子 · 眼肉/西冷牛排 · 肥牛卷 |
-| 吃喝菜篮子 | [🐷 猪肉](prices/pork.html) | `¥11 ~ ¥28 / 斤` | 五花肉 · 前后腿肉 · 排骨 |
-| 出行能源与穿戴 | [⛽ 汽油与出行能源](prices/gasoline_mobility.html) | `¥7.0 ~ ¥8.6 / 升` | 92 号汽油 · 95 号汽油 · 电车充电对照 |
-| 出行能源与穿戴 | [💍 黄金与金饰](prices/gold_jewelry.html) | `原料金价 + ¥10 ~ ¥260 / 克溢价` | 品牌金店首饰 · 水贝批发金 · 银行投资金条 |
+| 数码科技与 AI 服务 | [🤖 AI 大模型服务与订阅](prices/ai_pricing.html) | `免费 ~ ¥135 / 月（API 实时同步）` | DeepSeek · OpenAI · Google Gemini |
+| 数码科技与 AI 服务 | [📱 智能手机](prices/smartphone.html) | `¥1,599 ~ ¥19,999+ / 台（Apple 官网实时直连）` | Apple iPhone · 华为 · 小米 |
+| 吃喝菜篮子 | [🥩 牛肉](prices/beef.html) | `全国批发均价 ¥37.9/斤 · 零售 ¥30 ~ ¥180/斤` | 牛腩 · 牛腱子 · 眼肉/西冷牛排 · 肥牛卷 |
+| 吃喝菜篮子 | [🐷 猪肉](prices/pork.html) | `全国批发均价 ¥7.6/斤 · 零售 ¥9 ~ ¥24/斤` | 五花肉 · 前后腿肉 · 排骨 |
+| 出行能源与穿戴 | [⛽ 汽油与出行能源](prices/gasoline_mobility.html) | `今日 92# 约 ¥8.09/升 · 95# ¥8.62/升（实时同步）` | 92 号汽油 · 95 号汽油 · 电车充电对照 |
+| 出行能源与穿戴 | [💍 黄金与金饰](prices/gold_jewelry.html) | `原料金 ¥812 ~ 品牌金饰 ¥1,141 / 克（实时同步）` | 品牌金店首饰 · 水贝批发金 · 银行投资金条 |
 
 ## 1. 按特定行业产业链专题浏览（独立深度介绍专页）
 
