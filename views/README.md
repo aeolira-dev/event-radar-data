@@ -1,6 +1,6 @@
 # Event Radar 分类浏览总导航
 
-> 更新时间: `2026-12-10T22:34:47+08:00` | 归档总天数: **2** | 有效事件总数: **4430**
+> 更新时间: `2026-12-10T22:46:57+08:00` | 归档总天数: **2** | 有效事件总数: **4430**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 🌐 26 节点宏观·民生全景星图（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
 > 🏷️ 万物价格墙 & 生活单品「一路往回找」供应链拆解页（`docs/prices.html` & `docs/prices/<id>.html`）：本地打开 [`views/prices.html`](prices.html)。
