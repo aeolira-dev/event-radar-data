@@ -1,6 +1,6 @@
 # Event Radar 全球宏观与双市场投研导航
 
-> 更新时间: `2026-12-11T23:35:40+08:00` | 归档总天数: **3** | 有效事件总数: **9481**
+> 更新时间: `2026-12-11T23:38:28+08:00` | 归档总天数: **3** | 有效事件总数: **9481**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 🧭 双市场投研总览（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/dashboard.html`）：本地打开 [`views/index.html`](index.html)。
 > 🌍 世界宏观全景星图 & 多专题子图（`docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
