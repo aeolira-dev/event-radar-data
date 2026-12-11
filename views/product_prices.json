@@ -1,10 +1,10 @@
 {
   "schema_version": "product-prices-v1",
-  "updated_at": "2026-12-11T09:18:16+08:00",
+  "updated_at": "2026-12-11T09:30:02+08:00",
   "products": {
     "ai_pricing": {
       "is_live": true,
-      "fetched_at": "2026-12-11T09:18:16+08:00",
+      "fetched_at": "2026-12-11T09:30:02+08:00",
       "data_date": "2026-12-11",
       "source_name": "DeepSeek 官方定价文档 + OpenRouter 实时模型库",
       "source_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
@@ -17,7 +17,7 @@
       "variants": {
         "deepseek": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:16+08:00",
+          "fetched_at": "2026-12-11T09:30:02+08:00",
           "data_date": "2026-12-11",
           "source_name": "DeepSeek 官方定价文档",
           "source_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
@@ -79,7 +79,7 @@
         },
         "openai": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:16+08:00",
+          "fetched_at": "2026-12-11T09:30:02+08:00",
           "data_date": "2026-12-11",
           "source_name": "OpenRouter 实时模型定价 + 实时汇率",
           "source_url": "https://developers.openai.com/api/docs/pricing",
@@ -116,7 +116,7 @@
           "tiers": [
             {
               "label": "ChatGPT 个人订阅（Go / Plus / Pro）",
-              "price": "$8 / $20 / $100~$500 / 月（约 ¥53 / ¥134 / ¥1337+）",
+              "price": "$8 / $20 / $100~$500 / 月（约 ¥53 / ¥134 / ¥1336+）",
               "spec": "个人对话、深度推理、编程与联网多模态（官网标价核验 2026-12-10）",
               "note": "按实时离岸汇率 6.68 折算；Pro 档面向高频重度算力用户"
             },
@@ -145,13 +145,13 @@
         },
         "google_gemini": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:16+08:00",
+          "fetched_at": "2026-12-11T09:30:02+08:00",
           "data_date": "2026-12-11",
           "source_name": "OpenRouter 实时模型定价 + 实时汇率",
           "source_url": "https://aistudio.google.com/docs/pricing",
           "price_range": "订阅 $4.99~$99.99+/月 · API 实时 ¥10~134 / 百万输出",
           "price_min": 10.0,
-          "price_max": 133.7,
+          "price_max": 133.6,
           "typical_price": 100.2,
           "models": [
             {
@@ -188,7 +188,7 @@
             },
             {
               "label": "Gemini 4 Carbon 实时 API",
-              "price": "输入 $4 · 输出 $20 / 百万Token（输出约 ¥133.7）",
+              "price": "输入 $4 · 输出 $20 / 百万Token（输出约 ¥133.6）",
               "spec": "模型 ID `google/gemini-4-carbon` · 上下文 1048K",
               "note": "输入约 ¥26.7/百万Token · 实时同步自 OpenRouter 公开模型目录"
             },
@@ -213,26 +213,26 @@
     },
     "gasoline_mobility": {
       "is_live": true,
-      "fetched_at": "2026-12-11T09:18:18+08:00",
+      "fetched_at": "2026-12-11T09:30:03+08:00",
       "data_date": "2026-12-11",
       "source_name": "小熊油耗 · 全国31省市每日油价",
       "source_url": "https://www.xiaoxiongyouhao.com/fprice/",
       "provinces_count": 28,
       "last_adjustment": "12-11",
       "next_adjustment": "12-25",
-      "crude_rmb_per_liter": 3.75,
+      "crude_rmb_per_liter": 3.74,
       "product_price_range": "今日 92# 均价 ¥8.09/升 · 95# ¥8.63/升 · 电车 ¥0.3~1.8/度",
       "headline_badges": [
         "今日全国 92# 均价 ¥8.09/升（区间 ¥7.82~9.28）",
         "今日全国 95# 均价 ¥8.63/升",
         "0#柴油均价 ¥7.70/升",
-        "今日国际原油折合裸原料 ¥3.75/升",
+        "今日国际原油折合裸原料 ¥3.74/升",
         "上次调价 12-11 · 下次窗口 12-25"
       ],
       "variants": {
         "gas_92": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:18+08:00",
+          "fetched_at": "2026-12-11T09:30:03+08:00",
           "data_date": "2026-12-11",
           "source_name": "小熊油耗 · 全国31省市每日油价",
           "source_url": "https://www.xiaoxiongyouhao.com/fprice/",
@@ -245,7 +245,7 @@
               "label": "两桶油（中石化/中石油）92# 挂牌价（2026-12-11）",
               "price": "全国均价 ¥8.09/升",
               "spec": "北京 ¥8.02 · 上海 ¥7.98 · 广东 ¥8.04（上次调价 12-11 · 下次窗口 12-25）",
-              "note": "按今日布伦特原油 $89.09/桶 × 汇率 6.68 ÷ 159升折算，原油裸成本约 ¥3.75/升；零售价内含固定消费税 ¥1.52/升及增值税"
+              "note": "按今日布伦特原油 $89.00/桶 × 汇率 6.68 ÷ 159升折算，原油裸成本约 ¥3.74/升；零售价内含固定消费税 ¥1.52/升及增值税"
             },
             {
               "label": "民营油站 / 会员优惠实付参考",
@@ -263,7 +263,7 @@
         },
         "gas_95": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:18+08:00",
+          "fetched_at": "2026-12-11T09:30:03+08:00",
           "data_date": "2026-12-11",
           "source_name": "小熊油耗 · 全国31省市每日油价",
           "source_url": "https://www.xiaoxiongyouhao.com/fprice/",
@@ -295,26 +295,26 @@
     },
     "gold_jewelry": {
       "is_live": true,
-      "fetched_at": "2026-12-11T09:18:22+08:00",
+      "fetched_at": "2026-12-11T09:30:06+08:00",
       "data_date": "2026-12-10",
       "source_name": "水贝金价网 + 新浪财经实物金价",
       "source_url": "https://cngoldprice.com/",
-      "raw_au9999": 788.59,
-      "shuibei_avg": 938.5,
+      "raw_au9999": 788.0,
+      "shuibei_avg": 937.5,
       "brand_min": 1126.0,
       "brand_max": 1141.0,
-      "product_price_range": "原料金 ¥789 ~ 品牌金饰 ¥1141 / 克",
+      "product_price_range": "原料金 ¥788 ~ 品牌金饰 ¥1141 / 克",
       "headline_badges": [
-        "上金所原料金 ¥788.59/克",
+        "上金所原料金 ¥788.00/克",
         "基础投资金条 ¥828.2/克",
         "深圳水贝批发 ¥938/克",
         "品牌金店 ¥1126~1141/克",
-        "商场品牌溢价约 +¥352/克"
+        "商场品牌溢价约 +¥353/克"
       ],
       "variants": {
         "brand_jewelry": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:22+08:00",
+          "fetched_at": "2026-12-11T09:30:06+08:00",
           "data_date": "2026-12-10",
           "source_name": "水贝金价网 + 新浪财经实物金价",
           "source_url": "https://cngoldprice.com/",
@@ -326,49 +326,49 @@
             {
               "label": "周大福足金饰品（2026-12-10 实时挂牌）",
               "price": "¥1141 / 克",
-              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥352/克，工费另计）",
+              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥353/克，工费另计）",
               "note": "品牌门店活动期常有克减 ¥30~80 优惠，结账务必问清克重与工费"
             },
             {
               "label": "老凤祥足金饰品（2026-12-10 实时挂牌）",
               "price": "¥1139 / 克",
-              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥350/克，工费另计）",
+              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥351/克，工费另计）",
               "note": "品牌门店活动期常有克减 ¥30~80 优惠，结账务必问清克重与工费"
             },
             {
               "label": "周生生 / 菜百足金饰品（2026-12-10 实时挂牌）",
               "price": "¥1126 / 克",
-              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥337/克，工费另计）",
+              "spec": "商场专柜当日公开挂牌克价（较原料金高约 +¥338/克，工费另计）",
               "note": "品牌门店活动期常有克减 ¥30~80 优惠，结账务必问清克重与工费"
             },
             {
               "label": "一口价工艺金（避坑提示）",
               "price": "折合常达 ¥1426~1883+/克",
               "spec": "不按克重标价，按整件设计与工艺一口价出售",
-              "note": "回购只看纯金克重（当日回收价约 ¥770/克），保值率明显低于按克计价"
+              "note": "回购只看纯金克重（当日回收价约 ¥769/克），保值率明显低于按克计价"
             }
           ]
         },
         "shuibei_wholesale": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:22+08:00",
+          "fetched_at": "2026-12-11T09:30:06+08:00",
           "data_date": "2026-12-10",
           "source_name": "水贝金价网实时批发报价",
           "source_url": "https://cngoldprice.com/",
-          "price_range": "今日 ¥938 ~ ¥939 / 克 + 工费 ¥10~35",
-          "price_min": 938.0,
-          "price_max": 974.0,
-          "typical_price": 956.5,
+          "price_range": "今日 ¥937 ~ ¥938 / 克 + 工费 ¥10~35",
+          "price_min": 937.0,
+          "price_max": 973.0,
+          "typical_price": 955.5,
           "tiers": [
             {
               "label": "深圳水贝主流卖场当日金料价（2026-12-10）",
-              "price": "¥938 ~ ¥939 / 克",
+              "price": "¥937 ~ ¥938 / 克",
               "spec": "水贝国际/金展/万山实时报价（较上金所 Au9999 约 +¥150/克）",
               "note": "普通素圈/古法镯子另加透明工费 ¥10~35/克；买 30g 手镯比商场大牌通常省数千元"
             },
             {
               "label": "当日黄金回收参考价",
-              "price": "约 ¥770 / 克",
+              "price": "约 ¥769 / 克",
               "spec": "回收只认足金纯度与克重，与品牌溢价和工艺费无关",
               "note": "认准正规国检证书（NGTC），避开无证私下转账"
             }
@@ -376,18 +376,18 @@
         },
         "bank_gold_bar": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:22+08:00",
+          "fetched_at": "2026-12-11T09:30:06+08:00",
           "data_date": "2026-12-10",
           "source_name": "上金所 Au9999 + 品牌投资金条实时价",
           "source_url": "https://cngoldprice.com/",
-          "price_range": "原料金 ¥788.6 · 投资金条 ¥828.2 ~ ¥1010 / 克",
-          "price_min": 788.6,
+          "price_range": "原料金 ¥788.0 · 投资金条 ¥828.2 ~ ¥1010 / 克",
+          "price_min": 788.0,
           "price_max": 1010.0,
           "typical_price": 828.2,
           "tiers": [
             {
               "label": "上海黄金交易所 Au9999 原料底价（2026-12-10）",
-              "price": "¥788.59 / 克",
+              "price": "¥788.00 / 克",
               "spec": "全国所有银行金条、水贝批发和商场金饰的唯一原料价格锚",
               "note": "紧贴国际伦敦金（XAU）按实时汇率折算"
             },
@@ -407,8 +407,8 @@
         }
       },
       "history_points": {
-        "gold_au9999": 788.59,
-        "gold_shuibei": 938.5,
+        "gold_au9999": 788.0,
+        "gold_shuibei": 937.5,
         "gold_brand_zdf": 1141.0,
         "gold_bar_base": 828.2
       }
@@ -453,7 +453,7 @@
     },
     "smartphone": {
       "is_live": true,
-      "fetched_at": "2026-12-11T09:18:16+08:00",
+      "fetched_at": "2026-12-11T09:30:02+08:00",
       "data_date": "2026-12-11",
       "source_name": "Apple 中国官网实时直连（华为/小米同步7×24快讯核验）",
       "source_url": "https://www.apple.com.cn/iphone/",
@@ -463,7 +463,7 @@
       "variants": {
         "apple_iphone": {
           "is_live": true,
-          "fetched_at": "2026-12-11T09:18:22+08:00",
+          "fetched_at": "2026-12-11T09:30:06+08:00",
           "data_date": "2026-12-11",
           "source_name": "Apple 中国官网实时直连",
           "source_url": "https://www.apple.com.cn/iphone/",
