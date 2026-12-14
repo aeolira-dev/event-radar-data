@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Event Radar · 宏观与趋势前瞻</title>
-  <meta name="description" content="用清晰直白的因果逻辑看懂宏观大势、农牧大宗周期、未来近中远走势推演与全站信息导航。" />
+  <title>Event Radar · 宏观经济导读与趋势前瞻</title>
+  <meta name="description" content="边看实盘边学宏观：四根核心宏观支柱、四条必懂因果传导链、经济周期投资时钟、近中远三步走势推演与全站导览。" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>🔭</text></svg>" />
   <style>
     /* Unified Warm Editorial Paper & Warm Charcoal Design System */
     :root, :root[data-theme="light"] {
       --bg: #f6f4ef;
       --paper: #efeae1;
-      --paper-2: #e7e0d4;
+      --paper-2: #e6dfd3;
       --card: #ffffff;
       --border: rgba(28, 25, 20, 0.10);
       --border-strong: rgba(28, 25, 20, 0.18);
@@ -56,7 +56,7 @@
       --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.44);
     }
 
-    /* Comfortable large-type reading mode (one-tap switch) */
+    /* One-tap comfortable large-type reading mode */
     :root[data-font="large"] {
       --fs-base: 18px;
       --fs-sm: 15.5px;
@@ -112,7 +112,7 @@
       padding: 14px 18px 0;
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 26px;
     }
 
     .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
@@ -255,12 +255,7 @@
       font-size: var(--fs-sm);
       color: var(--text-2);
     }
-    .weather-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
+    .weather-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .w-pill {
       display: inline-flex;
       align-items: center;
@@ -317,12 +312,7 @@
     .tk-title { font-size: var(--fs-sm); font-weight: 800; color: var(--text); }
     .tk-sub { font-size: var(--fs-xs); color: var(--text-2); line-height: 1.55; }
 
-    /* Quick Desktop Jump Strip */
-    .toc-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .toc-strip { display: flex; flex-wrap: wrap; gap: 8px; }
     .toc-link {
       display: inline-flex;
       align-items: center;
@@ -338,7 +328,7 @@
     }
     .toc-link:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Section 1: 4 Macro Pillars */
+    /* Part 01: 4 Macro Pillars */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -354,12 +344,7 @@
       flex-direction: column;
       gap: 11px;
     }
-    .pillar-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-    }
+    .pillar-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
     .pillar-num {
       font-family: var(--mono);
       font-size: var(--fs-xs);
@@ -367,12 +352,7 @@
       color: var(--accent);
       letter-spacing: 0.05em;
     }
-    .pillar-title {
-      margin: 2px 0 0;
-      font-size: calc(var(--fs-base) + 2px);
-      font-weight: 800;
-      line-height: 1.3;
-    }
+    .pillar-title { margin: 2px 0 0; font-size: calc(var(--fs-base) + 2px); font-weight: 800; line-height: 1.3; }
     .pillar-q { font-size: var(--fs-xs); color: var(--muted); margin-top: 2px; }
     .pillar-method {
       background: var(--paper);
@@ -380,22 +360,11 @@
       padding: 10px 13px;
       font-size: var(--fs-sm);
       color: var(--text-2);
-      line-height: 1.6;
+      line-height: 1.62;
     }
     .pillar-method strong { color: var(--text); }
-    .pillar-verdict {
-      margin: 0;
-      font-size: var(--fs-sm);
-      color: var(--text);
-      font-weight: 600;
-      line-height: 1.65;
-    }
-    .metric-row {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin-top: auto;
-    }
+    .pillar-verdict { margin: 0; font-size: var(--fs-sm); color: var(--text); font-weight: 600; line-height: 1.65; }
+    .metric-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: auto; }
     .m-chip {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -406,14 +375,68 @@
       gap: 2px;
     }
     .m-lbl { font-size: var(--fs-xs); color: var(--muted); }
-    .m-val-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 6px;
-    }
+    .m-val-row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
     .m-px { font-family: var(--mono); font-weight: 800; font-size: var(--fs-sm); }
     .m-chg { font-family: var(--mono); font-weight: 700; font-size: var(--fs-xs); }
+
+    /* Part 02: Causal Transmission Chains + 4-Stage Macro Cycle Clock */
+    .chains-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .chain-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .step-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .step-node {
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      font-size: var(--fs-xs);
+      font-weight: 700;
+      color: var(--text);
+    }
+    .step-arrow { color: var(--accent); font-weight: 800; font-size: 13px; }
+    .chain-live {
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: var(--fs-xs);
+      color: var(--text-2);
+    }
+
+    .clock-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .clock-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .clock-line { font-size: var(--fs-sm); color: var(--text-2); line-height: 1.6; }
+    .clock-line strong { color: var(--text); }
 
     /* Segmented Tabs */
     .seg {
@@ -443,7 +466,7 @@
       box-shadow: var(--shadow-sm);
     }
 
-    /* Section 2: 3-Horizon Outlook */
+    /* Part 03: 3-Horizon Outlook + Asset Cycle Board + Calendar */
     .panel-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -463,19 +486,9 @@
       line-height: 1.65;
     }
     .method-banner strong { color: var(--text); }
-    .verdict-lead {
-      margin: 0;
-      font-size: var(--fs-base);
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.7;
-    }
+    .verdict-lead { margin: 0; font-size: var(--fs-base); font-weight: 700; color: var(--text); line-height: 1.7; }
 
-    .hz-grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
+    .hz-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .focus-card {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -489,12 +502,7 @@
     .focus-plain { font-size: var(--fs-xs); color: var(--muted); }
     .focus-lead { font-size: var(--fs-sm); color: var(--text-2); line-height: 1.55; }
 
-    /* Medium-term 7 super-sectors with 60d range bar */
-    .swing-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
+    .swing-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .swing-card {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -504,32 +512,10 @@
       flex-direction: column;
       gap: 9px;
     }
-    .range-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .range-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: var(--fs-xs);
-      color: var(--muted);
-    }
-    .range-track {
-      position: relative;
-      height: 8px;
-      border-radius: 999px;
-      background: var(--paper-2);
-    }
-    .range-fill {
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      border-radius: 999px;
-      background: var(--accent-2);
-      opacity: 0.45;
-    }
+    .range-wrap { display: flex; flex-direction: column; gap: 4px; }
+    .range-meta { display: flex; justify-content: space-between; font-size: var(--fs-xs); color: var(--muted); }
+    .range-track { position: relative; height: 8px; border-radius: 999px; background: var(--paper-2); }
+    .range-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: var(--accent-2); opacity: 0.45; }
     .range-dot {
       position: absolute;
       top: 50%;
@@ -541,29 +527,43 @@
       transform: translate(-50%, -50%);
       box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
     }
-    .reason-ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: var(--fs-xs);
-      color: var(--text-2);
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-    .mini-link {
-      font-size: var(--fs-xs);
-      font-weight: 700;
-      color: var(--accent-2);
-      text-decoration: none;
-    }
+    .reason-ul { margin: 0; padding-left: 18px; font-size: var(--fs-xs); color: var(--text-2); display: flex; flex-direction: column; gap: 3px; }
+    .mini-link { font-size: var(--fs-xs); font-weight: 700; color: var(--accent-2); text-decoration: none; }
     .mini-link:hover { text-decoration: underline; }
 
-    /* Calendar list */
-    .cal-list {
+    /* Asset Cycle Cards inside Cycle View / Board */
+    .asset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .asset-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 14px 15px;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
     }
+    .asset-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .asset-name { font-weight: 800; font-size: var(--fs-base); line-height: 1.3; }
+    .asset-role { font-size: var(--fs-xs); color: var(--muted); margin-top: 1px; }
+    .asset-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .asset-px { font-family: var(--mono); font-size: calc(var(--fs-base) + 2px); font-weight: 800; }
+    .asset-unit { font-size: var(--fs-xs); color: var(--muted); font-weight: 500; margin-left: 3px; }
+    .asset-spark { width: 100%; height: 42px; display: block; }
+    .asset-stats { display: flex; flex-wrap: wrap; gap: 10px; font-size: var(--fs-xs); color: var(--text-2); }
+    .asset-note {
+      font-size: var(--fs-xs);
+      color: var(--text-2);
+      line-height: 1.55;
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Calendar */
+    .cal-list { display: flex; flex-direction: column; gap: 9px; }
     .cal-item {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -573,12 +573,7 @@
       flex-direction: column;
       gap: 5px;
     }
-    .cal-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
+    .cal-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .cal-date {
       font-family: var(--mono);
       font-size: var(--fs-xs);
@@ -591,101 +586,8 @@
     .cal-title { font-weight: 800; font-size: var(--fs-sm); }
     .cal-watch { font-size: var(--fs-xs); color: var(--text-2); }
 
-    /* Section 3: MOA Wholesale Banner + Commodity Board */
-    .moa-banner {
-      background: var(--card);
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      padding: 16px 18px;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .moa-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 10px;
-    }
-    .moa-cell {
-      background: var(--paper);
-      border-radius: 12px;
-      padding: 11px 13px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-    .moa-lbl { font-size: var(--fs-xs); color: var(--muted); }
-    .moa-jin { font-family: var(--mono); font-size: calc(var(--fs-base) + 3px); font-weight: 800; color: var(--text); }
-    .moa-sub { font-size: var(--fs-xs); color: var(--text-2); }
-
-    .comm-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 13px;
-    }
-    .comm-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px 16px;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-    .comm-head {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .comm-name { font-weight: 800; font-size: var(--fs-base); line-height: 1.3; }
-    .comm-role { font-size: var(--fs-xs); color: var(--muted); margin-top: 1px; }
-    .comm-price-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .comm-px { font-family: var(--mono); font-size: calc(var(--fs-base) + 3px); font-weight: 800; }
-    .comm-unit { font-size: var(--fs-xs); color: var(--muted); font-weight: 500; margin-left: 3px; }
-    .comm-jin {
-      display: inline-block;
-      font-size: var(--fs-xs);
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 2px 8px;
-      border-radius: 6px;
-      width: fit-content;
-    }
-    .comm-spark {
-      width: 100%;
-      height: 44px;
-      display: block;
-    }
-    .comm-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: var(--fs-xs);
-      color: var(--text-2);
-    }
-    .comm-note {
-      font-size: var(--fs-xs);
-      color: var(--text-2);
-      line-height: 1.55;
-      padding-top: 6px;
-      border-top: 1px solid var(--border);
-    }
-
-    /* Section 4: News */
-    .news-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    /* Part 04: News */
+    .news-list { display: flex; flex-direction: column; gap: 10px; }
     .news-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -696,29 +598,12 @@
       flex-direction: column;
       gap: 6px;
     }
-    .news-link {
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: var(--fs-base);
-      line-height: 1.55;
-    }
+    .news-link { color: var(--text); text-decoration: none; font-weight: 700; font-size: var(--fs-base); line-height: 1.55; }
     .news-link:hover { color: var(--accent); text-decoration: underline; }
-    .news-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 7px;
-      font-size: var(--fs-xs);
-      color: var(--muted);
-    }
+    .news-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: var(--fs-xs); color: var(--muted); }
 
-    /* Section 5: Site Map & Practical Channels */
-    .guide-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 13px;
-    }
+    /* Part 05: Site Map, Channels & 12-Term Glossary */
+    .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
     .guide-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -743,7 +628,7 @@
       flex-direction: column;
       gap: 8px;
     }
-    .ch-line { font-size: var(--fs-sm); color: var(--text-2); line-height: 1.6; }
+    .ch-line { font-size: var(--fs-sm); color: var(--text-2); line-height: 1.62; }
     .ch-line strong { color: var(--text); }
 
     .discipline-box {
@@ -766,39 +651,28 @@
     }
     .discipline-list strong { color: var(--text); }
 
-    /* Terms disclosure */
-    details.terms-box {
+    .glossary-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px 18px;
+      border-radius: 18px;
+      padding: 18px 20px;
       box-shadow: var(--shadow-sm);
-    }
-    details.terms-box summary {
-      cursor: pointer;
-      font-weight: 800;
-      font-size: var(--fs-base);
-      list-style: none;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      flex-direction: column;
+      gap: 14px;
     }
-    details.terms-box summary::-webkit-details-marker { display: none; }
-    .terms-grid {
-      margin-top: 14px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
+    .terms-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .term-item {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 11px 13px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
     }
-    .term-name { font-weight: 800; font-size: var(--fs-sm); margin-bottom: 3px; }
-    .term-desc { font-size: var(--fs-xs); color: var(--text-2); line-height: 1.55; }
+    .term-name { font-weight: 800; font-size: var(--fs-sm); }
+    .term-desc { font-size: var(--fs-xs); color: var(--text-2); line-height: 1.58; }
 
     footer {
       text-align: center;
@@ -808,18 +682,14 @@
       border-top: 1px solid var(--border);
     }
 
-    /* Mobile Sticky Quick-Jump Dock (hidden on desktop) */
-    .mobile-dock {
-      display: none;
-    }
+    .mobile-dock { display: none; }
 
     @media (max-width: 960px) {
-      .comm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .moa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
       body { padding-bottom: 92px; }
-      .page { padding: 10px 13px 0; gap: 18px; }
+      .page { padding: 10px 13px 0; gap: 20px; }
       .topbar { gap: 8px; padding-bottom: 8px; }
       .topbar .grp {
         width: 100%;
@@ -832,12 +702,14 @@
       .topbar .grp::-webkit-scrollbar { display: none; }
       .topbar .nav-btn { flex: 0 0 auto; min-height: 34px; padding: 5px 11px; }
       .hero { padding: 16px 15px; border-radius: 16px; }
-      .panel-card { padding: 16px 15px; border-radius: 16px; }
+      .panel-card, .glossary-card { padding: 16px 15px; border-radius: 16px; }
       .takeaway-grid,
       .pillars-grid,
+      .chains-grid,
+      .clock-grid,
       .hz-grid-2,
       .swing-list,
-      .comm-grid,
+      .asset-grid,
       .guide-grid,
       .terms-grid { grid-template-columns: 1fr; }
       .metric-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -881,10 +753,10 @@
     <header class="topbar">
       <div class="brand">
         <span class="brand-mark">🔭</span>
-        <span>Event Radar · 宏观与趋势前瞻</span>
+        <span>Event Radar · 宏观导读与趋势前瞻</span>
       </div>
       <div class="grp">
-        <span class="nav-btn primary">🔭 趋势前瞻</span>
+        <span class="nav-btn primary">🔭 宏观导读</span>
         <a class="nav-btn" href="./index.html">🧭 首页总览</a>
         <a class="nav-btn" href="./tracker.html">🌍 宏观星图</a>
         <a class="nav-btn" href="./chains.html">🧬 产业链库</a>
@@ -894,12 +766,12 @@
       </div>
     </header>
 
-    <!-- HERO: Today's Executive Macro Brief -->
+    <!-- HERO: Today's Live Macro Study Desk -->
     <section class="hero" id="sec-hero">
       <div class="row">
         <div>
-          <h1>看懂宏观大势，推演未来走向。</h1>
-          <p class="hero-sub">把利率松紧、能源成本、农牧周期与资本市场放进同一套清晰框架，每日自动同步实时数据。</p>
+          <h1>读懂宏观经济，推演市场未来。</h1>
+          <p class="hero-sub">边看实盘、边学逻辑：把央行利率、全球资金、经济周期与股市行业轮动串成一套清晰框架。</p>
         </div>
         <div class="grp">
           <span id="hero-date" class="badge info mono">--</span>
@@ -920,75 +792,96 @@
 
       <nav class="toc-strip" aria-label="本页快速跳转">
         <a class="toc-link" href="#sec-pillars">① 四根宏观支柱</a>
-        <a class="toc-link" href="#sec-horizons">② 近中远走势推演</a>
-        <a class="toc-link" href="#sec-commodities">③ 农牧与大宗周期</a>
-        <a class="toc-link" href="#sec-news">④ 近期要闻精选</a>
-        <a class="toc-link" href="#sec-guide">⑤ 去哪里看什么</a>
+        <a class="toc-link" href="#sec-chains">② 传导链与周期时钟</a>
+        <a class="toc-link" href="#sec-horizons">③ 未来推演与日程</a>
+        <a class="toc-link" href="#sec-news">④ 近期重磅要闻</a>
+        <a class="toc-link" href="#sec-guide">⑤ 导览与术语词典</a>
       </nav>
     </section>
 
-    <!-- SECTION 1: How to Read Macro Trends (4 Live Pillars) -->
+    <!-- PART 01: 4 Classic Macroeconomics Pillars -->
     <section class="sec" id="sec-pillars">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">PART 01 · 宏观观察框架</div>
+          <div class="sec-kicker">PART 01 · 宏观经济怎么看</div>
           <h2 class="sec-title">看懂宏观大势，紧盯四根支柱</h2>
-          <p class="sec-desc">所有金融与实业波动，归根结底都围绕这四个变量联动。每张卡片先讲规律，再给今日实盘读数。</p>
+          <p class="sec-desc">无论新闻多复杂，金融市场最终都由这四个底层变量牵引。每张卡先讲清楚规律，再对照今日真实数据。</p>
         </div>
-        <a class="nav-btn" href="./tracker.html">查看完整因果连线图 ↗</a>
+        <a class="nav-btn" href="./tracker.html">打开完整宏观因果星图 ↗</a>
       </div>
       <div id="pillars-grid" class="pillars-grid"></div>
     </section>
 
-    <!-- SECTION 2: How to Infer Future Trends (3 Time Horizons) -->
+    <!-- PART 02: 4 Causal Transmission Chains + 4-Stage Investment Clock -->
+    <section class="sec" id="sec-chains">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">PART 02 · 宏观怎么传到股市</div>
+          <h2 class="sec-title">四条必懂因果传导链 &amp; 经济周期时钟</h2>
+          <p class="sec-desc">学宏观最关键的是记住“谁先动、再传给谁”。掌握下面四条传导链与四阶段周期，就能看懂大多数涨跌背后的原因。</p>
+        </div>
+      </div>
+
+      <div id="chains-grid" class="chains-grid"></div>
+
+      <div class="row" style="margin-top:6px;">
+        <div>
+          <strong style="font-size:calc(var(--fs-base) + 1px);">🕰️ 经典经济周期四阶段（投资时钟通俗版）</strong>
+          <div class="muted" style="font-size:var(--fs-xs);">看“经济增长快慢”与“物价通胀高低”两个维度，就能大致判断不同阶段哪类资产更占优</div>
+        </div>
+      </div>
+      <div id="clock-grid" class="clock-grid"></div>
+    </section>
+
+    <!-- PART 03: 3-Horizon Future Trend Deduction + Asset Board + Always-Visible Calendar -->
     <section class="sec" id="sec-horizons">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">PART 02 · 未来走势推演</div>
+          <div class="sec-kicker">PART 03 · 如何推演未来走势</div>
           <h2 class="sec-title">近、中、远三步推演：当下与未来怎么看</h2>
-          <p class="sec-desc">不同时间长度决定走势的规律不同——按天看催化，按周看位置高低，按月看周期拐点与政策日程。</p>
+          <p class="sec-desc">不同时间长度决定走势的规律不同——按天看外盘与催化，按周看位置高低与轮动，按月看大类资产周期与关键日程。</p>
         </div>
         <div id="hz-tabs" class="seg" role="tablist" aria-label="推演周期切换">
-          <button type="button" data-hz="short" class="active" onclick="setHorizon('short')">⚡ 近期 1～3 天</button>
+          <button type="button" data-hz="short" class="active" onclick="setHorizon('short')">⚡ 短期 1～3 天</button>
           <button type="button" data-hz="medium" onclick="setHorizon('medium')">🧭 中期 1～2 周</button>
           <button type="button" data-hz="cycle" onclick="setHorizon('cycle')">🔭 周期 1～3 个月</button>
         </div>
       </div>
+
       <div id="hz-panel" class="panel-card"></div>
+
+      <!-- Global & China Macro Asset Cycle Board (always browsable with tabs) -->
+      <div class="panel-card" id="asset-board-card">
+        <div class="row">
+          <div>
+            <strong style="font-size:calc(var(--fs-base) + 1px);">📊 全球与中国核心资产 · 近三个月位置透视</strong>
+            <div class="muted" style="font-size:var(--fs-xs);">每个指标自带近两月走势曲线与近三个月高低区间，方便对照学习“位置高低”与趋势强弱</div>
+          </div>
+          <div id="asset-tabs" class="seg" role="tablist" aria-label="资产类别切换">
+            <button type="button" data-grp="macro_anchors" class="active" onclick="setAssetGroup('macro_anchors')">🌐 利率、汇率与大宗</button>
+            <button type="button" data-grp="equities" onclick="setAssetGroup('equities')">📈 中美核心股指</button>
+            <button type="button" data-grp="all" onclick="setAssetGroup('all')">全部</button>
+          </div>
+        </div>
+        <div id="asset-grid" class="asset-grid"></div>
+      </div>
+
+      <!-- Always-Visible Upcoming 7-Day Macro Calendar -->
       <div id="calendar-card" class="panel-card"></div>
     </section>
 
-    <!-- SECTION 3: Agricultural, Livelihood & Commodity Cycle Board -->
-    <section class="sec" id="sec-commodities">
-      <div class="sec-head">
-        <div>
-          <div class="sec-kicker">PART 03 · 实体与民生晴雨表</div>
-          <h2 class="sec-title">农牧粮油、农资与大宗周期实盘</h2>
-          <p class="sec-desc">期货价格往往比现货提前数周反映供需拐点；结合近三个月高低位置，一眼判断所处周期阶段。</p>
-        </div>
-        <div id="comm-tabs" class="seg" role="tablist" aria-label="商品分类切换">
-          <button type="button" data-grp="agri" class="active" onclick="setCommGroup('agri')">🌾 农牧与农资</button>
-          <button type="button" data-grp="macro_life" onclick="setCommGroup('macro_life')">⛽ 能源与大类资产</button>
-          <button type="button" data-grp="all" onclick="setCommGroup('all')">全部</button>
-        </div>
-      </div>
-
-      <div id="moa-box" style="display:none;"></div>
-      <div id="comm-grid" class="comm-grid"></div>
-    </section>
-
-    <!-- SECTION 4: Curated Practical News -->
+    <!-- PART 04: Curated Global & Domestic Macro News -->
     <section class="sec" id="sec-news">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">PART 04 · 一手动态精选</div>
-          <h2 class="sec-title">近期农牧、政策与大宗要闻</h2>
-          <p class="sec-desc">从官方公报与主流财经专线自动筛选去重，点击标题可直接查阅原始出处。</p>
+          <div class="sec-kicker">PART 04 · 结合时事学宏观</div>
+          <h2 class="sec-title">近期国内与全球重磅宏观要闻</h2>
+          <p class="sec-desc">自动筛选去重官方公报与财经专线，点击标题直达原始出处，可配合上方四根支柱练习自行研判影响方向。</p>
         </div>
         <div id="news-tabs" class="seg" role="tablist" aria-label="要闻分类切换">
           <button type="button" data-cat="all" class="active" onclick="setNewsCat('all')">全部精选</button>
-          <button type="button" data-cat="agri" onclick="setNewsCat('agri')">🌾 农牧物价</button>
-          <button type="button" data-cat="macro" onclick="setNewsCat('macro')">🏛️ 宏观政策</button>
+          <button type="button" data-cat="cn_macro" onclick="setNewsCat('cn_macro')">🇨🇳 国内政策</button>
+          <button type="button" data-cat="global_macro" onclick="setNewsCat('global_macro')">🌍 海外央行</button>
           <button type="button" data-cat="commodity" onclick="setNewsCat('commodity')">⛽ 能源大宗</button>
           <button type="button" data-cat="market" onclick="setNewsCat('market')">📈 产业主线</button>
         </div>
@@ -996,60 +889,69 @@
       <div id="news-list" class="news-list"></div>
     </section>
 
-    <!-- SECTION 5: Where to Get What (Site Navigation + Practical Channels + Core Terms) -->
+    <!-- PART 05: Site Map, Practical Coordinates & 12-Term Macro Dictionary -->
     <section class="sec" id="sec-guide">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">PART 05 · 信息地图与实用渠道</div>
-          <h2 class="sec-title">从哪里获取什么：站内导航与现实坐标</h2>
-          <p class="sec-desc">理清每个页面的用途，以及日常观察宏观政策、实体商品与金融资产的权威入口。</p>
+          <div class="sec-kicker">PART 05 · 从哪里获取什么 &amp; 术语词典</div>
+          <h2 class="sec-title">全站使用地图、信息坐标与高频概念速查</h2>
+          <p class="sec-desc">理清本站每个页面的用途与日常阅读顺序，随时查阅宏观经济中最常见的 12 个核心术语。</p>
         </div>
       </div>
 
       <div id="site-guide-grid" class="guide-grid"></div>
 
-      <div style="font-weight:800;font-size:var(--fs-base);margin-top:4px;">现实中的四个核心观察与实用渠道</div>
+      <div style="font-weight:800;font-size:var(--fs-base);margin-top:4px;">日常学习与跟踪宏观的四个信息坐标</div>
       <div id="channels-grid" class="guide-grid"></div>
 
       <div class="discipline-box">
-        <div style="font-weight:800;font-size:var(--fs-base);">📌 稳健看市的三条通用准则</div>
+        <div style="font-weight:800;font-size:var(--fs-base);">📌 观察宏观与市场的三条通用原则</div>
         <ol class="discipline-list">
-          <li><strong>先看大势与周期位置，再做具体判断</strong>：顺大势、看低位，比追逐单日消息更稳妥；任何单一指标都要结合上下游相互印证。</li>
-          <li><strong>把期货价格当作免费“供需风向标”</strong>：观察期货走势对判断粮畜产销和农资采购节奏很有价值，但实业参考与加杠杆合约交易应严格区隔。</li>
-          <li><strong>坚持官方一手信源与持牌正规渠道</strong>：政策看部委与央行原文，资金规划只走国有行、农商行或持牌机构正规网点，仅以长期闲余资金参与波动型资产。</li>
+          <li><strong>先定宏观大势与周期位置，再看具体行业</strong>：先确认利率、汇率和大环境是否顺风，再看行业是不是在相对低位，往往比盯着单日涨跌更清楚。</li>
+          <li><strong>区分“单日消息情绪”和“跨月供需趋势”</strong>：一条突发新闻常带来 1～3 天的情绪波动，但真正决定几个月方向的是利率趋势、政策落地与盈利数据。</li>
+          <li><strong>坚持官方一手信源与正规持牌渠道</strong>：政策和经济数据以部委、央行、统计局原文为准；任何波动型资产配置都应基于自身理解，仅用长期闲余资金量力而行。</li>
         </ol>
       </div>
 
-      <details class="terms-box">
-        <summary>
-          <span>📖 常用宏观词条速查（8 个高频概念，点击展开）</span>
-          <span class="badge">展开 / 收起 ▾</span>
-        </summary>
+      <div class="glossary-card" id="glossary-box">
+        <div class="row">
+          <div>
+            <strong style="font-size:calc(var(--fs-base) + 1px);">📖 宏观经济 12 个必懂核心词条</strong>
+            <div class="muted" style="font-size:var(--fs-xs);">新闻里最常出现的概念，按三大类别整理，随时翻看</div>
+          </div>
+          <div id="term-tabs" class="seg" role="tablist" aria-label="术语分类切换">
+            <button type="button" data-tg="all" class="active" onclick="setTermGroup('all')">全部 12 项</button>
+            <button type="button" data-tg="货币与利率" onclick="setTermGroup('货币与利率')">货币与利率</button>
+            <button type="button" data-tg="经济与物价" onclick="setTermGroup('经济与物价')">经济与物价</button>
+            <button type="button" data-tg="市场与工具" onclick="setTermGroup('市场与工具')">市场与工具</button>
+          </div>
+        </div>
         <div id="terms-grid" class="terms-grid"></div>
-      </details>
+      </div>
     </section>
 
     <footer id="page-footer">
-      Event Radar · 严格按捕获时间客观归档 · 零外部 CDN · 仅作宏观趋势观察与信息参考，不构成任何投资买卖建议
+      Event Radar · 严格按捕获时间客观归档 · 零外部 CDN · 供宏观学习与趋势观察参考，不构成任何投资买卖建议
     </footer>
   </div>
 
   <!-- Mobile Bottom Quick-Jump Dock -->
   <nav class="mobile-dock" aria-label="手机快捷导航">
-    <a class="dock-btn active" data-sec="sec-hero" href="#sec-hero"><span class="ic">🌤️</span><span>今日大势</span></a>
+    <a class="dock-btn active" data-sec="sec-hero" href="#sec-hero"><span class="ic">🌤️</span><span>今日定调</span></a>
     <a class="dock-btn" data-sec="sec-pillars" href="#sec-pillars"><span class="ic">🏛️</span><span>四支柱</span></a>
+    <a class="dock-btn" data-sec="sec-chains" href="#sec-chains"><span class="ic">🔗</span><span>传导时钟</span></a>
     <a class="dock-btn" data-sec="sec-horizons" href="#sec-horizons"><span class="ic">🔭</span><span>未来推演</span></a>
-    <a class="dock-btn" data-sec="sec-commodities" href="#sec-commodities"><span class="ic">🌾</span><span>农牧大宗</span></a>
-    <a class="dock-btn" data-sec="sec-guide" href="#sec-guide"><span class="ic">🧭</span><span>去哪看</span></a>
+    <a class="dock-btn" data-sec="sec-guide" href="#sec-guide"><span class="ic">📖</span><span>导览词典</span></a>
   </nav>
 
   <script>
-    const DATA = {"schema_version":"outlook-v1","generated_at":"2026-12-14T23:33:59+08:00","date":"2026-12-14","briefing":{"cn_weather":{"icon":"☀️","label":"暖风偏多","tone":"up","hint":"好消息与盘面共振偏暖，热点主线清晰"},"us_weather":{"icon":"⛅","label":"结构分化","tone":"warn","hint":"消息面冷暖与真实涨跌存在温差，行情偏向局部热点轮动"},"summary":"今天 A 股整体偏【暖风偏多】（沪深300 +0.21%），实盘与资金亮点集中在 汽车(新能源车 +2.9%)、建筑装饰(铁路基建 +2.5%)；消息面承压或需留意避雷的方向主要是 轻工制造、钢铁。海外与宏观【结构分化】：美股纳斯达克 +1.01%、黄金 -1.2%、原油 +0.9%，重点关注「OPEC下调2026年全球石油需求增长预期」。","rule_summary":"今天 A 股整体偏【暖风偏多】（沪深300 +0.21%），实盘与资金亮点集中在 汽车(新能源车 +2.9%)、建筑装饰(铁路基建 +2.5%)；消息面承压或需留意避雷的方向主要是 轻工制造、钢铁。海外与宏观【结构分化】：美股纳斯达克 +1.01%、黄金 -1.2%、原油 +0.9%，重点关注「OPEC下调2026年全球石油需求增长预期」。","takeaways":[{"kind":"hot","icon":"🔥","title":"最热主线 · 汽车（+2.94%）","sub":"新能源车、整车与智能驾驶零件｜华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。"},{"kind":"risk","icon":"🛡️","title":"避雷焦点 · 大额订单 / 资本开支","sub":"NAND闪存价格持续下跌，三星、SK海力士、美光考虑削减资本支出并重估产能扩张。"},{"kind":"divergence","icon":"🔀","title":"最大反差 · 轻工制造（ETF +1.30%）","sub":"消息偏冷(-70)但实盘ETF涨+1.30%，警惕利空消化或资金抢跑"}],"disclaimer":"本页基于公开实时行情、官方统计公报与确定性规则自动整理，供观察宏观趋势参考，不构成任何具体买卖建议。"},"pillars":[{"id":"liquidity","num":"01","icon":"💧","title":"资金与利率","question":"先看“水”是变松还是变紧","rule_method":"利率下行、国债走强意味着资金更充裕，实体与股市更有支撑；美债利率与美元走强则容易抽紧全球流动性。","status":"资金趋松","tone":"up","verdict":"海外利率出现回落苗头，叠加国内平稳偏松的利率环境，整体资金面对股市与实业更为友好。","metrics":[{"key":"CN10Y_ETF","label":"中国十年国债","price":136.95,"unit":"元","chg_1d":0.12,"chg_20d":1.11,"pos_60d":100.0},{"key":"US10Y","label":"10Y美债利率","price":4.895,"unit":"%","chg_1d":0.25,"chg_20d":-5.03,"pos_60d":12.2},{"key":"DXY","label":"美元指数","price":105.89,"unit":"点","chg_1d":0.37,"chg_20d":2.23,"pos_60d":100.0},{"key":"USDCNH","label":"离岸人民币","price":6.6985,"unit":"","chg_1d":0.22,"chg_20d":0.51,"pos_60d":68.4}]},{"id":"cost","num":"02","icon":"⛽","title":"能源与上游成本","question":"再看柴油、农资与工业原料贵不贵","rule_method":"原油与石化原料是百业成本底座：低位温和利于减负，连续冲高会抬升农机柴油、大棚膜与物流费用。","status":"成本温和","tone":"up","verdict":"国际原油处在近三个月偏低位置（4%分位），燃油、农膜塑料及化工原料成本压力相对较轻，有利于实体制造与农业生产控本。","metrics":[{"key":"BRENT","label":"布伦特原油","price":85.54,"unit":"美元/桶","chg_1d":0.91,"chg_20d":-6.76,"pos_60d":3.7},{"key":"SC_CRUDE","label":"国内原油","price":546.4,"unit":"元/桶","chg_1d":0.31,"chg_20d":-11.98,"pos_60d":0.0},{"key":"PE_FUT","label":"塑料PE","price":8333.0,"unit":"元/吨","chg_1d":-0.66,"chg_20d":-0.45,"pos_60d":29.4},{"key":"UR_FUT","label":"尿素化肥","price":1776.0,"unit":"元/吨","chg_1d":0.85,"chg_20d":2.48,"pos_60d":79.2}]},{"id":"livelihood","num":"03","icon":"🌾","title":"实体、农牧与民生","question":"三看菜篮子、粮猪与工地开工","rule_method":"农副期货常提前数周反映供需拐点，螺纹钢与铜反映基建工厂订单——它们最贴近真实生活与经营温度。","status":"农牧低位磨底","tone":"neutral","verdict":"农业农村部最新监测猪肉批发均价 7.68 元/斤（比上周五上升2.3%）；主要粮油畜牧期货整体位于近三个月偏低区间（均值 28% 分位），下游物价温和，养殖与主粮更适合盯紧去产能与季节备货拐点。","metrics":[{"key":"LH_FUT","label":"生猪期货","price":8965.0,"unit":"元/吨","chg_1d":-0.61,"chg_20d":-6.37,"pos_60d":3.6},{"key":"C_FUT","label":"玉米期货","price":2163.0,"unit":"元/吨","chg_1d":0.56,"chg_20d":-0.51,"pos_60d":27.5},{"key":"M_FUT","label":"豆粕饲料","price":2873.0,"unit":"元/吨","chg_1d":-0.76,"chg_20d":-7.47,"pos_60d":0.0},{"key":"RB_FUT","label":"螺纹钢","price":2948.0,"unit":"元/吨","chg_1d":-0.07,"chg_20d":-2.19,"pos_60d":0.0}]},{"id":"sentiment","num":"04","icon":"⚖️","title":"避险与风险偏好","question":"四看资金是在求稳还是敢进攻","rule_method":"黄金走强、恐慌指数(VIX)升高说明市场偏向避险防守；外盘与大盘平稳共振则代表风险偏好回升。","status":"谨慎拉锯","tone":"warn","verdict":"海外波动有所放大，市场更看重低位安全边际与国内政策主线，不宜在情绪冲动时盲目追高。","metrics":[{"key":"SH_AU","label":"国内沪金","price":793.98,"unit":"元/克","chg_1d":-0.77,"chg_20d":-4.4,"pos_60d":18.9},{"key":"VIX","label":"VIX恐慌度","price":22.46,"unit":"点","chg_1d":-3.4,"chg_20d":-1.96,"pos_60d":38.1},{"key":"CSI300","label":"沪深300","price":3998.25,"unit":"点","chg_1d":0.21,"chg_20d":0.46,"pos_60d":15.5},{"key":"NDX","label":"纳斯达克","price":23826.5,"unit":"点","chg_1d":1.01,"chg_20d":-5.21,"pos_60d":24.3}]}],"horizons":{"short_term":{"title":"近期 1～3 天 · 看催化与外盘节奏","method":"短线波动主要看三件事：① 隔夜海外市场是顺风还是逆风；② 当天有没有真金白银的政策、涨价或业绩催化；③ 过去 5 天是否已经涨得太急——连涨之后往往容易震荡消化。","gate_label":"海外顺风（外盘配合进攻）","gate_tone":"bull","gate_tape":"纳指 +1.01% · 标普 +0.64% · VIX 22.5(-3.4%) · 10Y美债 +0.25% · 布油 +0.9%","verdict":"外盘顺风配合，国内主线更容易延续。 眼下关注度相对靠前的方向在「新能源、电力与汽车」与「金融地产与红利底仓」。","focus_list":[{"id":"cn_new_energy_auto","icon":"⚡","name":"新能源、电力与汽车","plain":"锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用","etf_name":"新能源ETF","etf_1d":1.1,"etf_5d":2.05,"pos_60d":15.6,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。"},{"id":"cn_fin_dividend_infra","icon":"🏦","name":"金融地产与红利底仓","plain":"高股息银行 · 券商保险 · 地产建材 · 交运红利基建","etf_name":"银行ETF","etf_1d":-0.67,"etf_5d":-1.21,"pos_60d":67.0,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"香港财库局陈浩濂称，“绿色和可持续金融资助计划”截至12月10日已资助736笔绿色债务工具，总值超2100亿美元。"},{"id":"cn_tech_ai","icon":"💻","name":"硬科技与 AI 算力","plain":"芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用","etf_name":"电子ETF","etf_1d":-0.65,"etf_5d":-0.13,"pos_60d":17.9,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"据报道苹果印度供应链伙伴塔塔电子与富士康互挖技术员工，已造成产品出货延误。"}],"caution_list":[{"id":"cn_mfg_robot_defense","icon":"🤖","name":"高端制造、机器人与军工","tag":"消息偏冷承压","reason":"近期消息面偏冷或受外盘压制，宜保持耐心等待企稳信号。"},{"id":"cn_resources_commodities","icon":"⛏️","name":"资源周期与黄金大宗","tag":"消息偏冷承压","reason":"近期消息面偏冷或受外盘压制，宜保持耐心等待企稳信号。"}]},"medium_term":{"title":"中期 1～2 周 · 看位置高低与板块轮动","method":"单日消息消化之后，决定一两周走势的核心是“位置赔率”：处在近三个月低位且利好持续累积的方向，向上空间更从容；高位反复放消息却滞涨的方向，需要留一份警惕。","verdict":"未来一两周维度，趋势与位置配合相对占优的方向在「新能源、电力与汽车」与「硬科技与 AI 算力」，且均处在近三个月相对偏低区间，赔率更具缓冲。","sectors":[{"id":"cn_new_energy_auto","icon":"⚡","name":"新能源、电力与汽车","plain":"锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用","etf_name":"新能源ETF","primary_etf":"516160.SH","etf_1d":1.1,"etf_5d":2.05,"pos_60d":15.6,"pos_label":"低位区间","swing_tier":"primary","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化偏暖：大板块综合催化 +56.4（今日新鲜净分 +80.3）","冷门异动：汽车今日热度较过去均值放大 2.3×（⚡ 热度异动）"],"top_event":"华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。","chains":[{"id":"new_energy_ev_chain","icon":"🔋","short_name":"新能源与智驾链"}]},{"id":"cn_tech_ai","icon":"💻","name":"硬科技与 AI 算力","plain":"芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用","etf_name":"电子ETF","primary_etf":"159997.SZ","etf_1d":-0.65,"etf_5d":-0.13,"pos_60d":17.9,"pos_label":"低位区间","swing_tier":"watch","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化偏暖：大板块综合催化 +45.5（今日新鲜净分 +68.2）","冷门异动：电子今日热度较过去均值放大 2.5×（⚡ 热度异动）"],"top_event":"据报道苹果印度供应链伙伴塔塔电子与富士康互挖技术员工，已造成产品出货延误。","chains":[{"id":"nvidia_ai_chain","icon":"🟢","short_name":"英伟达 AI 算力链"},{"id":"ai_tech_chain","icon":"💻","short_name":"科技与 AI 链"}]},{"id":"cn_healthcare_bio","icon":"💊","name":"医药与生物创新","plain":"创新药出海 · CXO · 医疗器械与康复设备","etf_name":"医药ETF","primary_etf":"512010.SH","etf_1d":0.26,"etf_5d":0.0,"pos_60d":71.0,"pos_label":"偏高位","swing_tier":"watch","swing_tone":"warn","plain_tag":"温和向好","reasons":["催化偏暖：大板块综合催化 +34.0（今日新鲜净分 +31.9）","位置赔率：主ETF处于近60日 71% 偏高位，近60日相对沪深300 +15.3%"],"top_event":"国家卫健委介绍，今年对重点人群接种流感疫苗出台一系列免费和支持性政策，通过多渠道筹资支持中小学生及65岁以上老人免费接种。","chains":[]},{"id":"cn_mfg_robot_defense","icon":"🤖","name":"高端制造、机器人与军工","plain":"人形机器人 · 工业母机设备 · 航空航天与国防军工","etf_name":"机械ETF","primary_etf":"159886.SZ","etf_1d":1.42,"etf_5d":2.0,"pos_60d":19.8,"pos_label":"低位区间","swing_tier":"watch","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化承压：大板块综合催化 -18.4，空头消息占优","冷门异动：机械设备今日热度较过去均值放大 2.5×（⚡ 热度异动）"],"top_event":"OpenAI发布GPT-6.3 Astra，具身智能能力提升，港股物理AI概念股走强，来福谐波、一微科技涨超20%。","chains":[{"id":"ai_tech_chain","icon":"💻","short_name":"科技与 AI 链"},{"id":"new_energy_ev_chain","icon":"🔋","short_name":"新能源与智驾链"}]},{"id":"cn_resources_commodities","icon":"⛏️","name":"资源周期与黄金大宗","plain":"铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料","etf_name":"有色金属ETF","primary_etf":"512400.SH","etf_1d":0.91,"etf_5d":3.03,"pos_60d":21.3,"pos_label":"偏低位","swing_tier":"neutral","swing_tone":"info","plain_tag":"震荡观察","reasons":["催化中性分化：大板块消息温度 -4.6","冷门异动：煤炭今日热度较过去均值放大 4.7×（🔥 罕见爆发）"],"top_event":"ASML德国供应商因稀土供应受限近5个月险停摆，商务部已将其移出管制名单。","chains":[{"id":"crude_oil_plastics","icon":"🛢️","short_name":"能源化工链"},{"id":"metals_gold_chain","icon":"🥇","short_name":"黄金与有色链"}]},{"id":"cn_fin_dividend_infra","icon":"🏦","name":"金融地产与红利底仓","plain":"高股息银行 · 券商保险 · 地产建材 · 交运红利基建","etf_name":"银行ETF","primary_etf":"512800.SH","etf_1d":-0.67,"etf_5d":-1.21,"pos_60d":67.0,"pos_label":"偏高位","swing_tier":"neutral","swing_tone":"info","plain_tag":"震荡观察","reasons":["催化偏暖：大板块综合催化 +44.5（今日新鲜净分 +59.8）","冷门异动：建筑材料今日热度较过去均值放大 3.4×（🔥 罕见爆发）"],"top_event":"香港财库局陈浩濂称，“绿色和可持续金融资助计划”截至12月10日已资助736笔绿色债务工具，总值超2100亿美元。","chains":[]},{"id":"cn_consumer_domestic","icon":"🛍️","name":"内需消费与出行","plain":"白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护","etf_name":"食品饮料ETF","primary_etf":"515170.SH","etf_1d":0.19,"etf_5d":1.74,"pos_60d":100.0,"pos_label":"高位区间","swing_tier":"neutral","swing_tone":"info","plain_tag":"高位防波动","reasons":["催化中性分化：大板块消息温度 +3.8","冷门异动：美容护理今日热度较过去均值放大 3.7×（🔥 罕见爆发）"],"top_event":"康力源连续两日收盘涨幅偏离值累计超30%，澄清部分产品接入DeepSeek但无业务合作，对业绩影响有限。","chains":[]}]},"long_cycle":{"title":"周期 1～3 个月 · 看供需拐点与关键日程","method":"判断更长一段时间的走向，重在把握三个慢变量：① 价格处于历史周期的底部还是顶部；② 利率与财政政策是否转向发力；③ 重要统计数据与议息会议前后往往是趋势切换窗口。","verdict":"近三个月处于相对低位区间的品种包括：豆粕期货(0%分位)、上海原油期货(0%分位)、螺纹钢期货(0%分位)、生猪期货(4%分位)——低位往往接近成本线支撑，重点跟踪去库存与供需回暖拐点。 处于相对高位区间的品种包括：十年国债 ETF(100%分位)、农业板块 ETF(88%分位)、尿素期货(79%分位)——高位弹性放大的同时回撤风险同步增加，宜顺势分批评估。","low_zone":[{"name":"豆粕期货","icon":"🫘","pos_60d":0.0,"cycle_state":"低位磨底","price":2873.0,"unit":"元/吨","jin_text":""},{"name":"上海原油期货","icon":"🛢️","pos_60d":0.0,"cycle_state":"低位磨底","price":546.4,"unit":"元/桶","jin_text":""},{"name":"螺纹钢期货","icon":"🏗️","pos_60d":0.0,"cycle_state":"低位磨底","price":2948.0,"unit":"元/吨","jin_text":""},{"name":"生猪期货","icon":"🐷","pos_60d":3.6,"cycle_state":"低位磨底","price":8965.0,"unit":"元/吨","jin_text":"约合活猪 4.48 元/斤"},{"name":"国际布伦特原油","icon":"⛽","pos_60d":3.7,"cycle_state":"低位磨底","price":85.54,"unit":"美元/桶","jin_text":""}],"high_zone":[{"name":"十年国债 ETF","icon":"🏛️","pos_60d":100.0,"cycle_state":"高位震荡","price":136.95,"unit":"元","jin_text":""},{"name":"农业板块 ETF","icon":"🌾","pos_60d":88.5,"cycle_state":"高位强势","price":0.735,"unit":"元","jin_text":""},{"name":"尿素期货","icon":"🌱","pos_60d":79.2,"cycle_state":"中位偏强","price":1776.0,"unit":"元/吨","jin_text":""}],"calendar":{"is_live":true,"items":[{"date_label":"12-14 20:00","title":"中国M2同比","category":"资金松紧","watch_point":"观察实体融资“活水”是否回暖：高于预期说明企业与居民借钱扩张意愿增强。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14 20:00","title":"中国新增人民币贷款","category":"资金松紧","watch_point":"观察实体融资“活水”是否回暖：高于预期说明企业与居民借钱扩张意愿增强。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14 20:00","title":"中国社会融资规模增量","category":"资金松紧","watch_point":"观察实体融资“活水”是否回暖：高于预期说明企业与居民借钱扩张意愿增强。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-15 10:00","title":"中国国家统计局国民经济运行情况新闻发布会","category":"经济成色","watch_point":"检验工业开工、消费与投资的真实成色：偏强利好顺周期，偏弱则强化后续稳增长政策预期。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-21 09:15","title":"中国央行贷款市场报价利率(LPR)","category":"央行利率","watch_point":"关注利率是否下调：若下调则实体借贷成本减轻，对内需、红利及股市整体偏暖。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14","title":"美国3-Year Note国债拍卖需求强劲：中标利率4.819%，投标倍数2.74（近期均值2.64），间接投标70.2%（均值61.8%）","category":"海外利率","watch_point":"牵动美元强弱与美债利率方向，进而影响黄金、大宗商品与隔夜科技股风险偏好。","url":"https://www.treasurydirect.gov/auctions/announcements-data-results?er_fact=treasury_auction%3A91282CSB8%3A2026-12-07"},{"date_label":"12-14","title":"未来7日大额解禁日历：12只，合计约1615.70亿元","category":"筹码供给","watch_point":"大额限售股解禁集中窗口，相关个股短期容易面临阶段性筹码消化压力。","url":"https://www.cninfo.com.cn/new/commonUrl?er_fact=unlock_calendar%3A2026-12-14&url=data%2Fycjs"}]}},"cn_weather":{"icon":"☀️","label":"暖风偏多","tone":"up","hint":"好消息与盘面共振偏暖，热点主线清晰"},"us_weather":{"icon":"⛅","label":"结构分化","tone":"warn","hint":"消息面冷暖与真实涨跌存在温差，行情偏向局部热点轮动"}},"moa":{"data_date":"2026-12-14","captured_at":"2026-12-14T14:32:23+08:00","source_url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh3994516.d.html","source_name":"农业农村部每日14时全国批发监测","index_200":116.01,"index_200_chg":"比上周五上升1.20个点","basket_index":116.4,"basket_chg":"比上周五上升1.39个点","pork_kg":15.36,"pork_jin":7.68,"pork_chg":"比上周五上升2.3%","beef_kg":75.78,"beef_jin":37.89,"beef_chg":"比上周五上升0.2%","lamb_kg":67.91,"lamb_jin":33.95,"lamb_chg":"比上周五上升0.3%","egg_kg":9.05,"egg_jin":4.53,"egg_chg":"比上周五下降0.1%","live_hog_jin":4.48},"commodities":{"agri":[{"key":"LH_FUT","icon":"🐷","name":"生猪期货","role":"生猪出栏与猪周期风向","logic":"期货提前数周反映大厂与市场对猪价供需的预期，适合用来观察出栏与补栏节奏。","price":8965.0,"unit":"元/吨","jin_price":4.48,"jin_text":"约合活猪 4.48 元/斤","chg_1d":-0.61,"chg_5d":-0.77,"chg_20d":-6.37,"pos_60d":3.6,"low_60d":8870.0,"high_60d":11475.0,"spark":[10605.0,10425.0,10455.0,10490.0,10215.0,9995.0,10145.0,9860.0,9825.0,9560.0,9975.0,9840.0,9550.0,9510.0,9500.0,9150.0,9170.0,9115.0,9195.0,9350.0,9400.0,9580.0,9495.0,9645.0,9575.0,9280.0,9160.0,9170.0,9215.0,9700.0,9620.0,9440.0,9495.0,9560.0,9550.0,9435.0,9465.0,9335.0,9220.0,9035.0,9055.0,8870.0,9020.0,9075.0,8965.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"C_FUT","icon":"🌽","name":"玉米期货","role":"主粮产销与饲料主底座","logic":"既关系主粮售粮行情，也是养殖饲料最核心的成本来源。","price":2163.0,"unit":"元/吨","jin_price":1.08,"jin_text":"约合 1.08 元/斤","chg_1d":0.56,"chg_5d":1.17,"chg_20d":-0.51,"pos_60d":27.5,"low_60d":2135.0,"high_60d":2237.0,"spark":[2195.0,2216.0,2211.0,2206.0,2183.0,2191.0,2186.0,2218.0,2212.0,2214.0,2217.0,2224.0,2215.0,2221.0,2234.0,2230.0,2227.0,2233.0,2227.0,2237.0,2195.0,2192.0,2187.0,2185.0,2174.0,2177.0,2189.0,2182.0,2173.0,2160.0,2158.0,2155.0,2170.0,2164.0,2167.0,2160.0,2169.0,2176.0,2162.0,2138.0,2135.0,2143.0,2148.0,2139.0,2163.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低震荡","cycle_tone":"neutral","cycle_note":"价格处在近三个月中下沿，整体偏温和整理。"},{"key":"M_FUT","icon":"🫘","name":"豆粕期货","role":"蛋白饲料成本风向","logic":"受南美与北美大豆产区天气及进口节奏牵引，直接影响猪鸡牛饲料价。","price":2873.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":-0.76,"chg_5d":-9.25,"chg_20d":-7.47,"pos_60d":0.0,"low_60d":2873.0,"high_60d":3479.0,"spark":[3361.0,3373.0,3316.0,3281.0,3287.0,3267.0,3243.0,3249.0,3276.0,3230.0,3200.0,3208.0,3161.0,3183.0,3198.0,3147.0,3114.0,3121.0,3079.0,3075.0,3086.0,3139.0,3131.0,3147.0,3105.0,3081.0,3086.0,3074.0,3071.0,3122.0,3130.0,3104.0,3126.0,3183.0,3197.0,3206.0,3240.0,3233.0,3189.0,3166.0,3157.0,2930.0,2934.0,2896.0,2873.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"UR_FUT","icon":"🌱","name":"尿素期货","role":"化肥农资成本锚","logic":"受煤炭与天然气原料及春耕秋肥需求驱动，提前映照氮肥农资价格方向。","price":1776.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":0.85,"chg_5d":3.62,"chg_20d":2.48,"pos_60d":79.2,"low_60d":1658.0,"high_60d":1807.0,"spark":[1698.0,1667.0,1658.0,1676.0,1694.0,1689.0,1684.0,1682.0,1679.0,1687.0,1686.0,1694.0,1716.0,1736.0,1738.0,1741.0,1738.0,1741.0,1736.0,1732.0,1745.0,1742.0,1747.0,1747.0,1733.0,1709.0,1705.0,1712.0,1711.0,1709.0,1711.0,1726.0,1754.0,1767.0,1743.0,1738.0,1725.0,1712.0,1705.0,1714.0,1716.0,1722.0,1731.0,1752.0,1776.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"中位偏强","cycle_tone":"up","cycle_note":"价格运行在近三个月中上沿，趋势延续性较好。"},{"key":"JD_FUT","icon":"🥚","name":"鸡蛋期货","role":"蛋鸡存栏与消费季节风向","logic":"紧贴终端菜篮子与节日备货周期，对产销盈亏反应敏捷。","price":2822.0,"unit":"元/500千克","jin_price":2.82,"jin_text":"约合 2.82 元/斤","chg_1d":1.4,"chg_5d":-8.05,"chg_20d":-11.98,"pos_60d":5.4,"low_60d":2761.0,"high_60d":3885.0,"spark":[3572.0,3426.0,3336.0,3332.0,3302.0,3194.0,3257.0,3247.0,3302.0,3305.0,3276.0,3341.0,3377.0,3478.0,3564.0,3551.0,3591.0,3542.0,3462.0,3441.0,3488.0,3575.0,3294.0,3297.0,3206.0,3263.0,3219.0,3211.0,3186.0,3176.0,3176.0,3176.0,3183.0,3188.0,3199.0,3133.0,3139.0,3151.0,3138.0,3069.0,3088.0,2761.0,2761.0,2794.0,2822.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"Y_FUT","icon":"🫒","name":"豆油期货","role":"食用油与油料压榨风向","logic":"与国际大豆供给和国内餐饮消费直接联动。","price":8303.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":-0.3,"chg_5d":-0.56,"chg_20d":-5.38,"pos_60d":3.9,"low_60d":8270.0,"high_60d":9125.0,"spark":[8949.0,9026.0,8854.0,8844.0,8869.0,8899.0,8914.0,8970.0,9125.0,9092.0,8884.0,9006.0,8901.0,9012.0,9016.0,8938.0,8817.0,8763.0,8691.0,8657.0,8690.0,8776.0,8771.0,8793.0,8775.0,8591.0,8528.0,8453.0,8420.0,8429.0,8489.0,8414.0,8477.0,8347.0,8347.0,8347.0,8469.0,8455.0,8343.0,8350.0,8270.0,8272.0,8411.0,8321.0,8303.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"P_FUT","icon":"🌴","name":"棕榈油期货","role":"国际植物油先行锚","logic":"受东南亚主产区产量和出口政策影响，常带动国内油脂板块同步波动。","price":8920.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":0.54,"chg_5d":0.15,"chg_20d":-0.99,"pos_60d":37.5,"low_60d":8216.0,"high_60d":10095.0,"spark":[9625.0,9733.0,9446.0,9474.0,9473.0,9592.0,9648.0,9556.0,9561.0,9517.0,9253.0,9321.0,9090.0,9271.0,9298.0,9216.0,8975.0,8859.0,8722.0,8583.0,8729.0,8854.0,8997.0,8961.0,9009.0,8794.0,8606.0,8438.0,8336.0,8251.0,8311.0,8216.0,8322.0,8508.0,8900.0,8818.0,9089.0,8989.0,8874.0,8907.0,8656.0,8606.0,8900.0,8838.0,8920.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低震荡","cycle_tone":"neutral","cycle_note":"价格处在近三个月中下沿，整体偏温和整理。"},{"key":"AP_FUT","icon":"🍎","name":"苹果期货","role":"果品产销与冷库出货","logic":"反映主产区天气、入库库存与节假日走货强弱。","price":4949.0,"unit":"元/吨","jin_price":2.47,"jin_text":"约合 2.47 元/斤","chg_1d":2.85,"chg_5d":1.21,"chg_20d":-19.91,"pos_60d":5.9,"low_60d":4793.0,"high_60d":7436.0,"spark":[6744.0,6242.0,6121.0,5998.0,5881.0,5846.0,5984.0,5704.0,5725.0,5542.0,5478.0,5582.0,5527.0,5887.0,5757.0,5586.0,5647.0,5841.0,6004.0,5860.0,5901.0,5964.0,6201.0,6244.0,6179.0,6116.0,6006.0,5656.0,5666.0,6043.0,5994.0,5989.0,6282.0,6272.0,6139.0,5399.0,5370.0,5351.0,5165.0,4890.0,4868.0,4793.0,4805.0,4817.0,4949.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位企稳","cycle_tone":"up","cycle_note":"处于近三个月偏低区间，近期出现止跌回暖信号。"},{"key":"CF_FUT","icon":"☁️","name":"棉花期货","role":"经济作物与纺织上游","logic":"综合反映产区单产预期、国储节奏及国内外纺织订单冷暖。","price":15325.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":0.0,"chg_5d":-0.97,"chg_20d":-1.22,"pos_60d":17.0,"low_60d":15140.0,"high_60d":16230.0,"spark":[15865.0,15975.0,15835.0,15850.0,15790.0,15660.0,15785.0,15780.0,15855.0,15615.0,15295.0,15270.0,15195.0,15315.0,15210.0,15160.0,15235.0,15390.0,15385.0,15375.0,15370.0,15450.0,15535.0,15555.0,15515.0,15565.0,15495.0,15525.0,15455.0,15400.0,15430.0,15370.0,15465.0,15555.0,15610.0,15690.0,15725.0,15625.0,15635.0,15475.0,15530.0,15140.0,15250.0,15245.0,15325.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"SR_FUT","icon":"🍬","name":"白糖期货","role":"食糖榨季与外盘联动","logic":"受国内产糖节奏与巴西、印度外盘糖价共同牵引。","price":5212.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":0.17,"chg_5d":1.78,"chg_20d":2.22,"pos_60d":37.2,"low_60d":5029.0,"high_60d":5521.0,"spark":[5521.0,5456.0,5382.0,5408.0,5379.0,5383.0,5389.0,5383.0,5357.0,5317.0,5273.0,5278.0,5267.0,5263.0,5224.0,5230.0,5242.0,5246.0,5215.0,5183.0,5195.0,5186.0,5187.0,5146.0,5099.0,5100.0,5121.0,5081.0,5056.0,5029.0,5114.0,5103.0,5170.0,5217.0,5212.0,5196.0,5172.0,5211.0,5143.0,5121.0,5129.0,5170.0,5188.0,5152.0,5212.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低转暖","cycle_tone":"up","cycle_note":"价格重心仍在三个月中下沿，短期动量有所回升。"},{"key":"ETF_159825.SZ","icon":"🌾","name":"农业板块 ETF","role":"A股种业与养殖龙头温度","logic":"汇集种业、饲料与大型养殖上市公司，反映资本市场对农业景气的整体定价。","price":0.735,"unit":"元","jin_price":null,"jin_text":"","chg_1d":0.68,"chg_5d":3.52,"chg_20d":0.41,"pos_60d":88.5,"low_60d":0.689,"high_60d":0.741,"spark":[0.713,0.709,0.689,0.704,0.709,0.709,0.716,0.706,0.709,0.706,0.701,0.694,0.696,0.691,0.702,0.72,0.723,0.734,0.736,0.733,0.728,0.721,0.72,0.73,0.732,0.726,0.72,0.712,0.707,0.716,0.715,0.701,0.695,0.702,0.704,0.703,0.701,0.701,0.699,0.71,0.723,0.718,0.73,0.73,0.735],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"高位强势","cycle_tone":"warn","cycle_note":"已处在近三个月高位区间且短期涨幅较快，需防高位波动与获利回吐。"}],"macro_life":[{"key":"BRENT","icon":"⛽","name":"国际布伦特原油","role":"全球能源与通胀总开关","logic":"油价趋势直接牵动国内成品油、农机柴油、物流运费与化工原料成本。","price":85.54,"unit":"美元/桶","jin_price":null,"jin_text":"","chg_1d":0.91,"chg_5d":-4.48,"chg_20d":-6.76,"pos_60d":3.7,"low_60d":84.46,"high_60d":113.4,"spark":[106.2,106.1,105.64,109.64,109.15,109.01,109.9,112.96,112.08,110.17,109.67,110.66,111.51,113.4,104.17,104.23,94.55,99.32,97.92,92.26,91.96,92.58,95.95,96.29,91.74,93.43,91.43,92.58,92.48,86.7,88.35,90.7,91.7,90.74,90.62,94.76,95.76,92.89,90.75,89.55,90.75,90.0,89.56,84.46,85.54],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"SC_CRUDE","icon":"🛢️","name":"上海原油期货","role":"国内能源化工定价中枢","logic":"叠加国际油价与汇率变化，传导至国内炼化与成品油调价窗口。","price":546.4,"unit":"元/桶","jin_price":null,"jin_text":"","chg_1d":0.31,"chg_5d":-9.45,"chg_20d":-11.98,"pos_60d":0.0,"low_60d":546.4,"high_60d":904.7,"spark":[727.9,742.4,712.8,711.8,713.6,727.2,716.5,713.4,724.9,728.1,733.7,733.4,730.8,742.4,729.5,698.2,681.6,624.3,644.0,624.0,583.2,591.9,599.9,625.5,620.8,581.4,576.1,585.9,591.0,586.0,571.1,573.8,593.3,602.4,598.1,605.2,625.8,618.1,600.6,603.4,584.6,579.9,581.5,558.2,546.4],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"PE_FUT","icon":"🧪","name":"塑料 PE 期货","role":"农膜与包装塑料上游","logic":"原油下游核心石化品，关系大棚膜、灌溉管材与日用塑料成本。","price":8333.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":-0.66,"chg_5d":-4.78,"chg_20d":-0.45,"pos_60d":29.4,"low_60d":7807.0,"high_60d":9596.0,"spark":[8865.0,8949.0,8789.0,8663.0,8612.0,8726.0,8640.0,8725.0,8841.0,9149.0,9256.0,9353.0,9363.0,9558.0,9596.0,9550.0,9400.0,8838.0,8792.0,8584.0,8276.0,8394.0,8368.0,8578.0,8371.0,8125.0,8002.0,7918.0,7961.0,7858.0,7807.0,7859.0,8251.0,8331.0,8576.0,8835.0,8768.0,8910.0,8723.0,8751.0,8736.0,8646.0,8740.0,8549.0,8333.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低震荡","cycle_tone":"neutral","cycle_note":"价格处在近三个月中下沿，整体偏温和整理。"},{"key":"SH_AU","icon":"🥇","name":"国内沪金","role":"避险保值与抗通胀锚","logic":"地缘波动加大或降息周期临近时往往走强，是观察全球避险情绪的直观标尺。","price":793.98,"unit":"元/克","jin_price":null,"jin_text":"","chg_1d":-0.77,"chg_5d":-1.87,"chg_20d":-4.4,"pos_60d":18.9,"low_60d":757.4,"high_60d":951.38,"spark":[907.02,896.64,893.6,901.82,902.42,892.06,886.78,881.46,864.36,862.58,861.16,867.4,867.26,855.18,836.76,841.8,867.46,887.54,869.86,882.76,885.12,873.3,852.5,839.0,830.56,834.66,814.32,804.32,768.56,780.8,780.42,757.4,767.62,785.84,785.7,782.68,775.36,791.62,784.26,809.12,814.68,808.2,814.5,789.66,793.98],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"CN10Y_ETF","icon":"🏛️","name":"十年国债 ETF","role":"国内无风险利率风向","logic":"国债走强通常意味着市场利率下行、资金面偏宽松，稳健资产受青睐。","price":136.95,"unit":"元","jin_price":null,"jin_text":"","chg_1d":0.12,"chg_5d":0.36,"chg_20d":1.11,"pos_60d":100.0,"low_60d":134.73,"high_60d":136.95,"spark":[135.07,135.14,135.19,135.21,135.18,135.5,135.43,135.41,135.36,135.43,135.56,135.57,135.67,135.33,135.47,135.71,135.78,135.88,136.13,136.12,136.05,135.91,135.97,135.89,135.44,135.77,135.93,136.08,136.02,135.95,136.04,135.83,135.93,135.67,136.03,136.26,136.33,136.32,136.29,136.46,136.54,136.54,136.73,136.78,136.95],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"高位震荡","cycle_tone":"warn","cycle_note":"价格位于近三个月高位区，高位换手常见，留意供需边际变化。"},{"key":"BANK_ETF","icon":"🏦","name":"银行红利 ETF","role":"高股息稳健底仓温度","logic":"波动相对温和，常在市场震荡或防守阶段成为资金避风港。","price":0.896,"unit":"元","jin_price":null,"jin_text":"","chg_1d":-0.67,"chg_5d":-1.21,"chg_20d":-2.29,"pos_60d":67.0,"low_60d":0.833,"high_60d":0.927,"spark":[0.864,0.865,0.863,0.864,0.877,0.866,0.862,0.863,0.849,0.864,0.876,0.872,0.887,0.893,0.885,0.88,0.874,0.871,0.877,0.885,0.889,0.882,0.885,0.897,0.917,0.916,0.914,0.915,0.926,0.916,0.923,0.921,0.927,0.913,0.902,0.906,0.903,0.9,0.91,0.907,0.9,0.897,0.901,0.902,0.896],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"中位整固","cycle_tone":"neutral","cycle_note":"位于近三个月中上沿，短期进入横盘消化阶段。"},{"key":"RB_FUT","icon":"🏗️","name":"螺纹钢期货","role":"基建与工地开工温度计","logic":"反映国内基建与施工项目活跃度，也能侧面印证用工与实体需求。","price":2948.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":-0.07,"chg_5d":-2.58,"chg_20d":-2.19,"pos_60d":0.0,"low_60d":2948.0,"high_60d":3126.0,"spark":[3089.0,3073.0,3071.0,3074.0,3068.0,3070.0,3081.0,3059.0,3047.0,3037.0,3040.0,3043.0,3056.0,3030.0,3007.0,2991.0,3008.0,3042.0,3038.0,3037.0,3036.0,3045.0,3024.0,3035.0,3014.0,2965.0,2977.0,2983.0,2999.0,3004.0,3028.0,3062.0,3070.0,3077.0,3046.0,3052.0,3053.0,3052.0,3043.0,3026.0,3028.0,3026.0,2995.0,2969.0,2948.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"},{"key":"SH_CU","icon":"⚡","name":"沪铜期货","role":"全球制造业景气晴雨表","logic":"电网、家电、新能源与工业制造都离不开铜，常领先反映经济冷暖。","price":90350.0,"unit":"元/吨","jin_price":null,"jin_text":"","chg_1d":-1.41,"chg_5d":-3.45,"chg_20d":-13.2,"pos_60d":10.3,"low_60d":87950.0,"high_60d":111320.0,"spark":[110990.0,111080.0,108940.0,109860.0,109770.0,109550.0,108780.0,107590.0,107900.0,108110.0,108390.0,109200.0,108660.0,108050.0,107810.0,106090.0,106170.0,106410.0,104260.0,105500.0,105460.0,105820.0,104950.0,105150.0,104090.0,103510.0,97920.0,94720.0,92400.0,92350.0,92410.0,87950.0,89300.0,93660.0,92620.0,92590.0,93470.0,94690.0,91540.0,93580.0,94220.0,93750.0,93950.0,92180.0,90350.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处于近三个月偏低区间，向下空间相对受成本制约，仍在筑底阶段。"}]},"news":{"all":[{"event_id":"ev_20deff13c04f5d9d","bucket":"agri","summary":"农业农村部启动应对超强厄尔尼诺夺农业丰收行动，发布10个防灾减灾技术意见并派14个工作组赴一线","url":"https://api3.cls.cn/share/article/2561759?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["10个防灾减灾技术意见","14个工作组","300天"],"time":"12-14 19:32"},{"event_id":"ev_db65cf33e14d29c7","bucket":"macro","summary":"美国3-Year Note国债拍卖需求强劲：中标利率4.819%，投标倍数2.74（近期均值2.64），间接投标70.2%（均值61.8%）","url":"https://www.treasurydirect.gov/auctions/announcements-data-results?er_fact=treasury_auction%3A91282CSB8%3A2026-12-07","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["中标利率4.819%","投标倍数2.74（近期均值2.64）","间接投标70.2%（均值61.8%）"],"time":"12-14 20:02"},{"event_id":"ev_8f79557c6cf9d1b4","bucket":"commodity","summary":"沪铝期货主力al2702 2026-12-14 大跌-2.61%，收18860","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3ASHFE%3AAL%3A2026-12-14","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["-2.61%","收18860"],"time":"12-14 15:03"},{"event_id":"ev_10d05df22c95c872","bucket":"market","summary":"500ETF(510500.SH) 2026-12-11 份额净申购2.21亿份（+1.53%）","url":"https://www.cninfo.com.cn/new/disclosure/stock?er_fact=etf_share_change%3A510500.SH%3A2026-12-11&stockCode=510500","source_tier":"一手官方","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["+1.53%","2.21亿份"],"time":"12-14 17:42"},{"event_id":"ev_07c73d9145da0091","bucket":"agri","summary":"国家统计局数据显示，12月上旬生猪（外三元）价格9.7元/千克，环比下降3%","url":"https://wallstreetcn.com/livenews/3214576","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":false,"key_numbers":["9.7元/千克","环比下降3%","50种重要生产资料"],"time":"12-14 16:03"},{"event_id":"ev_2ad725d433b2c9e6","bucket":"macro","summary":"美国财政部发布涉俄第55G号及第115E号通用许可证，允许部分萨哈林2号项目相关服务持续至2027年6月18日。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecpyh7745392.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["55G","115E","2027年6月18日"],"time":"12-14 23:32"},{"event_id":"ev_4b48a203d65d0082","bucket":"commodity","summary":"韩国央行购买350公斤本土精炼黄金，为1967年以来首次，黄金储备增至104.75吨。","url":"https://api3.cls.cn/share/article/2561594?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["350公斤","104.75吨","1967年"],"time":"12-14 17:32"},{"event_id":"ev_3d3c60304afe86ca","bucket":"market","summary":"欧盟理事会发布公报，决定制裁伊朗3名个人和1个实体，指其应对欧盟境内重大网络攻击负责。","url":"https://wallstreetcn.com/livenews/3214993","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["3名个人","1个实体"],"time":"12-14 22:18"},{"event_id":"ev_a6b6fa5b889a118c","bucket":"agri","summary":"2026年北京粮食播种面积147.0万亩同比降0.9%，总产量62.6万吨同比增5.0%，单产426.0公斤/亩同比增6.0%。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4719682.d.html","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":false,"key_numbers":["147.0万亩","0.9%","62.6万吨"],"time":"12-14 15:46"},{"event_id":"ev_818c505d3b1d9466","bucket":"macro","summary":"财政部、海关总署、税务总局公告调整消费税征收环节等事项，5个品目征收环节后移。","url":"https://finance.eastmoney.com/a/202612143955013478.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["5个品目"],"time":"12-14 23:16"},{"event_id":"ev_2bfe116de890c984","bucket":"commodity","summary":"甘肃白银会宁县5.8级地震已致66人受伤，省卫健委调派42个救护车组、126名救援人员并组织专家救治。","url":"https://finance.eastmoney.com/a/202612143954469234.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["5.8级","66人","42个救护车组"],"time":"12-14 09:17"},{"event_id":"ev_b84457f19cdc4607","bucket":"market","summary":"厄瓜多尔政府13日宣布，因超强厄尔尼诺影响，全国24个省进入为期90天的卫生紧急状态。","url":"https://wallstreetcn.com/livenews/3214968","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["24个省","90天"],"time":"12-14 21:16"},{"event_id":"ev_4fb9e612c111fb9c","bucket":"agri","summary":"财政部会同农业农村部下达5.23亿元农业生产防灾救灾资金，支持内蒙古等8个牧区省份储备越冬饲草料","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4693326.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":false,"key_numbers":["5.23亿元","8个牧区省（自治区）"],"time":"12-14 15:33"},{"event_id":"ev_7a33ae07db00befc","bucket":"macro","summary":"财政部等三部门公告，自2027年1月1日起调整小汽车、摩托车、珠宝等部分消费品消费税征收环节、税目和税率。","url":"https://finance.eastmoney.com/a/202612143954687244.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["2027年1月1日"],"time":"12-14 22:18"}],"agri":[{"event_id":"ev_20deff13c04f5d9d","bucket":"agri","summary":"农业农村部启动应对超强厄尔尼诺夺农业丰收行动，发布10个防灾减灾技术意见并派14个工作组赴一线","url":"https://api3.cls.cn/share/article/2561759?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["10个防灾减灾技术意见","14个工作组","300天"],"time":"12-14 19:32"},{"event_id":"ev_07c73d9145da0091","bucket":"agri","summary":"国家统计局数据显示，12月上旬生猪（外三元）价格9.7元/千克，环比下降3%","url":"https://wallstreetcn.com/livenews/3214576","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":false,"key_numbers":["9.7元/千克","环比下降3%","50种重要生产资料"],"time":"12-14 16:03"},{"event_id":"ev_a6b6fa5b889a118c","bucket":"agri","summary":"2026年北京粮食播种面积147.0万亩同比降0.9%，总产量62.6万吨同比增5.0%，单产426.0公斤/亩同比增6.0%。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4719682.d.html","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":false,"key_numbers":["147.0万亩","0.9%","62.6万吨"],"time":"12-14 15:46"},{"event_id":"ev_4fb9e612c111fb9c","bucket":"agri","summary":"财政部会同农业农村部下达5.23亿元农业生产防灾救灾资金，支持内蒙古等8个牧区省份储备越冬饲草料","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4693326.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":false,"key_numbers":["5.23亿元","8个牧区省（自治区）"],"time":"12-14 15:33"},{"event_id":"ev_3905106ee2a003bc","bucket":"agri","summary":"农业农村部监测显示，12月14日全国农产品批发市场猪肉均价15.36元/公斤，较上周五上涨2.3%。","url":"https://api3.cls.cn/share/article/2561227?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":false,"key_numbers":["15.36元/公斤","2.3%","116.01"],"time":"12-14 14:32"},{"event_id":"ev_301ee1ec9fc2f309","bucket":"agri","summary":"印度外贸总局允许免税进口原糖至2027年7月，原糖期货一度涨4.8%至18.41美分/磅","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4665158.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["4.8%","18.41美分/磅","2027年7月"],"time":"12-14 19:48"},{"event_id":"ev_85db2598f4d4532d","bucket":"agri","summary":"中央财办称将持续提升粮食、能源资源、重要产业链供应链安全保障能力，掌握经济安全主动权。","url":"https://wallstreetcn.com/livenews/3214790","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":[],"time":"12-14 17:18"},{"event_id":"ev_eacc23596b26e532","bucket":"agri","summary":"国家粮食和物资储备局按应急管理部调令向河南、湖北、湖南调运1.5万件中央救灾物资。","url":"https://wallstreetcn.com/livenews/3214471","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["1.5万件"],"time":"12-13 21:02"}],"macro":[{"event_id":"ev_db65cf33e14d29c7","bucket":"macro","summary":"美国3-Year Note国债拍卖需求强劲：中标利率4.819%，投标倍数2.74（近期均值2.64），间接投标70.2%（均值61.8%）","url":"https://www.treasurydirect.gov/auctions/announcements-data-results?er_fact=treasury_auction%3A91282CSB8%3A2026-12-07","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["中标利率4.819%","投标倍数2.74（近期均值2.64）","间接投标70.2%（均值61.8%）"],"time":"12-14 20:02"},{"event_id":"ev_2ad725d433b2c9e6","bucket":"macro","summary":"美国财政部发布涉俄第55G号及第115E号通用许可证，允许部分萨哈林2号项目相关服务持续至2027年6月18日。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecpyh7745392.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["55G","115E","2027年6月18日"],"time":"12-14 23:32"},{"event_id":"ev_818c505d3b1d9466","bucket":"macro","summary":"财政部、海关总署、税务总局公告调整消费税征收环节等事项，5个品目征收环节后移。","url":"https://finance.eastmoney.com/a/202612143955013478.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["5个品目"],"time":"12-14 23:16"},{"event_id":"ev_7a33ae07db00befc","bucket":"macro","summary":"财政部等三部门公告，自2027年1月1日起调整小汽车、摩托车、珠宝等部分消费品消费税征收环节、税目和税率。","url":"https://finance.eastmoney.com/a/202612143954687244.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["2027年1月1日"],"time":"12-14 22:18"},{"event_id":"ev_66390463ad81fc5f","bucket":"macro","summary":"财政部、应急管理部紧急拨付1.4亿元中央自然灾害救灾资金，支持甘肃、宁夏地震应急抢险救灾和受灾群众救助。","url":"https://api3.cls.cn/share/article/2561113?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":true,"key_numbers":["1.4亿元"],"time":"12-14 12:31"},{"event_id":"ev_69f3f218ad1b8a2f","bucket":"macro","summary":"美联储卡什卡利表示，各地区联储银行行长未收到特朗普的邮件。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyt1941368.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":[],"time":"12-14 00:17"},{"event_id":"ev_19a3a2f5eafb847c","bucket":"macro","summary":"美国2026年11月CPI同比：公布3.68%","url":"https://www.bls.gov/cpi?er_fact=macro_release%3AUS_CPI_YOY%3A2026%E5%B9%B411%E6%9C%88","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["CPI同比3.68%"],"time":"12-14 20:02"},{"event_id":"ev_39a620fad2fd3c55","bucket":"macro","summary":"香港交易所宣布将于2027年3月推出港元兑人民币（香港）期货。","url":"https://www.hkex.com.hk/News/News-Release/2026/2612142news?sc_lang=zh-HK","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["2027年3月"],"time":"12-14 16:46"}],"commodity":[{"event_id":"ev_8f79557c6cf9d1b4","bucket":"commodity","summary":"沪铝期货主力al2702 2026-12-14 大跌-2.61%，收18860","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3ASHFE%3AAL%3A2026-12-14","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["-2.61%","收18860"],"time":"12-14 15:03"},{"event_id":"ev_4b48a203d65d0082","bucket":"commodity","summary":"韩国央行购买350公斤本土精炼黄金，为1967年以来首次，黄金储备增至104.75吨。","url":"https://api3.cls.cn/share/article/2561594?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["350公斤","104.75吨","1967年"],"time":"12-14 17:32"},{"event_id":"ev_2bfe116de890c984","bucket":"commodity","summary":"甘肃白银会宁县5.8级地震已致66人受伤，省卫健委调派42个救护车组、126名救援人员并组织专家救治。","url":"https://finance.eastmoney.com/a/202612143954469234.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["5.8级","66人","42个救护车组"],"time":"12-14 09:17"},{"event_id":"ev_d9c8942391b211d4","bucket":"commodity","summary":"商品期货收盘，瓶片、甲醇主力跌停，聚乙烯、聚丙烯、对二甲苯跌超5%，碳酸锂涨超4%。","url":"https://wallstreetcn.com/livenews/3214692","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":true,"key_numbers":["5%","4%","3%"],"time":"12-14 15:18"},{"event_id":"ev_037f4e110ecd2780","bucket":"commodity","summary":"燃料油期货主力fu2701 2026-12-11 大跌-4.97%，收3766","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3ASHFE%3AFU%3A2026-12-11","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["-4.97%","收3766"],"time":"12-14 15:03"},{"event_id":"ev_b700a2abfe0cbba2","bucket":"commodity","summary":"印度西孟加拉邦阿散索尔附近一座煤矿发生爆炸，约40名矿工被困井下，正等待安全撤离。","url":"https://finance.eastmoney.com/a/202612143954502150.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["约40名矿工","12月13日晚"],"time":"12-14 10:03"},{"event_id":"ev_08c6bab090f4bd36","bucket":"commodity","summary":"伊拉克石油部长否认伊拉克打算退出欧佩克，称该说法毫无依据，并表示正与欧佩克磋商提高日均产量配额。","url":"https://api3.cls.cn/share/article/2561052?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":[],"time":"12-14 11:17"},{"event_id":"ev_dbb282ce59405675","bucket":"commodity","summary":"美国银行研报显示，11月美国户均银行卡支出同比增长5.2%，剔除汽油后增长4.7%，低收入家庭增速5.9%领先。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecisf4667512.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":false,"key_numbers":["5.2%","4.7%","5.9%"],"time":"12-14 22:50"}],"market":[{"event_id":"ev_10d05df22c95c872","bucket":"market","summary":"500ETF(510500.SH) 2026-12-11 份额净申购2.21亿份（+1.53%）","url":"https://www.cninfo.com.cn/new/disclosure/stock?er_fact=etf_share_change%3A510500.SH%3A2026-12-11&stockCode=510500","source_tier":"一手官方","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["+1.53%","2.21亿份"],"time":"12-14 17:42"},{"event_id":"ev_3d3c60304afe86ca","bucket":"market","summary":"欧盟理事会发布公报，决定制裁伊朗3名个人和1个实体，指其应对欧盟境内重大网络攻击负责。","url":"https://wallstreetcn.com/livenews/3214993","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["3名个人","1个实体"],"time":"12-14 22:18"},{"event_id":"ev_b84457f19cdc4607","bucket":"market","summary":"厄瓜多尔政府13日宣布，因超强厄尔尼诺影响，全国24个省进入为期90天的卫生紧急状态。","url":"https://wallstreetcn.com/livenews/3214968","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["24个省","90天"],"time":"12-14 21:16"},{"event_id":"ev_97cd2383f6ab0a5b","bucket":"market","summary":"俄罗斯国防部宣布12月24日至26日在乌克兰停火。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecisf4592579.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["12月24日至26日"],"time":"12-14 21:02"},{"event_id":"ev_dd061e9fb0434985","bucket":"market","summary":"伊朗军队称第四艘油轮在霍尔木兹海峡以东限制区域触雷起火停航，当日已有三艘油轮同样触雷起火。","url":"https://api3.cls.cn/share/article/2561717?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["第四艘油轮","三艘油轮"],"time":"12-14 18:46"},{"event_id":"ev_9f2aa6a43c5d2a68","bucket":"market","summary":"上期所对一组实际控制关系账户日内开仓交易量超限采取限制开仓的监管措施。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxae3991100.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["第16条","1组"],"time":"12-14 17:02"},{"event_id":"ev_d0fe45de0f19e866","bucket":"market","summary":"2026-12-11 核心宽基ETF合计净申购约94.29亿元","url":"https://www.sse.com.cn/market/funddata/volumn/etfvolumn?er_fact=etf_flow_summary%3A%E6%A0%B8%E5%BF%83%E5%AE%BD%E5%9F%BAETF%3A2026-12-11","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["94.29亿元"],"time":"12-14 17:02"},{"event_id":"ev_891f860bfedd4ac3","bucket":"market","summary":"哥伦比亚贸工旅游部对原产于中国、马来西亚和印度尼西亚的无色浮法玻璃自主启动反倾销调查。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeawzz1687567.d.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["2026年12月2日","2026年第1113号","2025年3月26日至2026年3月25日"],"time":"12-14 16:46"}]},"site_guide":[{"id":"outlook","icon":"🔭","name":"宏观与趋势前瞻（当前页）","href":"./outlook.html","badge":"每日 2 分钟","gets":"看清四根宏观支柱（利率、能源、农牧民生、避险情绪）、未来 1 天到 3 个月的趋势推演、农副与大宗周期位置及未来 7 日大事日程。","best_for":"每天晨间或晚间浏览一次，把握大势方向与周期冷暖。"},{"id":"index","icon":"🧭","name":"双市场实时总览","href":"./index.html","badge":"盘面全景","gets":"一眼看懂 A 股与美股当天天气、7 大宏观板块双周期罗盘、31 个行业冷暖色块与热点词云。","best_for":"想查看具体行业今天涨跌、资金流向与消息面共振情况。"},{"id":"tracker","icon":"🌍","name":"世界宏观因果星图","href":"./tracker.html","badge":"因果传导","gets":"用连线图把全球央行利率、汇率、地缘局势、油金大宗到股市行业的传导路径一次看清，支持按时间轴回放。","best_for":"想知道“某条国际大新闻会一步步影响到哪个行业”。"},{"id":"chains","icon":"🧬","name":"深度产业链手册","href":"./chains.html","badge":"上下游拆解","gets":"按上中下游拆解原油化工、黄金金属、新能源车、算力科技等核心产业链，看清谁掌握定价权、谁受成本影响。","best_for":"想深入了解某条实体生意与上下游龙头的赚钱逻辑。"}],"channels":[{"group":"一手信息来源","icon":"🏛️","title":"官方政策与权威统计","where":"中国政府网、中国人民银行、国家统计局、农业农村部、巨潮资讯网（本站已每日自动同步汇总）","what":"第一时间核实降息降准、财政补贴、全国农产品批发监测价、物价 CPI 及上市公司正式公告，过滤转述失真。","watch":"只以官方全文与实际落地数字为准，避免被剪辑标题带偏节奏。"},{"group":"实体经营先行锚","icon":"🌾","title":"大宗商品与农副期货价格","where":"大连商品交易所（生猪/玉米/豆粕/豆油）、郑州商品交易所（尿素/棉花/白糖/苹果）、上海期货交易所（原油/金属）——本页已实时汇集","what":"期货汇聚了全国贸易商、加工厂与大户对未来供需的集体定价，往往比现货集市提前数周反映涨跌拐点，是极佳的产销与备货参考标尺。","watch":"把期货价格当作免费的“供需晴雨表”参考产销即可；期货交易自带高杠杆，实业参考与杠杆投机应严格分开。"},{"group":"实体稳健保障","icon":"🛡️","title":"政策性农业保险与正规涉农信贷","where":"当地村委/合作社对接的政策性农险机构、国有银行及本地农商行官方网点（如惠农贴息周转工具、部分地区的“保险+期货”价格险）","what":"用来对冲极端天气减产风险或主产农产品大幅跌价风险，以及在春耕、扩产周转时获取低成本合规资金。","watch":"办理业务只走银行与持牌机构正规柜台或官方 App，核清条款与利率。"},{"group":"大类资产坐标","icon":"💰","title":"四大常见金融配置渠道对比","where":"① 储蓄国债/银行定期（四大行、邮储、农商行，50万内受存款保险保障）；② 货币基金/活期现金管理；③ 银行积存金/标准投资金条/黄金ETF；④ 持牌券商宽基与行业指数ETF","what":"四类渠道分别对应“保本吃息、灵活备用、避险抗通胀、分享产业成长”四种功能，收益潜力与价格波动同向匹配。","watch":"先明确资金的使用期限与能承受的回撤，再选择匹配工具；只用长期闲余资金参与波动型资产。"}],"terms":[{"term":"降息 / 降准（LPR）","plain":"降低借钱利息或释放银行可贷资金。水放宽了，企业融资与居民借贷更轻松，通常对经济与股市偏暖。"},{"term":"CPI 与 PPI","plain":"CPI 是居民日常消费物价（菜肉粮油衣食住行），PPI 是工厂出厂品价格。两者温和回升代表经济有活力，持续低迷说明需求偏弱。"},{"term":"社融与 M2","plain":"衡量全社会新流向实体的资金总量。社融增速回升往往领先经济开工和股市回暖一到两个季度。"},{"term":"期货（先行价格）","plain":"约定未来几个月交割的商品价格。它反映大资金与产业链对未来供需的预期，常比当下现货更早出现拐点。"},{"term":"ETF（指数基金）","plain":"把一整个行业或大盘几十上百家公司打包成一只基金。相比单押一家公司，能大幅分散个股突发意外风险。"},{"term":"60 日位置分位","plain":"看当前价格处在过去约三个月最高价与最低价之间的什么位置：低于 30% 属于相对低位区间，高于 75% 属于相对高位区间。"},{"term":"十年期美债收益率","plain":"全球资金定价的“总锚”。它走高时全球资金成本变贵，对高估值科技股形成压制；回落时成长板块更容易舒展。"},{"term":"离岸人民币汇率","plain":"1 美元能换多少人民币。数字变小代表人民币升值、外资更愿意流入中国资产；数字变大代表人民币偏弱。"}]};
+    const DATA = {"schema_version":"outlook-v2","generated_at":"2026-12-14T23:43:23+08:00","date":"2026-12-14","briefing":{"cn_weather":{"icon":"☀️","label":"暖风偏多","tone":"up","hint":"好消息与盘面共振偏暖，热点主线清晰"},"us_weather":{"icon":"⛅","label":"结构分化","tone":"warn","hint":"消息面冷暖与真实涨跌存在温差，行情偏向局部热点轮动"},"summary":"今天 A 股整体偏【暖风偏多】（沪深300 +0.21%），实盘与资金亮点集中在 汽车(新能源车 +2.9%)、建筑装饰(铁路基建 +2.5%)；消息面承压或需留意避雷的方向主要是 轻工制造、钢铁。海外与宏观【结构分化】：美股纳斯达克 +1.01%、黄金 -1.2%、原油 +0.9%，重点关注「OPEC下调2026年全球石油需求增长预期」。","rule_summary":"今天 A 股整体偏【暖风偏多】（沪深300 +0.21%），实盘与资金亮点集中在 汽车(新能源车 +2.9%)、建筑装饰(铁路基建 +2.5%)；消息面承压或需留意避雷的方向主要是 轻工制造、钢铁。海外与宏观【结构分化】：美股纳斯达克 +1.01%、黄金 -1.2%、原油 +0.9%，重点关注「OPEC下调2026年全球石油需求增长预期」。","takeaways":[{"kind":"hot","icon":"🔥","title":"最热主线 · 汽车（+2.94%）","sub":"新能源车、整车与智能驾驶零件｜华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。"},{"kind":"risk","icon":"🛡️","title":"避雷焦点 · 大额订单 / 资本开支","sub":"NAND闪存价格持续下跌，三星、SK海力士、美光考虑削减资本支出并重估产能扩张。"},{"kind":"divergence","icon":"🔀","title":"最大反差 · 轻工制造（ETF +1.30%）","sub":"消息偏冷(-70)但实盘ETF涨+1.30%，警惕利空消化或资金抢跑"}],"disclaimer":"本页基于公开实时行情、官方统计公报与确定性规则自动整理，供宏观学习与趋势观察参考，不构成任何具体买卖建议。"},"pillars":[{"id":"monetary","num":"01","icon":"💧","title":"货币与利率（水的松紧）","question":"先看央行放水还是收水、借钱贵不贵","rule_method":"利率是所有资产定价的地基：利率下行（国债走强、美债回落）时，市场“活水”充裕，利好股市与企业扩产；利率飙升则抽紧估值。","status":"利率趋松","tone":"up","verdict":"海外美债利率出现回落，叠加国内偏松平稳的利率环境，整体资金成本对股市与实业较为友好。","metrics":[{"key":"CN10Y_ETF","label":"中国十年国债","price":136.95,"unit":"元","chg_1d":0.12,"chg_20d":1.11,"pos_60d":100.0},{"key":"US10Y","label":"10Y美债利率","price":4.895,"unit":"%","chg_1d":0.25,"chg_20d":-5.03,"pos_60d":12.2},{"key":"US_TLT","label":"美债长债TLT","price":81.84,"unit":"美元","chg_1d":0.08,"chg_20d":3.1,"pos_60d":92.2},{"key":"BANK_ETF","label":"银行红利ETF","price":0.896,"unit":"元","chg_1d":-0.67,"chg_20d":-2.29,"pos_60d":67.0}]},{"id":"fx","num":"02","icon":"🌐","title":"汇率与全球资金流向","question":"再看美元强弱、钱往哪边流","rule_method":"全球资金逐利流动：美元走弱、人民币走强时，外资更愿意配置港股、A股与大宗商品；美元走强则资金倾向回流美国。","status":"美元偏强","tone":"warn","verdict":"美元指数近一月上行 +2.2%，全球资金相对偏好美元资产，对新兴市场、港股及以美元计价的大宗商品略有压制。","metrics":[{"key":"DXY","label":"美元指数","price":105.89,"unit":"点","chg_1d":0.37,"chg_20d":2.23,"pos_60d":100.0},{"key":"USDCNH","label":"离岸人民币","price":6.6985,"unit":"","chg_1d":0.22,"chg_20d":0.51,"pos_60d":68.4},{"key":"HSTECH","label":"恒生科技","price":0.453,"unit":"元","chg_1d":2.49,"chg_20d":-5.23,"pos_60d":21.6},{"key":"HSI","label":"恒生指数","price":22332.4,"unit":"点","chg_1d":0.47,"chg_20d":null,"pos_60d":null}]},{"id":"economy","num":"03","icon":"🏭","title":"实体需求与通胀温度","question":"三看经济冷不冷、上游物价涨没涨","rule_method":"原油决定全球能源通胀成本，铜价反映全球制造业景气，螺纹钢反映国内基建施工——三者合看就能摸清实体经济的真实温度。","status":"通胀温和低位","tone":"up","verdict":"国际原油处在近三个月偏低位置（4%分位），全球输入性通胀压力较轻，为货币政策与实体企业利润留出较宽松空间；铜与螺纹钢走势则用于检验工业需求修复强度。","metrics":[{"key":"BRENT","label":"布伦特原油","price":85.54,"unit":"美元/桶","chg_1d":0.91,"chg_20d":-6.76,"pos_60d":3.7},{"key":"SH_CU","label":"沪铜（铜博士）","price":90350.0,"unit":"元/吨","chg_1d":-1.41,"chg_20d":-13.2,"pos_60d":10.3},{"key":"RB_FUT","label":"螺纹钢","price":2948.0,"unit":"元/吨","chg_1d":-0.07,"chg_20d":-2.19,"pos_60d":0.0},{"key":"SC_CRUDE","label":"国内原油","price":546.4,"unit":"元/桶","chg_1d":0.31,"chg_20d":-11.98,"pos_60d":0.0}]},{"id":"sentiment","num":"04","icon":"⚖️","title":"风险偏好与避险情绪","question":"四看资金在追求弹性还是躲进避风港","rule_method":"黄金走强、VIX 恐慌指数飙升往往说明资金在防守避险；大盘与科技股平稳共振则代表市场信心回暖、敢于布局成长。","status":"波动偏高·重位置","tone":"warn","verdict":"海外波动率略偏高（VIX 在 20 上方），市场对利空更敏感，宜重视低位安全边际而非追高。","metrics":[{"key":"SH_AU","label":"国内沪金","price":793.98,"unit":"元/克","chg_1d":-0.77,"chg_20d":-4.4,"pos_60d":18.9},{"key":"VIX","label":"VIX恐慌度","price":22.46,"unit":"点","chg_1d":-3.4,"chg_20d":-1.96,"pos_60d":38.1},{"key":"CSI300","label":"沪深300","price":3998.25,"unit":"点","chg_1d":0.21,"chg_20d":0.46,"pos_60d":15.5},{"key":"NDX","label":"纳斯达克","price":23826.5,"unit":"点","chg_1d":1.01,"chg_20d":-5.21,"pos_60d":24.3}]}],"chains":[{"num":"链条 01","title":"美债利率 ↔ 全球科技股与成长估值","steps":["10Y美债利率变动","全球资金折现成本变化","美股科技/半导体估值重估","次日传导至 A股科技与创新药"],"explanation":"科技成长公司赚的是未来的钱。当美债利率走低，未来利润折算到今天更值钱，成长股更容易上涨；利率走高则会压制高估值板块。","live_strip":"10Y美债 4.895 (+0.25%) · 纳指 23826.5 (+1.01%) · 费半 9318.74 (+1.65%)","href":"./tracker.html?view=macro_topic_us_liquidity"},{"num":"链条 02","title":"美元周期 ↔ 黄金、有色金属与港股 A 股","steps":["美元指数强弱切换","全球流动性松紧与汇率变化","国际黄金/铜价波动","港股与 A股资源/外资重仓板块联动"],"explanation":"国际黄金与铜都以美元标价。美元走弱就像“跷跷板另一头抬起”，既推升黄金与工业金属价格，也减轻人民币与新兴市场资金外流压力。","live_strip":"美元 105.89 (+0.37%) · 人民币 6.6985 (+0.22%) · 沪金 793.98 (-0.77%) · 沪铜 90350.0 (-1.41%)","href":"./tracker.html?view=macro_global"},{"num":"链条 03","title":"国内货币与财政 ↔ 社融信贷 → 内需与股市盈利","steps":["央行降息降准 + 财政补贴/发债","社融与 M2 增速企稳回升","实体开工与居民消费逐步修复","大盘盈利预期改善、红利向顺周期扩散"],"explanation":"观察中国宏观的经典顺序是“先看政策表态，再看社融有没有真放出来，最后看消费、地产与工业数据兑现”。社融通常领先股市和经济一到两个季度。","live_strip":"十年国债 136.95 (+0.12%) · 沪深300 3998.25 (+0.21%) · 银行红利 0.896 (-0.67%)","href":"./tracker.html?view=macro_topic_cn_policy"},{"num":"链条 04","title":"国际油价与地缘 ↔ 通胀预期 → 央行政策空间","steps":["产油国限产或地缘摩擦","原油及航运价格跳升","推高全球物价(CPI)与化工成本","利好上游资源，同时制约央行降息节奏"],"explanation":"原油是现代经济的血液。油价温和低位时，各国央行有底气降息稳经济；一旦油价暴涨引发二次通胀担忧，全球利率就会被迫维持高位。","live_strip":"布油 85.54 (+0.91%) · 国内原油 546.4 (+0.31%) · VIX恐慌 22.46 (-3.40%)","href":"./tracker.html?view=macro_topic_geopolitics"}],"cycle_clock":[{"stage":"第一阶段 · 复苏期","tag":"经济回暖 + 物价温和","tone":"up","features":"政策见效、工厂订单和消费开始回升，物价还很温和，央行不急于收紧资金。","asset_order":"股市（成长与制造业）通常占优 → 其次是信用债与商品","how_to_spot":"社融与 PMI 连续回升、CPI 温和低位、铜价与大盘同步转强。"},{"stage":"第二阶段 · 过热期","tag":"经济火热 + 物价抬升","tone":"warn","features":"需求旺盛到供不应求，能源与原材料全面涨价，通胀抬头，央行开始考虑收水防过热。","asset_order":"大宗商品（原油、有色、资源周期）最占优 → 股市分化","how_to_spot":"CPI/PPI 同步走高、原油与铜价站上高位、市场开始讨论加息或收紧。"},{"stage":"第三阶段 · 滞胀期","tag":"增长放缓 + 物价偏高","tone":"down","features":"成本高企而需求开始走弱，企业利润两头受挤，央行因物价偏高又不敢轻易大放水。","asset_order":"现金、黄金与高股息红利最抗跌 → 高估值成长股承压","how_to_spot":"经济增速放慢但油价/物价仍高、美债利率居高不下、黄金强势。"},{"stage":"第四阶段 · 衰退期","tag":"需求偏弱 + 物价回落","tone":"info","features":"消费投资降温、物价下行，央行开始降息降准托底，市场资金成本逐步走低。","asset_order":"国债（债券）率先走牛 → 随后股市在低位等待政策拐点","how_to_spot":"国债上涨（利率下行）、商品普跌、央行密集释放降息降准与财政托底信号。"}],"horizons":{"short_term":{"title":"短期 1～3 天 · 看催化与外盘节奏","method":"短线走势看三步：① 隔夜美股与美债是顺风还是逆风；② 当天有没有超预期的政策、数据或行业催化；③ 过去 5 天是否涨得过急——短期连涨后往往容易震荡消化。","gate_label":"海外顺风（外盘配合进攻）","gate_tone":"bull","gate_tape":"纳指 +1.01% · 标普 +0.64% · VIX 22.5(-3.4%) · 10Y美债 +0.25% · 布油 +0.9%","verdict":"外盘顺风配合，国内主线更容易延续。 眼下关注度相对靠前的方向在「新能源、电力与汽车」与「金融地产与红利底仓」。","focus_list":[{"id":"cn_new_energy_auto","icon":"⚡","name":"新能源、电力与汽车","plain":"锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用","etf_name":"新能源ETF","etf_1d":1.1,"etf_5d":2.05,"pos_60d":15.6,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。"},{"id":"cn_fin_dividend_infra","icon":"🏦","name":"金融地产与红利底仓","plain":"高股息银行 · 券商保险 · 地产建材 · 交运红利基建","etf_name":"银行ETF","etf_1d":-0.67,"etf_5d":-1.21,"pos_60d":67.0,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"香港财库局陈浩濂称，“绿色和可持续金融资助计划”截至12月10日已资助736笔绿色债务工具，总值超2100亿美元。"},{"id":"cn_tech_ai","icon":"💻","name":"硬科技与 AI 算力","plain":"芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用","etf_name":"电子ETF","etf_1d":-0.65,"etf_5d":-0.13,"pos_60d":17.9,"crowded":false,"tier_label":"热度居前","tone":"bull","lead":"据报道苹果印度供应链伙伴塔塔电子与富士康互挖技术员工，已造成产品出货延误。"}],"caution_list":[{"id":"cn_mfg_robot_defense","icon":"🤖","name":"高端制造、机器人与军工","tag":"消息偏冷承压","reason":"近期消息面偏冷或受外盘压制，宜保持耐心等待企稳信号。"},{"id":"cn_resources_commodities","icon":"⛏️","name":"资源周期与黄金大宗","tag":"消息偏冷承压","reason":"近期消息面偏冷或受外盘压制，宜保持耐心等待企稳信号。"}]},"medium_term":{"title":"中期 1～2 周 · 看位置赔率与行业轮动","method":"单日消息消化之后，决定一两周走势的核心是“位置高低 + 持续主线”：处在近三个月低位且利好持续累积的板块，空间更从容；高位反复放消息却滞涨的方向需要多留一份冷静。","verdict":"未来一两周维度，趋势与位置配合相对占优的方向在「新能源、电力与汽车」与「硬科技与 AI 算力」，且均处在近三个月相对偏低区间，赔率更具缓冲。","sectors":[{"id":"cn_new_energy_auto","icon":"⚡","name":"新能源、电力与汽车","plain":"锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用","etf_name":"新能源ETF","primary_etf":"516160.SH","etf_1d":1.1,"etf_5d":2.05,"pos_60d":15.6,"pos_label":"低位区间","swing_tier":"primary","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化偏暖：大板块综合催化 +56.4（今日新鲜净分 +80.3）","冷门异动：汽车今日热度较过去均值放大 2.3×（⚡ 热度异动）"],"top_event":"华为云称中国TOP30车企中95%已选择华为云，承载联网车辆超7000万，云端算力超65EFLOPS。","chains":[{"id":"new_energy_ev_chain","icon":"🔋","short_name":"新能源与智驾链"}]},{"id":"cn_tech_ai","icon":"💻","name":"硬科技与 AI 算力","plain":"芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用","etf_name":"电子ETF","primary_etf":"159997.SZ","etf_1d":-0.65,"etf_5d":-0.13,"pos_60d":17.9,"pos_label":"低位区间","swing_tier":"watch","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化偏暖：大板块综合催化 +45.5（今日新鲜净分 +68.2）","冷门异动：电子今日热度较过去均值放大 2.5×（⚡ 热度异动）"],"top_event":"据报道苹果印度供应链伙伴塔塔电子与富士康互挖技术员工，已造成产品出货延误。","chains":[{"id":"nvidia_ai_chain","icon":"🟢","short_name":"英伟达 AI 算力链"},{"id":"ai_tech_chain","icon":"💻","short_name":"科技与 AI 链"}]},{"id":"cn_healthcare_bio","icon":"💊","name":"医药与生物创新","plain":"创新药出海 · CXO · 医疗器械与康复设备","etf_name":"医药ETF","primary_etf":"512010.SH","etf_1d":0.26,"etf_5d":0.0,"pos_60d":71.0,"pos_label":"偏高位","swing_tier":"watch","swing_tone":"warn","plain_tag":"温和向好","reasons":["催化偏暖：大板块综合催化 +34.0（今日新鲜净分 +31.9）","位置赔率：主ETF处于近60日 71% 偏高位，近60日相对沪深300 +15.3%"],"top_event":"国家卫健委介绍，今年对重点人群接种流感疫苗出台一系列免费和支持性政策，通过多渠道筹资支持中小学生及65岁以上老人免费接种。","chains":[]},{"id":"cn_mfg_robot_defense","icon":"🤖","name":"高端制造、机器人与军工","plain":"人形机器人 · 工业母机设备 · 航空航天与国防军工","etf_name":"机械ETF","primary_etf":"159886.SZ","etf_1d":1.42,"etf_5d":2.0,"pos_60d":19.8,"pos_label":"低位区间","swing_tier":"watch","swing_tone":"bull","plain_tag":"低位转暖","reasons":["催化承压：大板块综合催化 -18.4，空头消息占优","冷门异动：机械设备今日热度较过去均值放大 2.5×（⚡ 热度异动）"],"top_event":"OpenAI发布GPT-6.3 Astra，具身智能能力提升，港股物理AI概念股走强，来福谐波、一微科技涨超20%。","chains":[{"id":"ai_tech_chain","icon":"💻","short_name":"科技与 AI 链"},{"id":"new_energy_ev_chain","icon":"🔋","short_name":"新能源与智驾链"}]},{"id":"cn_resources_commodities","icon":"⛏️","name":"资源周期与黄金大宗","plain":"铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料","etf_name":"有色金属ETF","primary_etf":"512400.SH","etf_1d":0.91,"etf_5d":3.03,"pos_60d":21.3,"pos_label":"偏低位","swing_tier":"neutral","swing_tone":"info","plain_tag":"震荡观察","reasons":["催化中性分化：大板块消息温度 -4.6","冷门异动：煤炭今日热度较过去均值放大 4.7×（🔥 罕见爆发）"],"top_event":"ASML德国供应商因稀土供应受限近5个月险停摆，商务部已将其移出管制名单。","chains":[{"id":"crude_oil_plastics","icon":"🛢️","short_name":"能源化工链"},{"id":"metals_gold_chain","icon":"🥇","short_name":"黄金与有色链"}]},{"id":"cn_fin_dividend_infra","icon":"🏦","name":"金融地产与红利底仓","plain":"高股息银行 · 券商保险 · 地产建材 · 交运红利基建","etf_name":"银行ETF","primary_etf":"512800.SH","etf_1d":-0.67,"etf_5d":-1.21,"pos_60d":67.0,"pos_label":"偏高位","swing_tier":"neutral","swing_tone":"info","plain_tag":"震荡观察","reasons":["催化偏暖：大板块综合催化 +44.5（今日新鲜净分 +59.8）","冷门异动：建筑材料今日热度较过去均值放大 3.4×（🔥 罕见爆发）"],"top_event":"香港财库局陈浩濂称，“绿色和可持续金融资助计划”截至12月10日已资助736笔绿色债务工具，总值超2100亿美元。","chains":[]},{"id":"cn_consumer_domestic","icon":"🛍️","name":"内需消费与出行","plain":"白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护","etf_name":"食品饮料ETF","primary_etf":"515170.SH","etf_1d":0.19,"etf_5d":1.74,"pos_60d":100.0,"pos_label":"高位区间","swing_tier":"neutral","swing_tone":"info","plain_tag":"高位防波动","reasons":["催化中性分化：大板块消息温度 +3.8","冷门异动：美容护理今日热度较过去均值放大 3.7×（🔥 罕见爆发）"],"top_event":"康力源连续两日收盘涨幅偏离值累计超30%，澄清部分产品接入DeepSeek但无业务合作，对业绩影响有限。","chains":[]}]},"long_cycle":{"title":"周期 1～3 个月 · 看利率周期、资产位置与关键日程","method":"判断更长周期的大方向，重点抓三个“慢变量”：① 中美利率与财政政策是否转向发力；② 股市、债券、黄金、商品分别处在低位还是高位；③ 每月 CPI、社融、PMI 与央行议息前后的趋势验证。","verdict":"近三个月处于相对低位区间的主要资产包括：螺纹钢(0%分位)、国际布伦特原油(4%分位)、沪铜（铜博士）(10%分位)、10Y 美债收益率(12%分位)——低位往往意味着风险已提前消化，重点跟踪基本面或政策拐点。 处于相对高位区间的主要资产包括：中国十年国债 ETF(100%分位)、美元指数 DXY(100%分位)——趋势偏强的同时高位波动加大，更需盯紧宏观预期差。","low_zone":[{"name":"螺纹钢","icon":"🏗️","pos_60d":0.0,"cycle_state":"低位磨底","price":2948.0,"unit":"元/吨"},{"name":"国际布伦特原油","icon":"⛽","pos_60d":3.7,"cycle_state":"低位磨底","price":85.54,"unit":"美元/桶"},{"name":"沪铜（铜博士）","icon":"⚡","pos_60d":10.3,"cycle_state":"低位磨底","price":90350.0,"unit":"元/吨"},{"name":"10Y 美债收益率","icon":"💵","pos_60d":12.2,"cycle_state":"低位磨底","price":4.895,"unit":"%"},{"name":"沪深300","icon":"🇨🇳","pos_60d":15.5,"cycle_state":"低位磨底","price":3998.25,"unit":"点"}],"high_zone":[{"name":"中国十年国债 ETF","icon":"🏛️","pos_60d":100.0,"cycle_state":"高位震荡","price":136.95,"unit":"元"},{"name":"美元指数 DXY","icon":"🌐","pos_60d":100.0,"cycle_state":"高位震荡","price":105.89,"unit":"点"}],"calendar":{"is_live":true,"items":[{"date_label":"12-14 20:00","title":"中国M2同比","category":"资金松紧","watch_point":"看流向实体的融资“活水”是否回暖：高于预期说明企业和居民扩张意愿增强，低于预期则显示需求仍偏谨慎。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14 20:00","title":"中国新增人民币贷款","category":"资金松紧","watch_point":"看流向实体的融资“活水”是否回暖：高于预期说明企业和居民扩张意愿增强，低于预期则显示需求仍偏谨慎。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14 20:00","title":"中国社会融资规模增量","category":"资金松紧","watch_point":"看流向实体的融资“活水”是否回暖：高于预期说明企业和居民扩张意愿增强，低于预期则显示需求仍偏谨慎。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-15 10:00","title":"中国国家统计局国民经济运行情况新闻发布会","category":"经济成色","watch_point":"检验工业开工、消费与投资的真实强度：数据偏强利好顺周期与消费，偏弱则市场会预期后续政策加力。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-21 09:15","title":"中国央行贷款市场报价利率(LPR)","category":"央行利率","watch_point":"看利率是否下调：若下调则实体融资成本下降，对内需修复与股市估值整体偏暖；若按兵不动则符合稳健基调。","url":"https://www.stats.gov.cn/sj/fbrc?er_fact=macro_calendar%3A2026-12-14"},{"date_label":"12-14","title":"美国3-Year Note国债拍卖需求强劲：中标利率4.819%，投标倍数2.74（近期均值2.64），间接投标70.2%（均值61.8%）","category":"海外利率","watch_point":"牵动美元强弱与美债利率方向，进而影响黄金、原油大宗以及全球科技股的风险偏好。","url":"https://www.treasurydirect.gov/auctions/announcements-data-results?er_fact=treasury_auction%3A91282CSB8%3A2026-12-07"},{"date_label":"12-14","title":"未来7日大额解禁日历：12只，合计约1615.70亿元","category":"市场筹码","watch_point":"大额限售股解禁集中窗口，相关标的短期可能面临阶段性筹码供给压力。","url":"https://www.cninfo.com.cn/new/commonUrl?er_fact=unlock_calendar%3A2026-12-14&url=data%2Fycjs"}]}},"cn_weather":{"icon":"☀️","label":"暖风偏多","tone":"up","hint":"好消息与盘面共振偏暖，热点主线清晰"},"us_weather":{"icon":"⛅","label":"结构分化","tone":"warn","hint":"消息面冷暖与真实涨跌存在温差，行情偏向局部热点轮动"}},"assets":{"macro_anchors":[{"key":"CN10Y_ETF","icon":"🏛️","name":"中国十年国债 ETF","role":"国内利率与资金松紧标尺","logic":"国债价格上涨对应市场利率下行，代表国内资金面偏宽松或资金偏向稳健防守。","price":136.95,"unit":"元","chg_1d":0.12,"chg_5d":0.36,"chg_20d":1.11,"pos_60d":100.0,"low_60d":134.73,"high_60d":136.95,"spark":[135.07,135.14,135.19,135.21,135.18,135.5,135.43,135.41,135.36,135.43,135.56,135.57,135.67,135.33,135.47,135.71,135.78,135.88,136.13,136.12,136.05,135.91,135.97,135.89,135.44,135.77,135.93,136.08,136.02,135.95,136.04,135.83,135.93,135.67,136.03,136.26,136.33,136.32,136.29,136.46,136.54,136.54,136.73,136.78,136.95],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"高位震荡","cycle_tone":"warn","cycle_note":"位于近三个月高位区，高位换手常见，留意边际变化。"},{"key":"US10Y","icon":"💵","name":"10Y 美债收益率","role":"全球资产定价之锚","logic":"全球借钱基准成本：收益率走高会压制全球科技股与黄金，回落则利好风险资产舒展。","price":4.895,"unit":"%","chg_1d":0.25,"chg_5d":-2.18,"chg_20d":-5.03,"pos_60d":12.2,"low_60d":4.837,"high_60d":5.311,"spark":[5.24,5.217,5.19,5.089,5.098,5.136,5.117,5.146,4.953,4.988,4.986,4.993,5.045,4.989,4.929,4.894,4.952,4.894,4.837,4.859,4.864,4.983,4.998,5.103,5.154,5.121,5.103,5.066,5.052,4.912,4.918,4.904,4.848,4.936,4.923,5.054,5.076,5.076,5.022,5.004,5.004,4.937,4.929,4.883,4.895],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"DXY","icon":"🌐","name":"美元指数 DXY","role":"美元相对全球货币强弱","logic":"美元走强往往吸引资金回流美国、压制黄金大宗与新兴市场；美元走弱则相反。","price":105.89,"unit":"点","chg_1d":0.37,"chg_5d":1.18,"chg_20d":2.23,"pos_60d":100.0,"low_60d":100.53,"high_60d":105.89,"spark":[102.21,102.54,102.0,101.78,101.96,101.71,101.69,101.62,101.75,102.0,102.35,102.12,101.91,101.97,101.8,101.86,101.53,101.59,102.29,101.66,102.25,102.91,103.17,103.41,103.58,103.48,103.79,103.94,103.84,104.32,103.83,103.7,103.78,104.04,104.43,104.74,104.84,105.04,104.95,104.65,104.73,104.57,105.68,105.49,105.89],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"高位震荡","cycle_tone":"warn","cycle_note":"位于近三个月高位区，高位换手常见，留意边际变化。"},{"key":"USDCNH","icon":"💱","name":"离岸人民币汇率","role":"外资流向与跨境资金晴雨表","logic":"数值变小代表人民币升值、外资更愿意配置中国资产；数值变大代表人民币偏弱。","price":6.6985,"unit":"","chg_1d":0.22,"chg_5d":0.46,"chg_20d":0.51,"pos_60d":68.4,"low_60d":6.6461,"high_60d":6.7227,"spark":[6.6916,6.6959,6.6894,6.685,6.6819,6.6745,6.6737,6.6726,6.669,6.6676,6.6647,6.6614,6.6558,6.6528,6.6461,6.6699,6.6747,6.6648,6.6736,6.6693,6.6763,6.6737,6.673,6.6746,6.6646,6.667,6.6682,6.6934,6.6737,6.6664,6.6648,6.6678,6.6613,6.6551,6.6523,6.6643,6.6632,6.6595,6.665,6.6676,6.6747,6.6734,6.6824,6.684,6.6985],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"中位整固","cycle_tone":"neutral","cycle_note":"位于近三个月中上沿，短期进入横盘消化阶段。"},{"key":"SH_AU","icon":"🥇","name":"国内沪金","role":"全球避险与抗通胀锚","logic":"当地缘局势紧张、美元走弱或降息预期升温时，黄金往往走强，反映市场防守情绪。","price":793.98,"unit":"元/克","chg_1d":-0.77,"chg_5d":-1.87,"chg_20d":-4.4,"pos_60d":18.9,"low_60d":757.4,"high_60d":951.38,"spark":[907.02,896.64,893.6,901.82,902.42,892.06,886.78,881.46,864.36,862.58,861.16,867.4,867.26,855.18,836.76,841.8,867.46,887.54,869.86,882.76,885.12,873.3,852.5,839.0,830.56,834.66,814.32,804.32,768.56,780.8,780.42,757.4,767.62,785.84,785.7,782.68,775.36,791.62,784.26,809.12,814.68,808.2,814.5,789.66,793.98],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"BRENT","icon":"⛽","name":"国际布伦特原油","role":"全球通胀与能源成本总开关","logic":"油价上涨会推高全球通胀(CPI)与实体物流成本，进而限制央行降息空间。","price":85.54,"unit":"美元/桶","chg_1d":0.91,"chg_5d":-4.48,"chg_20d":-6.76,"pos_60d":3.7,"low_60d":84.46,"high_60d":113.4,"spark":[106.2,106.1,105.64,109.64,109.15,109.01,109.9,112.96,112.08,110.17,109.67,110.66,111.51,113.4,104.17,104.23,94.55,99.32,97.92,92.26,91.96,92.58,95.95,96.29,91.74,93.43,91.43,92.58,92.48,86.7,88.35,90.7,91.7,90.74,90.62,94.76,95.76,92.89,90.75,89.55,90.75,90.0,89.56,84.46,85.54],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"SH_CU","icon":"⚡","name":"沪铜（铜博士）","role":"全球制造业景气晴雨表","logic":"电力、新能源、家电与工业制造都离不开铜，铜价走势常领先反映全球实体需求强弱。","price":90350.0,"unit":"元/吨","chg_1d":-1.41,"chg_5d":-3.45,"chg_20d":-13.2,"pos_60d":10.3,"low_60d":87950.0,"high_60d":111320.0,"spark":[110990.0,111080.0,108940.0,109860.0,109770.0,109550.0,108780.0,107590.0,107900.0,108110.0,108390.0,109200.0,108660.0,108050.0,107810.0,106090.0,106170.0,106410.0,104260.0,105500.0,105460.0,105820.0,104950.0,105150.0,104090.0,103510.0,97920.0,94720.0,92400.0,92350.0,92410.0,87950.0,89300.0,93660.0,92620.0,92590.0,93470.0,94690.0,91540.0,93580.0,94220.0,93750.0,93950.0,92180.0,90350.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"RB_FUT","icon":"🏗️","name":"螺纹钢","role":"国内基建与地产开工温度计","logic":"直观反映国内工程施工、基建投资与内需链条的真实活跃程度。","price":2948.0,"unit":"元/吨","chg_1d":-0.07,"chg_5d":-2.58,"chg_20d":-2.19,"pos_60d":0.0,"low_60d":2948.0,"high_60d":3126.0,"spark":[3089.0,3073.0,3071.0,3074.0,3068.0,3070.0,3081.0,3059.0,3047.0,3037.0,3040.0,3043.0,3056.0,3030.0,3007.0,2991.0,3008.0,3042.0,3038.0,3037.0,3036.0,3045.0,3024.0,3035.0,3014.0,2965.0,2977.0,2983.0,2999.0,3004.0,3028.0,3062.0,3070.0,3077.0,3046.0,3052.0,3053.0,3052.0,3043.0,3026.0,3028.0,3026.0,2995.0,2969.0,2948.0],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"BANK_ETF","icon":"🏦","name":"银行红利 ETF","role":"A股高股息稳健防御锚","logic":"分红稳定、波动相对温和，在市场震荡或避险期往往比成长板块更抗跌。","price":0.896,"unit":"元","chg_1d":-0.67,"chg_5d":-1.21,"chg_20d":-2.29,"pos_60d":67.0,"low_60d":0.833,"high_60d":0.927,"spark":[0.864,0.865,0.863,0.864,0.877,0.866,0.862,0.863,0.849,0.864,0.876,0.872,0.887,0.893,0.885,0.88,0.874,0.871,0.877,0.885,0.889,0.882,0.885,0.897,0.917,0.916,0.914,0.915,0.926,0.916,0.923,0.921,0.927,0.913,0.902,0.906,0.903,0.9,0.91,0.907,0.9,0.897,0.901,0.902,0.896],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"中位整固","cycle_tone":"neutral","cycle_note":"位于近三个月中上沿，短期进入横盘消化阶段。"},{"key":"VIX","icon":"📉","name":"VIX 恐慌指数","role":"华尔街情绪波动表","logic":"低于 15 代表市场平静，超过 20 说明波动加剧，突破 30 通常意味市场进入明显恐慌。","price":22.46,"unit":"点","chg_1d":-3.4,"chg_5d":-3.44,"chg_20d":-1.96,"pos_60d":38.1,"low_60d":14.21,"high_60d":35.89,"spark":[15.27,16.87,16.46,19.99,18.44,17.31,16.68,19.03,19.45,18.39,17.52,16.91,17.2,19.42,21.15,20.83,16.61,28.18,25.64,19.92,19.46,17.49,18.7,19.3,22.91,25.46,24.56,28.44,35.89,26.62,26.36,28.29,26.8,23.81,21.96,19.26,18.38,18.46,21.67,23.26,21.83,20.73,26.23,23.25,22.46],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低震荡","cycle_tone":"neutral","cycle_note":"位于近三个月中下沿，整体偏温和蓄势。"}],"equities":[{"key":"CSI300","icon":"🇨🇳","name":"沪深300","role":"A股核心大盘总温度计","logic":"代表沪深两市规模最大、最具代表性的 300 家核心企业，直接反映国内大盘与机构资金方向。","price":3998.25,"unit":"点","chg_1d":0.21,"chg_5d":0.1,"chg_20d":0.46,"pos_60d":15.5,"low_60d":3898.2,"high_60d":4544.6,"spark":[4275.7,4217.7,4166.0,4170.6,4174.5,4152.1,4111.9,4036.3,4105.3,4103.5,4049.6,4083.9,4041.8,3985.5,4016.9,4008.9,4101.3,4113.4,4054.3,4056.1,4059.1,4075.7,4043.9,4016.3,3979.8,3976.5,3983.8,3984.8,3954.6,3958.3,3963.8,3898.2,3900.6,4063.1,4114.3,4082.3,4076.1,4059.9,4005.8,3994.1,4013.8,3995.8,4016.9,3989.8,3998.2],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"CSI1000","icon":"📈","name":"中证1000","role":"A股中小盘与风险偏好风向","logic":"相对沪深300弹性更大：中证1000跑赢说明市场活跃、资金敢进攻；走弱说明资金偏保守。","price":6173.74,"unit":"点","chg_1d":0.62,"chg_5d":3.24,"chg_20d":0.15,"pos_60d":28.7,"low_60d":5531.8,"high_60d":7766.3,"spark":[7023.2,6905.2,6678.6,6681.9,6698.3,6766.9,6780.3,6578.3,6734.6,6630.8,6427.2,6578.1,6378.8,6161.2,6329.3,6221.2,6511.8,6650.1,6505.4,6499.7,6579.4,6669.6,6537.8,6357.3,6164.6,6092.4,6052.8,5938.9,5648.6,5812.3,5799.0,5541.6,5531.8,5982.9,6265.0,6195.4,6281.7,6315.8,6070.0,5980.2,6175.1,6115.9,6188.1,6135.9,6173.7],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"偏低转暖","cycle_tone":"up","cycle_note":"重心仍在近三个月中下沿，短期动量有所回升。"},{"key":"HSTECH","icon":"🇭🇰","name":"恒生科技","role":"外资看中国资产的灵敏窗口","logic":"汇聚中国互联网与科技龙头，同时受国内基本面与海外美元流动性双重影响。","price":0.453,"unit":"元","chg_1d":2.49,"chg_5d":3.42,"chg_20d":-5.23,"pos_60d":21.6,"low_60d":0.424,"high_60d":0.558,"spark":[0.518,0.526,0.51,0.514,0.513,0.509,0.501,0.475,0.487,0.482,0.475,0.48,0.47,0.468,0.479,0.481,0.491,0.517,0.51,0.508,0.51,0.505,0.491,0.478,0.478,0.472,0.467,0.456,0.439,0.44,0.432,0.424,0.43,0.454,0.458,0.446,0.442,0.44,0.431,0.438,0.442,0.437,0.444,0.442,0.453],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位企稳","cycle_tone":"up","cycle_note":"处在近三个月偏低区间，短期出现止跌回暖信号。"},{"key":"SPX","icon":"🇺🇸","name":"标普500","role":"全球股市总风向标","logic":"代表美国 500 家核心大企业，是全球资金风险偏好最核心的参照基准。","price":7111.33,"unit":"点","chg_1d":0.64,"chg_5d":-1.54,"chg_20d":-5.96,"pos_60d":22.1,"low_60d":6910.4,"high_60d":7818.9,"spark":[7807.2,7805.4,7718.9,7744.1,7659.4,7690.7,7712.6,7757.2,7663.4,7623.7,7676.8,7722.6,7744.0,7720.4,7580.1,7541.4,7568.9,7688.6,7353.7,7376.9,7549.9,7520.9,7619.4,7592.4,7561.7,7416.6,7340.5,7323.6,7175.8,6910.4,7237.2,7201.1,7182.8,7297.5,7344.7,7404.2,7401.3,7406.0,7297.1,7222.5,7257.1,7258.1,7046.6,7066.2,7111.3],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"NDX","icon":"💻","name":"纳斯达克综合","role":"全球科技成长与估值锚","logic":"对美债利率与 AI 产业景气高度敏感，隔夜波动常直接传导至 A 股科技板块。","price":23826.5,"unit":"点","chg_1d":1.01,"chg_5d":0.0,"chg_20d":-5.21,"pos_60d":24.3,"low_60d":22617.7,"high_60d":27599.8,"spark":[27245.9,27204.4,26692.9,26713.0,26140.0,26430.9,26424.8,26702.9,26008.9,25955.3,26169.4,26477.8,26549.8,26184.7,25437.0,25164.3,25372.0,25736.5,24315.0,24579.4,25253.1,25065.9,25466.2,25366.1,25136.3,24509.8,24328.4,24429.9,23879.2,22617.7,24089.6,23733.5,23585.8,24129.5,24479.2,24800.0,24689.0,24773.0,24186.8,23826.0,24026.1,24063.4,23334.3,23588.0,23826.5],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位磨底","cycle_tone":"down","cycle_note":"处在近三个月偏低区间，向下缓冲相对更厚，仍在筑底阶段。"},{"key":"SOX","icon":"🔬","name":"费城半导体","role":"全球硬件与算力景气先行指标","logic":"芯片是现代工业与科技上游，半导体周期常领先反映全球电子与科技投资冷暖。","price":9318.74,"unit":"点","chg_1d":1.65,"chg_5d":3.64,"chg_20d":-8.16,"pos_60d":18.9,"low_60d":8408.6,"high_60d":13217.8,"spark":[12236.8,12208.9,11684.4,11581.2,11137.3,11316.3,11283.8,11505.6,10732.0,10779.5,11083.5,11482.5,11684.0,11518.2,10688.8,10328.3,10600.4,10268.6,9011.1,9390.2,10033.9,9998.3,10564.1,10506.7,10146.3,9610.6,9642.9,9652.8,9419.7,8408.6,9588.0,8832.5,8774.9,9186.7,9438.7,9883.2,9626.8,10002.3,9362.5,8991.9,8933.8,9228.1,8795.0,9167.8,9318.7],"as_of_date":"2026-12-14","is_stale":false,"cycle_state":"低位企稳","cycle_tone":"up","cycle_note":"处在近三个月偏低区间，短期出现止跌回暖信号。"}]},"news":{"all":[{"event_id":"ev_2ad725d433b2c9e6","bucket":"cn_macro","summary":"美国财政部发布涉俄第55G号及第115E号通用许可证，允许部分萨哈林2号项目相关服务持续至2027年6月18日。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecpyh7745392.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["55G","115E","2027年6月18日"],"time":"12-14 23:32"},{"event_id":"ev_208f4fe23b025da2","bucket":"global_macro","summary":"印度宣布完成与加拿大全面贸易协定谈判，将降低或取消95%双边商品关税，印度纺织股上涨。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4704451.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["95%","158.9亿美元","7.7亿美元"],"time":"12-14 12:46"},{"event_id":"ev_2bfe116de890c984","bucket":"commodity","summary":"甘肃白银会宁县5.8级地震已致66人受伤，省卫健委调派42个救护车组、126名救援人员并组织专家救治。","url":"https://finance.eastmoney.com/a/202612143954469234.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["5.8级","66人","42个救护车组"],"time":"12-14 09:17"},{"event_id":"ev_10d05df22c95c872","bucket":"market","summary":"500ETF(510500.SH) 2026-12-11 份额净申购2.21亿份（+1.53%）","url":"https://www.cninfo.com.cn/new/disclosure/stock?er_fact=etf_share_change%3A510500.SH%3A2026-12-11&stockCode=510500","source_tier":"一手官方","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["+1.53%","2.21亿份"],"time":"12-14 17:42"},{"event_id":"ev_818c505d3b1d9466","bucket":"cn_macro","summary":"财政部、海关总署、税务总局公告调整消费税征收环节等事项，5个品目征收环节后移。","url":"https://finance.eastmoney.com/a/202612143955013478.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["5个品目"],"time":"12-14 23:16"},{"event_id":"ev_69f3f218ad1b8a2f","bucket":"global_macro","summary":"美联储卡什卡利表示，各地区联储银行行长未收到特朗普的邮件。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyt1941368.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":[],"time":"12-14 00:17"},{"event_id":"ev_d9c8942391b211d4","bucket":"commodity","summary":"商品期货收盘，瓶片、甲醇主力跌停，聚乙烯、聚丙烯、对二甲苯跌超5%，碳酸锂涨超4%。","url":"https://wallstreetcn.com/livenews/3214692","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":true,"key_numbers":["5%","4%","3%"],"time":"12-14 15:18"},{"event_id":"ev_8f79557c6cf9d1b4","bucket":"market","summary":"沪铝期货主力al2702 2026-12-14 大跌-2.61%，收18860","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3ASHFE%3AAL%3A2026-12-14","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["-2.61%","收18860"],"time":"12-14 15:03"},{"event_id":"ev_7a33ae07db00befc","bucket":"cn_macro","summary":"财政部等三部门公告，自2027年1月1日起调整小汽车、摩托车、珠宝等部分消费品消费税征收环节、税目和税率。","url":"https://finance.eastmoney.com/a/202612143954687244.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["2027年1月1日"],"time":"12-14 22:18"},{"event_id":"ev_19a3a2f5eafb847c","bucket":"global_macro","summary":"美国2026年11月CPI同比：公布3.68%","url":"https://www.bls.gov/cpi?er_fact=macro_release%3AUS_CPI_YOY%3A2026%E5%B9%B411%E6%9C%88","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["CPI同比3.68%"],"time":"12-14 20:02"},{"event_id":"ev_4aea7e00ac919280","bucket":"commodity","summary":"集运欧线期货主力ec2701 2026-12-11 大涨+5.13%，收3636","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3AINE%3AEC%3A2026-12-11","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["+5.13%","收3636"],"time":"12-14 15:03"},{"event_id":"ev_e5fb897b709eb5a8","bucket":"market","summary":"加拿大11月CPI环比下降0.6%，预期下降0.4%，前值增长0.2%。","url":"https://api3.cls.cn/share/article/2561916?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["11月CPI环比-0.6%","预期-0.4%","前值+0.2%"],"time":"12-14 21:31"},{"event_id":"ev_4b48a203d65d0082","bucket":"cn_macro","summary":"韩国央行购买350公斤本土精炼黄金，为1967年以来首次，黄金储备增至104.75吨。","url":"https://api3.cls.cn/share/article/2561594?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["350公斤","104.75吨","1967年"],"time":"12-14 17:32"},{"event_id":"ev_41b9b080ba778661","bucket":"global_macro","summary":"英国称印度关税争端后约100万升苏格兰威士忌获释","url":"https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5","source_tier":"第三方聚合","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["约100万升"],"time":"12-14 12:26"}],"cn_macro":[{"event_id":"ev_2ad725d433b2c9e6","bucket":"cn_macro","summary":"美国财政部发布涉俄第55G号及第115E号通用许可证，允许部分萨哈林2号项目相关服务持续至2027年6月18日。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecpyh7745392.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["55G","115E","2027年6月18日"],"time":"12-14 23:32"},{"event_id":"ev_818c505d3b1d9466","bucket":"cn_macro","summary":"财政部、海关总署、税务总局公告调整消费税征收环节等事项，5个品目征收环节后移。","url":"https://finance.eastmoney.com/a/202612143955013478.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["5个品目"],"time":"12-14 23:16"},{"event_id":"ev_7a33ae07db00befc","bucket":"cn_macro","summary":"财政部等三部门公告，自2027年1月1日起调整小汽车、摩托车、珠宝等部分消费品消费税征收环节、税目和税率。","url":"https://finance.eastmoney.com/a/202612143954687244.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["2027年1月1日"],"time":"12-14 22:18"},{"event_id":"ev_4b48a203d65d0082","bucket":"cn_macro","summary":"韩国央行购买350公斤本土精炼黄金，为1967年以来首次，黄金储备增至104.75吨。","url":"https://api3.cls.cn/share/article/2561594?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["350公斤","104.75吨","1967年"],"time":"12-14 17:32"},{"event_id":"ev_66390463ad81fc5f","bucket":"cn_macro","summary":"财政部、应急管理部紧急拨付1.4亿元中央自然灾害救灾资金，支持甘肃、宁夏地震应急抢险救灾和受灾群众救助。","url":"https://api3.cls.cn/share/article/2561113?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":true,"key_numbers":["1.4亿元"],"time":"12-14 12:31"},{"event_id":"ev_f5cf4e76f1466a58","bucket":"cn_macro","summary":"日本央行公布12月10日账户数据。","url":"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["12月10日"],"time":"12-14 09:05"},{"event_id":"ev_db65cf33e14d29c7","bucket":"cn_macro","summary":"美国3-Year Note国债拍卖需求强劲：中标利率4.819%，投标倍数2.74（近期均值2.64），间接投标70.2%（均值61.8%）","url":"https://www.treasurydirect.gov/auctions/announcements-data-results?er_fact=treasury_auction%3A91282CSB8%3A2026-12-07","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["中标利率4.819%","投标倍数2.74（近期均值2.64）","间接投标70.2%（均值61.8%）"],"time":"12-14 20:02"},{"event_id":"ev_d7fd7d2257df6f61","bucket":"cn_macro","summary":"中国人民银行发布2026年11月金融统计数据报告。","url":"http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":[],"time":"12-14 17:18"}],"global_macro":[{"event_id":"ev_208f4fe23b025da2","bucket":"global_macro","summary":"印度宣布完成与加拿大全面贸易协定谈判，将降低或取消95%双边商品关税，印度纺织股上涨。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4704451.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["95%","158.9亿美元","7.7亿美元"],"time":"12-14 12:46"},{"event_id":"ev_69f3f218ad1b8a2f","bucket":"global_macro","summary":"美联储卡什卡利表示，各地区联储银行行长未收到特朗普的邮件。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyt1941368.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":[],"time":"12-14 00:17"},{"event_id":"ev_19a3a2f5eafb847c","bucket":"global_macro","summary":"美国2026年11月CPI同比：公布3.68%","url":"https://www.bls.gov/cpi?er_fact=macro_release%3AUS_CPI_YOY%3A2026%E5%B9%B411%E6%9C%88","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["CPI同比3.68%"],"time":"12-14 20:02"},{"event_id":"ev_41b9b080ba778661","bucket":"global_macro","summary":"英国称印度关税争端后约100万升苏格兰威士忌获释","url":"https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5","source_tier":"第三方聚合","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["约100万升"],"time":"12-14 12:26"},{"event_id":"ev_5203c8e5aa7aba0a","bucket":"global_macro","summary":"美国发布公告，进一步调整对加拿大汽车相关产品加征额外关税的适用范围。","url":"https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles","source_tier":"第三方聚合","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["11048号公告","2026年7月20日"],"time":"12-14 12:26"},{"event_id":"ev_b877672d644b3ddc","bucket":"global_macro","summary":"美国贸易代表格里尔称越南将把对美国工业品和农产品关税降至零","url":"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVkRKR2YxU1c5bkhEcm5wTXFIVXBfYy12REJoTF9xLUYxX3dqSHNlRFZlN3JsUXR1ZWJ4UjhoMVRRclVNWkNNczdrSjRoamp2SXlHUEVrb2xWdXlrVTg0UWFPdUctSHdmTE91X2paLWxrQmlmY0lUaFlVQVNvLWMzRmVhUXppSmNCTGNPdDRHamdfUVBwaGx5YUk5ekEtZ3dnS2tXWGh0dURpTmQ2V1EwUTFlOXZpRW00NmFUWVNlekdpOG9FaXU1UmllMWFQai1Qdl93WExfLU0wUGdybFdET1c2LXVMd9IB6wFBVV95cUxPNVdSZGNHZjFBR2lBU080dV83Nk15WXoxX2hURHVqTU9aMEtySkp0eUNwbU9JWnV3Z2JEZlYycFVmdkFTZm1XMkZyeEZCckkyeFlId2ZXWlc3QWQ0YnN3RXg4emxxc0U5YWVuUGNkbWJyRDEweGNUTk80XzVybU9nSWZwSmljZXNiY0JSWS03SGIxVzZld2VEcC1qS2tyZlZ1QklBU2tFRS1RYi1vSV9wMENFZjNEUk1sQ3BNMDN3TzhqVFotYTZkMW5jUkxKaE1ONEdJTGlVZENydXBrWUM5ZTR4cmZ0U1JJVHJR?oc=5","source_tier":"第三方聚合","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["0"],"time":"12-14 05:17"},{"event_id":"ev_0a303c68104807b1","bucket":"global_macro","summary":"美联储官员穆萨莱姆表示，将通胀率降至2%需要“几次”加息。","url":"https://api3.cls.cn/share/article/2561910?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":false,"key_numbers":["2%"],"time":"12-14 21:31"},{"event_id":"ev_ecbe51b37fbcde94","bucket":"global_macro","summary":"美联储穆萨莱姆称9月和12月加息旨在移除宽松举措，点阵图是有价值的沟通工具，改变通胀目标会损害公信力。","url":"https://api3.cls.cn/share/article/2561909?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":false,"key_numbers":["9月","12月"],"time":"12-14 21:31"}],"commodity":[{"event_id":"ev_2bfe116de890c984","bucket":"commodity","summary":"甘肃白银会宁县5.8级地震已致66人受伤，省卫健委调派42个救护车组、126名救援人员并组织专家救治。","url":"https://finance.eastmoney.com/a/202612143954469234.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["5.8级","66人","42个救护车组"],"time":"12-14 09:17"},{"event_id":"ev_d9c8942391b211d4","bucket":"commodity","summary":"商品期货收盘，瓶片、甲醇主力跌停，聚乙烯、聚丙烯、对二甲苯跌超5%，碳酸锂涨超4%。","url":"https://wallstreetcn.com/livenews/3214692","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":true,"key_numbers":["5%","4%","3%"],"time":"12-14 15:18"},{"event_id":"ev_4aea7e00ac919280","bucket":"commodity","summary":"集运欧线期货主力ec2701 2026-12-11 大涨+5.13%，收3636","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3AINE%3AEC%3A2026-12-11","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["+5.13%","收3636"],"time":"12-14 15:03"},{"event_id":"ev_08c6bab090f4bd36","bucket":"commodity","summary":"伊拉克石油部长否认伊拉克打算退出欧佩克，称该说法毫无依据，并表示正与欧佩克磋商提高日均产量配额。","url":"https://api3.cls.cn/share/article/2561052?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":[],"time":"12-14 11:17"},{"event_id":"ev_b700a2abfe0cbba2","bucket":"commodity","summary":"印度西孟加拉邦阿散索尔附近一座煤矿发生爆炸，约40名矿工被困井下，正等待安全撤离。","url":"https://finance.eastmoney.com/a/202612143954502150.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["约40名矿工","12月13日晚"],"time":"12-14 10:03"},{"event_id":"ev_334443e872294173","bucket":"commodity","summary":"巴林外交大臣称伊朗对商船袭击升级，推高航运与保险成本，波及欧洲和波斯湾消费者。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqx4780183.d.html","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":[],"time":"12-14 06:19"},{"event_id":"ev_7fdfff4846b9c05c","bucket":"commodity","summary":"OPEC月报显示OPEC+11月原油产量环比增约11万桶/日至4145万桶/日，下调2026年全球石油需求增长预测至12万桶/日，维持2027年255万桶/日。","url":"https://wallstreetcn.com/livenews/3214966","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":false,"key_numbers":["4145万桶/日","11万桶/日","12万桶/日"],"time":"12-14 21:16"},{"event_id":"ev_1df005671286a033","bucket":"commodity","summary":"OPEC月报：沙特通报11月原油日产量930万桶环比降12%，向市场供应增至953.4万桶/日，伊拉克产量创纪录489.2万桶/日","url":"https://wallstreetcn.com/livenews/3214964","source_tier":"财经专线","polarity":"mixed","polarity_zh":"多空交织","is_unexpected":false,"key_numbers":["12%","930万桶/日","1056.3万桶/日"],"time":"12-14 21:16"}],"market":[{"event_id":"ev_10d05df22c95c872","bucket":"market","summary":"500ETF(510500.SH) 2026-12-11 份额净申购2.21亿份（+1.53%）","url":"https://www.cninfo.com.cn/new/disclosure/stock?er_fact=etf_share_change%3A510500.SH%3A2026-12-11&stockCode=510500","source_tier":"一手官方","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["+1.53%","2.21亿份"],"time":"12-14 17:42"},{"event_id":"ev_8f79557c6cf9d1b4","bucket":"market","summary":"沪铝期货主力al2702 2026-12-14 大跌-2.61%，收18860","url":"https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata?er_fact=futures_move%3ASHFE%3AAL%3A2026-12-14","source_tier":"一手官方","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["-2.61%","收18860"],"time":"12-14 15:03"},{"event_id":"ev_e5fb897b709eb5a8","bucket":"market","summary":"加拿大11月CPI环比下降0.6%，预期下降0.4%，前值增长0.2%。","url":"https://api3.cls.cn/share/article/2561916?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["11月CPI环比-0.6%","预期-0.4%","前值+0.2%"],"time":"12-14 21:31"},{"event_id":"ev_b2d772c6a4c56744","bucket":"market","summary":"加拿大11月CPI同比上涨2.4%，低于预期的2.6%。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecisf4614801.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["2.4%","2.6%"],"time":"12-14 21:31"},{"event_id":"ev_b84457f19cdc4607","bucket":"market","summary":"厄瓜多尔政府13日宣布，因超强厄尔尼诺影响，全国24个省进入为期90天的卫生紧急状态。","url":"https://wallstreetcn.com/livenews/3214968","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["24个省","90天"],"time":"12-14 21:16"},{"event_id":"ev_97cd2383f6ab0a5b","bucket":"market","summary":"俄罗斯国防部宣布12月24日至26日在乌克兰停火。","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkecisf4592579.d.html","source_tier":"财经专线","polarity":"neutral","polarity_zh":"中性","is_unexpected":true,"key_numbers":["12月24日至26日"],"time":"12-14 21:02"},{"event_id":"ev_301ee1ec9fc2f309","bucket":"market","summary":"印度外贸总局允许免税进口原糖至2027年7月，原糖期货一度涨4.8%至18.41美分/磅","url":"https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4665158.d.html","source_tier":"财经专线","polarity":"positive","polarity_zh":"偏暖","is_unexpected":true,"key_numbers":["4.8%","18.41美分/磅","2027年7月"],"time":"12-14 19:48"},{"event_id":"ev_dd061e9fb0434985","bucket":"market","summary":"伊朗军队称第四艘油轮在霍尔木兹海峡以东限制区域触雷起火停航，当日已有三艘油轮同样触雷起火。","url":"https://api3.cls.cn/share/article/2561717?os=web&sv=7.7.5","source_tier":"财经专线","polarity":"negative","polarity_zh":"承压","is_unexpected":true,"key_numbers":["第四艘油轮","三艘油轮"],"time":"12-14 18:46"}]},"site_guide":[{"id":"outlook","icon":"🔭","name":"宏观导读与趋势前瞻（当前页）","href":"./outlook.html","badge":"每日导读","gets":"边看实盘边学宏观：四根核心支柱、五条必懂因果传导链、经济周期时钟、未来近中远三步推演与 7 日宏观日程。","best_for":"建立完整的宏观思考框架，每天花 2 分钟定调当下与未来方向。"},{"id":"index","icon":"🧭","name":"双市场实时总览","href":"./index.html","badge":"盘面全景","gets":"一眼看懂 A 股与美股当天天气、7 大宏观板块双周期罗盘、31 个行业涨跌热力云图与今日热点词云。","best_for":"想看今天具体哪个行业领涨、资金流向哪里、消息面和实盘有没有温差。"},{"id":"tracker","icon":"🌍","name":"世界宏观因果星图","href":"./tracker.html","badge":"因果连线","gets":"把全球 20 个宏观核心节点（美国流动性、中国政策信用、地缘大宗、全球股市）连成一张交互式星图，支持按日期回放。","best_for":"想知道“某条重磅新闻会沿着哪条路径一步步传到各行业”。"},{"id":"chains","icon":"🧬","name":"深度产业链手册","href":"./chains.html","badge":"行业拆解","gets":"按上中下游系统拆解 AI 算力、原油化工、黄金金属、新能源车等核心产业链，看清核心瓶颈与龙头映射。","best_for":"想把宏观趋势落到具体行业生意，搞懂上下游谁受益、谁承压。"}],"channels":[{"group":"一手宏观信源","icon":"🏛️","title":"央行、部委与统计局原始发布","where":"中国人民银行、国家统计局、中国政府网、美联储(Fed)、美国劳工统计局(BLS)、巨潮资讯网（本站已每日自动同步核心公报）","what":"直接核实利率决议、社融信贷、GDP/CPI/PMI 数据与上市公司官方公告，避免被二手自媒体夸大或曲解。","watch":"先看客观数字与“预期差”（比市场预期好还是差），再判断对资产的影响。"},{"group":"全球定价标尺","icon":"🌐","title":"跨市场先行价格指标","where":"10年期美债收益率、中国十年国债、美元指数、离岸人民币、布伦特原油、黄金、铜与 VIX 波动率（本页与宏观星图实时跟踪）","what":"这些核心指标汇聚了全球机构真金白银的预期，往往比新闻标题和宏观统计数据更早一步反映趋势变化。","watch":"不要孤立看某一天涨跌，要结合近一个月趋势与近三个月高低位置交叉印证。"},{"group":"大类资产坐标","icon":"⚖️","title":"四大常见资产的角色与观察点","where":"① 存款与国债（银行/国债渠道）；② 黄金（银行积存金/投资金条/黄金ETF）；③ 宽基与行业指数 ETF（持牌券商/公募基金）；④ 大宗商品价格指标","what":"四类资产分别承担“稳健底仓、避险抗通胀、分享经济增长与行业轮动、把握实体周期”四种功能，风险波动与长期收益匹配。","watch":"先看清当前处于经济周期的哪个阶段，再评估各类资产所处的位置高低与风险收益比。"},{"group":"行业与企业研究","icon":"📊","title":"自上而下的分析顺序","where":"本页（定宏观大势）→ 首页双周期罗盘（选行业主线）→ 产业链手册（看上下游格局）→ 官方公告与财报（验业绩兑现）","what":"先看大环境顺不顺风、再看行业有没有催化且位置低不低、最后看行业龙头和资金印证，逻辑环环相扣。","watch":"把“单日情绪波动”和“中长期供需趋势”区分开，不因一条突发新闻推翻大周期判断。"}],"terms":[{"group":"货币与利率","term":"降息 / 降准（LPR）","plain":"降息是降低借钱利息（如 LPR 下调），降准是让银行多放出一部分可贷资金。两者都代表“放水”托底经济，通常利好股市与实体融资。"},{"group":"货币与利率","term":"社融与 M2","plain":"M2 衡量全社会总货币量，社融衡量真正流进实体经济的融资增量。社融增速回升往往领先经济开工和股市回暖 1～2 个季度。"},{"group":"货币与利率","term":"十年期美债收益率","plain":"全球资金成本的“总锚”。它上升说明全球借钱变贵、压制高估值科技股和黄金；它下行则释放全球流动性压力。"},{"group":"货币与利率","term":"美元指数与人民币汇率","plain":"美元指数衡量美元强弱；离岸人民币(USD/CNH)数值变小表示人民币升值，通常伴随外资回流中国资产；数值变大表示人民币偏弱。"},{"group":"经济与物价","term":"GDP 与 PMI","plain":"GDP 是季度经济总成绩单（较滞后）；PMI 是每月发布的采购经理景气指数（很及时），高于 50 代表经济在扩张，低于 50 代表收缩。"},{"group":"经济与物价","term":"CPI 与 PPI（通胀）","plain":"CPI 是老百姓日常消费物价，PPI 是工厂工业品出厂价。温和回升代表经济有活力；过高会逼迫央行加息，过低则说明需求不足。"},{"group":"经济与物价","term":"财政政策与国债","plain":"货币政策管“钱松不松”，财政政策管“政府怎么花钱”（减税、补贴、发国债搞基建和促消费）。两者合力时对经济拉动最明显。"},{"group":"经济与物价","term":"供需与库存周期","plain":"任何商品和行业都遵循“低价去产能 → 供给紧张涨价 → 扩产过剩 → 高位回落”的循环。价格跌到成本线附近往往孕育下一轮周期底部。"},{"group":"市场与工具","term":"沪深300 与 中证1000","plain":"沪深300 代表中国最大最稳的 300 家核心大盘股；中证1000 代表中小盘成长股。对比两者强弱，能看出资金当下更偏稳健还是偏进攻。"},{"group":"市场与工具","term":"ETF（指数基金）","plain":"把一整个大盘或行业几十上百家公司打包成一只基金。相比单押一家公司，能够直接跟踪宏观行业趋势，同时大幅分散单家公司暴雷风险。"},{"group":"市场与工具","term":"VIX 恐慌指数","plain":"衡量美股未来 30 天预期波动幅度。低于 15 代表市场平静，超过 20 说明分歧加大，突破 30 往往意味全球避险情绪明显升温。"},{"group":"市场与工具","term":"60 日位置分位（赔率）","plain":"看当前价格处在近三个月最低价到最高价之间的位置：低于 30% 属于相对低位区间（安全边际更厚），高于 75% 属于相对高位区间（需防回撤）。"}]};
 
     const STATE = {
       horizon: "short",
-      commGroup: "agri",
+      assetGroup: "macro_anchors",
       newsCat: "all",
+      termGroup: "all",
       color: "cn",
       font: "normal",
     };
@@ -1097,7 +999,7 @@
     }
     function toggleTheme() {
       applyTheme((document.documentElement.getAttribute("data-theme") || "light") === "dark" ? "light" : "dark");
-      renderCommodities();
+      renderAssetBoard();
     }
 
     function applyColor(c) {
@@ -1109,7 +1011,7 @@
     }
     function toggleColor() {
       applyColor(STATE.color === "cn" ? "intl" : "cn");
-      renderCommodities();
+      renderAssetBoard();
     }
 
     function applyFont(f) {
@@ -1136,15 +1038,9 @@
       document.getElementById("hero-updated").textContent = "更新于 " + String(DATA.generated_at || "").slice(0, 16).replace("T", " ");
 
       const pills = [];
-      if (cnW.label) {
-        pills.push(`<span class="w-pill ${toneBadgeCls(cnW.tone)}">${esc(cnW.icon || "🌤️")} A股：${esc(cnW.label)}</span>`);
-      }
-      if (usW.label) {
-        pills.push(`<span class="w-pill ${toneBadgeCls(usW.tone)}">${esc(usW.icon || "🌍")} 海外：${esc(usW.label)}</span>`);
-      }
-      if (gate.gate_label) {
-        pills.push(`<span class="w-pill ${toneBadgeCls(gate.gate_tone)}">外盘风向：${esc(gate.gate_label)}</span>`);
-      }
+      if (cnW.label) pills.push(`<span class="w-pill ${toneBadgeCls(cnW.tone)}">${esc(cnW.icon || "🌤️")} A股：${esc(cnW.label)}</span>`);
+      if (usW.label) pills.push(`<span class="w-pill ${toneBadgeCls(usW.tone)}">${esc(usW.icon || "🌍")} 海外：${esc(usW.label)}</span>`);
+      if (gate.gate_label) pills.push(`<span class="w-pill ${toneBadgeCls(gate.gate_tone)}">外盘风向：${esc(gate.gate_label)}</span>`);
       document.getElementById("hero-weather").innerHTML = pills.join("");
       document.getElementById("hero-summary").textContent = br.summary || br.rule_summary || "暂无当日摘要。";
       document.getElementById("hero-hint").textContent = cnW.hint || br.disclaimer || "";
@@ -1181,12 +1077,46 @@
               </div>
               <span class="badge ${toneBadgeCls(p.tone)}">${esc(p.status)}</span>
             </div>
-            <div class="pillar-method"><strong>观察规律：</strong>${esc(p.rule_method)}</div>
-            <p class="pillar-verdict"><strong>当前信号：</strong>${esc(p.verdict)}</p>
+            <div class="pillar-method"><strong>核心规律：</strong>${esc(p.rule_method)}</div>
+            <p class="pillar-verdict"><strong>今日信号：</strong>${esc(p.verdict)}</p>
             ${metricsHtml ? `<div class="metric-row">${metricsHtml}</div>` : ""}
           </article>
         `;
       }).join("");
+    }
+
+    function renderChainsAndClock() {
+      const chains = DATA.chains || [];
+      document.getElementById("chains-grid").innerHTML = chains.map(ch => {
+        const stepsHtml = (ch.steps || []).map((st, idx) =>
+          (idx > 0 ? `<span class="step-arrow">→</span>` : "") + `<span class="step-node">${esc(st)}</span>`
+        ).join("");
+        return `
+          <article class="chain-card">
+            <div class="row">
+              <strong style="font-size:var(--fs-base);">${esc(ch.title)}</strong>
+              <span class="badge warm">${esc(ch.num)}</span>
+            </div>
+            <div class="step-flow">${stepsHtml}</div>
+            <div class="ch-line">${esc(ch.explanation)}</div>
+            <div class="chain-live mono"><strong>今日实盘对照：</strong>${esc(ch.live_strip)}</div>
+            <div style="margin-top:auto;"><a class="mini-link" href="${esc(ch.href || "./tracker.html")}">在宏观星图查看实时专题连线 ↗</a></div>
+          </article>
+        `;
+      }).join("");
+
+      const clock = DATA.cycle_clock || [];
+      document.getElementById("clock-grid").innerHTML = clock.map(st => `
+        <article class="clock-card">
+          <div class="row">
+            <strong style="font-size:var(--fs-base);">${esc(st.stage)}</strong>
+            <span class="badge ${toneBadgeCls(st.tone)}">${esc(st.tag)}</span>
+          </div>
+          <div class="clock-line"><strong>阶段特征：</strong>${esc(st.features)}</div>
+          <div class="clock-line"><strong>常见占优资产：</strong>${esc(st.asset_order)}</div>
+          <div class="clock-line muted"><strong>怎么识别：</strong>${esc(st.how_to_spot)}</div>
+        </article>
+      `).join("");
     }
 
     function setHorizon(hz) {
@@ -1216,14 +1146,14 @@
               ${item.pos_60d != null ? `<span class="muted">3月位置 ${Math.round(item.pos_60d)}%</span>` : ""}
             </div>
             ${item.crowded ? `<div class="badge warn" style="width:fit-content;">短期涨幅偏快，留意消化节奏</div>` : ""}
-            ${item.lead ? `<div class="focus-lead">近期动态：${esc(item.lead)}</div>` : ""}
+            ${item.lead ? `<div class="focus-lead">近期催化：${esc(item.lead)}</div>` : ""}
             <div><a class="mini-link" href="./index.html?macro=${encodeURIComponent(item.id)}">在首页罗盘查看细项 ↗</a></div>
           </div>
         `).join("");
 
         const cautionHtml = (s.caution_list || []).length
           ? `<div style="display:flex;flex-direction:column;gap:8px;">
-               <div style="font-weight:800;font-size:var(--fs-sm);">需要多一份耐心的方向</div>
+               <div style="font-weight:800;font-size:var(--fs-sm);">短期宜多一份耐心的方向</div>
                <div class="hz-grid-2">
                  ${s.caution_list.map(c => `
                    <div class="focus-card">
@@ -1240,10 +1170,10 @@
 
         box.innerHTML = `
           <div class="row">
-            <strong style="font-size:calc(var(--fs-base) + 1px);">${esc(s.title || "近期 1～3 天")}</strong>
+            <strong style="font-size:calc(var(--fs-base) + 1px);">${esc(s.title || "短期 1～3 天")}</strong>
             ${s.gate_tape ? `<span class="muted mono" style="font-size:var(--fs-xs);">${esc(s.gate_tape)}</span>` : ""}
           </div>
-          <div class="method-banner"><strong>如何推演短线：</strong>${esc(s.method || "")}</div>
+          <div class="method-banner"><strong>短线推演心法：</strong>${esc(s.method || "")}</div>
           <p class="verdict-lead">${esc(s.verdict || "")}</p>
           ${focusHtml ? `<div class="hz-grid-2">${focusHtml}</div>` : `<div class="muted">当前各主要板块节奏平稳，暂无突出异动。</div>`}
           ${cautionHtml}
@@ -1301,7 +1231,7 @@
 
         box.innerHTML = `
           <strong style="font-size:calc(var(--fs-base) + 1px);">${esc(m.title || "中期 1～2 周")}</strong>
-          <div class="method-banner"><strong>如何推演中期轮动：</strong>${esc(m.method || "")}</div>
+          <div class="method-banner"><strong>中期推演心法：</strong>${esc(m.method || "")}</div>
           <p class="verdict-lead">${esc(m.verdict || "")}</p>
           <div class="swing-list">${cardsHtml}</div>
         `;
@@ -1312,41 +1242,129 @@
       const c = hs.long_cycle || {};
       const lowList = (c.low_zone || []).map(x => `
         <div class="row" style="padding:6px 0;border-bottom:1px dashed var(--border);">
-          <div>
-            <strong>${esc(x.icon)} ${esc(x.name)}</strong>
-            ${x.jin_text ? `<span class="muted" style="font-size:var(--fs-xs);margin-left:6px;">${esc(x.jin_text)}</span>` : ""}
-          </div>
+          <strong>${esc(x.icon)} ${esc(x.name)}</strong>
           <span class="badge info mono">${Math.round(x.pos_60d)}%分位 · ${esc(x.cycle_state)}</span>
         </div>
-      `).join("") || `<div class="muted" style="font-size:var(--fs-sm);">目前暂无品种落在近三个月极低区间。</div>`;
+      `).join("") || `<div class="muted" style="font-size:var(--fs-sm);">目前暂无核心大类资产落在近三个月极低区间。</div>`;
 
       const highList = (c.high_zone || []).map(x => `
         <div class="row" style="padding:6px 0;border-bottom:1px dashed var(--border);">
-          <div>
-            <strong>${esc(x.icon)} ${esc(x.name)}</strong>
-            ${x.jin_text ? `<span class="muted" style="font-size:var(--fs-xs);margin-left:6px;">${esc(x.jin_text)}</span>` : ""}
-          </div>
+          <strong>${esc(x.icon)} ${esc(x.name)}</strong>
           <span class="badge warn mono">${Math.round(x.pos_60d)}%分位 · ${esc(x.cycle_state)}</span>
         </div>
-      `).join("") || `<div class="muted" style="font-size:var(--fs-sm);">目前暂无品种落在近三个月高位区。</div>`;
+      `).join("") || `<div class="muted" style="font-size:var(--fs-sm);">目前暂无核心大类资产落在近三个月高位区。</div>`;
 
       box.innerHTML = `
         <strong style="font-size:calc(var(--fs-base) + 1px);">${esc(c.title || "周期 1～3 个月")}</strong>
-        <div class="method-banner"><strong>如何把握中长期大周期：</strong>${esc(c.method || "")}</div>
+        <div class="method-banner"><strong>周期推演心法：</strong>${esc(c.method || "")}</div>
         <p class="verdict-lead">${esc(c.verdict || "")}</p>
         <div class="hz-grid-2">
           <div class="focus-card">
-            <div style="font-weight:800;margin-bottom:4px;">🟢 处在近三个月相对低位的品种</div>
-            <div class="muted" style="font-size:var(--fs-xs);margin-bottom:6px;">靠近阶段低点，重在跟踪成本支撑与供需回暖信号</div>
+            <div style="font-weight:800;margin-bottom:4px;">🟢 近三个月处于相对低位的资产</div>
+            <div class="muted" style="font-size:var(--fs-xs);margin-bottom:6px;">风险已提前消化，重点观察政策或基本面企稳拐点</div>
             ${lowList}
           </div>
           <div class="focus-card">
-            <div style="font-weight:800;margin-bottom:4px;">🟠 处在近三个月相对高位的品种</div>
-            <div class="muted" style="font-size:var(--fs-xs);margin-bottom:6px;">阶段涨幅较明显，需同步留意供给增加与高位震荡</div>
+            <div style="font-weight:800;margin-bottom:4px;">🟠 近三个月处于相对高位的资产</div>
+            <div class="muted" style="font-size:var(--fs-xs);margin-bottom:6px;">趋势偏强但高位波动同步加大，留意预期兑现节奏</div>
             ${highList}
           </div>
         </div>
       `;
+    }
+
+    function buildSparkSvg(pts, chg20) {
+      if (!Array.isArray(pts) || pts.length < 2) return "";
+      const w = 220, h = 42, pad = 4;
+      const min = Math.min(...pts);
+      const max = Math.max(...pts);
+      const span = max - min || 1;
+      const coords = pts.map((v, i) => {
+        const x = pad + (i / (pts.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      });
+      const last = coords[coords.length - 1].split(",");
+      const cs = getComputedStyle(document.documentElement);
+      let stroke = cs.getPropertyValue("--accent-2").trim() || "#1c578f";
+      if (chg20 != null && Number(chg20) > 0.5) stroke = cs.getPropertyValue("--up").trim() || stroke;
+      else if (chg20 != null && Number(chg20) < -0.5) stroke = cs.getPropertyValue("--down").trim() || stroke;
+
+      return `
+        <svg class="asset-spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
+          <polyline fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${coords.join(" ")}" />
+          <circle cx="${last[0]}" cy="${last[1]}" r="3" fill="${stroke}" />
+        </svg>
+      `;
+    }
+
+    function setAssetGroup(g) {
+      STATE.assetGroup = g;
+      document.querySelectorAll("#asset-tabs button").forEach(b => {
+        b.classList.toggle("active", b.dataset.grp === g);
+      });
+      renderAssetBoard();
+    }
+
+    function renderAssetBoard() {
+      const ab = DATA.assets || {};
+      let list = [];
+      if (STATE.assetGroup === "macro_anchors") list = ab.macro_anchors || [];
+      else if (STATE.assetGroup === "equities") list = ab.equities || [];
+      else list = [...(ab.macro_anchors || []), ...(ab.equities || [])];
+
+      const grid = document.getElementById("asset-grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="muted">行情快照同步中，刷新后自动呈现最新大类资产位置。</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const pos = item.pos_60d != null ? Math.max(0, Math.min(100, Number(item.pos_60d))) : null;
+        const rangeBar = pos != null ? `
+          <div class="range-wrap">
+            <div class="range-meta">
+              <span>近3月 ${esc(item.low_60d)} ～ ${esc(item.high_60d)}</span>
+              <strong class="mono">${Math.round(pos)}%</strong>
+            </div>
+            <div class="range-track">
+              <div class="range-fill" style="width:${pos}%;"></div>
+              <div class="range-dot" style="left:${pos}%;"></div>
+            </div>
+          </div>
+        ` : "";
+
+        const dateTag = item.as_of_date
+          ? `<span class="${item.is_stale ? "badge warn" : "muted"} mono" style="font-size:11px;">${item.is_stale ? "最近收盘 " : ""}${esc(item.as_of_date.slice(5))}</span>`
+          : "";
+
+        return `
+          <article class="asset-card">
+            <div class="asset-head">
+              <div>
+                <div class="asset-name">${esc(item.icon)} ${esc(item.name)}</div>
+                <div class="asset-role">${esc(item.role)}</div>
+              </div>
+              <span class="badge ${toneBadgeCls(item.cycle_tone)}">${esc(item.cycle_state)}</span>
+            </div>
+            <div class="asset-price-row">
+              <div class="asset-px">${esc(item.price)}<span class="asset-unit">${esc(item.unit)}</span></div>
+              <span class="mono ${pctCls(item.chg_1d)}" style="font-weight:800;font-size:var(--fs-sm);">${fmtPct(item.chg_1d)}</span>
+            </div>
+            ${buildSparkSvg(item.spark, item.chg_20d)}
+            ${rangeBar}
+            <div class="asset-stats mono">
+              <span>5日 <strong class="${pctCls(item.chg_5d)}">${fmtPct1(item.chg_5d)}</strong></span>
+              <span>20日 <strong class="${pctCls(item.chg_20d)}">${fmtPct1(item.chg_20d)}</strong></span>
+              ${dateTag}
+            </div>
+            <div class="asset-note">
+              <div>${esc(item.cycle_note)}</div>
+              <div class="muted" style="margin-top:3px;">${esc(item.logic)}</div>
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
     function renderCalendar() {
@@ -1371,166 +1389,10 @@
       box.innerHTML = `
         <div class="row">
           <strong style="font-size:calc(var(--fs-base) + 1px);">📅 ${esc(calTitle)}</strong>
-          <span class="muted" style="font-size:var(--fs-xs);">重要数据发布与议息前后，常是行情节奏切换窗口</span>
+          <span class="muted" style="font-size:var(--fs-xs);">重要数据公布与议息前后，常是行情方向切换窗口</span>
         </div>
         <div class="cal-list">${calHtml}</div>
       `;
-    }
-
-    function renderMoaBanner() {
-      const moa = DATA.moa;
-      const el = document.getElementById("moa-box");
-      if (!moa) {
-        el.style.display = "none";
-        return;
-      }
-      el.style.display = "block";
-      const cells = [];
-      if (moa.pork_jin != null) {
-        cells.push(`
-          <div class="moa-cell">
-            <div class="moa-lbl">全国白条猪批发均价</div>
-            <div class="moa-jin">${moa.pork_jin.toFixed(2)} 元/斤</div>
-            <div class="moa-sub">${moa.pork_kg.toFixed(2)} 元/公斤 ${esc(moa.pork_chg || "")}</div>
-            ${moa.live_hog_jin != null ? `<div class="moa-sub" style="color:var(--accent);font-weight:700;">生猪期货折活猪 ≈ ${moa.live_hog_jin.toFixed(2)} 元/斤</div>` : ""}
-          </div>
-        `);
-      }
-      if (moa.beef_jin != null) {
-        cells.push(`
-          <div class="moa-cell">
-            <div class="moa-lbl">全国牛肉批发均价</div>
-            <div class="moa-jin">${moa.beef_jin.toFixed(2)} 元/斤</div>
-            <div class="moa-sub">${moa.beef_kg.toFixed(2)} 元/公斤 ${esc(moa.beef_chg || "")}</div>
-          </div>
-        `);
-      }
-      if (moa.egg_jin != null) {
-        cells.push(`
-          <div class="moa-cell">
-            <div class="moa-lbl">全国鸡蛋批发均价</div>
-            <div class="moa-jin">${moa.egg_jin.toFixed(2)} 元/斤</div>
-            <div class="moa-sub">${moa.egg_kg.toFixed(2)} 元/公斤 ${esc(moa.egg_chg || "")}</div>
-          </div>
-        `);
-      }
-      if (moa.index_200 != null) {
-        cells.push(`
-          <div class="moa-cell">
-            <div class="moa-lbl">农产品批发 200 指数</div>
-            <div class="moa-jin">${moa.index_200.toFixed(2)}</div>
-            <div class="moa-sub">${esc(moa.index_200_chg || "官方全国综合监测")}</div>
-            ${moa.basket_index != null ? `<div class="moa-sub">菜篮子指数 ${moa.basket_index.toFixed(2)}</div>` : ""}
-          </div>
-        `);
-      }
-      el.innerHTML = `
-        <div class="moa-banner">
-          <div class="row">
-            <div>
-              <strong>🏛️ ${esc(moa.source_name || "农业农村部全国批发监测")}</strong>
-              <span class="badge info mono" style="margin-left:6px;">监测日 ${esc(moa.data_date)}</span>
-            </div>
-            <a class="mini-link" href="${esc(safeUrl(moa.source_url))}" target="_blank" rel="noopener noreferrer">查看原始公报 ↗</a>
-          </div>
-          <div class="moa-grid">${cells.join("")}</div>
-        </div>
-      `;
-    }
-
-    function buildSparkSvg(pts, chg20) {
-      if (!Array.isArray(pts) || pts.length < 2) return "";
-      const w = 220, h = 44, pad = 4;
-      const min = Math.min(...pts);
-      const max = Math.max(...pts);
-      const span = max - min || 1;
-      const coords = pts.map((v, i) => {
-        const x = pad + (i / (pts.length - 1)) * (w - pad * 2);
-        const y = h - pad - ((v - min) / span) * (h - pad * 2);
-        return `${x.toFixed(1)},${y.toFixed(1)}`;
-      });
-      const last = coords[coords.length - 1].split(",");
-      const cs = getComputedStyle(document.documentElement);
-      let stroke = cs.getPropertyValue("--accent-2").trim() || "#1c578f";
-      if (chg20 != null && Number(chg20) > 0.5) stroke = cs.getPropertyValue("--up").trim() || stroke;
-      else if (chg20 != null && Number(chg20) < -0.5) stroke = cs.getPropertyValue("--down").trim() || stroke;
-
-      return `
-        <svg class="comm-spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
-          <polyline fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${coords.join(" ")}" />
-          <circle cx="${last[0]}" cy="${last[1]}" r="3" fill="${stroke}" />
-        </svg>
-      `;
-    }
-
-    function setCommGroup(g) {
-      STATE.commGroup = g;
-      document.querySelectorAll("#comm-tabs button").forEach(b => {
-        b.classList.toggle("active", b.dataset.grp === g);
-      });
-      renderCommodities();
-    }
-
-    function renderCommodities() {
-      const cb = DATA.commodities || {};
-      let list = [];
-      if (STATE.commGroup === "agri") list = cb.agri || [];
-      else if (STATE.commGroup === "macro_life") list = cb.macro_life || [];
-      else list = [...(cb.agri || []), ...(cb.macro_life || [])];
-
-      const grid = document.getElementById("comm-grid");
-      if (!list.length) {
-        grid.innerHTML = `<div class="panel-card muted">行情快照同步中，刷新后将自动呈现最新实盘价格与三个月位置。</div>`;
-        return;
-      }
-
-      grid.innerHTML = list.map(item => {
-        const pos = item.pos_60d != null ? Math.max(0, Math.min(100, Number(item.pos_60d))) : null;
-        const rangeBar = pos != null ? `
-          <div class="range-wrap">
-            <div class="range-meta">
-              <span>近3月区间 ${esc(item.low_60d)} ～ ${esc(item.high_60d)}</span>
-              <strong class="mono">${Math.round(pos)}%</strong>
-            </div>
-            <div class="range-track">
-              <div class="range-fill" style="width:${pos}%;"></div>
-              <div class="range-dot" style="left:${pos}%;"></div>
-            </div>
-          </div>
-        ` : "";
-
-        const dateTag = item.as_of_date
-          ? `<span class="${item.is_stale ? "badge warn" : "muted"} mono" style="font-size:11px;">${item.is_stale ? "最近收盘 " : ""}${esc(item.as_of_date.slice(5))}</span>`
-          : "";
-
-        return `
-          <article class="comm-card">
-            <div class="comm-head">
-              <div>
-                <div class="comm-name">${esc(item.icon)} ${esc(item.name)}</div>
-                <div class="comm-role">${esc(item.role)}</div>
-              </div>
-              <span class="badge ${toneBadgeCls(item.cycle_tone)}">${esc(item.cycle_state)}</span>
-            </div>
-            <div class="comm-price-row">
-              <div class="comm-px">${esc(item.price)}<span class="comm-unit">${esc(item.unit)}</span></div>
-              <span class="mono ${pctCls(item.chg_1d)}" style="font-weight:800;font-size:var(--fs-sm);">${fmtPct(item.chg_1d)}</span>
-            </div>
-            ${item.jin_text ? `<span class="comm-jin">${esc(item.jin_text)}</span>` : ""}
-            ${buildSparkSvg(item.spark, item.chg_20d)}
-            ${rangeBar}
-            <div class="comm-stats mono">
-              <span>5日 <strong class="${pctCls(item.chg_5d)}">${fmtPct1(item.chg_5d)}</strong></span>
-              <span>20日 <strong class="${pctCls(item.chg_20d)}">${fmtPct1(item.chg_20d)}</strong></span>
-              ${dateTag}
-            </div>
-            <div class="comm-note">
-              <div>${esc(item.cycle_note)}</div>
-              <div class="muted" style="margin-top:3px;">${esc(item.logic)}</div>
-            </div>
-          </article>
-        `;
-      }).join("");
     }
 
     function setNewsCat(cat) {
@@ -1546,7 +1408,7 @@
       const items = feed[STATE.newsCat] || [];
       const box = document.getElementById("news-list");
       if (!items.length) {
-        box.innerHTML = `<div class="panel-card muted">最近几天该分类下暂无高权重事件更新。</div>`;
+        box.innerHTML = `<div class="panel-card muted">最近几天该分类下暂无高权重宏观动态。</div>`;
         return;
       }
       box.innerHTML = items.map(ev => {
@@ -1567,6 +1429,30 @@
       }).join("");
     }
 
+    function setTermGroup(tg) {
+      STATE.termGroup = tg;
+      document.querySelectorAll("#term-tabs button").forEach(b => {
+        b.classList.toggle("active", b.dataset.tg === tg);
+      });
+      renderTerms();
+    }
+
+    function renderTerms() {
+      const allTerms = DATA.terms || [];
+      const list = STATE.termGroup === "all"
+        ? allTerms
+        : allTerms.filter(t => t.group === STATE.termGroup);
+      document.getElementById("terms-grid").innerHTML = list.map(t => `
+        <div class="term-item">
+          <div class="row">
+            <span class="term-name">${esc(t.term)}</span>
+            <span class="badge">${esc(t.group || "")}</span>
+          </div>
+          <div class="term-desc">${esc(t.plain)}</div>
+        </div>
+      `).join("");
+    }
+
     function renderGuide() {
       const siteCards = DATA.site_guide || [];
       document.getElementById("site-guide-grid").innerHTML = siteCards.map(c => {
@@ -1579,7 +1465,7 @@
               <strong style="font-size:var(--fs-base);">${esc(c.icon)} ${esc(c.name)}</strong>
               <span class="badge ${isCurrent ? "warm" : "info"}">${esc(c.badge)}</span>
             </div>
-            <div class="ch-line"><strong>能看到什么：</strong>${esc(c.gets)}</div>
+            <div class="ch-line"><strong>能得到什么：</strong>${esc(c.gets)}</div>
             <div class="ch-line muted"><strong>适合什么时候看：</strong>${esc(c.best_for)}</div>
             ${isCurrent ? "" : `<div class="mini-link" style="margin-top:auto;">进入该页面 →</div>`}
           </${tag}>
@@ -1593,19 +1479,13 @@
             <strong style="font-size:var(--fs-base);">${esc(ch.icon)} ${esc(ch.title)}</strong>
             <span class="badge">${esc(ch.group)}</span>
           </div>
-          <div class="ch-line"><strong>去哪看 / 正规入口：</strong>${esc(ch.where)}</div>
-          <div class="ch-line"><strong>核心作用：</strong>${esc(ch.what)}</div>
+          <div class="ch-line"><strong>来源 / 坐标：</strong>${esc(ch.where)}</div>
+          <div class="ch-line"><strong>能得到什么：</strong>${esc(ch.what)}</div>
           <div class="ch-line muted"><strong>观察要点：</strong>${esc(ch.watch)}</div>
         </article>
       `).join("");
 
-      const terms = DATA.terms || [];
-      document.getElementById("terms-grid").innerHTML = terms.map(t => `
-        <div class="term-item">
-          <div class="term-name">${esc(t.term)}</div>
-          <div class="term-desc">${esc(t.plain)}</div>
-        </div>
-      `).join("");
+      renderTerms();
     }
 
     function setupScrollSpy() {
@@ -1637,10 +1517,10 @@
 
       renderHero();
       renderPillars();
+      renderChainsAndClock();
       renderHorizon();
+      renderAssetBoard();
       renderCalendar();
-      renderMoaBanner();
-      renderCommodities();
       renderNews();
       renderGuide();
       setupScrollSpy();
