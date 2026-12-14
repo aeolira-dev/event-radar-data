@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "docs",
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/outlook", "destination": "/outlook.html" },
+    { "source": "/tracker", "destination": "/tracker.html" },
+    { "source": "/chains", "destination": "/chains.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=120, s-maxage=180, stale-while-revalidate=600" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}
