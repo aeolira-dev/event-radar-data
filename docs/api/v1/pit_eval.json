@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:25:30+08:00",
+  "generated_at": "2026-12-15T16:36:37+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 6245,
-    "pending_or_unaligned_count": 593,
+    "pending_or_unaligned_count": 624,
     "sample_count": 6245,
     "hit_rate_pct": 47.7,
     "mean_gap_pct": -0.39,
@@ -320,11 +320,23 @@
         "rank_ic": 0.0084,
         "t_stat": 1.15
       },
+      "t1_gap_excess": {
+        "n": 18857,
+        "ic": 0.0782,
+        "rank_ic": 0.0809,
+        "t_stat": 11.15
+      },
       "t1_excess": {
         "n": 18857,
         "ic": -0.0303,
         "rank_ic": -0.0262,
         "t_stat": -3.6
+      },
+      "t1_close_excess": {
+        "n": 18857,
+        "ic": 0.0189,
+        "rank_ic": 0.0213,
+        "t_stat": 2.93
       },
       "t3_raw": {
         "n": 3886,
