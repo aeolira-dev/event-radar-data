@@ -1,12 +1,13 @@
 # Event Radar 全球宏观与双市场投研导航
 
-> 更新时间: `2026-12-15T13:19:11+08:00` | 归档总天数: **7** | 有效事件总数: **18190**
+> 更新时间: `2026-12-15T13:22:52+08:00` | 归档总天数: **7** | 有效事件总数: **18190**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 🧭 双市场投研总览（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/dashboard.html`）：本地打开 [`views/index.html`](index.html)。
 > 📰 国家政策与市场新闻中心（部委官方政策 + 连续时间流快讯，`docs/news.html`）：本地打开 [`views/news.html`](news.html)。
 > 🔭 宏观经济导读与趋势前瞻（四支柱 + 四条传导链 + 经济周期时钟 + 趋势推演，`docs/outlook.html`）：本地打开 [`views/outlook.html`](outlook.html)。
 > 🌍 世界宏观全景星图 & 多专题子图（`docs/tracker.html`）：本地打开 [`views/tracker.html`](tracker.html)。
 > 🧬 跨市场深度产业链手册库（`docs/chains.html` & `docs/chains/<id>.html`）：本地打开 [`views/chains.html`](chains.html)。
+> 🤖 定时 AI 深度研判简报（`views/ai_judgment.json` / `views/ai_judgment.md`）：本地打开 [`views/ai_judgment.md`](ai_judgment.md)。
 
 ## 0. 世界宏观专题子图（总览骨架 + 可扩展专题拆解）
 
