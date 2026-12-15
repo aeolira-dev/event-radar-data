@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-15T18:25:01+08:00",
-  "as_of_utc8": "2026-12-15T18:23:55+08:00",
+  "generated_at": "2026-12-15T18:39:48+08:00",
+  "as_of_utc8": "2026-12-15T18:38:14+08:00",
   "target_trade_date": "2026-12-16",
   "session_phase": "next_session_preview",
   "session_badge": "🌙 下一交易日盘前前瞻（待明早 08:30 美股收盘后定稿）",
@@ -13,10 +13,10 @@
   "cn_prev_date": "2026-12-15",
   "summary_zh": "2026-12-16 盘前大盘定调【震荡偏空】：沪深300 预计偏低开（-0.55%，高开概率 16%），全天预期 -0.24%（收涨概率 42%），盘中形态指向「低开看承接修复」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「金融地产与红利底仓、医药与生物创新」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
   "a50_barometer": {
-    "price": 12604.7,
-    "change_pct": -0.05,
+    "price": 12595.9,
+    "change_pct": -0.12,
     "trade_date": "2026-12-15",
-    "as_of": "2026-12-15T18:23:26+08:00"
+    "as_of": "2026-12-15T18:37:34+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -38,8 +38,8 @@
       "c2c": {
         "pred_pct": -0.24,
         "quant_pred_pct": -0.39,
-        "event_overlay_pct": 0.14,
-        "prob_up_pct": 42.1,
+        "event_overlay_pct": 0.15,
+        "prob_up_pct": 42.2,
         "direction": "down",
         "dir_zh": "偏跌",
         "confidence": "high",
@@ -88,8 +88,8 @@
         "c2c": {
           "pred_pct": -0.24,
           "quant_pred_pct": -0.39,
-          "event_overlay_pct": 0.14,
-          "prob_up_pct": 42.1,
+          "event_overlay_pct": 0.15,
+          "prob_up_pct": 42.2,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
@@ -124,21 +124,21 @@
         "name": "上证指数",
         "role": "沪市大盘综合（权重大金融/周期）",
         "gap": {
-          "pred_pct": -0.49,
-          "quant_pred_pct": -0.49,
+          "pred_pct": -0.5,
+          "quant_pred_pct": -0.5,
           "event_overlay_pct": 0.0,
           "prob_up_pct": 15.0,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
           "range_low_pct": -0.89,
-          "range_high_pct": -0.09
+          "range_high_pct": -0.1
         },
         "c2c": {
           "pred_pct": -0.16,
           "quant_pred_pct": -0.31,
-          "event_overlay_pct": 0.14,
-          "prob_up_pct": 43.7,
+          "event_overlay_pct": 0.15,
+          "prob_up_pct": 43.8,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
@@ -149,7 +149,7 @@
           "pred_pct": 0.19,
           "quant_pred_pct": 0.19,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 58.2,
+          "prob_up_pct": 58.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
@@ -173,10 +173,10 @@
         "name": "创业板指",
         "role": "成长股风向标（新能源/医药/科技）",
         "gap": {
-          "pred_pct": -0.95,
-          "quant_pred_pct": -0.95,
+          "pred_pct": -0.96,
+          "quant_pred_pct": -0.96,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 20.9,
+          "prob_up_pct": 20.8,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
@@ -184,10 +184,10 @@
           "range_high_pct": 0.22
         },
         "c2c": {
-          "pred_pct": -0.77,
+          "pred_pct": -0.76,
           "quant_pred_pct": -0.91,
-          "event_overlay_pct": 0.14,
-          "prob_up_pct": 39.5,
+          "event_overlay_pct": 0.15,
+          "prob_up_pct": 39.6,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
@@ -195,26 +195,26 @@
           "range_high_pct": 2.13
         },
         "o2c": {
-          "pred_pct": 0.04,
-          "quant_pred_pct": 0.04,
+          "pred_pct": 0.05,
+          "quant_pred_pct": 0.05,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 50.6,
+          "prob_up_pct": 50.7,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
           "range_low_pct": -2.55,
-          "range_high_pct": 2.63
+          "range_high_pct": 2.64
         },
         "stance_code": "strong_bear",
         "stance_label": "偏空防守",
         "stance_icon": "🛡️",
         "stance_tone": "down",
         "intraday_scenario": {
-          "code": "chop_range",
-          "icon": "⚖️",
-          "label": "窄幅震荡分化",
-          "tone": "warn",
-          "hint": "多空因子力量接近，大盘指数波动空间有限，重心偏向行业结构轮动。"
+          "code": "gap_down_rebound",
+          "icon": "🔄",
+          "label": "低开看承接修复",
+          "tone": "info",
+          "hint": "预计早盘受外盘情绪拖累偏低开，但模型显示盘中有一定承接修复概率，关注前 30 分钟企稳信号。"
         }
       },
       {
@@ -235,12 +235,12 @@
         "c2c": {
           "pred_pct": -0.48,
           "quant_pred_pct": -0.63,
-          "event_overlay_pct": 0.14,
-          "prob_up_pct": 41.5,
+          "event_overlay_pct": 0.15,
+          "prob_up_pct": 41.6,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -2.74,
+          "range_low_pct": -2.73,
           "range_high_pct": 1.77
         },
         "o2c": {
@@ -251,7 +251,7 @@
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -1.98,
+          "range_low_pct": -1.97,
           "range_high_pct": 2.23
         },
         "stance_code": "strong_bear",
@@ -274,7 +274,7 @@
           "pred_pct": -1.05,
           "quant_pred_pct": -1.05,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 22.2,
+          "prob_up_pct": 22.1,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
@@ -282,26 +282,26 @@
           "range_high_pct": 0.32
         },
         "c2c": {
-          "pred_pct": -0.48,
-          "quant_pred_pct": -0.62,
-          "event_overlay_pct": 0.14,
-          "prob_up_pct": 44.5,
+          "pred_pct": -0.47,
+          "quant_pred_pct": -0.61,
+          "event_overlay_pct": 0.15,
+          "prob_up_pct": 44.7,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "medium",
-          "range_low_pct": -3.95,
-          "range_high_pct": 2.99
+          "range_low_pct": -3.94,
+          "range_high_pct": 3.01
         },
         "o2c": {
-          "pred_pct": 0.43,
-          "quant_pred_pct": 0.43,
+          "pred_pct": 0.44,
+          "quant_pred_pct": 0.44,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 55.4,
+          "prob_up_pct": 55.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.73,
-          "range_high_pct": 3.59
+          "range_low_pct": -2.72,
+          "range_high_pct": 3.6
         },
         "stance_code": "mild_bear",
         "stance_label": "震荡偏空",
@@ -327,7 +327,7 @@
         "key": "STAR50",
         "label": "科创硬科技 vs 沪深300",
         "gap_spread_pct": -0.5,
-        "c2c_spread_pct": -0.24
+        "c2c_spread_pct": -0.23
       },
       {
         "key": "CYB",
@@ -361,8 +361,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 57.9,
-        "contrib_pct": 0.145
+        "raw_pct": 58.8,
+        "contrib_pct": 0.147
       },
       {
         "key": "cn_bond",
@@ -396,11 +396,11 @@
         "key": "fx_dollar",
         "label": "美元与离岸汇率",
         "hint": "美元指数DXY与离岸人民币变动（走强偏压制外资）",
-        "raw_pct": 0.05,
-        "contrib_pct": 0.001
+        "raw_pct": 0.06,
+        "contrib_pct": 0.002
       }
     ],
-    "macro_sentiment_index": 57.9
+    "macro_sentiment_index": 58.8
   },
   "sectors": {
     "super_sectors": [
@@ -414,15 +414,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.199,
-        "final_score_pct": 0.698,
-        "sentiment_index": 24.6,
-        "fresh_event_count": 112,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.203,
+        "final_score_pct": 0.679,
+        "sentiment_index": 25.9,
+        "fresh_event_count": 121,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -436,8 +436,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
           },
           {
             "key": "china_overnight",
@@ -448,8 +448,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
           }
         ],
         "lead_event": "2026年1-11月宁波实现出口额1.02万亿元，同比增长14.1%，成为全国第4个出口破万亿城市。",
@@ -476,15 +476,15 @@
         "etf_symbol": "512010.SH",
         "etf_name": "医药ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.33,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.55,
-        "fwd3_excess_pct": 1.01,
-        "quant_score_pct": 0.353,
+        "gap_excess_pct": 0.34,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.53,
+        "fwd3_excess_pct": 1.03,
+        "quant_score_pct": 0.34,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.653,
-        "sentiment_index": 61.1,
-        "fresh_event_count": 44,
+        "final_score_pct": 0.64,
+        "sentiment_index": 61.7,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -496,16 +496,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.129
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
             "contrib_pct": -0.127
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.114
           },
           {
             "key": "us_broad",
@@ -532,15 +532,15 @@
         "etf_symbol": "515170.SH",
         "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.37,
-        "o2c_excess_pct": 0.13,
-        "c2c_excess_pct": 0.5,
-        "fwd3_excess_pct": 0.89,
-        "quant_score_pct": 0.3,
-        "event_overlay_pct": 0.156,
-        "final_score_pct": 0.457,
-        "sentiment_index": 11.3,
-        "fresh_event_count": 63,
+        "gap_excess_pct": 0.38,
+        "o2c_excess_pct": 0.11,
+        "c2c_excess_pct": 0.49,
+        "fwd3_excess_pct": 0.87,
+        "quant_score_pct": 0.287,
+        "event_overlay_pct": 0.168,
+        "final_score_pct": 0.455,
+        "sentiment_index": 14.9,
+        "fresh_event_count": 67,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 90.8,
         "crowded_5d": false,
@@ -554,8 +554,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.163
+            "raw_pct": 0.99,
+            "contrib_pct": 0.145
           },
           {
             "key": "china_overnight",
@@ -566,8 +566,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.046
+            "raw_pct": 0.06,
+            "contrib_pct": -0.052
           }
         ],
         "lead_event": "海信家电港股尾盘涨近5%，市场称铜价回落显著改善空调成本，盈利修复有望超预期。",
@@ -595,15 +595,15 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.79,
-        "o2c_excess_pct": 0.3,
-        "c2c_excess_pct": -0.5,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.259,
-        "final_score_pct": 0.115,
-        "sentiment_index": 43.4,
-        "fresh_event_count": 249,
+        "gap_excess_pct": -0.8,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": -0.48,
+        "fwd3_excess_pct": -0.51,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.126,
+        "sentiment_index": 41.3,
+        "fresh_event_count": 268,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -617,14 +617,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.208
+            "raw_pct": 0.99,
+            "contrib_pct": -0.184
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.074
+            "raw_pct": 0.06,
+            "contrib_pct": 0.083
           },
           {
             "key": "china_overnight",
@@ -658,10 +658,10 @@
         "o2c_excess_pct": -0.47,
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.52,
-        "quant_score_pct": -0.229,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.058,
-        "sentiment_index": 52.1,
+        "quant_score_pct": -0.231,
+        "event_overlay_pct": 0.285,
+        "final_score_pct": 0.055,
+        "sentiment_index": 51.7,
         "fresh_event_count": 51,
         "pre_5d_ret_pct": 0.85,
         "pos_60d_pct": 18.0,
@@ -686,10 +686,10 @@
             "contrib_pct": -0.075
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.071
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.15,
+            "contrib_pct": -0.066
           }
         ],
         "lead_event": "据日经亚洲报道，东丽工程为英特尔开发定制芯片键合设备以提升先进封装产能。",
@@ -712,14 +712,14 @@
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.88,
-        "quant_score_pct": -0.29,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": -0.054,
-        "sentiment_index": 36.1,
-        "fresh_event_count": 113,
+        "o2c_excess_pct": -0.29,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.87,
+        "quant_score_pct": -0.281,
+        "event_overlay_pct": 0.256,
+        "final_score_pct": -0.025,
+        "sentiment_index": 42.5,
+        "fresh_event_count": 125,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -745,8 +745,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.035
+            "raw_pct": 0.99,
+            "contrib_pct": -0.031
           }
         ],
         "lead_event": "ABB宣布将投资2亿美元在欧洲扩产，以满足数据中心及电气化设备需求增长。",
@@ -770,15 +770,15 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": -0.44,
-        "c2c_excess_pct": -0.48,
-        "fwd3_excess_pct": -0.96,
-        "quant_score_pct": -0.389,
-        "event_overlay_pct": 0.09,
-        "final_score_pct": -0.299,
-        "sentiment_index": 3.4,
-        "fresh_event_count": 84,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.39,
+        "c2c_excess_pct": -0.49,
+        "fwd3_excess_pct": -0.95,
+        "quant_score_pct": -0.374,
+        "event_overlay_pct": 0.104,
+        "final_score_pct": -0.27,
+        "sentiment_index": 3.3,
+        "fresh_event_count": 92,
         "pre_5d_ret_pct": -1.05,
         "pos_60d_pct": 20.7,
         "crowded_5d": false,
@@ -792,8 +792,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.23
+            "raw_pct": 0.99,
+            "contrib_pct": -0.204
           },
           {
             "key": "china_overnight",
@@ -832,15 +832,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.199,
-        "final_score_pct": 0.698,
-        "sentiment_index": 24.6,
-        "fresh_event_count": 112,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.203,
+        "final_score_pct": 0.679,
+        "sentiment_index": 25.9,
+        "fresh_event_count": 121,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -854,8 +854,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
           },
           {
             "key": "china_overnight",
@@ -866,8 +866,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
           }
         ],
         "lead_event": "2026年1-11月宁波实现出口额1.02万亿元，同比增长14.1%，成为全国第4个出口破万亿城市。",
@@ -894,15 +894,15 @@
         "etf_symbol": "512010.SH",
         "etf_name": "医药ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.33,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.55,
-        "fwd3_excess_pct": 1.01,
-        "quant_score_pct": 0.353,
+        "gap_excess_pct": 0.34,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.53,
+        "fwd3_excess_pct": 1.03,
+        "quant_score_pct": 0.34,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.653,
-        "sentiment_index": 61.1,
-        "fresh_event_count": 44,
+        "final_score_pct": 0.64,
+        "sentiment_index": 61.7,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -914,16 +914,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.129
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
             "contrib_pct": -0.127
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.114
           },
           {
             "key": "us_broad",
@@ -950,15 +950,15 @@
         "etf_symbol": "515170.SH",
         "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.37,
-        "o2c_excess_pct": 0.13,
-        "c2c_excess_pct": 0.5,
-        "fwd3_excess_pct": 0.89,
-        "quant_score_pct": 0.3,
-        "event_overlay_pct": 0.156,
-        "final_score_pct": 0.457,
-        "sentiment_index": 11.3,
-        "fresh_event_count": 63,
+        "gap_excess_pct": 0.38,
+        "o2c_excess_pct": 0.11,
+        "c2c_excess_pct": 0.49,
+        "fwd3_excess_pct": 0.87,
+        "quant_score_pct": 0.287,
+        "event_overlay_pct": 0.168,
+        "final_score_pct": 0.455,
+        "sentiment_index": 14.9,
+        "fresh_event_count": 67,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 90.8,
         "crowded_5d": false,
@@ -972,8 +972,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.163
+            "raw_pct": 0.99,
+            "contrib_pct": 0.145
           },
           {
             "key": "china_overnight",
@@ -984,8 +984,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.046
+            "raw_pct": 0.06,
+            "contrib_pct": -0.052
           }
         ],
         "lead_event": "海信家电港股尾盘涨近5%，市场称铜价回落显著改善空调成本，盈利修复有望超预期。",
@@ -1015,15 +1015,15 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": -0.44,
-        "c2c_excess_pct": -0.48,
-        "fwd3_excess_pct": -0.96,
-        "quant_score_pct": -0.389,
-        "event_overlay_pct": 0.09,
-        "final_score_pct": -0.299,
-        "sentiment_index": 3.4,
-        "fresh_event_count": 84,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.39,
+        "c2c_excess_pct": -0.49,
+        "fwd3_excess_pct": -0.95,
+        "quant_score_pct": -0.374,
+        "event_overlay_pct": 0.104,
+        "final_score_pct": -0.27,
+        "sentiment_index": 3.3,
+        "fresh_event_count": 92,
         "pre_5d_ret_pct": -1.05,
         "pos_60d_pct": 20.7,
         "crowded_5d": false,
@@ -1037,8 +1037,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.23
+            "raw_pct": 0.99,
+            "contrib_pct": -0.204
           },
           {
             "key": "china_overnight",
@@ -1076,14 +1076,14 @@
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.88,
-        "quant_score_pct": -0.29,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": -0.054,
-        "sentiment_index": 36.1,
-        "fresh_event_count": 113,
+        "o2c_excess_pct": -0.29,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.87,
+        "quant_score_pct": -0.281,
+        "event_overlay_pct": 0.256,
+        "final_score_pct": -0.025,
+        "sentiment_index": 42.5,
+        "fresh_event_count": 125,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -1109,8 +1109,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.035
+            "raw_pct": 0.99,
+            "contrib_pct": -0.031
           }
         ],
         "lead_event": "ABB宣布将投资2亿美元在欧洲扩产，以满足数据中心及电气化设备需求增长。",
@@ -1127,68 +1127,6 @@
     ],
     "intraday_best_super": [
       {
-        "id": "cn_fin_dividend_infra",
-        "icon": "🏦",
-        "name": "金融地产与红利底仓",
-        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.199,
-        "final_score_pct": 0.698,
-        "sentiment_index": 24.6,
-        "fresh_event_count": 112,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 62.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": 0.053
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
-          }
-        ],
-        "lead_event": "2026年1-11月宁波实现出口额1.02万亿元，同比增长14.1%，成为全国第4个出口破万亿城市。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9604813.d.html",
-        "sw_sectors": [
-          "银行",
-          "非银金融",
-          "房地产",
-          "建筑装饰",
-          "建筑材料",
-          "交通运输",
-          "综合"
-        ],
-        "rank": 1
-      },
-      {
         "id": "cn_tech_ai",
         "icon": "💻",
         "name": "硬科技与 AI 算力",
@@ -1198,15 +1136,15 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.79,
-        "o2c_excess_pct": 0.3,
-        "c2c_excess_pct": -0.5,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.259,
-        "final_score_pct": 0.115,
-        "sentiment_index": 43.4,
-        "fresh_event_count": 249,
+        "gap_excess_pct": -0.8,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": -0.48,
+        "fwd3_excess_pct": -0.51,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.126,
+        "sentiment_index": 41.3,
+        "fresh_event_count": 268,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -1220,14 +1158,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.208
+            "raw_pct": 0.99,
+            "contrib_pct": -0.184
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.074
+            "raw_pct": 0.06,
+            "contrib_pct": 0.083
           },
           {
             "key": "china_overnight",
@@ -1248,26 +1186,26 @@
         "rank": 4
       },
       {
-        "id": "cn_healthcare_bio",
-        "icon": "💊",
-        "name": "医药与生物创新",
-        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
+        "id": "cn_fin_dividend_infra",
+        "icon": "🏦",
+        "name": "金融地产与红利底仓",
+        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
         "style": "defensive",
         "style_zh": "稳健防御",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.33,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.55,
-        "fwd3_excess_pct": 1.01,
-        "quant_score_pct": 0.353,
-        "event_overlay_pct": 0.3,
-        "final_score_pct": 0.653,
-        "sentiment_index": 61.1,
-        "fresh_event_count": 44,
-        "pre_5d_ret_pct": -2.04,
-        "pos_60d_pct": 58.1,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.203,
+        "final_score_pct": 0.679,
+        "sentiment_index": 25.9,
+        "fresh_event_count": 121,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 62.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "resonant_bull",
@@ -1279,14 +1217,76 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.129
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
+            "contrib_pct": 0.053
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
+          }
+        ],
+        "lead_event": "2026年1-11月宁波实现出口额1.02万亿元，同比增长14.1%，成为全国第4个出口破万亿城市。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9604813.d.html",
+        "sw_sectors": [
+          "银行",
+          "非银金融",
+          "房地产",
+          "建筑装饰",
+          "建筑材料",
+          "交通运输",
+          "综合"
+        ],
+        "rank": 1
+      },
+      {
+        "id": "cn_healthcare_bio",
+        "icon": "💊",
+        "name": "医药与生物创新",
+        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.34,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.53,
+        "fwd3_excess_pct": 1.03,
+        "quant_score_pct": 0.34,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.64,
+        "sentiment_index": 61.7,
+        "fresh_event_count": 45,
+        "pre_5d_ret_pct": -2.04,
+        "pos_60d_pct": 58.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.89,
             "contrib_pct": -0.127
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.114
           },
           {
             "key": "us_broad",
@@ -1315,15 +1315,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.787,
-        "sentiment_index": 52.3,
-        "fresh_event_count": 22,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.776,
+        "sentiment_index": 57.2,
+        "fresh_event_count": 25,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -1337,8 +1337,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
           },
           {
             "key": "china_overnight",
@@ -1349,8 +1349,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
           }
         ],
         "lead_event": "外汇局称11月外资净买入境内债券和股票有所回升，跨境收支1.66万亿美元、环比增长14%。",
@@ -1371,15 +1371,15 @@
         "etf_symbol": "512010.SH",
         "etf_name": "医药ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.33,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.55,
-        "fwd3_excess_pct": 1.01,
-        "quant_score_pct": 0.353,
+        "gap_excess_pct": 0.34,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.53,
+        "fwd3_excess_pct": 1.03,
+        "quant_score_pct": 0.34,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.653,
-        "sentiment_index": 61.1,
-        "fresh_event_count": 44,
+        "final_score_pct": 0.64,
+        "sentiment_index": 61.7,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1391,16 +1391,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.129
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
             "contrib_pct": -0.127
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.114
           },
           {
             "key": "us_broad",
@@ -1427,13 +1427,13 @@
         "etf_symbol": "515220.SH",
         "etf_name": "煤炭ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.47,
-        "fwd3_excess_pct": 0.17,
-        "quant_score_pct": 0.294,
+        "gap_excess_pct": 0.16,
+        "o2c_excess_pct": 0.29,
+        "c2c_excess_pct": 0.45,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": 0.276,
         "event_overlay_pct": 0.274,
-        "final_score_pct": 0.567,
+        "final_score_pct": 0.55,
         "sentiment_index": 48.0,
         "fresh_event_count": 7,
         "pre_5d_ret_pct": 2.83,
@@ -1449,8 +1449,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.267
+            "raw_pct": 0.99,
+            "contrib_pct": 0.237
           },
           {
             "key": "china_overnight",
@@ -1483,15 +1483,15 @@
         "etf_symbol": "560190.SH",
         "etf_name": "公用事业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.45,
-        "o2c_excess_pct": 0.06,
-        "c2c_excess_pct": 0.51,
-        "fwd3_excess_pct": 0.39,
-        "quant_score_pct": 0.249,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.02,
+        "c2c_excess_pct": 0.48,
+        "fwd3_excess_pct": 0.36,
+        "quant_score_pct": 0.224,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.549,
-        "sentiment_index": 65.1,
-        "fresh_event_count": 25,
+        "final_score_pct": 0.524,
+        "sentiment_index": 67.6,
+        "fresh_event_count": 29,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 43.6,
         "crowded_5d": false,
@@ -1505,20 +1505,20 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.115
+            "raw_pct": 0.99,
+            "contrib_pct": 0.102
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.041
+            "raw_pct": 0.06,
+            "contrib_pct": -0.046
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": -0.018
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "国家统计局数据显示，11月规上工业发电量8079亿千瓦时，同比增长2.5%，10月为下降2.1%。",
@@ -1539,13 +1539,13 @@
         "etf_symbol": "159996.SZ",
         "etf_name": "家电ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.08,
-        "o2c_excess_pct": 0.37,
-        "c2c_excess_pct": 0.45,
-        "fwd3_excess_pct": 0.52,
-        "quant_score_pct": 0.327,
+        "gap_excess_pct": 0.09,
+        "o2c_excess_pct": 0.36,
+        "c2c_excess_pct": 0.44,
+        "fwd3_excess_pct": 0.51,
+        "quant_score_pct": 0.32,
         "event_overlay_pct": 0.195,
-        "final_score_pct": 0.523,
+        "final_score_pct": 0.516,
         "sentiment_index": 33.3,
         "fresh_event_count": 14,
         "pre_5d_ret_pct": 0.56,
@@ -1567,8 +1567,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.084
+            "raw_pct": 0.99,
+            "contrib_pct": 0.074
           },
           {
             "key": "us_broad",
@@ -1595,14 +1595,14 @@
         "etf_symbol": "159666.SZ",
         "etf_name": "交通运输ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.41,
-        "o2c_excess_pct": 0.06,
-        "c2c_excess_pct": 0.48,
-        "fwd3_excess_pct": 0.77,
-        "quant_score_pct": 0.262,
-        "event_overlay_pct": 0.247,
-        "final_score_pct": 0.509,
-        "sentiment_index": 39.8,
+        "gap_excess_pct": 0.43,
+        "o2c_excess_pct": 0.03,
+        "c2c_excess_pct": 0.46,
+        "fwd3_excess_pct": 0.76,
+        "quant_score_pct": 0.246,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.497,
+        "sentiment_index": 41.1,
         "fresh_event_count": 44,
         "pre_5d_ret_pct": 0.3,
         "pos_60d_pct": 89.5,
@@ -1617,8 +1617,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.154
+            "raw_pct": 0.99,
+            "contrib_pct": 0.136
           },
           {
             "key": "us_broad",
@@ -1651,13 +1651,13 @@
         "etf_symbol": "515170.SH",
         "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.37,
-        "o2c_excess_pct": 0.13,
-        "c2c_excess_pct": 0.5,
-        "fwd3_excess_pct": 0.89,
-        "quant_score_pct": 0.3,
+        "gap_excess_pct": 0.38,
+        "o2c_excess_pct": 0.11,
+        "c2c_excess_pct": 0.49,
+        "fwd3_excess_pct": 0.87,
+        "quant_score_pct": 0.287,
         "event_overlay_pct": 0.203,
-        "final_score_pct": 0.503,
+        "final_score_pct": 0.49,
         "sentiment_index": 36.5,
         "fresh_event_count": 9,
         "pre_5d_ret_pct": 0.97,
@@ -1673,8 +1673,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.163
+            "raw_pct": 0.99,
+            "contrib_pct": 0.145
           },
           {
             "key": "china_overnight",
@@ -1685,8 +1685,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.046
+            "raw_pct": 0.06,
+            "contrib_pct": -0.052
           }
         ],
         "lead_event": "马来西亚12月1-15日棕榈油出口量为801342吨，环比增加6.11%。",
@@ -1708,14 +1708,14 @@
         "etf_name": "农业ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.51,
-        "fwd3_excess_pct": 0.56,
-        "quant_score_pct": 0.336,
-        "event_overlay_pct": 0.119,
-        "final_score_pct": 0.455,
-        "sentiment_index": 20.4,
-        "fresh_event_count": 10,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.48,
+        "fwd3_excess_pct": 0.54,
+        "quant_score_pct": 0.311,
+        "event_overlay_pct": 0.115,
+        "final_score_pct": 0.426,
+        "sentiment_index": 18.5,
+        "fresh_event_count": 12,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 78.8,
         "crowded_5d": false,
@@ -1729,14 +1729,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.193
+            "raw_pct": 0.99,
+            "contrib_pct": 0.171
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.067
+            "raw_pct": 0.06,
+            "contrib_pct": -0.076
           },
           {
             "key": "us_broad",
@@ -1763,15 +1763,15 @@
         "etf_symbol": "512070.SH",
         "etf_name": "证券保险ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.28,
-        "o2c_excess_pct": -0.02,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.124,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": 0.392,
-        "sentiment_index": 57.3,
-        "fresh_event_count": 18,
+        "gap_excess_pct": 0.29,
+        "o2c_excess_pct": -0.04,
+        "c2c_excess_pct": 0.25,
+        "fwd3_excess_pct": 0.46,
+        "quant_score_pct": 0.121,
+        "event_overlay_pct": 0.278,
+        "final_score_pct": 0.399,
+        "sentiment_index": 57.9,
+        "fresh_event_count": 19,
         "pre_5d_ret_pct": -2.38,
         "pos_60d_pct": 11.7,
         "crowded_5d": false,
@@ -1785,14 +1785,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.069
+            "raw_pct": 0.99,
+            "contrib_pct": 0.062
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.047
+            "raw_pct": 0.06,
+            "contrib_pct": -0.053
           },
           {
             "key": "us_tech_semi",
@@ -1819,15 +1819,15 @@
         "etf_symbol": "516110.SH",
         "etf_name": "汽车ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.24,
-        "c2c_excess_pct": 0.43,
-        "fwd3_excess_pct": 0.22,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.038,
-        "final_score_pct": 0.296,
-        "sentiment_index": -2.0,
-        "fresh_event_count": 41,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": 0.42,
+        "fwd3_excess_pct": 0.2,
+        "quant_score_pct": 0.247,
+        "event_overlay_pct": 0.008,
+        "final_score_pct": 0.255,
+        "sentiment_index": -5.4,
+        "fresh_event_count": 44,
         "pre_5d_ret_pct": 6.57,
         "pos_60d_pct": 80.2,
         "crowded_5d": true,
@@ -1841,8 +1841,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.159
+            "raw_pct": 0.99,
+            "contrib_pct": 0.141
           },
           {
             "key": "china_overnight",
@@ -1875,13 +1875,13 @@
         "etf_symbol": "159766.SZ",
         "etf_name": "旅游ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.17,
-        "o2c_excess_pct": 0.23,
-        "c2c_excess_pct": 0.41,
-        "fwd3_excess_pct": 0.49,
-        "quant_score_pct": 0.266,
+        "gap_excess_pct": 0.19,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.39,
+        "fwd3_excess_pct": 0.46,
+        "quant_score_pct": 0.247,
         "event_overlay_pct": -0.011,
-        "final_score_pct": 0.255,
+        "final_score_pct": 0.236,
         "sentiment_index": -2.2,
         "fresh_event_count": 5,
         "pre_5d_ret_pct": 4.1,
@@ -1897,14 +1897,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.146
+            "raw_pct": 0.99,
+            "contrib_pct": 0.13
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.064
+            "raw_pct": 0.06,
+            "contrib_pct": -0.072
           },
           {
             "key": "us_broad",
@@ -1931,47 +1931,47 @@
         "etf_symbol": "516970.SH",
         "etf_name": "基建ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.32,
-        "o2c_excess_pct": -0.05,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.1,
-        "quant_score_pct": 0.096,
-        "event_overlay_pct": 0.129,
-        "final_score_pct": 0.225,
-        "sentiment_index": 23.6,
-        "fresh_event_count": 9,
+        "gap_excess_pct": 0.33,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": 0.08,
+        "quant_score_pct": 0.073,
+        "event_overlay_pct": 0.145,
+        "final_score_pct": 0.218,
+        "sentiment_index": 25.4,
+        "fresh_event_count": 14,
         "pre_5d_ret_pct": 2.98,
         "pos_60d_pct": 40.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
         "signal_tone": "up",
         "drivers": [
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.086
+            "raw_pct": 0.99,
+            "contrib_pct": 0.076
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.034
+            "raw_pct": 0.06,
+            "contrib_pct": -0.039
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": -0.022
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.039
           }
         ],
-        "lead_event": "浦东建设公告称，子公司中标小区改造、校舍加固、道路新建等多项重大项目，合计金额13.55亿元。",
+        "lead_event": "华电科工全资子公司收到唐山港煤炭商业储备基地5.20亿元项目中标通知书。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhim2104024.d.html",
+        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225728250&stockCode=601226",
         "sw_sectors": [
           "建筑装饰"
         ],
@@ -1987,13 +1987,13 @@
         "etf_symbol": "159745.SZ",
         "etf_name": "建材ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.09,
-        "o2c_excess_pct": 0.2,
-        "c2c_excess_pct": 0.29,
-        "fwd3_excess_pct": 0.11,
-        "quant_score_pct": 0.184,
+        "gap_excess_pct": 0.1,
+        "o2c_excess_pct": 0.18,
+        "c2c_excess_pct": 0.28,
+        "fwd3_excess_pct": 0.09,
+        "quant_score_pct": 0.171,
         "event_overlay_pct": 0.0,
-        "final_score_pct": 0.184,
+        "final_score_pct": 0.171,
         "sentiment_index": 0.0,
         "fresh_event_count": 4,
         "pre_5d_ret_pct": 1.66,
@@ -2009,20 +2009,20 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.16
+            "raw_pct": 0.99,
+            "contrib_pct": 0.142
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.37,
+            "contrib_pct": 0.065
           },
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
             "raw_pct": -2.35,
             "contrib_pct": 0.064
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.17,
-            "contrib_pct": 0.055
           }
         ],
         "lead_event": "坚朗五金获国家知识产权局及印度专利局颁发的2项发明专利证书，涉传动器及推拉门吊轮组件。",
@@ -2032,62 +2032,6 @@
           "建筑材料"
         ],
         "rank": 13
-      },
-      {
-        "id": "传媒",
-        "icon": "📊",
-        "name": "传媒",
-        "plain": "传媒ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512980.SH",
-        "etf_name": "传媒ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.24,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": -0.13,
-        "fwd3_excess_pct": -0.55,
-        "quant_score_pct": -0.056,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": 0.177,
-        "sentiment_index": 35.3,
-        "fresh_event_count": 21,
-        "pre_5d_ret_pct": -0.27,
-        "pos_60d_pct": 31.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -2.35,
-            "contrib_pct": 0.115
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -1.15,
-            "contrib_pct": -0.068
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.057
-          }
-        ],
-        "lead_event": "法国监管机构因Meta在本地社交广告市场滥用支配地位对其罚款2.75亿欧元。",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
-        "sw_sectors": [
-          "传媒"
-        ],
-        "rank": 14
       },
       {
         "id": "国防军工",
@@ -2100,12 +2044,12 @@
         "etf_name": "军工ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.07,
-        "o2c_excess_pct": -0.1,
-        "c2c_excess_pct": -0.17,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.133,
+        "o2c_excess_pct": -0.12,
+        "c2c_excess_pct": -0.19,
+        "fwd3_excess_pct": -0.55,
+        "quant_score_pct": -0.147,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.167,
+        "final_score_pct": 0.153,
         "sentiment_index": 58.9,
         "fresh_event_count": 12,
         "pre_5d_ret_pct": -2.35,
@@ -2143,6 +2087,62 @@
         "sw_sectors": [
           "国防军工"
         ],
+        "rank": 14
+      },
+      {
+        "id": "传媒",
+        "icon": "📊",
+        "name": "传媒",
+        "plain": "传媒ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512980.SH",
+        "etf_name": "传媒ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": 0.1,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.061,
+        "event_overlay_pct": 0.205,
+        "final_score_pct": 0.144,
+        "sentiment_index": 26.7,
+        "fresh_event_count": 23,
+        "pre_5d_ret_pct": -0.27,
+        "pos_60d_pct": 31.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -2.35,
+            "contrib_pct": 0.115
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.15,
+            "contrib_pct": -0.068
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.06,
+            "contrib_pct": -0.064
+          }
+        ],
+        "lead_event": "大连理工大学团队联合英伟达发布通用神经求解器NeDO项目，用于柔性物体实时仿真。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9616008.d.html",
+        "sw_sectors": [
+          "传媒"
+        ],
         "rank": 15
       },
       {
@@ -2155,15 +2155,15 @@
         "etf_symbol": "512720.SH",
         "etf_name": "计算机ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.25,
-        "o2c_excess_pct": 0.02,
-        "c2c_excess_pct": -0.23,
-        "fwd3_excess_pct": -0.77,
-        "quant_score_pct": -0.137,
-        "event_overlay_pct": 0.28,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": 0.0,
+        "c2c_excess_pct": -0.24,
+        "fwd3_excess_pct": -0.78,
+        "quant_score_pct": -0.149,
+        "event_overlay_pct": 0.292,
         "final_score_pct": 0.143,
-        "sentiment_index": 50.0,
-        "fresh_event_count": 97,
+        "sentiment_index": 53.6,
+        "fresh_event_count": 109,
         "pre_5d_ret_pct": -3.15,
         "pos_60d_pct": 38.8,
         "crowded_5d": false,
@@ -2187,10 +2187,10 @@
             "contrib_pct": -0.036
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": -0.02
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.027
           }
         ],
         "lead_event": "华为云联合Soul母公司任意门、元汐发布多场景交互AI硬件方案，首款终端“元力星星”亮相。",
@@ -2211,15 +2211,15 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.79,
-        "o2c_excess_pct": 0.3,
-        "c2c_excess_pct": -0.5,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.248,
-        "final_score_pct": 0.105,
-        "sentiment_index": 40.1,
-        "fresh_event_count": 97,
+        "gap_excess_pct": -0.8,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": -0.48,
+        "fwd3_excess_pct": -0.51,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": 0.117,
+        "sentiment_index": 38.5,
+        "fresh_event_count": 101,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -2233,14 +2233,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.208
+            "raw_pct": 0.99,
+            "contrib_pct": -0.184
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.074
+            "raw_pct": 0.06,
+            "contrib_pct": 0.083
           },
           {
             "key": "china_overnight",
@@ -2258,6 +2258,62 @@
         "rank": 17
       },
       {
+        "id": "环保",
+        "icon": "📊",
+        "name": "环保",
+        "plain": "环保ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512580.SH",
+        "etf_name": "环保ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.14,
+        "o2c_excess_pct": -0.22,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.207,
+        "final_score_pct": 0.081,
+        "sentiment_index": 38.0,
+        "fresh_event_count": 6,
+        "pre_5d_ret_pct": 0.63,
+        "pos_60d_pct": 15.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -2.35,
+            "contrib_pct": -0.094
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.15,
+            "contrib_pct": -0.054
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.029
+          }
+        ],
+        "lead_event": "节能国祯联合体签署十水厂施工合同，合同价3.96亿元，工程公司承担约1.19亿元，工期730天。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9664121.d.html",
+        "sw_sectors": [
+          "环保"
+        ],
+        "rank": 18
+      },
+      {
         "id": "纺织服饰",
         "icon": "📊",
         "name": "纺织服饰",
@@ -2267,15 +2323,15 @@
         "etf_symbol": "159936.SZ",
         "etf_name": "可选消费ETF",
         "etf_is_proxy": true,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.02,
-        "c2c_excess_pct": 0.46,
-        "fwd3_excess_pct": 0.38,
-        "quant_score_pct": 0.219,
-        "event_overlay_pct": -0.152,
-        "final_score_pct": 0.067,
-        "sentiment_index": -28.0,
-        "fresh_event_count": 8,
+        "gap_excess_pct": 0.45,
+        "o2c_excess_pct": -0.0,
+        "c2c_excess_pct": 0.45,
+        "fwd3_excess_pct": 0.36,
+        "quant_score_pct": 0.205,
+        "event_overlay_pct": -0.171,
+        "final_score_pct": 0.033,
+        "sentiment_index": -30.8,
+        "fresh_event_count": 9,
         "pre_5d_ret_pct": 3.52,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -2289,8 +2345,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.093
+            "raw_pct": 0.99,
+            "contrib_pct": 0.082
           },
           {
             "key": "us_broad",
@@ -2311,62 +2367,6 @@
         "sw_sectors": [
           "纺织服饰"
         ],
-        "rank": 18
-      },
-      {
-        "id": "房地产",
-        "icon": "📊",
-        "name": "房地产",
-        "plain": "房地产ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512200.SH",
-        "etf_name": "房地产ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.1,
-        "c2c_excess_pct": 0.05,
-        "fwd3_excess_pct": -0.08,
-        "quant_score_pct": 0.044,
-        "event_overlay_pct": 0.001,
-        "final_score_pct": 0.046,
-        "sentiment_index": -0.5,
-        "fresh_event_count": 12,
-        "pre_5d_ret_pct": -0.46,
-        "pos_60d_pct": 29.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.111
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": -0.091
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -1.15,
-            "contrib_pct": 0.07
-          }
-        ],
-        "lead_event": "Mysteel数据显示2026年11月全国粗钢日均产量创年内新低，1-11月房地产开发投资同比下降22.1%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2172782.d.html",
-        "sw_sectors": [
-          "房地产"
-        ],
         "rank": 19
       },
       {
@@ -2383,10 +2383,10 @@
         "o2c_excess_pct": -0.47,
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.52,
-        "quant_score_pct": -0.229,
-        "event_overlay_pct": 0.265,
-        "final_score_pct": 0.037,
-        "sentiment_index": 45.4,
+        "quant_score_pct": -0.231,
+        "event_overlay_pct": 0.262,
+        "final_score_pct": 0.032,
+        "sentiment_index": 44.5,
         "fresh_event_count": 39,
         "pre_5d_ret_pct": 0.85,
         "pos_60d_pct": 18.0,
@@ -2411,10 +2411,10 @@
             "contrib_pct": -0.075
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.071
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.15,
+            "contrib_pct": -0.066
           }
         ],
         "lead_event": "据日经亚洲报道，东丽工程为英特尔开发定制芯片键合设备以提升先进封装产能。",
@@ -2436,14 +2436,14 @@
         "etf_name": "化工ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.04,
-        "o2c_excess_pct": -0.08,
-        "c2c_excess_pct": -0.03,
-        "fwd3_excess_pct": -0.2,
-        "quant_score_pct": -0.049,
-        "event_overlay_pct": 0.083,
-        "final_score_pct": 0.034,
-        "sentiment_index": 15.7,
-        "fresh_event_count": 25,
+        "o2c_excess_pct": -0.06,
+        "c2c_excess_pct": -0.02,
+        "fwd3_excess_pct": -0.16,
+        "quant_score_pct": -0.036,
+        "event_overlay_pct": 0.058,
+        "final_score_pct": 0.022,
+        "sentiment_index": 12.5,
+        "fresh_event_count": 28,
         "pre_5d_ret_pct": 2.31,
         "pos_60d_pct": 29.7,
         "crowded_5d": false,
@@ -2463,14 +2463,14 @@
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.17,
-            "contrib_pct": 0.03
+            "raw_pct": -1.37,
+            "contrib_pct": 0.035
           },
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.018
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": 0.022
           }
         ],
         "lead_event": "上海市印发新型能源体系“十五五”规划，提出加快绿色燃料入沪，上海港绿色甲醇加注能力力争达百万吨级，市内供应能力力争30万吨。",
@@ -2492,14 +2492,14 @@
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.88,
-        "quant_score_pct": -0.29,
+        "o2c_excess_pct": -0.29,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.87,
+        "quant_score_pct": -0.281,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.01,
-        "sentiment_index": 68.2,
-        "fresh_event_count": 42,
+        "final_score_pct": 0.019,
+        "sentiment_index": 69.8,
+        "fresh_event_count": 46,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -2525,8 +2525,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.035
+            "raw_pct": 0.99,
+            "contrib_pct": -0.031
           }
         ],
         "lead_event": "ABB宣布将投资2亿美元在欧洲扩产，以满足数据中心及电气化设备需求增长。",
@@ -2538,26 +2538,26 @@
         "rank": 22
       },
       {
-        "id": "环保",
+        "id": "房地产",
         "icon": "📊",
-        "name": "环保",
-        "plain": "环保ETF",
+        "name": "房地产",
+        "plain": "房地产ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512580.SH",
-        "etf_name": "环保ETF",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.13,
-        "o2c_excess_pct": -0.22,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.4,
-        "quant_score_pct": -0.125,
-        "event_overlay_pct": 0.066,
-        "final_score_pct": -0.059,
-        "sentiment_index": 13.2,
-        "fresh_event_count": 5,
-        "pre_5d_ret_pct": 0.63,
-        "pos_60d_pct": 15.2,
+        "gap_excess_pct": -0.05,
+        "o2c_excess_pct": 0.06,
+        "c2c_excess_pct": 0.01,
+        "fwd3_excess_pct": -0.11,
+        "quant_score_pct": 0.014,
+        "event_overlay_pct": 0.001,
+        "final_score_pct": 0.016,
+        "sentiment_index": -0.5,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": -0.46,
+        "pos_60d_pct": 29.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
@@ -2567,29 +2567,29 @@
         "signal_tone": "info",
         "drivers": [
           {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -2.35,
-            "contrib_pct": -0.094
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.098
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.89,
+            "contrib_pct": -0.091
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": -1.15,
-            "contrib_pct": -0.054
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.07
           }
         ],
-        "lead_event": "英国英格兰和威尔士水务公司获准在2030年前额外支出31亿英镑用于管网升级。",
-        "lead_polarity": "positive",
-        "lead_url": "https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms",
+        "lead_event": "Mysteel数据显示2026年11月全国粗钢日均产量创年内新低，1-11月房地产开发投资同比下降22.1%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2172782.d.html",
         "sw_sectors": [
-          "环保"
+          "房地产"
         ],
         "rank": 23
       },
@@ -2604,12 +2604,12 @@
         "etf_name": "石油ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.16,
-        "o2c_excess_pct": 0.03,
-        "c2c_excess_pct": 0.18,
-        "fwd3_excess_pct": -0.06,
-        "quant_score_pct": 0.077,
+        "o2c_excess_pct": 0.0,
+        "c2c_excess_pct": 0.16,
+        "fwd3_excess_pct": -0.08,
+        "quant_score_pct": 0.06,
         "event_overlay_pct": -0.211,
-        "final_score_pct": -0.134,
+        "final_score_pct": -0.151,
         "sentiment_index": -30.1,
         "fresh_event_count": 17,
         "pre_5d_ret_pct": -0.76,
@@ -2631,14 +2631,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.105
+            "raw_pct": 0.99,
+            "contrib_pct": 0.093
           },
           {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.17,
-            "contrib_pct": 0.019
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "卡塔尔一艘LNG运输船在中东船只遇袭事件中受损，欧洲天然气价格小幅上涨，荷兰近月期货重回涨势。",
@@ -2659,13 +2659,13 @@
         "etf_symbol": "515210.SH",
         "etf_name": "钢铁ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.18,
-        "o2c_excess_pct": 0.01,
-        "c2c_excess_pct": 0.2,
-        "fwd3_excess_pct": -0.14,
-        "quant_score_pct": 0.074,
+        "gap_excess_pct": 0.19,
+        "o2c_excess_pct": -0.0,
+        "c2c_excess_pct": 0.19,
+        "fwd3_excess_pct": -0.16,
+        "quant_score_pct": 0.063,
         "event_overlay_pct": -0.215,
-        "final_score_pct": -0.141,
+        "final_score_pct": -0.152,
         "sentiment_index": -33.0,
         "fresh_event_count": 10,
         "pre_5d_ret_pct": 1.69,
@@ -2681,8 +2681,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.1
+            "raw_pct": 0.99,
+            "contrib_pct": 0.089
           },
           {
             "key": "us_broad",
@@ -2715,21 +2715,21 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": -0.44,
-        "c2c_excess_pct": -0.48,
-        "fwd3_excess_pct": -0.96,
-        "quant_score_pct": -0.389,
-        "event_overlay_pct": 0.173,
-        "final_score_pct": -0.216,
-        "sentiment_index": 16.5,
-        "fresh_event_count": 25,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.39,
+        "c2c_excess_pct": -0.49,
+        "fwd3_excess_pct": -0.95,
+        "quant_score_pct": -0.374,
+        "event_overlay_pct": 0.181,
+        "final_score_pct": -0.192,
+        "sentiment_index": 19.2,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": -1.05,
         "pos_60d_pct": 20.7,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
         "signal_code": "mild_bear",
         "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
@@ -2737,8 +2737,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.23
+            "raw_pct": 0.99,
+            "contrib_pct": -0.204
           },
           {
             "key": "china_overnight",
@@ -2771,15 +2771,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -1.92,
-        "o2c_excess_pct": -0.19,
-        "c2c_excess_pct": -2.07,
-        "fwd3_excess_pct": -3.92,
-        "quant_score_pct": -1.151,
-        "event_overlay_pct": 0.275,
-        "final_score_pct": -0.877,
-        "sentiment_index": 48.3,
-        "fresh_event_count": 34,
+        "gap_excess_pct": -1.89,
+        "o2c_excess_pct": -0.16,
+        "c2c_excess_pct": -2.01,
+        "fwd3_excess_pct": -3.87,
+        "quant_score_pct": -1.114,
+        "event_overlay_pct": 0.269,
+        "final_score_pct": -0.846,
+        "sentiment_index": 46.5,
+        "fresh_event_count": 35,
         "pre_5d_ret_pct": -0.73,
         "pos_60d_pct": 13.4,
         "crowded_5d": false,
@@ -2793,8 +2793,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.262
+            "raw_pct": 0.99,
+            "contrib_pct": -0.232
           },
           {
             "key": "china_overnight",
@@ -2805,8 +2805,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.056
+            "raw_pct": 0.06,
+            "contrib_pct": 0.063
           }
         ],
         "lead_event": "华为云联合Soul母公司任意门、元汐发布多场景交互AI硬件方案，首款终端“元力星星”亮相。",
@@ -2829,15 +2829,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.787,
-        "sentiment_index": 52.3,
-        "fresh_event_count": 22,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.776,
+        "sentiment_index": 57.2,
+        "fresh_event_count": 25,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -2851,8 +2851,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
           },
           {
             "key": "china_overnight",
@@ -2863,8 +2863,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
           }
         ],
         "lead_event": "外汇局称11月外资净买入境内债券和股票有所回升，跨境收支1.66万亿美元、环比增长14%。",
@@ -2885,15 +2885,15 @@
         "etf_symbol": "512010.SH",
         "etf_name": "医药ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.33,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.55,
-        "fwd3_excess_pct": 1.01,
-        "quant_score_pct": 0.353,
+        "gap_excess_pct": 0.34,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": 0.53,
+        "fwd3_excess_pct": 1.03,
+        "quant_score_pct": 0.34,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.653,
-        "sentiment_index": 61.1,
-        "fresh_event_count": 44,
+        "final_score_pct": 0.64,
+        "sentiment_index": 61.7,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -2905,16 +2905,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.129
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
             "contrib_pct": -0.127
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.114
           },
           {
             "key": "us_broad",
@@ -2941,13 +2941,13 @@
         "etf_symbol": "515220.SH",
         "etf_name": "煤炭ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.47,
-        "fwd3_excess_pct": 0.17,
-        "quant_score_pct": 0.294,
+        "gap_excess_pct": 0.16,
+        "o2c_excess_pct": 0.29,
+        "c2c_excess_pct": 0.45,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": 0.276,
         "event_overlay_pct": 0.274,
-        "final_score_pct": 0.567,
+        "final_score_pct": 0.55,
         "sentiment_index": 48.0,
         "fresh_event_count": 7,
         "pre_5d_ret_pct": 2.83,
@@ -2963,8 +2963,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.267
+            "raw_pct": 0.99,
+            "contrib_pct": 0.237
           },
           {
             "key": "china_overnight",
@@ -2997,15 +2997,15 @@
         "etf_symbol": "560190.SH",
         "etf_name": "公用事业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.45,
-        "o2c_excess_pct": 0.06,
-        "c2c_excess_pct": 0.51,
-        "fwd3_excess_pct": 0.39,
-        "quant_score_pct": 0.249,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.02,
+        "c2c_excess_pct": 0.48,
+        "fwd3_excess_pct": 0.36,
+        "quant_score_pct": 0.224,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.549,
-        "sentiment_index": 65.1,
-        "fresh_event_count": 25,
+        "final_score_pct": 0.524,
+        "sentiment_index": 67.6,
+        "fresh_event_count": 29,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 43.6,
         "crowded_5d": false,
@@ -3019,20 +3019,20 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.115
+            "raw_pct": 0.99,
+            "contrib_pct": 0.102
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.041
+            "raw_pct": 0.06,
+            "contrib_pct": -0.046
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": -0.018
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "国家统计局数据显示，11月规上工业发电量8079亿千瓦时，同比增长2.5%，10月为下降2.1%。",
@@ -3053,13 +3053,13 @@
         "etf_symbol": "159996.SZ",
         "etf_name": "家电ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.08,
-        "o2c_excess_pct": 0.37,
-        "c2c_excess_pct": 0.45,
-        "fwd3_excess_pct": 0.52,
-        "quant_score_pct": 0.327,
+        "gap_excess_pct": 0.09,
+        "o2c_excess_pct": 0.36,
+        "c2c_excess_pct": 0.44,
+        "fwd3_excess_pct": 0.51,
+        "quant_score_pct": 0.32,
         "event_overlay_pct": 0.195,
-        "final_score_pct": 0.523,
+        "final_score_pct": 0.516,
         "sentiment_index": 33.3,
         "fresh_event_count": 14,
         "pre_5d_ret_pct": 0.56,
@@ -3081,8 +3081,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.084
+            "raw_pct": 0.99,
+            "contrib_pct": 0.074
           },
           {
             "key": "us_broad",
@@ -3111,15 +3111,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -1.92,
-        "o2c_excess_pct": -0.19,
-        "c2c_excess_pct": -2.07,
-        "fwd3_excess_pct": -3.92,
-        "quant_score_pct": -1.151,
-        "event_overlay_pct": 0.275,
-        "final_score_pct": -0.877,
-        "sentiment_index": 48.3,
-        "fresh_event_count": 34,
+        "gap_excess_pct": -1.89,
+        "o2c_excess_pct": -0.16,
+        "c2c_excess_pct": -2.01,
+        "fwd3_excess_pct": -3.87,
+        "quant_score_pct": -1.114,
+        "event_overlay_pct": 0.269,
+        "final_score_pct": -0.846,
+        "sentiment_index": 46.5,
+        "fresh_event_count": 35,
         "pre_5d_ret_pct": -0.73,
         "pos_60d_pct": 13.4,
         "crowded_5d": false,
@@ -3133,8 +3133,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.262
+            "raw_pct": 0.99,
+            "contrib_pct": -0.232
           },
           {
             "key": "china_overnight",
@@ -3145,8 +3145,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.056
+            "raw_pct": 0.06,
+            "contrib_pct": 0.063
           }
         ],
         "lead_event": "华为云联合Soul母公司任意门、元汐发布多场景交互AI硬件方案，首款终端“元力星星”亮相。",
@@ -3167,21 +3167,21 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": -0.44,
-        "c2c_excess_pct": -0.48,
-        "fwd3_excess_pct": -0.96,
-        "quant_score_pct": -0.389,
-        "event_overlay_pct": 0.173,
-        "final_score_pct": -0.216,
-        "sentiment_index": 16.5,
-        "fresh_event_count": 25,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.39,
+        "c2c_excess_pct": -0.49,
+        "fwd3_excess_pct": -0.95,
+        "quant_score_pct": -0.374,
+        "event_overlay_pct": 0.181,
+        "final_score_pct": -0.192,
+        "sentiment_index": 19.2,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": -1.05,
         "pos_60d_pct": 20.7,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
         "signal_code": "mild_bear",
         "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
@@ -3189,8 +3189,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.23
+            "raw_pct": 0.99,
+            "contrib_pct": -0.204
           },
           {
             "key": "china_overnight",
@@ -3223,13 +3223,13 @@
         "etf_symbol": "515210.SH",
         "etf_name": "钢铁ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.18,
-        "o2c_excess_pct": 0.01,
-        "c2c_excess_pct": 0.2,
-        "fwd3_excess_pct": -0.14,
-        "quant_score_pct": 0.074,
+        "gap_excess_pct": 0.19,
+        "o2c_excess_pct": -0.0,
+        "c2c_excess_pct": 0.19,
+        "fwd3_excess_pct": -0.16,
+        "quant_score_pct": 0.063,
         "event_overlay_pct": -0.215,
-        "final_score_pct": -0.141,
+        "final_score_pct": -0.152,
         "sentiment_index": -33.0,
         "fresh_event_count": 10,
         "pre_5d_ret_pct": 1.69,
@@ -3245,8 +3245,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.1
+            "raw_pct": 0.99,
+            "contrib_pct": 0.089
           },
           {
             "key": "us_broad",
@@ -3280,12 +3280,12 @@
         "etf_name": "石油ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.16,
-        "o2c_excess_pct": 0.03,
-        "c2c_excess_pct": 0.18,
-        "fwd3_excess_pct": -0.06,
-        "quant_score_pct": 0.077,
+        "o2c_excess_pct": 0.0,
+        "c2c_excess_pct": 0.16,
+        "fwd3_excess_pct": -0.08,
+        "quant_score_pct": 0.06,
         "event_overlay_pct": -0.211,
-        "final_score_pct": -0.134,
+        "final_score_pct": -0.151,
         "sentiment_index": -30.1,
         "fresh_event_count": 17,
         "pre_5d_ret_pct": -0.76,
@@ -3307,14 +3307,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.105
+            "raw_pct": 0.99,
+            "contrib_pct": 0.093
           },
           {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.17,
-            "contrib_pct": 0.019
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.43,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "卡塔尔一艘LNG运输船在中东船只遇袭事件中受损，欧洲天然气价格小幅上涨，荷兰近月期货重回涨势。",
@@ -3326,26 +3326,26 @@
         "rank": 24
       },
       {
-        "id": "环保",
+        "id": "房地产",
         "icon": "📊",
-        "name": "环保",
-        "plain": "环保ETF",
+        "name": "房地产",
+        "plain": "房地产ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512580.SH",
-        "etf_name": "环保ETF",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.13,
-        "o2c_excess_pct": -0.22,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.4,
-        "quant_score_pct": -0.125,
-        "event_overlay_pct": 0.066,
-        "final_score_pct": -0.059,
-        "sentiment_index": 13.2,
-        "fresh_event_count": 5,
-        "pre_5d_ret_pct": 0.63,
-        "pos_60d_pct": 15.2,
+        "gap_excess_pct": -0.05,
+        "o2c_excess_pct": 0.06,
+        "c2c_excess_pct": 0.01,
+        "fwd3_excess_pct": -0.11,
+        "quant_score_pct": 0.014,
+        "event_overlay_pct": 0.001,
+        "final_score_pct": 0.016,
+        "sentiment_index": -0.5,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": -0.46,
+        "pos_60d_pct": 29.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
@@ -3355,29 +3355,29 @@
         "signal_tone": "info",
         "drivers": [
           {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -2.35,
-            "contrib_pct": -0.094
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.098
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.89,
+            "contrib_pct": -0.091
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": -1.15,
-            "contrib_pct": -0.054
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.07
           }
         ],
-        "lead_event": "英国英格兰和威尔士水务公司获准在2030年前额外支出31亿英镑用于管网升级。",
-        "lead_polarity": "positive",
-        "lead_url": "https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms",
+        "lead_event": "Mysteel数据显示2026年11月全国粗钢日均产量创年内新低，1-11月房地产开发投资同比下降22.1%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2172782.d.html",
         "sw_sectors": [
-          "环保"
+          "房地产"
         ],
         "rank": 23
       }
@@ -3393,13 +3393,13 @@
         "etf_symbol": "159996.SZ",
         "etf_name": "家电ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.08,
-        "o2c_excess_pct": 0.37,
-        "c2c_excess_pct": 0.45,
-        "fwd3_excess_pct": 0.52,
-        "quant_score_pct": 0.327,
+        "gap_excess_pct": 0.09,
+        "o2c_excess_pct": 0.36,
+        "c2c_excess_pct": 0.44,
+        "fwd3_excess_pct": 0.51,
+        "quant_score_pct": 0.32,
         "event_overlay_pct": 0.195,
-        "final_score_pct": 0.523,
+        "final_score_pct": 0.516,
         "sentiment_index": 33.3,
         "fresh_event_count": 14,
         "pre_5d_ret_pct": 0.56,
@@ -3421,8 +3421,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.084
+            "raw_pct": 0.99,
+            "contrib_pct": 0.074
           },
           {
             "key": "us_broad",
@@ -3440,60 +3440,60 @@
         "rank": 5
       },
       {
-        "id": "银行",
+        "id": "电子",
         "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
+        "name": "电子",
+        "plain": "电子ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.44,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.77,
-        "fwd3_excess_pct": 1.44,
-        "quant_score_pct": 0.5,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.787,
-        "sentiment_index": 52.3,
-        "fresh_event_count": 22,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 62.8,
+        "gap_excess_pct": -0.8,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": -0.48,
+        "fwd3_excess_pct": -0.51,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": 0.117,
+        "sentiment_index": 38.5,
+        "fresh_event_count": 101,
+        "pre_5d_ret_pct": -2.08,
+        "pos_60d_pct": 19.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
         "signal_tone": "up",
         "drivers": [
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.199
+            "raw_pct": 0.99,
+            "contrib_pct": -0.184
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.06,
+            "contrib_pct": 0.083
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.89,
-            "contrib_pct": 0.053
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.035
+            "contrib_pct": 0.064
           }
         ],
-        "lead_event": "外汇局称11月外资净买入境内债券和股票有所回升，跨境收支1.66万亿美元、环比增长14%。",
+        "lead_event": "LG Innotek董事会批准投资1.0492万亿韩元扩建FC-BGA生产设施，提升服务器及网络设备用基板产能。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2163473.d.html",
+        "lead_url": "https://finance.eastmoney.com/a/202612153955763481.html",
         "sw_sectors": [
-          "银行"
+          "电子"
         ],
-        "rank": 1
+        "rank": 17
       },
       {
         "id": "煤炭",
@@ -3505,13 +3505,13 @@
         "etf_symbol": "515220.SH",
         "etf_name": "煤炭ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.47,
-        "fwd3_excess_pct": 0.17,
-        "quant_score_pct": 0.294,
+        "gap_excess_pct": 0.16,
+        "o2c_excess_pct": 0.29,
+        "c2c_excess_pct": 0.45,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": 0.276,
         "event_overlay_pct": 0.274,
-        "final_score_pct": 0.567,
+        "final_score_pct": 0.55,
         "sentiment_index": 48.0,
         "fresh_event_count": 7,
         "pre_5d_ret_pct": 2.83,
@@ -3527,8 +3527,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.267
+            "raw_pct": 0.99,
+            "contrib_pct": 0.237
           },
           {
             "key": "china_overnight",
@@ -3552,6 +3552,62 @@
         "rank": 3
       },
       {
+        "id": "银行",
+        "icon": "📊",
+        "name": "银行",
+        "plain": "银行ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.46,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.74,
+        "fwd3_excess_pct": 1.41,
+        "quant_score_pct": 0.476,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.776,
+        "sentiment_index": 57.2,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 62.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.99,
+            "contrib_pct": 0.177
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.89,
+            "contrib_pct": 0.053
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.06,
+            "contrib_pct": -0.04
+          }
+        ],
+        "lead_event": "外汇局称11月外资净买入境内债券和股票有所回升，跨境收支1.66万亿美元、环比增长14%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2163473.d.html",
+        "sw_sectors": [
+          "银行"
+        ],
+        "rank": 1
+      },
+      {
         "id": "农林牧渔",
         "icon": "📊",
         "name": "农林牧渔",
@@ -3562,14 +3618,14 @@
         "etf_name": "农业ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.32,
-        "c2c_excess_pct": 0.51,
-        "fwd3_excess_pct": 0.56,
-        "quant_score_pct": 0.336,
-        "event_overlay_pct": 0.119,
-        "final_score_pct": 0.455,
-        "sentiment_index": 20.4,
-        "fresh_event_count": 10,
+        "o2c_excess_pct": 0.28,
+        "c2c_excess_pct": 0.48,
+        "fwd3_excess_pct": 0.54,
+        "quant_score_pct": 0.311,
+        "event_overlay_pct": 0.115,
+        "final_score_pct": 0.426,
+        "sentiment_index": 18.5,
+        "fresh_event_count": 12,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 78.8,
         "crowded_5d": false,
@@ -3583,14 +3639,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.193
+            "raw_pct": 0.99,
+            "contrib_pct": 0.171
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": -0.067
+            "raw_pct": 0.06,
+            "contrib_pct": -0.076
           },
           {
             "key": "us_broad",
@@ -3606,62 +3662,6 @@
           "农林牧渔"
         ],
         "rank": 8
-      },
-      {
-        "id": "电子",
-        "icon": "📊",
-        "name": "电子",
-        "plain": "电子ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.79,
-        "o2c_excess_pct": 0.3,
-        "c2c_excess_pct": -0.5,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.248,
-        "final_score_pct": 0.105,
-        "sentiment_index": 40.1,
-        "fresh_event_count": 97,
-        "pre_5d_ret_pct": -2.08,
-        "pos_60d_pct": 19.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.208
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.074
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.89,
-            "contrib_pct": 0.064
-          }
-        ],
-        "lead_event": "LG Innotek董事会批准投资1.0492万亿韩元扩建FC-BGA生产设施，提升服务器及网络设备用基板产能。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612153955763481.html",
-        "sw_sectors": [
-          "电子"
-        ],
-        "rank": 17
       }
     ],
     "divergences": [
@@ -3675,15 +3675,15 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.79,
-        "o2c_excess_pct": 0.3,
-        "c2c_excess_pct": -0.5,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.259,
-        "final_score_pct": 0.115,
-        "sentiment_index": 43.4,
-        "fresh_event_count": 249,
+        "gap_excess_pct": -0.8,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": -0.48,
+        "fwd3_excess_pct": -0.51,
+        "quant_score_pct": -0.126,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.126,
+        "sentiment_index": 41.3,
+        "fresh_event_count": 268,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -3697,14 +3697,14 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.208
+            "raw_pct": 0.99,
+            "contrib_pct": -0.184
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": 0.05,
-            "contrib_pct": 0.074
+            "raw_pct": 0.06,
+            "contrib_pct": 0.083
           },
           {
             "key": "china_overnight",
@@ -3738,10 +3738,10 @@
         "o2c_excess_pct": -0.47,
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.52,
-        "quant_score_pct": -0.229,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.058,
-        "sentiment_index": 52.1,
+        "quant_score_pct": -0.231,
+        "event_overlay_pct": 0.285,
+        "final_score_pct": 0.055,
+        "sentiment_index": 51.7,
         "fresh_event_count": 51,
         "pre_5d_ret_pct": 0.85,
         "pos_60d_pct": 18.0,
@@ -3766,10 +3766,10 @@
             "contrib_pct": -0.075
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": 0.071
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.15,
+            "contrib_pct": -0.066
           }
         ],
         "lead_event": "据日经亚洲报道，东丽工程为英特尔开发定制芯片键合设备以提升先进封装产能。",
@@ -3792,14 +3792,14 @@
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.88,
-        "quant_score_pct": -0.29,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": -0.054,
-        "sentiment_index": 36.1,
-        "fresh_event_count": 113,
+        "o2c_excess_pct": -0.29,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.87,
+        "quant_score_pct": -0.281,
+        "event_overlay_pct": 0.256,
+        "final_score_pct": -0.025,
+        "sentiment_index": 42.5,
+        "fresh_event_count": 125,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -3825,8 +3825,8 @@
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
-            "raw_pct": 1.13,
-            "contrib_pct": -0.035
+            "raw_pct": 0.99,
+            "contrib_pct": -0.031
           }
         ],
         "lead_event": "ABB宣布将投资2亿美元在欧洲扩产，以满足数据中心及电气化设备需求增长。",
@@ -3851,12 +3851,12 @@
         "etf_name": "军工ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.07,
-        "o2c_excess_pct": -0.1,
-        "c2c_excess_pct": -0.17,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.133,
+        "o2c_excess_pct": -0.12,
+        "c2c_excess_pct": -0.19,
+        "fwd3_excess_pct": -0.55,
+        "quant_score_pct": -0.147,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.167,
+        "final_score_pct": 0.153,
         "sentiment_index": 58.9,
         "fresh_event_count": 12,
         "pre_5d_ret_pct": -2.35,
@@ -3894,7 +3894,7 @@
         "sw_sectors": [
           "国防军工"
         ],
-        "rank": 15
+        "rank": 14
       }
     ]
   },
