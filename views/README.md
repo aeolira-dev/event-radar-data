@@ -1,6 +1,6 @@
 # Event Radar 全球宏观与双市场投研导航
 
-> 更新时间: `2026-12-15T09:35:46+08:00` | 归档总天数: **7** | 有效事件总数: **17650**
+> 更新时间: `2026-12-15T09:39:40+08:00` | 归档总天数: **7** | 有效事件总数: **17650**
 > 本目录全部由纯本地规则从不可篡改底稿 `data/l0 + data/l1` 自动派生，**0 大模型调用、随时可重生成**。
 > 🔭 宏观经济导读与趋势前瞻（四支柱 + 四条传导链 + 经济周期时钟 + 近中远三步推演，`docs/outlook.html`）：本地打开 [`views/outlook.html`](outlook.html)。
 > 🧭 双市场投研总览（GitHub Pages 首页 `docs/index.html` / 兼容 `docs/dashboard.html`）：本地打开 [`views/index.html`](index.html)。
