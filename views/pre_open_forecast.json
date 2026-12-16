@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-17T05:25:24+08:00",
-  "as_of_utc8": "2026-12-17T05:24:11+08:00",
+  "generated_at": "2026-12-17T05:35:33+08:00",
+  "as_of_utc8": "2026-12-17T05:34:18+08:00",
   "target_trade_date": "2026-12-17",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12687.2,
     "change_pct": 0.2,
     "trade_date": "2026-12-17",
-    "as_of": "2026-12-17T05:21:31+08:00"
+    "as_of": "2026-12-17T05:33:43+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,7 +39,7 @@
         "pred_pct": 0.13,
         "quant_pred_pct": 0.06,
         "event_overlay_pct": 0.07,
-        "prob_up_pct": 54.4,
+        "prob_up_pct": 54.3,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "medium",
@@ -89,7 +89,7 @@
           "pred_pct": 0.13,
           "quant_pred_pct": 0.06,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 54.4,
+          "prob_up_pct": 54.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -138,7 +138,7 @@
           "pred_pct": 0.12,
           "quant_pred_pct": 0.05,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 54.8,
+          "prob_up_pct": 54.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -184,7 +184,7 @@
           "range_high_pct": 1.66
         },
         "c2c": {
-          "pred_pct": 0.56,
+          "pred_pct": 0.55,
           "quant_pred_pct": 0.48,
           "event_overlay_pct": 0.07,
           "prob_up_pct": 57.6,
@@ -233,15 +233,15 @@
           "range_high_pct": 0.92
         },
         "c2c": {
-          "pred_pct": 0.15,
+          "pred_pct": 0.14,
           "quant_pred_pct": 0.07,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 52.6,
+          "prob_up_pct": 52.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.1,
-          "range_high_pct": 2.4
+          "range_low_pct": -2.11,
+          "range_high_pct": 2.39
         },
         "o2c": {
           "pred_pct": -0.16,
@@ -282,7 +282,7 @@
           "range_high_pct": 1.92
         },
         "c2c": {
-          "pred_pct": 1.56,
+          "pred_pct": 1.55,
           "quant_pred_pct": 1.48,
           "event_overlay_pct": 0.07,
           "prob_up_pct": 67.3,
@@ -361,8 +361,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 30.0,
-        "contrib_pct": 0.075
+        "raw_pct": 29.0,
+        "contrib_pct": 0.072
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.008
       }
     ],
-    "macro_sentiment_index": 30.0
+    "macro_sentiment_index": 29.0
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 1.252,
-        "sentiment_index": 38.4,
-        "fresh_event_count": 684,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 1.246,
+        "sentiment_index": 36.4,
+        "fresh_event_count": 693,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -448,7 +448,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -507,7 +507,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.119
           }
         ],
@@ -537,10 +537,10 @@
         "c2c_excess_pct": -0.46,
         "fwd3_excess_pct": -0.94,
         "quant_score_pct": -0.413,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": -0.154,
-        "sentiment_index": 43.6,
-        "fresh_event_count": 106,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": -0.161,
+        "sentiment_index": 41.4,
+        "fresh_event_count": 105,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 20.5,
         "crowded_5d": false,
@@ -560,7 +560,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.139
           },
           {
@@ -593,11 +593,11 @@
         "o2c_excess_pct": -0.05,
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": 0.8,
-        "quant_score_pct": -0.087,
-        "event_overlay_pct": -0.08,
-        "final_score_pct": -0.167,
-        "sentiment_index": 1.6,
-        "fresh_event_count": 224,
+        "quant_score_pct": -0.088,
+        "event_overlay_pct": -0.105,
+        "final_score_pct": -0.193,
+        "sentiment_index": 1.4,
+        "fresh_event_count": 226,
         "pre_5d_ret_pct": -0.56,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -711,9 +711,9 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -2.12,
-        "quant_score_pct": -0.51,
+        "quant_score_pct": -0.509,
         "event_overlay_pct": 0.024,
-        "final_score_pct": -0.486,
+        "final_score_pct": -0.485,
         "sentiment_index": 2.0,
         "fresh_event_count": 189,
         "pre_5d_ret_pct": -0.08,
@@ -801,7 +801,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.05
           }
         ],
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 1.252,
-        "sentiment_index": 38.4,
-        "fresh_event_count": 684,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 1.246,
+        "sentiment_index": 36.4,
+        "fresh_event_count": 693,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -866,7 +866,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -927,7 +927,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.05
           }
         ],
@@ -960,9 +960,9 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -2.12,
-        "quant_score_pct": -0.51,
+        "quant_score_pct": -0.509,
         "event_overlay_pct": 0.024,
-        "final_score_pct": -0.486,
+        "final_score_pct": -0.485,
         "sentiment_index": 2.0,
         "fresh_event_count": 189,
         "pre_5d_ret_pct": -0.08,
@@ -1023,10 +1023,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 1.252,
-        "sentiment_index": 38.4,
-        "fresh_event_count": 684,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 1.246,
+        "sentiment_index": 36.4,
+        "fresh_event_count": 693,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -1052,7 +1052,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -1081,11 +1081,11 @@
         "o2c_excess_pct": -0.05,
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": 0.8,
-        "quant_score_pct": -0.087,
-        "event_overlay_pct": -0.08,
-        "final_score_pct": -0.167,
-        "sentiment_index": 1.6,
-        "fresh_event_count": 224,
+        "quant_score_pct": -0.088,
+        "event_overlay_pct": -0.105,
+        "final_score_pct": -0.193,
+        "sentiment_index": 1.4,
+        "fresh_event_count": 226,
         "pre_5d_ret_pct": -0.56,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -1143,9 +1143,9 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -2.12,
-        "quant_score_pct": -0.51,
+        "quant_score_pct": -0.509,
         "event_overlay_pct": 0.024,
-        "final_score_pct": -0.486,
+        "final_score_pct": -0.485,
         "sentiment_index": 2.0,
         "fresh_event_count": 189,
         "pre_5d_ret_pct": -0.08,
@@ -1201,15 +1201,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.74,
+        "gap_excess_pct": 0.75,
         "o2c_excess_pct": 1.03,
-        "c2c_excess_pct": 1.74,
-        "fwd3_excess_pct": 1.19,
-        "quant_score_pct": 1.088,
-        "event_overlay_pct": 0.282,
-        "final_score_pct": 1.37,
-        "sentiment_index": 50.7,
-        "fresh_event_count": 78,
+        "c2c_excess_pct": 1.75,
+        "fwd3_excess_pct": 1.2,
+        "quant_score_pct": 1.089,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 1.362,
+        "sentiment_index": 47.8,
+        "fresh_event_count": 81,
         "pre_5d_ret_pct": 4.21,
         "pos_60d_pct": 16.9,
         "crowded_5d": false,
@@ -1262,10 +1262,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.261,
-        "final_score_pct": 1.271,
-        "sentiment_index": 44.2,
-        "fresh_event_count": 240,
+        "event_overlay_pct": 0.259,
+        "final_score_pct": 1.268,
+        "sentiment_index": 43.3,
+        "fresh_event_count": 242,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -1291,7 +1291,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -1347,7 +1347,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.157
           }
         ],
@@ -1374,10 +1374,10 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.04,
         "quant_score_pct": 0.004,
-        "event_overlay_pct": 0.264,
-        "final_score_pct": 0.268,
-        "sentiment_index": 44.9,
-        "fresh_event_count": 302,
+        "event_overlay_pct": 0.261,
+        "final_score_pct": 0.265,
+        "sentiment_index": 44.1,
+        "fresh_event_count": 305,
         "pre_5d_ret_pct": -3.14,
         "pos_60d_pct": 39.2,
         "crowded_5d": false,
@@ -1391,7 +1391,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.149
           },
           {
@@ -1414,62 +1414,6 @@
           "计算机"
         ],
         "rank": 4
-      },
-      {
-        "id": "国防军工",
-        "icon": "📊",
-        "name": "国防军工",
-        "plain": "军工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512660.SH",
-        "etf_name": "军工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.12,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.21,
-        "fwd3_excess_pct": -0.61,
-        "quant_score_pct": -0.151,
-        "event_overlay_pct": 0.185,
-        "final_score_pct": 0.034,
-        "sentiment_index": 20.2,
-        "fresh_event_count": 36,
-        "pre_5d_ret_pct": -1.55,
-        "pos_60d_pct": 24.4,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.43,
-            "contrib_pct": -0.233
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
-            "contrib_pct": 0.112
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.17,
-            "contrib_pct": 0.056
-          }
-        ],
-        "lead_event": "特朗普称土耳其已同意弃用俄制S-400，现已完全符合购买F-35战机条件且将很快交付。",
-        "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2563749?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "国防军工"
-        ],
-        "rank": 5
       },
       {
         "id": "环保",
@@ -1509,7 +1453,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.168
           },
           {
@@ -1524,6 +1468,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1179058.d.html",
         "sw_sectors": [
           "环保"
+        ],
+        "rank": 5
+      },
+      {
+        "id": "国防军工",
+        "icon": "📊",
+        "name": "国防军工",
+        "plain": "军工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512660.SH",
+        "etf_name": "军工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.12,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.21,
+        "fwd3_excess_pct": -0.61,
+        "quant_score_pct": -0.151,
+        "event_overlay_pct": 0.171,
+        "final_score_pct": 0.02,
+        "sentiment_index": 15.8,
+        "fresh_event_count": 35,
+        "pre_5d_ret_pct": -1.55,
+        "pos_60d_pct": 24.4,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.43,
+            "contrib_pct": -0.233
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": 4.27,
+            "contrib_pct": 0.112
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.17,
+            "contrib_pct": 0.056
+          }
+        ],
+        "lead_event": "特朗普称土耳其已同意弃用俄制S-400，现已完全符合购买F-35战机条件且将很快交付。",
+        "lead_polarity": "positive",
+        "lead_url": "https://api3.cls.cn/share/article/2563749?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "国防军工"
         ],
         "rank": 6
       },
@@ -1683,7 +1683,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.119
           }
         ],
@@ -1733,7 +1733,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.139
           },
           {
@@ -1789,7 +1789,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.079
           },
           {
@@ -1878,8 +1878,8 @@
         "c2c_excess_pct": -0.07,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": -0.065,
-        "event_overlay_pct": -0.175,
-        "final_score_pct": -0.24,
+        "event_overlay_pct": -0.174,
+        "final_score_pct": -0.239,
         "sentiment_index": -18.9,
         "fresh_event_count": 72,
         "pre_5d_ret_pct": -2.11,
@@ -1933,11 +1933,11 @@
         "o2c_excess_pct": -0.05,
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": 0.8,
-        "quant_score_pct": -0.087,
-        "event_overlay_pct": -0.175,
-        "final_score_pct": -0.262,
-        "sentiment_index": -17.1,
-        "fresh_event_count": 51,
+        "quant_score_pct": -0.088,
+        "event_overlay_pct": -0.179,
+        "final_score_pct": -0.266,
+        "sentiment_index": -18.4,
+        "fresh_event_count": 53,
         "pre_5d_ret_pct": -0.56,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -2045,7 +2045,7 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -2.12,
-        "quant_score_pct": -0.51,
+        "quant_score_pct": -0.509,
         "event_overlay_pct": 0.11,
         "final_score_pct": -0.399,
         "sentiment_index": 11.8,
@@ -2101,7 +2101,7 @@
         "o2c_excess_pct": -0.84,
         "c2c_excess_pct": -0.86,
         "fwd3_excess_pct": -0.92,
-        "quant_score_pct": -0.656,
+        "quant_score_pct": -0.657,
         "event_overlay_pct": 0.222,
         "final_score_pct": -0.435,
         "sentiment_index": 31.8,
@@ -2131,7 +2131,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.132
           }
         ],
@@ -2187,7 +2187,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.05
           }
         ],
@@ -2368,62 +2368,6 @@
         "rank": 21
       },
       {
-        "id": "传媒",
-        "icon": "📊",
-        "name": "传媒",
-        "plain": "传媒ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512980.SH",
-        "etf_name": "传媒ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.31,
-        "o2c_excess_pct": -0.81,
-        "c2c_excess_pct": -1.12,
-        "fwd3_excess_pct": -1.46,
-        "quant_score_pct": -0.787,
-        "event_overlay_pct": 0.106,
-        "final_score_pct": -0.681,
-        "sentiment_index": 13.7,
-        "fresh_event_count": 64,
-        "pre_5d_ret_pct": -0.13,
-        "pos_60d_pct": 28.7,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.43,
-            "contrib_pct": -0.628
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
-            "contrib_pct": -0.198
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 4.03,
-            "contrib_pct": -0.132
-          }
-        ],
-        "lead_event": "OpenAI发布GPT-6.3 Astra，3D空间能力显著增强，引发国内AI及游戏行业关注3D空间数据需求。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612163957226381.html",
-        "sw_sectors": [
-          "传媒"
-        ],
-        "rank": 22
-      },
-      {
         "id": "交通运输",
         "icon": "📊",
         "name": "交通运输",
@@ -2476,6 +2420,62 @@
         "lead_url": "https://api3.cls.cn/share/article/2564305?os=web&sv=7.7.5",
         "sw_sectors": [
           "交通运输"
+        ],
+        "rank": 22
+      },
+      {
+        "id": "传媒",
+        "icon": "📊",
+        "name": "传媒",
+        "plain": "传媒ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512980.SH",
+        "etf_name": "传媒ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.31,
+        "o2c_excess_pct": -0.81,
+        "c2c_excess_pct": -1.12,
+        "fwd3_excess_pct": -1.46,
+        "quant_score_pct": -0.787,
+        "event_overlay_pct": 0.062,
+        "final_score_pct": -0.725,
+        "sentiment_index": 10.4,
+        "fresh_event_count": 65,
+        "pre_5d_ret_pct": -0.13,
+        "pos_60d_pct": 28.7,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.43,
+            "contrib_pct": -0.628
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": 4.27,
+            "contrib_pct": -0.198
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 4.03,
+            "contrib_pct": -0.132
+          }
+        ],
+        "lead_event": "OpenAI发布GPT-6.3 Astra，3D空间能力显著增强，引发国内AI及游戏行业关注3D空间数据需求。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612163957226381.html",
+        "sw_sectors": [
+          "传媒"
         ],
         "rank": 23
       },
@@ -2549,7 +2549,7 @@
         "o2c_excess_pct": -0.76,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -0.41,
-        "quant_score_pct": -0.602,
+        "quant_score_pct": -0.603,
         "event_overlay_pct": -0.284,
         "final_score_pct": -0.886,
         "sentiment_index": -51.2,
@@ -2661,9 +2661,9 @@
         "o2c_excess_pct": -1.05,
         "c2c_excess_pct": -1.3,
         "fwd3_excess_pct": -1.23,
-        "quant_score_pct": -0.918,
+        "quant_score_pct": -0.919,
         "event_overlay_pct": -0.085,
-        "final_score_pct": -1.003,
+        "final_score_pct": -1.004,
         "sentiment_index": -16.8,
         "fresh_event_count": 15,
         "pre_5d_ret_pct": 1.31,
@@ -2715,15 +2715,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.74,
+        "gap_excess_pct": 0.75,
         "o2c_excess_pct": 1.03,
-        "c2c_excess_pct": 1.74,
-        "fwd3_excess_pct": 1.19,
-        "quant_score_pct": 1.088,
-        "event_overlay_pct": 0.282,
-        "final_score_pct": 1.37,
-        "sentiment_index": 50.7,
-        "fresh_event_count": 78,
+        "c2c_excess_pct": 1.75,
+        "fwd3_excess_pct": 1.2,
+        "quant_score_pct": 1.089,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 1.362,
+        "sentiment_index": 47.8,
+        "fresh_event_count": 81,
         "pre_5d_ret_pct": 4.21,
         "pos_60d_pct": 16.9,
         "crowded_5d": false,
@@ -2776,10 +2776,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.261,
-        "final_score_pct": 1.271,
-        "sentiment_index": 44.2,
-        "fresh_event_count": 240,
+        "event_overlay_pct": 0.259,
+        "final_score_pct": 1.268,
+        "sentiment_index": 43.3,
+        "fresh_event_count": 242,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -2805,7 +2805,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -2861,7 +2861,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.157
           }
         ],
@@ -2888,10 +2888,10 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.04,
         "quant_score_pct": 0.004,
-        "event_overlay_pct": 0.264,
-        "final_score_pct": 0.268,
-        "sentiment_index": 44.9,
-        "fresh_event_count": 302,
+        "event_overlay_pct": 0.261,
+        "final_score_pct": 0.265,
+        "sentiment_index": 44.1,
+        "fresh_event_count": 305,
         "pre_5d_ret_pct": -3.14,
         "pos_60d_pct": 39.2,
         "crowded_5d": false,
@@ -2905,7 +2905,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.149
           },
           {
@@ -2930,26 +2930,26 @@
         "rank": 4
       },
       {
-        "id": "国防军工",
+        "id": "环保",
         "icon": "📊",
-        "name": "国防军工",
-        "plain": "军工ETF",
+        "name": "环保",
+        "plain": "环保ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512660.SH",
-        "etf_name": "军工ETF",
+        "etf_symbol": "512580.SH",
+        "etf_name": "环保ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.12,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.21,
-        "fwd3_excess_pct": -0.61,
-        "quant_score_pct": -0.151,
-        "event_overlay_pct": 0.185,
-        "final_score_pct": 0.034,
-        "sentiment_index": 20.2,
-        "fresh_event_count": 36,
-        "pre_5d_ret_pct": -1.55,
-        "pos_60d_pct": 24.4,
+        "gap_excess_pct": -0.17,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.31,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.201,
+        "event_overlay_pct": 0.229,
+        "final_score_pct": 0.029,
+        "sentiment_index": 34.2,
+        "fresh_event_count": 21,
+        "pre_5d_ret_pct": 1.7,
+        "pos_60d_pct": 17.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
@@ -2962,26 +2962,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.43,
-            "contrib_pct": -0.233
+            "contrib_pct": -0.172
           },
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
-            "contrib_pct": 0.112
+            "raw_pct": 4.27,
+            "contrib_pct": 0.168
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 1.17,
-            "contrib_pct": 0.056
+            "contrib_pct": 0.058
           }
         ],
-        "lead_event": "特朗普称土耳其已同意弃用俄制S-400，现已完全符合购买F-35战机条件且将很快交付。",
+        "lead_event": "欧盟将在两年内提供5亿欧元帮助印度工业和供应链实现碳减排。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2563749?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1179058.d.html",
         "sw_sectors": [
-          "国防军工"
+          "环保"
         ],
         "rank": 5
       }
@@ -3001,9 +3001,9 @@
         "o2c_excess_pct": -1.05,
         "c2c_excess_pct": -1.3,
         "fwd3_excess_pct": -1.23,
-        "quant_score_pct": -0.918,
+        "quant_score_pct": -0.919,
         "event_overlay_pct": -0.085,
-        "final_score_pct": -1.003,
+        "final_score_pct": -1.004,
         "sentiment_index": -16.8,
         "fresh_event_count": 15,
         "pre_5d_ret_pct": 1.31,
@@ -3113,7 +3113,7 @@
         "o2c_excess_pct": -0.76,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -0.41,
-        "quant_score_pct": -0.602,
+        "quant_score_pct": -0.603,
         "event_overlay_pct": -0.284,
         "final_score_pct": -0.886,
         "sentiment_index": -51.2,
@@ -3212,30 +3212,30 @@
         "rank": 24
       },
       {
-        "id": "交通运输",
+        "id": "传媒",
         "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
+        "name": "传媒",
+        "plain": "传媒ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
+        "etf_symbol": "512980.SH",
+        "etf_name": "传媒ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.64,
-        "c2c_excess_pct": -0.67,
-        "fwd3_excess_pct": -0.15,
-        "quant_score_pct": -0.469,
-        "event_overlay_pct": -0.248,
-        "final_score_pct": -0.717,
-        "sentiment_index": -40.0,
-        "fresh_event_count": 53,
-        "pre_5d_ret_pct": 0.31,
-        "pos_60d_pct": 64.9,
+        "gap_excess_pct": -0.31,
+        "o2c_excess_pct": -0.81,
+        "c2c_excess_pct": -1.12,
+        "fwd3_excess_pct": -1.46,
+        "quant_score_pct": -0.787,
+        "event_overlay_pct": 0.062,
+        "final_score_pct": -0.725,
+        "sentiment_index": 10.4,
+        "fresh_event_count": 65,
+        "pre_5d_ret_pct": -0.13,
+        "pos_60d_pct": 28.7,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -3244,26 +3244,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.43,
-            "contrib_pct": -0.363
+            "contrib_pct": -0.628
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.36,
-            "contrib_pct": -0.145
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": 4.27,
+            "contrib_pct": -0.198
           },
           {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 1.16,
-            "contrib_pct": 0.137
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 4.03,
+            "contrib_pct": -0.132
           }
         ],
-        "lead_event": "伊拉克联合行动指挥部声明，两艘外国油轮在伊拉克南部巴士拉港附近海域遭到无人机袭击。",
-        "lead_polarity": "negative",
-        "lead_url": "https://api3.cls.cn/share/article/2564305?os=web&sv=7.7.5",
+        "lead_event": "OpenAI发布GPT-6.3 Astra，3D空间能力显著增强，引发国内AI及游戏行业关注3D空间数据需求。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612163957226381.html",
         "sw_sectors": [
-          "交通运输"
+          "传媒"
         ],
         "rank": 23
       }
@@ -3284,10 +3284,10 @@
         "c2c_excess_pct": 1.5,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 1.01,
-        "event_overlay_pct": 0.261,
-        "final_score_pct": 1.271,
-        "sentiment_index": 44.2,
-        "fresh_event_count": 240,
+        "event_overlay_pct": 0.259,
+        "final_score_pct": 1.268,
+        "sentiment_index": 43.3,
+        "fresh_event_count": 242,
         "pre_5d_ret_pct": -1.14,
         "pos_60d_pct": 21.4,
         "crowded_5d": false,
@@ -3313,7 +3313,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": -0.06
           }
         ],
@@ -3335,15 +3335,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.74,
+        "gap_excess_pct": 0.75,
         "o2c_excess_pct": 1.03,
-        "c2c_excess_pct": 1.74,
-        "fwd3_excess_pct": 1.19,
-        "quant_score_pct": 1.088,
-        "event_overlay_pct": 0.282,
-        "final_score_pct": 1.37,
-        "sentiment_index": 50.7,
-        "fresh_event_count": 78,
+        "c2c_excess_pct": 1.75,
+        "fwd3_excess_pct": 1.2,
+        "quant_score_pct": 1.089,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 1.362,
+        "sentiment_index": 47.8,
+        "fresh_event_count": 81,
         "pre_5d_ret_pct": 4.21,
         "pos_60d_pct": 16.9,
         "crowded_5d": false,
@@ -3425,7 +3425,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.157
           }
         ],
@@ -3451,11 +3451,11 @@
         "o2c_excess_pct": -0.05,
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": 0.8,
-        "quant_score_pct": -0.087,
-        "event_overlay_pct": -0.175,
-        "final_score_pct": -0.262,
-        "sentiment_index": -17.1,
-        "fresh_event_count": 51,
+        "quant_score_pct": -0.088,
+        "event_overlay_pct": -0.179,
+        "final_score_pct": -0.266,
+        "sentiment_index": -18.4,
+        "fresh_event_count": 53,
         "pre_5d_ret_pct": -0.56,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -3507,7 +3507,7 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.87,
         "fwd3_excess_pct": -2.12,
-        "quant_score_pct": -0.51,
+        "quant_score_pct": -0.509,
         "event_overlay_pct": 0.11,
         "final_score_pct": -0.399,
         "sentiment_index": 11.8,
@@ -3595,7 +3595,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.119
           }
         ],
@@ -3625,10 +3625,10 @@
         "c2c_excess_pct": -0.46,
         "fwd3_excess_pct": -0.94,
         "quant_score_pct": -0.413,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": -0.154,
-        "sentiment_index": 43.6,
-        "fresh_event_count": 106,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": -0.161,
+        "sentiment_index": 41.4,
+        "fresh_event_count": 105,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 20.5,
         "crowded_5d": false,
@@ -3648,7 +3648,7 @@
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
+            "raw_pct": 4.27,
             "contrib_pct": 0.139
           },
           {
@@ -3724,26 +3724,26 @@
         "rank": 5
       },
       {
-        "id": "国防军工",
+        "id": "环保",
         "icon": "📊",
-        "name": "国防军工",
-        "plain": "军工ETF",
+        "name": "环保",
+        "plain": "环保ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512660.SH",
-        "etf_name": "军工ETF",
+        "etf_symbol": "512580.SH",
+        "etf_name": "环保ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.12,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.21,
-        "fwd3_excess_pct": -0.61,
-        "quant_score_pct": -0.151,
-        "event_overlay_pct": 0.185,
-        "final_score_pct": 0.034,
-        "sentiment_index": 20.2,
-        "fresh_event_count": 36,
-        "pre_5d_ret_pct": -1.55,
-        "pos_60d_pct": 24.4,
+        "gap_excess_pct": -0.17,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.31,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.201,
+        "event_overlay_pct": 0.229,
+        "final_score_pct": 0.029,
+        "sentiment_index": 34.2,
+        "fresh_event_count": 21,
+        "pre_5d_ret_pct": 1.7,
+        "pos_60d_pct": 17.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
@@ -3756,26 +3756,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.43,
-            "contrib_pct": -0.233
+            "contrib_pct": -0.172
           },
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 4.26,
-            "contrib_pct": 0.112
+            "raw_pct": 4.27,
+            "contrib_pct": 0.168
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 1.17,
-            "contrib_pct": 0.056
+            "contrib_pct": 0.058
           }
         ],
-        "lead_event": "特朗普称土耳其已同意弃用俄制S-400，现已完全符合购买F-35战机条件且将很快交付。",
+        "lead_event": "欧盟将在两年内提供5亿欧元帮助印度工业和供应链实现碳减排。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2563749?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1179058.d.html",
         "sw_sectors": [
-          "国防军工"
+          "环保"
         ],
         "rank": 5
       }
