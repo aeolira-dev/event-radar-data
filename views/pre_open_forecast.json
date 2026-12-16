@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-16T07:49:56+08:00",
-  "as_of_utc8": "2026-12-16T07:48:53+08:00",
+  "generated_at": "2026-12-16T08:04:50+08:00",
+  "as_of_utc8": "2026-12-16T08:03:26+08:00",
   "target_trade_date": "2026-12-16",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-15",
   "cn_prev_date": "2026-12-15",
-  "summary_zh": "2026-12-16 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计偏低开（-0.37%，高开概率 25%），全天预期 -0.09%（收涨概率 47%），盘中形态指向「低开看承接修复」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「医药与生物创新、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
+  "summary_zh": "2026-12-16 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计偏低开（-0.37%，高开概率 25%），全天预期 -0.08%（收涨概率 47%），盘中形态指向「低开看承接修复」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「医药与生物创新、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
   "a50_barometer": {
     "price": 12539.5,
     "change_pct": -0.57,
     "trade_date": "2026-12-16",
-    "as_of": "2026-12-16T07:47:27+08:00"
+    "as_of": "2026-12-16T08:02:44+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,15 +36,15 @@
         "range_high_pct": 0.18
       },
       "c2c": {
-        "pred_pct": -0.09,
+        "pred_pct": -0.08,
         "quant_pred_pct": -0.19,
         "event_overlay_pct": 0.1,
-        "prob_up_pct": 47.1,
+        "prob_up_pct": 47.2,
         "direction": "down",
         "dir_zh": "偏跌",
         "confidence": "low",
         "range_low_pct": -1.31,
-        "range_high_pct": 1.13
+        "range_high_pct": 1.14
       },
       "o2c": {
         "pred_pct": 0.18,
@@ -86,15 +86,15 @@
           "range_high_pct": 0.18
         },
         "c2c": {
-          "pred_pct": -0.09,
+          "pred_pct": -0.08,
           "quant_pred_pct": -0.19,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 47.1,
+          "prob_up_pct": 47.2,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "low",
           "range_low_pct": -1.31,
-          "range_high_pct": 1.13
+          "range_high_pct": 1.14
         },
         "o2c": {
           "pred_pct": 0.18,
@@ -135,15 +135,15 @@
           "range_high_pct": 0.04
         },
         "c2c": {
-          "pred_pct": -0.07,
+          "pred_pct": -0.06,
           "quant_pred_pct": -0.17,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 47.3,
+          "prob_up_pct": 47.5,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "low",
           "range_low_pct": -1.08,
-          "range_high_pct": 0.94
+          "range_high_pct": 0.95
         },
         "o2c": {
           "pred_pct": 0.19,
@@ -192,7 +192,7 @@
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -3.3,
-          "range_high_pct": 2.48
+          "range_high_pct": 2.49
         },
         "o2c": {
           "pred_pct": 0.09,
@@ -233,14 +233,14 @@
           "range_high_pct": 0.21
         },
         "c2c": {
-          "pred_pct": -0.25,
+          "pred_pct": -0.24,
           "quant_pred_pct": -0.35,
           "event_overlay_pct": 0.1,
           "prob_up_pct": 45.7,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -2.5,
+          "range_low_pct": -2.49,
           "range_high_pct": 2.01
         },
         "o2c": {
@@ -282,7 +282,7 @@
           "range_high_pct": 0.77
         },
         "c2c": {
-          "pred_pct": -0.19,
+          "pred_pct": -0.18,
           "quant_pred_pct": -0.29,
           "event_overlay_pct": 0.1,
           "prob_up_pct": 47.9,
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 40.0,
-        "contrib_pct": 0.1
+        "raw_pct": 41.6,
+        "contrib_pct": 0.104
       },
       {
         "key": "us_tech_growth",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.001
       }
     ],
-    "macro_sentiment_index": 40.0
+    "macro_sentiment_index": 41.6
   },
   "sectors": {
     "super_sectors": [
@@ -421,8 +421,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -475,10 +475,10 @@
         "c2c_excess_pct": 0.51,
         "fwd3_excess_pct": 0.92,
         "quant_score_pct": 0.333,
-        "event_overlay_pct": 0.176,
-        "final_score_pct": 0.509,
-        "sentiment_index": 17.5,
-        "fresh_event_count": 327,
+        "event_overlay_pct": 0.183,
+        "final_score_pct": 0.516,
+        "sentiment_index": 19.8,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -537,10 +537,10 @@
         "c2c_excess_pct": 0.42,
         "fwd3_excess_pct": 0.54,
         "quant_score_pct": 0.264,
-        "event_overlay_pct": 0.092,
-        "final_score_pct": 0.356,
-        "sentiment_index": 1.5,
-        "fresh_event_count": 166,
+        "event_overlay_pct": 0.142,
+        "final_score_pct": 0.406,
+        "sentiment_index": 6.8,
+        "fresh_event_count": 171,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 90.8,
         "crowded_5d": false,
@@ -603,7 +603,7 @@
         "event_overlay_pct": 0.279,
         "final_score_pct": 0.208,
         "sentiment_index": 49.6,
-        "fresh_event_count": 712,
+        "fresh_event_count": 720,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -659,10 +659,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.46,
         "quant_score_pct": -0.185,
-        "event_overlay_pct": 0.227,
-        "final_score_pct": 0.042,
-        "sentiment_index": 33.5,
-        "fresh_event_count": 131,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.059,
+        "sentiment_index": 38.8,
+        "fresh_event_count": 133,
         "pre_5d_ret_pct": 0.85,
         "pos_60d_pct": 18.0,
         "crowded_5d": false,
@@ -692,9 +692,9 @@
             "contrib_pct": 0.064
           }
         ],
-        "lead_event": "据报道英特尔正与东丽工程合作定制先进芯片封装键合设备，并协调在三大载板供应商间分配。",
+        "lead_event": "11月中国工程机械协会统计平地机销量721台，同比增长10.9%。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612163956174668.html",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1262670.d.html",
         "sw_sectors": [
           "机械设备",
           "国防军工"
@@ -719,7 +719,7 @@
         "event_overlay_pct": 0.259,
         "final_score_pct": 0.036,
         "sentiment_index": 43.5,
-        "fresh_event_count": 279,
+        "fresh_event_count": 280,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -839,8 +839,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -893,10 +893,10 @@
         "c2c_excess_pct": 0.51,
         "fwd3_excess_pct": 0.92,
         "quant_score_pct": 0.333,
-        "event_overlay_pct": 0.176,
-        "final_score_pct": 0.509,
-        "sentiment_index": 17.5,
-        "fresh_event_count": 327,
+        "event_overlay_pct": 0.183,
+        "final_score_pct": 0.516,
+        "sentiment_index": 19.8,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -955,10 +955,10 @@
         "c2c_excess_pct": 0.42,
         "fwd3_excess_pct": 0.54,
         "quant_score_pct": 0.264,
-        "event_overlay_pct": 0.092,
-        "final_score_pct": 0.356,
-        "sentiment_index": 1.5,
-        "fresh_event_count": 166,
+        "event_overlay_pct": 0.142,
+        "final_score_pct": 0.406,
+        "sentiment_index": 6.8,
+        "fresh_event_count": 171,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 90.8,
         "crowded_5d": false,
@@ -1083,7 +1083,7 @@
         "event_overlay_pct": 0.259,
         "final_score_pct": 0.036,
         "sentiment_index": 43.5,
-        "fresh_event_count": 279,
+        "fresh_event_count": 280,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -1143,8 +1143,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1197,10 +1197,10 @@
         "c2c_excess_pct": 0.51,
         "fwd3_excess_pct": 0.92,
         "quant_score_pct": 0.333,
-        "event_overlay_pct": 0.176,
-        "final_score_pct": 0.509,
-        "sentiment_index": 17.5,
-        "fresh_event_count": 327,
+        "event_overlay_pct": 0.183,
+        "final_score_pct": 0.516,
+        "sentiment_index": 19.8,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
         "crowded_5d": false,
@@ -1262,7 +1262,7 @@
         "event_overlay_pct": 0.279,
         "final_score_pct": 0.208,
         "sentiment_index": 49.6,
-        "fresh_event_count": 712,
+        "fresh_event_count": 720,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -1322,8 +1322,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1376,9 +1376,9 @@
         "c2c_excess_pct": 0.51,
         "fwd3_excess_pct": 0.92,
         "quant_score_pct": 0.333,
-        "event_overlay_pct": 0.262,
-        "final_score_pct": 0.595,
-        "sentiment_index": 44.5,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.596,
+        "sentiment_index": 44.7,
         "fresh_event_count": 80,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
@@ -1530,6 +1530,62 @@
         "rank": 4
       },
       {
+        "id": "建筑材料",
+        "icon": "📊",
+        "name": "建筑材料",
+        "plain": "建材ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159745.SZ",
+        "etf_name": "建材ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.26,
+        "fwd3_excess_pct": 0.05,
+        "quant_score_pct": 0.19,
+        "event_overlay_pct": 0.279,
+        "final_score_pct": 0.469,
+        "sentiment_index": 49.6,
+        "fresh_event_count": 14,
+        "pre_5d_ret_pct": 1.66,
+        "pos_60d_pct": 45.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 1.04,
+            "contrib_pct": 0.151
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.46,
+            "contrib_pct": 0.069
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.3,
+            "contrib_pct": 0.051
+          }
+        ],
+        "lead_event": "2026年11月70个大中城市中一线城市商品住宅销售价格同比由降转涨。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612163956158938.html",
+        "sw_sectors": [
+          "建筑材料"
+        ],
+        "rank": 5
+      },
+      {
         "id": "公用事业",
         "icon": "📊",
         "name": "公用事业",
@@ -1583,29 +1639,29 @@
         "sw_sectors": [
           "公用事业"
         ],
-        "rank": 5
+        "rank": 6
       },
       {
-        "id": "建筑材料",
+        "id": "家用电器",
         "icon": "📊",
-        "name": "建筑材料",
-        "plain": "建材ETF",
+        "name": "家用电器",
+        "plain": "家电ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "159745.SZ",
-        "etf_name": "建材ETF",
+        "etf_symbol": "159996.SZ",
+        "etf_name": "家电ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.01,
-        "o2c_excess_pct": 0.27,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.05,
-        "quant_score_pct": 0.19,
-        "event_overlay_pct": 0.203,
-        "final_score_pct": 0.393,
-        "sentiment_index": 36.3,
-        "fresh_event_count": 13,
-        "pre_5d_ret_pct": 1.66,
-        "pos_60d_pct": 45.5,
+        "gap_excess_pct": -0.02,
+        "o2c_excess_pct": 0.36,
+        "c2c_excess_pct": 0.34,
+        "fwd3_excess_pct": 0.36,
+        "quant_score_pct": 0.268,
+        "event_overlay_pct": 0.174,
+        "final_score_pct": 0.442,
+        "sentiment_index": 22.4,
+        "fresh_event_count": 27,
+        "pre_5d_ret_pct": 0.56,
+        "pos_60d_pct": 96.2,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "resonant_bull",
@@ -1618,28 +1674,28 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 1.04,
-            "contrib_pct": 0.151
+            "contrib_pct": 0.08
           },
           {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.46,
-            "contrib_pct": 0.069
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.61,
+            "contrib_pct": 0.067
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": -1.3,
-            "contrib_pct": 0.051
+            "contrib_pct": 0.064
           }
         ],
-        "lead_event": "2026年11月70个大中城市中一线城市商品住宅销售价格同比由降转涨。",
+        "lead_event": "海信家电港股尾盘涨近5%，市场称铜价回落显著改善空调成本，盈利修复有望超预期。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612163956158938.html",
+        "lead_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYZ2xjbmpfSURqSnpaamdhcFVaRHdVNDR4OHIwamZuaU5jcnhsRWt0UHUyUWFmRlRoUG0zWjBqWlZwYTdQUjR1LUZnNkxSbGpuRkZNanhIbGtqdFZoTXc?oc=5",
         "sw_sectors": [
-          "建筑材料"
+          "家用电器"
         ],
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "汽车",
@@ -1659,7 +1715,7 @@
         "event_overlay_pct": 0.18,
         "final_score_pct": 0.375,
         "sentiment_index": 18.7,
-        "fresh_event_count": 119,
+        "fresh_event_count": 120,
         "pre_5d_ret_pct": 6.57,
         "pos_60d_pct": 80.2,
         "crowded_5d": true,
@@ -1695,7 +1751,7 @@
         "sw_sectors": [
           "汽车"
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "非银金融",
@@ -1712,10 +1768,10 @@
         "c2c_excess_pct": 0.22,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.126,
-        "event_overlay_pct": 0.23,
-        "final_score_pct": 0.356,
-        "sentiment_index": 34.5,
-        "fresh_event_count": 83,
+        "event_overlay_pct": 0.234,
+        "final_score_pct": 0.36,
+        "sentiment_index": 35.6,
+        "fresh_event_count": 84,
         "pre_5d_ret_pct": -2.38,
         "pos_60d_pct": 11.7,
         "crowded_5d": false,
@@ -1751,62 +1807,6 @@
         "sw_sectors": [
           "非银金融"
         ],
-        "rank": 8
-      },
-      {
-        "id": "家用电器",
-        "icon": "📊",
-        "name": "家用电器",
-        "plain": "家电ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159996.SZ",
-        "etf_name": "家电ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": 0.36,
-        "c2c_excess_pct": 0.34,
-        "fwd3_excess_pct": 0.36,
-        "quant_score_pct": 0.268,
-        "event_overlay_pct": 0.077,
-        "final_score_pct": 0.345,
-        "sentiment_index": 9.3,
-        "fresh_event_count": 26,
-        "pre_5d_ret_pct": 0.56,
-        "pos_60d_pct": 96.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.04,
-            "contrib_pct": 0.08
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.61,
-            "contrib_pct": 0.067
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -1.3,
-            "contrib_pct": 0.064
-          }
-        ],
-        "lead_event": "海信家电港股尾盘涨近5%，市场称铜价回落显著改善空调成本，盈利修复有望超预期。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYZ2xjbmpfSURqSnpaamdhcFVaRHdVNDR4OHIwamZuaU5jcnhsRWt0UHUyUWFmRlRoUG0zWjBqWlZwYTdQUjR1LUZnNkxSbGpuRkZNanhIbGtqdFZoTXc?oc=5",
-        "sw_sectors": [
-          "家用电器"
-        ],
         "rank": 9
       },
       {
@@ -1824,10 +1824,10 @@
         "c2c_excess_pct": 0.42,
         "fwd3_excess_pct": 0.54,
         "quant_score_pct": 0.264,
-        "event_overlay_pct": 0.044,
-        "final_score_pct": 0.308,
-        "sentiment_index": 6.9,
-        "fresh_event_count": 21,
+        "event_overlay_pct": 0.071,
+        "final_score_pct": 0.335,
+        "sentiment_index": 10.3,
+        "fresh_event_count": 22,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 90.8,
         "crowded_5d": false,
@@ -1880,9 +1880,9 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 0.35,
         "quant_score_pct": 0.327,
-        "event_overlay_pct": -0.034,
-        "final_score_pct": 0.293,
-        "sentiment_index": -2.0,
+        "event_overlay_pct": -0.012,
+        "final_score_pct": 0.315,
+        "sentiment_index": 0.0,
         "fresh_event_count": 38,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 78.8,
@@ -2051,7 +2051,7 @@
         "event_overlay_pct": 0.284,
         "final_score_pct": 0.179,
         "sentiment_index": 51.2,
-        "fresh_event_count": 347,
+        "fresh_event_count": 350,
         "pre_5d_ret_pct": -3.15,
         "pos_60d_pct": 38.8,
         "crowded_5d": false,
@@ -2161,9 +2161,9 @@
         "fwd3_excess_pct": -0.13,
         "quant_score_pct": -0.071,
         "event_overlay_pct": 0.234,
-        "final_score_pct": 0.163,
-        "sentiment_index": 35.6,
-        "fresh_event_count": 233,
+        "final_score_pct": 0.164,
+        "sentiment_index": 35.7,
+        "fresh_event_count": 237,
         "pre_5d_ret_pct": -2.08,
         "pos_60d_pct": 19.9,
         "crowded_5d": false,
@@ -2200,6 +2200,62 @@
           "电子"
         ],
         "rank": 16
+      },
+      {
+        "id": "建筑装饰",
+        "icon": "📊",
+        "name": "建筑装饰",
+        "plain": "基建ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516970.SH",
+        "etf_name": "基建ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.03,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": 0.1,
+        "quant_score_pct": 0.111,
+        "event_overlay_pct": 0.052,
+        "final_score_pct": 0.163,
+        "sentiment_index": 1.1,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": 2.98,
+        "pos_60d_pct": 40.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 1.04,
+            "contrib_pct": 0.081
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 0.39,
+            "contrib_pct": 0.041
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": -0.41,
+            "contrib_pct": -0.03
+          }
+        ],
+        "lead_event": "2026年A股已有31只股票退市或锁定退市，ST岭南摘牌，*ST瑞茂及*ST东珠收到终止上市事先告知书。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4441660.d.html",
+        "sw_sectors": [
+          "建筑装饰"
+        ],
+        "rank": 17
       },
       {
         "id": "国防军工",
@@ -2254,62 +2310,6 @@
         "lead_url": "https://api3.cls.cn/share/article/2562763?os=web&sv=7.7.5",
         "sw_sectors": [
           "国防军工"
-        ],
-        "rank": 17
-      },
-      {
-        "id": "建筑装饰",
-        "icon": "📊",
-        "name": "建筑装饰",
-        "plain": "基建ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516970.SH",
-        "etf_name": "基建ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.2,
-        "o2c_excess_pct": 0.03,
-        "c2c_excess_pct": 0.24,
-        "fwd3_excess_pct": 0.1,
-        "quant_score_pct": 0.111,
-        "event_overlay_pct": 0.031,
-        "final_score_pct": 0.142,
-        "sentiment_index": -0.7,
-        "fresh_event_count": 24,
-        "pre_5d_ret_pct": 2.98,
-        "pos_60d_pct": 40.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.04,
-            "contrib_pct": 0.081
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 0.39,
-            "contrib_pct": 0.041
-          },
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": -0.41,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "2026年A股已有31只股票退市或锁定退市，ST岭南摘牌，*ST瑞茂及*ST东珠收到终止上市事先告知书。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4441660.d.html",
-        "sw_sectors": [
-          "建筑装饰"
         ],
         "rank": 18
       },
@@ -2370,6 +2370,62 @@
         "rank": 19
       },
       {
+        "id": "机械设备",
+        "icon": "📊",
+        "name": "机械设备",
+        "plain": "机械ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.25,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.11,
+        "fwd3_excess_pct": -0.46,
+        "quant_score_pct": -0.185,
+        "event_overlay_pct": 0.265,
+        "final_score_pct": 0.08,
+        "sentiment_index": 45.3,
+        "fresh_event_count": 88,
+        "pre_5d_ret_pct": 0.85,
+        "pos_60d_pct": 18.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.3,
+            "contrib_pct": -0.078
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.61,
+            "contrib_pct": -0.064
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 1.04,
+            "contrib_pct": 0.064
+          }
+        ],
+        "lead_event": "11月中国工程机械协会统计平地机销量721台，同比增长10.9%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1262670.d.html",
+        "sw_sectors": [
+          "机械设备"
+        ],
+        "rank": 20
+      },
+      {
         "id": "电力设备",
         "icon": "📊",
         "name": "电力设备",
@@ -2386,7 +2442,7 @@
         "quant_score_pct": -0.223,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.077,
-        "sentiment_index": 57.2,
+        "sentiment_index": 57.3,
         "fresh_event_count": 91,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
@@ -2422,62 +2478,6 @@
         "lead_url": "https://finance.eastmoney.com/a/202612153955703054.html",
         "sw_sectors": [
           "电力设备"
-        ],
-        "rank": 20
-      },
-      {
-        "id": "机械设备",
-        "icon": "📊",
-        "name": "机械设备",
-        "plain": "机械ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.25,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.11,
-        "fwd3_excess_pct": -0.46,
-        "quant_score_pct": -0.185,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.046,
-        "sentiment_index": 34.7,
-        "fresh_event_count": 86,
-        "pre_5d_ret_pct": 0.85,
-        "pos_60d_pct": 18.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -1.3,
-            "contrib_pct": -0.078
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.61,
-            "contrib_pct": -0.064
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 1.04,
-            "contrib_pct": 0.064
-          }
-        ],
-        "lead_event": "据报道英特尔正与东丽工程合作定制先进芯片封装键合设备，并协调在三大载板供应商间分配。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612163956174668.html",
-        "sw_sectors": [
-          "机械设备"
         ],
         "rank": 21
       },
@@ -2779,7 +2779,7 @@
         "event_overlay_pct": 0.247,
         "final_score_pct": -0.537,
         "sentiment_index": 39.8,
-        "fresh_event_count": 83,
+        "fresh_event_count": 84,
         "pre_5d_ret_pct": -0.73,
         "pos_60d_pct": 13.4,
         "crowded_5d": false,
@@ -2836,8 +2836,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -2890,9 +2890,9 @@
         "c2c_excess_pct": 0.51,
         "fwd3_excess_pct": 0.92,
         "quant_score_pct": 0.333,
-        "event_overlay_pct": 0.262,
-        "final_score_pct": 0.595,
-        "sentiment_index": 44.5,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.596,
+        "sentiment_index": 44.7,
         "fresh_event_count": 80,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 62.8,
@@ -3044,26 +3044,26 @@
         "rank": 4
       },
       {
-        "id": "公用事业",
+        "id": "建筑材料",
         "icon": "📊",
-        "name": "公用事业",
-        "plain": "公用事业ETF",
+        "name": "建筑材料",
+        "plain": "建材ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "560190.SH",
-        "etf_name": "公用事业ETF",
+        "etf_symbol": "159745.SZ",
+        "etf_name": "建材ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.29,
-        "o2c_excess_pct": 0.07,
-        "c2c_excess_pct": 0.36,
-        "fwd3_excess_pct": 0.2,
-        "quant_score_pct": 0.178,
-        "event_overlay_pct": 0.278,
-        "final_score_pct": 0.456,
-        "sentiment_index": 49.5,
-        "fresh_event_count": 59,
-        "pre_5d_ret_pct": -0.2,
-        "pos_60d_pct": 43.6,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.26,
+        "fwd3_excess_pct": 0.05,
+        "quant_score_pct": 0.19,
+        "event_overlay_pct": 0.279,
+        "final_score_pct": 0.469,
+        "sentiment_index": 49.6,
+        "fresh_event_count": 14,
+        "pre_5d_ret_pct": 1.66,
+        "pos_60d_pct": 45.5,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "resonant_bull",
@@ -3076,26 +3076,26 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 1.04,
-            "contrib_pct": 0.109
+            "contrib_pct": 0.151
           },
           {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": -0.41,
-            "contrib_pct": -0.084
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.46,
+            "contrib_pct": 0.069
           },
           {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 0.39,
-            "contrib_pct": 0.024
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -1.3,
+            "contrib_pct": 0.051
           }
         ],
-        "lead_event": "国家统计局数据显示，11月规上工业发电量8079亿千瓦时，同比增长2.5%，10月为下降2.1%。",
+        "lead_event": "2026年11月70个大中城市中一线城市商品住宅销售价格同比由降转涨。",
         "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3215284",
+        "lead_url": "https://finance.eastmoney.com/a/202612163956158938.html",
         "sw_sectors": [
-          "公用事业"
+          "建筑材料"
         ],
         "rank": 5
       }
@@ -3119,7 +3119,7 @@
         "event_overlay_pct": 0.247,
         "final_score_pct": -0.537,
         "sentiment_index": 39.8,
-        "fresh_event_count": 83,
+        "fresh_event_count": 84,
         "pre_5d_ret_pct": -0.73,
         "pos_60d_pct": 13.4,
         "crowded_5d": false,
@@ -3398,9 +3398,9 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 0.35,
         "quant_score_pct": 0.327,
-        "event_overlay_pct": -0.034,
-        "final_score_pct": 0.293,
-        "sentiment_index": -2.0,
+        "event_overlay_pct": -0.012,
+        "final_score_pct": 0.315,
+        "sentiment_index": 0.0,
         "fresh_event_count": 38,
         "pre_5d_ret_pct": 0.97,
         "pos_60d_pct": 78.8,
@@ -3510,16 +3510,16 @@
         "c2c_excess_pct": 0.34,
         "fwd3_excess_pct": 0.36,
         "quant_score_pct": 0.268,
-        "event_overlay_pct": 0.077,
-        "final_score_pct": 0.345,
-        "sentiment_index": 9.3,
-        "fresh_event_count": 26,
+        "event_overlay_pct": 0.174,
+        "final_score_pct": 0.442,
+        "sentiment_index": 22.4,
+        "fresh_event_count": 27,
         "pre_5d_ret_pct": 0.56,
         "pos_60d_pct": 96.2,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
         "signal_code": "strong_bull",
         "signal_label": "🟢 重点看强",
         "signal_tone": "up",
@@ -3549,7 +3549,7 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 9
+        "rank": 7
       },
       {
         "id": "社会服务",
@@ -3624,8 +3624,8 @@
         "quant_score_pct": 0.317,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.617,
-        "sentiment_index": 71.6,
-        "fresh_event_count": 112,
+        "sentiment_index": 72.9,
+        "fresh_event_count": 114,
         "pre_5d_ret_pct": -2.04,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -3680,10 +3680,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.46,
         "quant_score_pct": -0.185,
-        "event_overlay_pct": 0.227,
-        "final_score_pct": 0.042,
-        "sentiment_index": 33.5,
-        "fresh_event_count": 131,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.059,
+        "sentiment_index": 38.8,
+        "fresh_event_count": 133,
         "pre_5d_ret_pct": 0.85,
         "pos_60d_pct": 18.0,
         "crowded_5d": false,
@@ -3713,9 +3713,9 @@
             "contrib_pct": 0.064
           }
         ],
-        "lead_event": "据报道英特尔正与东丽工程合作定制先进芯片封装键合设备，并协调在三大载板供应商间分配。",
+        "lead_event": "11月中国工程机械协会统计平地机销量721台，同比增长10.9%。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612163956174668.html",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1262670.d.html",
         "sw_sectors": [
           "机械设备",
           "国防军工"
@@ -3740,7 +3740,7 @@
         "event_overlay_pct": 0.259,
         "final_score_pct": 0.036,
         "sentiment_index": 43.5,
-        "fresh_event_count": 279,
+        "fresh_event_count": 280,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 16.1,
         "crowded_5d": false,
@@ -3799,7 +3799,7 @@
         "event_overlay_pct": 0.284,
         "final_score_pct": 0.179,
         "sentiment_index": 51.2,
-        "fresh_event_count": 347,
+        "fresh_event_count": 350,
         "pre_5d_ret_pct": -3.15,
         "pos_60d_pct": 38.8,
         "crowded_5d": false,
