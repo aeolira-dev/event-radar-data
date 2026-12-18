@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-19T07:20:40+08:00",
-  "as_of_utc8": "2026-12-19T07:18:21+08:00",
+  "generated_at": "2026-12-19T07:35:21+08:00",
+  "as_of_utc8": "2026-12-19T07:33:21+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-19T07:17:24+08:00"
+    "as_of": "2026-12-19T07:32:31+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,11 +39,11 @@
         "pred_pct": 0.09,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.06,
-        "prob_up_pct": 53.1,
+        "prob_up_pct": 53.0,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.12,
+        "range_low_pct": -1.13,
         "range_high_pct": 1.31
       },
       "o2c": {
@@ -89,11 +89,11 @@
           "pred_pct": 0.09,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.1,
+          "prob_up_pct": 53.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.12,
+          "range_low_pct": -1.13,
           "range_high_pct": 1.31
         },
         "o2c": {
@@ -135,15 +135,15 @@
           "range_high_pct": 0.38
         },
         "c2c": {
-          "pred_pct": 0.11,
+          "pred_pct": 0.1,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 54.2,
+          "prob_up_pct": 54.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.9,
-          "range_high_pct": 1.12
+          "range_low_pct": -0.91,
+          "range_high_pct": 1.11
         },
         "o2c": {
           "pred_pct": 0.06,
@@ -187,7 +187,7 @@
           "pred_pct": 0.27,
           "quant_pred_pct": 0.21,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.8,
+          "prob_up_pct": 53.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -236,7 +236,7 @@
           "pred_pct": 0.18,
           "quant_pred_pct": 0.12,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.3,
+          "prob_up_pct": 53.2,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 25.8,
-        "contrib_pct": 0.065
+        "raw_pct": 24.0,
+        "contrib_pct": 0.06
       },
       {
         "key": "cn_mom_5d",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 25.8
+    "macro_sentiment_index": 24.0
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.242,
-        "final_score_pct": 0.715,
-        "sentiment_index": 38.2,
-        "fresh_event_count": 581,
+        "event_overlay_pct": 0.239,
+        "final_score_pct": 0.712,
+        "sentiment_index": 37.2,
+        "fresh_event_count": 588,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -452,9 +452,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
+        "lead_event": "12月18日，硅基流动上线深度求索最新开源的高速版DeepSeek V4.1 Flash 1214，API调用方式不变。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5954349.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -478,10 +478,10 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.58,
         "quant_score_pct": 0.017,
-        "event_overlay_pct": 0.162,
-        "final_score_pct": 0.178,
-        "sentiment_index": 13.1,
-        "fresh_event_count": 190,
+        "event_overlay_pct": 0.151,
+        "final_score_pct": 0.167,
+        "sentiment_index": 9.6,
+        "fresh_event_count": 191,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -511,9 +511,9 @@
             "contrib_pct": 0.073
           }
         ],
-        "lead_event": "航班管家数据显示2027年1月国内航空煤油出厂价或降至8004元/吨，国内航线燃油附加费有望下调。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5944305.d.html",
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
         "sw_sectors": [
           "有色金属",
           "石油石化",
@@ -540,8 +540,8 @@
         "quant_score_pct": -0.18,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.12,
-        "sentiment_index": 59.4,
-        "fresh_event_count": 156,
+        "sentiment_index": 59.7,
+        "fresh_event_count": 157,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -579,65 +579,6 @@
           "国防军工"
         ],
         "rank": 3
-      },
-      {
-        "id": "cn_new_energy_auto",
-        "icon": "⚡",
-        "name": "新能源、电力与汽车",
-        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "516160.SH",
-        "etf_name": "新能源ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.09,
-        "fwd3_excess_pct": -0.41,
-        "quant_score_pct": -0.088,
-        "event_overlay_pct": 0.149,
-        "final_score_pct": 0.061,
-        "sentiment_index": 9.1,
-        "fresh_event_count": 297,
-        "pre_5d_ret_pct": -0.11,
-        "pos_60d_pct": 11.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.12,
-            "contrib_pct": -0.04
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.22,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "中金公司研报称2027年北美四大云厂商资本开支有望增49%，看好液冷和电源环节。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0696845.d.html",
-        "sw_sectors": [
-          "电力设备",
-          "汽车",
-          "公用事业",
-          "环保"
-        ],
-        "rank": 4
       },
       {
         "id": "cn_healthcare_bio",
@@ -693,6 +634,65 @@
         "sw_sectors": [
           "医药生物"
         ],
+        "rank": 4
+      },
+      {
+        "id": "cn_new_energy_auto",
+        "icon": "⚡",
+        "name": "新能源、电力与汽车",
+        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "516160.SH",
+        "etf_name": "新能源ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.0,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.09,
+        "fwd3_excess_pct": -0.41,
+        "quant_score_pct": -0.088,
+        "event_overlay_pct": 0.136,
+        "final_score_pct": 0.048,
+        "sentiment_index": 5.0,
+        "fresh_event_count": 298,
+        "pre_5d_ret_pct": -0.11,
+        "pos_60d_pct": 11.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.043
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.12,
+            "contrib_pct": -0.04
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.22,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "中金公司研报称2027年北美四大云厂商资本开支有望增49%，看好液冷和电源环节。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0696845.d.html",
+        "sw_sectors": [
+          "电力设备",
+          "汽车",
+          "公用事业",
+          "环保"
+        ],
         "rank": 5
       },
       {
@@ -710,19 +710,19 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.1,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": 0.019,
-        "final_score_pct": -0.147,
-        "sentiment_index": -5.4,
-        "fresh_event_count": 293,
+        "event_overlay_pct": 0.087,
+        "final_score_pct": -0.079,
+        "sentiment_index": -3.9,
+        "fresh_event_count": 298,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "gold",
@@ -772,18 +772,18 @@
         "c2c_excess_pct": -0.27,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.137,
-        "event_overlay_pct": -0.088,
-        "final_score_pct": -0.225,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 166,
+        "event_overlay_pct": -0.0,
+        "final_score_pct": -0.138,
+        "sentiment_index": -0.7,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
         "drivers": [
           {
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.242,
-        "final_score_pct": 0.715,
-        "sentiment_index": 38.2,
-        "fresh_event_count": 581,
+        "event_overlay_pct": 0.239,
+        "final_score_pct": 0.712,
+        "sentiment_index": 37.2,
+        "fresh_event_count": 588,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -870,9 +870,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
+        "lead_event": "12月18日，硅基流动上线深度求索最新开源的高速版DeepSeek V4.1 Flash 1214，API调用方式不变。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5954349.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -896,10 +896,10 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.58,
         "quant_score_pct": 0.017,
-        "event_overlay_pct": 0.162,
-        "final_score_pct": 0.178,
-        "sentiment_index": 13.1,
-        "fresh_event_count": 190,
+        "event_overlay_pct": 0.151,
+        "final_score_pct": 0.167,
+        "sentiment_index": 9.6,
+        "fresh_event_count": 191,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -929,9 +929,9 @@
             "contrib_pct": 0.073
           }
         ],
-        "lead_event": "航班管家数据显示2027年1月国内航空煤油出厂价或降至8004元/吨，国内航线燃油附加费有望下调。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5944305.d.html",
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
         "sw_sectors": [
           "有色金属",
           "石油石化",
@@ -958,8 +958,8 @@
         "quant_score_pct": -0.18,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.12,
-        "sentiment_index": 59.4,
-        "fresh_event_count": 156,
+        "sentiment_index": 59.7,
+        "fresh_event_count": 157,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -1015,18 +1015,18 @@
         "c2c_excess_pct": -0.27,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.137,
-        "event_overlay_pct": -0.088,
-        "final_score_pct": -0.225,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 166,
+        "event_overlay_pct": -0.0,
+        "final_score_pct": -0.138,
+        "sentiment_index": -0.7,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
         "drivers": [
           {
@@ -1078,19 +1078,19 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.1,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": 0.019,
-        "final_score_pct": -0.147,
-        "sentiment_index": -5.4,
-        "fresh_event_count": 293,
+        "event_overlay_pct": 0.087,
+        "final_score_pct": -0.079,
+        "sentiment_index": -3.9,
+        "fresh_event_count": 298,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "gold",
@@ -1142,10 +1142,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.242,
-        "final_score_pct": 0.715,
-        "sentiment_index": 38.2,
-        "fresh_event_count": 581,
+        "event_overlay_pct": 0.239,
+        "final_score_pct": 0.712,
+        "sentiment_index": 37.2,
+        "fresh_event_count": 588,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1175,9 +1175,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
+        "lead_event": "12月18日，硅基流动上线深度求索最新开源的高速版DeepSeek V4.1 Flash 1214，API调用方式不变。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5954349.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -1201,10 +1201,10 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.58,
         "quant_score_pct": 0.017,
-        "event_overlay_pct": 0.162,
-        "final_score_pct": 0.178,
-        "sentiment_index": 13.1,
-        "fresh_event_count": 190,
+        "event_overlay_pct": 0.151,
+        "final_score_pct": 0.167,
+        "sentiment_index": 9.6,
+        "fresh_event_count": 191,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1234,9 +1234,9 @@
             "contrib_pct": 0.073
           }
         ],
-        "lead_event": "航班管家数据显示2027年1月国内航空煤油出厂价或降至8004元/吨，国内航线燃油附加费有望下调。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5944305.d.html",
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
         "sw_sectors": [
           "有色金属",
           "石油石化",
@@ -1261,18 +1261,18 @@
         "c2c_excess_pct": -0.27,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.137,
-        "event_overlay_pct": -0.088,
-        "final_score_pct": -0.225,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 166,
+        "event_overlay_pct": -0.0,
+        "final_score_pct": -0.138,
+        "sentiment_index": -0.7,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
         "drivers": [
           {
@@ -1326,10 +1326,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.218,
+        "event_overlay_pct": 0.217,
         "final_score_pct": 0.69,
-        "sentiment_index": 30.5,
-        "fresh_event_count": 214,
+        "sentiment_index": 30.4,
+        "fresh_event_count": 217,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1382,10 +1382,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.459,
-        "event_overlay_pct": 0.041,
-        "final_score_pct": 0.5,
-        "sentiment_index": 16.6,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.065,
+        "final_score_pct": 0.524,
+        "sentiment_index": 17.2,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
         "crowded_5d": false,
@@ -1438,10 +1438,10 @@
         "c2c_excess_pct": 0.15,
         "fwd3_excess_pct": 0.55,
         "quant_score_pct": 0.084,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": 0.353,
-        "sentiment_index": 46.4,
-        "fresh_event_count": 252,
+        "event_overlay_pct": 0.254,
+        "final_score_pct": 0.339,
+        "sentiment_index": 42.0,
+        "fresh_event_count": 255,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1471,9 +1471,9 @@
             "contrib_pct": 0.033
           }
         ],
-        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
+        "lead_event": "12月18日，硅基流动上线深度求索最新开源的高速版DeepSeek V4.1 Flash 1214，API调用方式不变。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5954349.d.html",
         "sw_sectors": [
           "计算机"
         ],
@@ -1720,8 +1720,8 @@
         "quant_score_pct": -0.18,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.12,
-        "sentiment_index": 64.3,
-        "fresh_event_count": 97,
+        "sentiment_index": 64.9,
+        "fresh_event_count": 98,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -1832,8 +1832,8 @@
         "quant_score_pct": -0.11,
         "event_overlay_pct": 0.215,
         "final_score_pct": 0.106,
-        "sentiment_index": 29.8,
-        "fresh_event_count": 75,
+        "sentiment_index": 29.7,
+        "fresh_event_count": 78,
         "pre_5d_ret_pct": -1.61,
         "pos_60d_pct": 6.7,
         "crowded_5d": false,
@@ -1928,62 +1928,6 @@
         "rank": 11
       },
       {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.24,
-        "o2c_excess_pct": 0.03,
-        "c2c_excess_pct": -0.22,
-        "fwd3_excess_pct": -0.24,
-        "quant_score_pct": -0.094,
-        "event_overlay_pct": 0.148,
-        "final_score_pct": 0.053,
-        "sentiment_index": 8.6,
-        "fresh_event_count": 75,
-        "pre_5d_ret_pct": 1.0,
-        "pos_60d_pct": 21.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.101
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.22,
-            "contrib_pct": -0.086
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.65,
-            "contrib_pct": -0.044
-          }
-        ],
-        "lead_event": "航班管家数据显示2027年1月国内航空煤油出厂价或降至8004元/吨，国内航线燃油附加费有望下调。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5944305.d.html",
-        "sw_sectors": [
-          "石油石化"
-        ],
-        "rank": 12
-      },
-      {
         "id": "医药生物",
         "icon": "📊",
         "name": "医药生物",
@@ -2037,7 +1981,7 @@
         "sw_sectors": [
           "医药生物"
         ],
-        "rank": 13
+        "rank": 12
       },
       {
         "id": "基础化工",
@@ -2092,6 +2036,62 @@
         "lead_url": "https://finance.eastmoney.com/a/202612183959259963.html",
         "sw_sectors": [
           "基础化工"
+        ],
+        "rank": 13
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": 0.03,
+        "c2c_excess_pct": -0.22,
+        "fwd3_excess_pct": -0.24,
+        "quant_score_pct": -0.094,
+        "event_overlay_pct": 0.068,
+        "final_score_pct": -0.026,
+        "sentiment_index": -8.9,
+        "fresh_event_count": 76,
+        "pre_5d_ret_pct": 1.0,
+        "pos_60d_pct": 21.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.101
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.22,
+            "contrib_pct": -0.086
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.65,
+            "contrib_pct": -0.044
+          }
+        ],
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
+        "sw_sectors": [
+          "石油石化"
         ],
         "rank": 14
       },
@@ -2208,26 +2208,26 @@
         "rank": 16
       },
       {
-        "id": "公用事业",
+        "id": "银行",
         "icon": "📊",
-        "name": "公用事业",
-        "plain": "公用事业ETF",
+        "name": "银行",
+        "plain": "银行ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "560190.SH",
-        "etf_name": "公用事业ETF",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.25,
-        "o2c_excess_pct": -0.14,
-        "c2c_excess_pct": -0.39,
-        "fwd3_excess_pct": -0.03,
-        "quant_score_pct": -0.203,
-        "event_overlay_pct": 0.068,
-        "final_score_pct": -0.135,
-        "sentiment_index": -4.2,
-        "fresh_event_count": 67,
-        "pre_5d_ret_pct": -1.38,
-        "pos_60d_pct": 5.1,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.1,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": -0.007,
+        "final_score_pct": -0.172,
+        "sentiment_index": 3.6,
+        "fresh_event_count": 58,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
@@ -2237,29 +2237,29 @@
         "signal_tone": "down",
         "drivers": [
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.12,
-            "contrib_pct": -0.112
-          },
-          {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.22,
-            "contrib_pct": -0.099
+            "contrib_pct": -0.172
           },
           {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.65,
-            "contrib_pct": -0.038
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.12,
+            "contrib_pct": -0.094
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
           }
         ],
-        "lead_event": "沙特吉赞省一配电站遭胡塞武装袭击，胡塞武装称打击沙特多处能源及电力设施。",
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
         "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeqyxv1002945.d.html",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
-          "公用事业"
+          "银行"
         ],
         "rank": 17
       },
@@ -2320,62 +2320,6 @@
         "rank": 18
       },
       {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.24,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.1,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.049,
-        "final_score_pct": -0.214,
-        "sentiment_index": 0.5,
-        "fresh_event_count": 57,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.22,
-            "contrib_pct": -0.172
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.12,
-            "contrib_pct": -0.094
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "银行"
-        ],
-        "rank": 19
-      },
-      {
         "id": "食品饮料",
         "icon": "📊",
         "name": "食品饮料",
@@ -2429,7 +2373,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 20
+        "rank": 19
       },
       {
         "id": "建筑材料",
@@ -2484,6 +2428,62 @@
         "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225734593&stockCode=603378",
         "sw_sectors": [
           "建筑材料"
+        ],
+        "rank": 20
+      },
+      {
+        "id": "公用事业",
+        "icon": "📊",
+        "name": "公用事业",
+        "plain": "公用事业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "560190.SH",
+        "etf_name": "公用事业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.25,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.39,
+        "fwd3_excess_pct": -0.03,
+        "quant_score_pct": -0.203,
+        "event_overlay_pct": -0.116,
+        "final_score_pct": -0.319,
+        "sentiment_index": -20.7,
+        "fresh_event_count": 68,
+        "pre_5d_ret_pct": -1.38,
+        "pos_60d_pct": 5.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.12,
+            "contrib_pct": -0.112
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.22,
+            "contrib_pct": -0.099
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.65,
+            "contrib_pct": -0.038
+          }
+        ],
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
+        "sw_sectors": [
+          "公用事业"
         ],
         "rank": 21
       },
@@ -2656,6 +2656,62 @@
         "rank": 24
       },
       {
+        "id": "房地产",
+        "icon": "📊",
+        "name": "房地产",
+        "plain": "房地产ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.24,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": -0.218,
+        "event_overlay_pct": -0.293,
+        "final_score_pct": -0.511,
+        "sentiment_index": -54.2,
+        "fresh_event_count": 28,
+        "pre_5d_ret_pct": -3.41,
+        "pos_60d_pct": 19.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.12,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.22,
+            "contrib_pct": -0.096
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.082
+          }
+        ],
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
+        "sw_sectors": [
+          "房地产"
+        ],
+        "rank": 25
+      },
+      {
         "id": "建筑装饰",
         "icon": "📊",
         "name": "建筑装饰",
@@ -2708,62 +2764,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
           "建筑装饰"
-        ],
-        "rank": 25
-      },
-      {
-        "id": "房地产",
-        "icon": "📊",
-        "name": "房地产",
-        "plain": "房地产ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512200.SH",
-        "etf_name": "房地产ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.1,
-        "o2c_excess_pct": -0.24,
-        "c2c_excess_pct": -0.34,
-        "fwd3_excess_pct": -0.18,
-        "quant_score_pct": -0.218,
-        "event_overlay_pct": -0.3,
-        "final_score_pct": -0.518,
-        "sentiment_index": -61.8,
-        "fresh_event_count": 27,
-        "pre_5d_ret_pct": -3.41,
-        "pos_60d_pct": 19.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.12,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.22,
-            "contrib_pct": -0.096
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.082
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "房地产"
         ],
         "rank": 26
       },
@@ -2840,10 +2840,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.218,
+        "event_overlay_pct": 0.217,
         "final_score_pct": 0.69,
-        "sentiment_index": 30.5,
-        "fresh_event_count": 214,
+        "sentiment_index": 30.4,
+        "fresh_event_count": 217,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -2896,10 +2896,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.459,
-        "event_overlay_pct": 0.041,
-        "final_score_pct": 0.5,
-        "sentiment_index": 16.6,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.065,
+        "final_score_pct": 0.524,
+        "sentiment_index": 17.2,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
         "crowded_5d": false,
@@ -2952,10 +2952,10 @@
         "c2c_excess_pct": 0.15,
         "fwd3_excess_pct": 0.55,
         "quant_score_pct": 0.084,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": 0.353,
-        "sentiment_index": 46.4,
-        "fresh_event_count": 252,
+        "event_overlay_pct": 0.254,
+        "final_score_pct": 0.339,
+        "sentiment_index": 42.0,
+        "fresh_event_count": 255,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -2985,9 +2985,9 @@
             "contrib_pct": 0.033
           }
         ],
-        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
+        "lead_event": "12月18日，硅基流动上线深度求索最新开源的高速版DeepSeek V4.1 Flash 1214，API调用方式不变。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5954349.d.html",
         "sw_sectors": [
           "计算机"
         ],
@@ -3164,62 +3164,6 @@
         "rank": 27
       },
       {
-        "id": "房地产",
-        "icon": "📊",
-        "name": "房地产",
-        "plain": "房地产ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512200.SH",
-        "etf_name": "房地产ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.1,
-        "o2c_excess_pct": -0.24,
-        "c2c_excess_pct": -0.34,
-        "fwd3_excess_pct": -0.18,
-        "quant_score_pct": -0.218,
-        "event_overlay_pct": -0.3,
-        "final_score_pct": -0.518,
-        "sentiment_index": -61.8,
-        "fresh_event_count": 27,
-        "pre_5d_ret_pct": -3.41,
-        "pos_60d_pct": 19.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.12,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.22,
-            "contrib_pct": -0.096
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.082
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "房地产"
-        ],
-        "rank": 26
-      },
-      {
         "id": "建筑装饰",
         "icon": "📊",
         "name": "建筑装饰",
@@ -3272,6 +3216,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
           "建筑装饰"
+        ],
+        "rank": 26
+      },
+      {
+        "id": "房地产",
+        "icon": "📊",
+        "name": "房地产",
+        "plain": "房地产ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.24,
+        "c2c_excess_pct": -0.34,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": -0.218,
+        "event_overlay_pct": -0.293,
+        "final_score_pct": -0.511,
+        "sentiment_index": -54.2,
+        "fresh_event_count": 28,
+        "pre_5d_ret_pct": -3.41,
+        "pos_60d_pct": 19.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.12,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.22,
+            "contrib_pct": -0.096
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.082
+          }
+        ],
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
+        "sw_sectors": [
+          "房地产"
         ],
         "rank": 25
       },
@@ -3404,10 +3404,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.459,
-        "event_overlay_pct": 0.041,
-        "final_score_pct": 0.5,
-        "sentiment_index": 16.6,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.065,
+        "final_score_pct": 0.524,
+        "sentiment_index": 17.2,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
         "crowded_5d": false,
@@ -3460,10 +3460,10 @@
         "c2c_excess_pct": 0.64,
         "fwd3_excess_pct": 1.03,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": 0.218,
+        "event_overlay_pct": 0.217,
         "final_score_pct": 0.69,
-        "sentiment_index": 30.5,
-        "fresh_event_count": 214,
+        "sentiment_index": 30.4,
+        "fresh_event_count": 217,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -3628,10 +3628,10 @@
         "c2c_excess_pct": -0.22,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.094,
-        "event_overlay_pct": 0.148,
-        "final_score_pct": 0.053,
-        "sentiment_index": 8.6,
-        "fresh_event_count": 75,
+        "event_overlay_pct": 0.068,
+        "final_score_pct": -0.026,
+        "sentiment_index": -8.9,
+        "fresh_event_count": 76,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
         "crowded_5d": false,
@@ -3661,13 +3661,13 @@
             "contrib_pct": -0.044
           }
         ],
-        "lead_event": "航班管家数据显示2027年1月国内航空煤油出厂价或降至8004元/吨，国内航线燃油附加费有望下调。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5944305.d.html",
+        "lead_event": "甲骨文与OpenAI合作的新墨西哥州数据中心配套天然气管道项目再度推迟三个月至5月17日。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
         "sw_sectors": [
           "石油石化"
         ],
-        "rank": 12
+        "rank": 14
       }
     ],
     "divergences": [
@@ -3688,8 +3688,8 @@
         "quant_score_pct": -0.18,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.12,
-        "sentiment_index": 59.4,
-        "fresh_event_count": 156,
+        "sentiment_index": 59.7,
+        "fresh_event_count": 157,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -3782,7 +3782,7 @@
         "sw_sectors": [
           "医药生物"
         ],
-        "rank": 5
+        "rank": 4
       },
       {
         "id": "国防军工",
@@ -3857,8 +3857,8 @@
         "quant_score_pct": -0.18,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.12,
-        "sentiment_index": 64.3,
-        "fresh_event_count": 97,
+        "sentiment_index": 64.9,
+        "fresh_event_count": 98,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
