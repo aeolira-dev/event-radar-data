@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-19T08:09:16+08:00",
-  "as_of_utc8": "2026-12-19T08:06:51+08:00",
+  "generated_at": "2026-12-19T08:20:43+08:00",
+  "as_of_utc8": "2026-12-19T08:18:22+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-19T08:05:52+08:00"
+    "as_of": "2026-12-19T08:17:23+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -38,12 +38,12 @@
       "c2c": {
         "pred_pct": 0.1,
         "quant_pred_pct": 0.04,
-        "event_overlay_pct": 0.06,
+        "event_overlay_pct": 0.07,
         "prob_up_pct": 53.4,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.12,
+        "range_low_pct": -1.11,
         "range_high_pct": 1.32
       },
       "o2c": {
@@ -88,12 +88,12 @@
         "c2c": {
           "pred_pct": 0.1,
           "quant_pred_pct": 0.04,
-          "event_overlay_pct": 0.06,
+          "event_overlay_pct": 0.07,
           "prob_up_pct": 53.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.12,
+          "range_low_pct": -1.11,
           "range_high_pct": 1.32
         },
         "o2c": {
@@ -137,12 +137,12 @@
         "c2c": {
           "pred_pct": 0.1,
           "quant_pred_pct": 0.04,
-          "event_overlay_pct": 0.06,
+          "event_overlay_pct": 0.07,
           "prob_up_pct": 54.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.91,
+          "range_low_pct": -0.9,
           "range_high_pct": 1.11
         },
         "o2c": {
@@ -186,12 +186,12 @@
         "c2c": {
           "pred_pct": 0.34,
           "quant_pred_pct": 0.27,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 54.6,
+          "event_overlay_pct": 0.07,
+          "prob_up_pct": 54.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.55,
+          "range_low_pct": -2.54,
           "range_high_pct": 3.22
         },
         "o2c": {
@@ -233,15 +233,15 @@
           "range_high_pct": 0.79
         },
         "c2c": {
-          "pred_pct": 0.19,
+          "pred_pct": 0.2,
           "quant_pred_pct": 0.13,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.4,
+          "event_overlay_pct": 0.07,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.06,
-          "range_high_pct": 2.44
+          "range_low_pct": -2.05,
+          "range_high_pct": 2.45
         },
         "o2c": {
           "pred_pct": 0.02,
@@ -259,11 +259,11 @@
         "stance_icon": "🌤️",
         "stance_tone": "up",
         "intraday_scenario": {
-          "code": "chop_range",
-          "icon": "⚖️",
-          "label": "窄幅震荡分化",
-          "tone": "warn",
-          "hint": "多空因子力量接近，大盘指数波动空间有限，重心偏向行业结构轮动。"
+          "code": "trend_up",
+          "icon": "📈",
+          "label": "顺势偏强延续",
+          "tone": "up",
+          "hint": "隔夜与内盘因子同向偏暖，关注开盘后成交量配合与强势主线延续度。"
         }
       },
       {
@@ -284,8 +284,8 @@
         "c2c": {
           "pred_pct": 0.77,
           "quant_pred_pct": 0.7,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 58.7,
+          "event_overlay_pct": 0.07,
+          "prob_up_pct": 58.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 25.8,
-        "contrib_pct": 0.065
+        "raw_pct": 26.5,
+        "contrib_pct": 0.066
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 25.8
+    "macro_sentiment_index": 26.5
   },
   "sectors": {
     "super_sectors": [
@@ -419,9 +419,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.248,
+        "event_overlay_pct": 0.249,
         "final_score_pct": 0.79,
-        "sentiment_index": 40.0,
+        "sentiment_index": 40.2,
         "fresh_event_count": 600,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -452,9 +452,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "OpenAI发布支持全双工视频的GPT-Live-1.2，已接入ChatGPT及API，支持实时音视频交互。",
+        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
         "lead_polarity": "positive",
-        "lead_url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
         "sw_sectors": [
           "电子",
           "通信",
@@ -481,7 +481,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.11,
         "sentiment_index": 10.0,
-        "fresh_event_count": 192,
+        "fresh_event_count": 193,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -598,7 +598,7 @@
         "event_overlay_pct": 0.243,
         "final_score_pct": 0.029,
         "sentiment_index": 38.5,
-        "fresh_event_count": 82,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.29,
         "pos_60d_pct": 51.6,
         "crowded_5d": false,
@@ -651,9 +651,9 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.5,
         "quant_score_pct": -0.115,
-        "event_overlay_pct": 0.138,
-        "final_score_pct": 0.023,
-        "sentiment_index": 5.7,
+        "event_overlay_pct": 0.14,
+        "final_score_pct": 0.025,
+        "sentiment_index": 6.3,
         "fresh_event_count": 301,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
@@ -710,19 +710,19 @@
         "c2c_excess_pct": -0.34,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.17,
-        "event_overlay_pct": 0.083,
-        "final_score_pct": -0.087,
-        "sentiment_index": -4.0,
-        "fresh_event_count": 303,
+        "event_overlay_pct": 0.115,
+        "final_score_pct": -0.055,
+        "sentiment_index": -1.5,
+        "fresh_event_count": 304,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "fx_dollar",
@@ -772,10 +772,10 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": 0.056,
-        "final_score_pct": -0.112,
-        "sentiment_index": 0.5,
-        "fresh_event_count": 172,
+        "event_overlay_pct": 0.034,
+        "final_score_pct": -0.135,
+        "sentiment_index": 0.1,
+        "fresh_event_count": 174,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -837,9 +837,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.248,
+        "event_overlay_pct": 0.249,
         "final_score_pct": 0.79,
-        "sentiment_index": 40.0,
+        "sentiment_index": 40.2,
         "fresh_event_count": 600,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -870,9 +870,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "OpenAI发布支持全双工视频的GPT-Live-1.2，已接入ChatGPT及API，支持实时音视频交互。",
+        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
         "lead_polarity": "positive",
-        "lead_url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
         "sw_sectors": [
           "电子",
           "通信",
@@ -899,7 +899,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.11,
         "sentiment_index": 10.0,
-        "fresh_event_count": 192,
+        "fresh_event_count": 193,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1015,10 +1015,10 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": 0.056,
-        "final_score_pct": -0.112,
-        "sentiment_index": 0.5,
-        "fresh_event_count": 172,
+        "event_overlay_pct": 0.034,
+        "final_score_pct": -0.135,
+        "sentiment_index": 0.1,
+        "fresh_event_count": 174,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -1078,19 +1078,19 @@
         "c2c_excess_pct": -0.34,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.17,
-        "event_overlay_pct": 0.083,
-        "final_score_pct": -0.087,
-        "sentiment_index": -4.0,
-        "fresh_event_count": 303,
+        "event_overlay_pct": 0.115,
+        "final_score_pct": -0.055,
+        "sentiment_index": -1.5,
+        "fresh_event_count": 304,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "fx_dollar",
@@ -1142,9 +1142,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.248,
+        "event_overlay_pct": 0.249,
         "final_score_pct": 0.79,
-        "sentiment_index": 40.0,
+        "sentiment_index": 40.2,
         "fresh_event_count": 600,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -1175,9 +1175,9 @@
             "contrib_pct": -0.071
           }
         ],
-        "lead_event": "OpenAI发布支持全双工视频的GPT-Live-1.2，已接入ChatGPT及API，支持实时音视频交互。",
+        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
         "lead_polarity": "positive",
-        "lead_url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
         "sw_sectors": [
           "电子",
           "通信",
@@ -1204,7 +1204,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.11,
         "sentiment_index": 10.0,
-        "fresh_event_count": 192,
+        "fresh_event_count": 193,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1261,19 +1261,19 @@
         "c2c_excess_pct": -0.34,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.17,
-        "event_overlay_pct": 0.083,
-        "final_score_pct": -0.087,
-        "sentiment_index": -4.0,
-        "fresh_event_count": 303,
+        "event_overlay_pct": 0.115,
+        "final_score_pct": -0.055,
+        "sentiment_index": -1.5,
+        "fresh_event_count": 304,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "fx_dollar",
@@ -1325,9 +1325,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.763,
-        "sentiment_index": 31.5,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.764,
+        "sentiment_index": 31.8,
         "fresh_event_count": 222,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": 0.363,
-        "sentiment_index": 43.9,
-        "fresh_event_count": 260,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.366,
+        "sentiment_index": 44.6,
+        "fresh_event_count": 261,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1470,9 +1470,9 @@
             "contrib_pct": -0.022
           }
         ],
-        "lead_event": "OpenAI发布支持全双工视频的GPT-Live-1.2，已接入ChatGPT及API，支持实时音视频交互。",
+        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
         "lead_polarity": "positive",
-        "lead_url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
         "sw_sectors": [
           "计算机"
         ],
@@ -1607,8 +1607,8 @@
         "quant_score_pct": -0.126,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.174,
-        "sentiment_index": 59.9,
-        "fresh_event_count": 44,
+        "sentiment_index": 59.7,
+        "fresh_event_count": 43,
         "pre_5d_ret_pct": -3.43,
         "pos_60d_pct": 18.7,
         "crowded_5d": false,
@@ -1661,10 +1661,10 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.179,
-        "final_score_pct": 0.137,
-        "sentiment_index": 18.4,
-        "fresh_event_count": 48,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.138,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 49,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1944,7 +1944,7 @@
         "event_overlay_pct": 0.243,
         "final_score_pct": 0.029,
         "sentiment_index": 38.5,
-        "fresh_event_count": 82,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.29,
         "pos_60d_pct": 51.6,
         "crowded_5d": false,
@@ -2165,9 +2165,9 @@
         "c2c_excess_pct": -0.43,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.342,
-        "event_overlay_pct": 0.209,
-        "final_score_pct": -0.133,
-        "sentiment_index": 27.9,
+        "event_overlay_pct": 0.217,
+        "final_score_pct": -0.125,
+        "sentiment_index": 30.4,
         "fresh_event_count": 104,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 57.8,
@@ -2431,62 +2431,6 @@
         "rank": 20
       },
       {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.29,
-        "o2c_excess_pct": -0.32,
-        "c2c_excess_pct": -0.61,
-        "fwd3_excess_pct": -0.55,
-        "quant_score_pct": -0.375,
-        "event_overlay_pct": 0.07,
-        "final_score_pct": -0.305,
-        "sentiment_index": 10.5,
-        "fresh_event_count": 29,
-        "pre_5d_ret_pct": -1.78,
-        "pos_60d_pct": 53.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.268
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.139
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
-        "sw_sectors": [
-          "农林牧渔"
-        ],
-        "rank": 21
-      },
-      {
         "id": "建筑材料",
         "icon": "📊",
         "name": "建筑材料",
@@ -2539,6 +2483,62 @@
         "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225734593&stockCode=603378",
         "sw_sectors": [
           "建筑材料"
+        ],
+        "rank": 21
+      },
+      {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.29,
+        "o2c_excess_pct": -0.32,
+        "c2c_excess_pct": -0.61,
+        "fwd3_excess_pct": -0.55,
+        "quant_score_pct": -0.375,
+        "event_overlay_pct": 0.035,
+        "final_score_pct": -0.34,
+        "sentiment_index": 7.0,
+        "fresh_event_count": 30,
+        "pre_5d_ret_pct": -1.78,
+        "pos_60d_pct": 53.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.268
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.139
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.03
+          }
+        ],
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
+        "sw_sectors": [
+          "农林牧渔"
         ],
         "rank": 22
       },
@@ -2655,6 +2655,62 @@
         "rank": 24
       },
       {
+        "id": "房地产",
+        "icon": "📊",
+        "name": "房地产",
+        "plain": "房地产ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": -0.28,
+        "c2c_excess_pct": -0.37,
+        "fwd3_excess_pct": -0.19,
+        "quant_score_pct": -0.243,
+        "event_overlay_pct": -0.24,
+        "final_score_pct": -0.483,
+        "sentiment_index": -37.5,
+        "fresh_event_count": 29,
+        "pre_5d_ret_pct": -3.41,
+        "pos_60d_pct": 19.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.23
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.082
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.081
+          }
+        ],
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
+        "sw_sectors": [
+          "房地产"
+        ],
+        "rank": 25
+      },
+      {
         "id": "建筑装饰",
         "icon": "📊",
         "name": "建筑装饰",
@@ -2707,62 +2763,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
           "建筑装饰"
-        ],
-        "rank": 25
-      },
-      {
-        "id": "房地产",
-        "icon": "📊",
-        "name": "房地产",
-        "plain": "房地产ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512200.SH",
-        "etf_name": "房地产ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": -0.28,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.19,
-        "quant_score_pct": -0.243,
-        "event_overlay_pct": -0.295,
-        "final_score_pct": -0.538,
-        "sentiment_index": -54.7,
-        "fresh_event_count": 28,
-        "pre_5d_ret_pct": -3.41,
-        "pos_60d_pct": 19.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.23
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.082
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.081
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "房地产"
         ],
         "rank": 26
       },
@@ -2839,9 +2839,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.763,
-        "sentiment_index": 31.5,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.764,
+        "sentiment_index": 31.8,
         "fresh_event_count": 222,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": 0.363,
-        "sentiment_index": 43.9,
-        "fresh_event_count": 260,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.366,
+        "sentiment_index": 44.6,
+        "fresh_event_count": 261,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -2984,9 +2984,9 @@
             "contrib_pct": -0.022
           }
         ],
-        "lead_event": "OpenAI发布支持全双工视频的GPT-Live-1.2，已接入ChatGPT及API，支持实时音视频交互。",
+        "lead_event": "谷歌推出Gemini Helium AI模型，可降低20%至30%部分编程任务成本并提升速度。",
         "lead_polarity": "positive",
-        "lead_url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "lead_url": "https://api3.cls.cn/share/article/2566638?os=web&sv=7.7.5",
         "sw_sectors": [
           "计算机"
         ],
@@ -3163,62 +3163,6 @@
         "rank": 27
       },
       {
-        "id": "房地产",
-        "icon": "📊",
-        "name": "房地产",
-        "plain": "房地产ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512200.SH",
-        "etf_name": "房地产ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": -0.28,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.19,
-        "quant_score_pct": -0.243,
-        "event_overlay_pct": -0.295,
-        "final_score_pct": -0.538,
-        "sentiment_index": -54.7,
-        "fresh_event_count": 28,
-        "pre_5d_ret_pct": -3.41,
-        "pos_60d_pct": 19.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.23
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.082
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.081
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "房地产"
-        ],
-        "rank": 26
-      },
-      {
         "id": "建筑装饰",
         "icon": "📊",
         "name": "建筑装饰",
@@ -3271,6 +3215,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
           "建筑装饰"
+        ],
+        "rank": 26
+      },
+      {
+        "id": "房地产",
+        "icon": "📊",
+        "name": "房地产",
+        "plain": "房地产ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512200.SH",
+        "etf_name": "房地产ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": -0.28,
+        "c2c_excess_pct": -0.37,
+        "fwd3_excess_pct": -0.19,
+        "quant_score_pct": -0.243,
+        "event_overlay_pct": -0.24,
+        "final_score_pct": -0.483,
+        "sentiment_index": -37.5,
+        "fresh_event_count": 29,
+        "pre_5d_ret_pct": -3.41,
+        "pos_60d_pct": 19.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.23
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.082
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.081
+          }
+        ],
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
+        "sw_sectors": [
+          "房地产"
         ],
         "rank": 25
       },
@@ -3459,9 +3459,9 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.763,
-        "sentiment_index": 31.5,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.764,
+        "sentiment_index": 31.8,
         "fresh_event_count": 222,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
@@ -3515,10 +3515,10 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.179,
-        "final_score_pct": 0.137,
-        "sentiment_index": 18.4,
-        "fresh_event_count": 48,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.138,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 49,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -3745,7 +3745,7 @@
         "event_overlay_pct": 0.243,
         "final_score_pct": 0.029,
         "sentiment_index": 38.5,
-        "fresh_event_count": 82,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.29,
         "pos_60d_pct": 51.6,
         "crowded_5d": false,
@@ -3856,8 +3856,8 @@
         "quant_score_pct": -0.126,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.174,
-        "sentiment_index": 59.9,
-        "fresh_event_count": 44,
+        "sentiment_index": 59.7,
+        "fresh_event_count": 43,
         "pre_5d_ret_pct": -3.43,
         "pos_60d_pct": 18.7,
         "crowded_5d": false,
