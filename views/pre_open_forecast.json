@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-20T06:36:13+08:00",
-  "as_of_utc8": "2026-12-20T06:33:25+08:00",
+  "generated_at": "2026-12-20T06:50:55+08:00",
+  "as_of_utc8": "2026-12-20T06:48:21+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-18",
   "cn_prev_date": "2026-12-18",
-  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.08%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、高端制造、机器人与军工」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
+  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.09%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
   "a50_barometer": {
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-20T06:32:19+08:00"
+    "as_of": "2026-12-20T06:47:22+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,10 +36,10 @@
         "range_high_pct": 0.57
       },
       "c2c": {
-        "pred_pct": 0.08,
+        "pred_pct": 0.09,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.05,
-        "prob_up_pct": 52.7,
+        "prob_up_pct": 52.8,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
@@ -86,10 +86,10 @@
           "range_high_pct": 0.57
         },
         "c2c": {
-          "pred_pct": 0.08,
+          "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 52.7,
+          "prob_up_pct": 52.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
@@ -138,7 +138,7 @@
           "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 53.4,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 18.9,
-        "contrib_pct": 0.047
+        "raw_pct": 19.4,
+        "contrib_pct": 0.048
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 18.9
+    "macro_sentiment_index": 19.4
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.216,
         "final_score_pct": 0.743,
         "sentiment_index": 29.9,
-        "fresh_event_count": 946,
+        "fresh_event_count": 949,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -462,6 +462,66 @@
           "传媒"
         ],
         "rank": 1
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.34,
+        "o2c_excess_pct": 0.21,
+        "c2c_excess_pct": -0.13,
+        "fwd3_excess_pct": -0.71,
+        "quant_score_pct": -0.035,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.118,
+        "sentiment_index": 10.4,
+        "fresh_event_count": 259,
+        "pre_5d_ret_pct": 1.22,
+        "pos_60d_pct": 22.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": 0.164
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.083
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.065
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
+        ],
+        "rank": 2
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -518,66 +578,6 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 2
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.34,
-        "o2c_excess_pct": 0.21,
-        "c2c_excess_pct": -0.13,
-        "fwd3_excess_pct": -0.71,
-        "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.133,
-        "final_score_pct": 0.098,
-        "sentiment_index": 7.0,
-        "fresh_event_count": 258,
-        "pre_5d_ret_pct": 1.22,
-        "pos_60d_pct": 22.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": 0.164
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.083
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.065
-          }
-        ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
         "rank": 3
       },
       {
@@ -595,10 +595,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.166,
+        "event_overlay_pct": 0.165,
         "final_score_pct": 0.053,
-        "sentiment_index": 14.3,
-        "fresh_event_count": 420,
+        "sentiment_index": 14.2,
+        "fresh_event_count": 421,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
@@ -773,10 +773,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.121,
-        "final_score_pct": -0.286,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 399,
+        "event_overlay_pct": -0.12,
+        "final_score_pct": -0.285,
+        "sentiment_index": -0.1,
+        "fresh_event_count": 398,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.216,
         "final_score_pct": 0.743,
         "sentiment_index": 29.9,
-        "fresh_event_count": 946,
+        "fresh_event_count": 949,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -880,6 +880,66 @@
           "传媒"
         ],
         "rank": 1
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.34,
+        "o2c_excess_pct": 0.21,
+        "c2c_excess_pct": -0.13,
+        "fwd3_excess_pct": -0.71,
+        "quant_score_pct": -0.035,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.118,
+        "sentiment_index": 10.4,
+        "fresh_event_count": 259,
+        "pre_5d_ret_pct": 1.22,
+        "pos_60d_pct": 22.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": 0.164
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.083
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.065
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
+        ],
+        "rank": 2
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -936,66 +996,6 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 2
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.34,
-        "o2c_excess_pct": 0.21,
-        "c2c_excess_pct": -0.13,
-        "fwd3_excess_pct": -0.71,
-        "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.133,
-        "final_score_pct": 0.098,
-        "sentiment_index": 7.0,
-        "fresh_event_count": 258,
-        "pre_5d_ret_pct": 1.22,
-        "pos_60d_pct": 22.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": 0.164
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.083
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.065
-          }
-        ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
         "rank": 3
       }
     ],
@@ -1015,10 +1015,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.121,
-        "final_score_pct": -0.286,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 399,
+        "event_overlay_pct": -0.12,
+        "final_score_pct": -0.285,
+        "sentiment_index": -0.1,
+        "fresh_event_count": 398,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -1145,7 +1145,7 @@
         "event_overlay_pct": 0.216,
         "final_score_pct": 0.743,
         "sentiment_index": 29.9,
-        "fresh_event_count": 946,
+        "fresh_event_count": 949,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1201,10 +1201,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.133,
-        "final_score_pct": 0.098,
-        "sentiment_index": 7.0,
-        "fresh_event_count": 258,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.118,
+        "sentiment_index": 10.4,
+        "fresh_event_count": 259,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1244,7 +1244,7 @@
           "钢铁",
           "基础化工"
         ],
-        "rank": 3
+        "rank": 2
       },
       {
         "id": "cn_fin_dividend_infra",
@@ -1261,10 +1261,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.121,
-        "final_score_pct": -0.286,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 399,
+        "event_overlay_pct": -0.12,
+        "final_score_pct": -0.285,
+        "sentiment_index": -0.1,
+        "fresh_event_count": 398,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -1440,7 +1440,7 @@
         "event_overlay_pct": 0.222,
         "final_score_pct": 0.324,
         "sentiment_index": 31.9,
-        "fresh_event_count": 433,
+        "fresh_event_count": 435,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1493,10 +1493,10 @@
         "c2c_excess_pct": -0.12,
         "fwd3_excess_pct": 0.46,
         "quant_score_pct": 0.019,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": 0.293,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 14,
+        "event_overlay_pct": 0.288,
+        "final_score_pct": 0.307,
+        "sentiment_index": 52.5,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.31,
         "pos_60d_pct": 53.0,
         "crowded_5d": false,
@@ -1549,10 +1549,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.198,
-        "final_score_pct": 0.163,
-        "sentiment_index": 24.5,
-        "fresh_event_count": 64,
+        "event_overlay_pct": 0.199,
+        "final_score_pct": 0.164,
+        "sentiment_index": 24.7,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1720,7 +1720,7 @@
         "event_overlay_pct": 0.26,
         "final_score_pct": 0.145,
         "sentiment_index": 43.9,
-        "fresh_event_count": 55,
+        "fresh_event_count": 56,
         "pre_5d_ret_pct": -3.43,
         "pos_60d_pct": 18.7,
         "crowded_5d": false,
@@ -1983,6 +1983,62 @@
         "rank": 12
       },
       {
+        "id": "基础化工",
+        "icon": "📊",
+        "name": "基础化工",
+        "plain": "化工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159870.SZ",
+        "etf_name": "化工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.02,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.17,
+        "fwd3_excess_pct": -0.5,
+        "quant_score_pct": -0.143,
+        "event_overlay_pct": 0.077,
+        "final_score_pct": -0.066,
+        "sentiment_index": 5.2,
+        "fresh_event_count": 57,
+        "pre_5d_ret_pct": 0.77,
+        "pos_60d_pct": 26.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.077
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 0.85,
+            "contrib_pct": -0.026
+          }
+        ],
+        "lead_event": "扬帆新材控股股东扬帆控股因涉嫌持股变动信披违法违规被证监会立案，不影响公司正常经营。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959259963.html",
+        "sw_sectors": [
+          "基础化工"
+        ],
+        "rank": 13
+      },
+      {
         "id": "汽车",
         "icon": "📊",
         "name": "汽车",
@@ -1997,10 +2053,10 @@
         "c2c_excess_pct": -0.42,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.337,
-        "event_overlay_pct": 0.264,
-        "final_score_pct": -0.073,
-        "sentiment_index": 45.0,
-        "fresh_event_count": 153,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": -0.074,
+        "sentiment_index": 44.6,
+        "fresh_event_count": 154,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 57.8,
         "crowded_5d": false,
@@ -2036,7 +2092,7 @@
         "sw_sectors": [
           "汽车"
         ],
-        "rank": 13
+        "rank": 14
       },
       {
         "id": "环保",
@@ -2091,62 +2147,6 @@
         "lead_url": "https://wallstreetcn.com/livenews/3217490",
         "sw_sectors": [
           "环保"
-        ],
-        "rank": 14
-      },
-      {
-        "id": "基础化工",
-        "icon": "📊",
-        "name": "基础化工",
-        "plain": "化工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159870.SZ",
-        "etf_name": "化工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.14,
-        "c2c_excess_pct": -0.17,
-        "fwd3_excess_pct": -0.5,
-        "quant_score_pct": -0.143,
-        "event_overlay_pct": -0.013,
-        "final_score_pct": -0.156,
-        "sentiment_index": -5.4,
-        "fresh_event_count": 58,
-        "pre_5d_ret_pct": 0.77,
-        "pos_60d_pct": 26.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.077
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 0.85,
-            "contrib_pct": -0.026
-          }
-        ],
-        "lead_event": "扬帆新材控股股东扬帆控股因涉嫌持股变动信披违法违规被证监会立案，不影响公司正常经营。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612183959259963.html",
-        "sw_sectors": [
-          "基础化工"
         ],
         "rank": 15
       },
@@ -2501,10 +2501,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.236,
-        "final_score_pct": -0.317,
-        "sentiment_index": -36.3,
-        "fresh_event_count": 105,
+        "event_overlay_pct": -0.231,
+        "final_score_pct": -0.312,
+        "sentiment_index": -34.8,
+        "fresh_event_count": 104,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
         "crowded_5d": false,
@@ -2541,6 +2541,62 @@
           "石油石化"
         ],
         "rank": 22
+      },
+      {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.3,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.256,
+        "event_overlay_pct": -0.066,
+        "final_score_pct": -0.322,
+        "sentiment_index": -1.9,
+        "fresh_event_count": 136,
+        "pre_5d_ret_pct": 0.4,
+        "pos_60d_pct": 84.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.133
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.104
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "交通运输"
+        ],
+        "rank": 23
       },
       {
         "id": "钢铁",
@@ -2596,7 +2652,7 @@
         "sw_sectors": [
           "钢铁"
         ],
-        "rank": 23
+        "rank": 24
       },
       {
         "id": "农林牧渔",
@@ -2652,7 +2708,7 @@
         "sw_sectors": [
           "农林牧渔"
         ],
-        "rank": 24
+        "rank": 25
       },
       {
         "id": "房地产",
@@ -2707,62 +2763,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
           "房地产"
-        ],
-        "rank": 25
-      },
-      {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.3,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.256,
-        "event_overlay_pct": -0.127,
-        "final_score_pct": -0.383,
-        "sentiment_index": -3.5,
-        "fresh_event_count": 137,
-        "pre_5d_ret_pct": 0.4,
-        "pos_60d_pct": 84.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.133
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.104
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "交通运输"
         ],
         "rank": 26
       },
@@ -2954,7 +2954,7 @@
         "event_overlay_pct": 0.222,
         "final_score_pct": 0.324,
         "sentiment_index": 31.9,
-        "fresh_event_count": 433,
+        "fresh_event_count": 435,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3007,10 +3007,10 @@
         "c2c_excess_pct": -0.12,
         "fwd3_excess_pct": 0.46,
         "quant_score_pct": 0.019,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": 0.293,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 14,
+        "event_overlay_pct": 0.288,
+        "final_score_pct": 0.307,
+        "sentiment_index": 52.5,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.31,
         "pos_60d_pct": 53.0,
         "crowded_5d": false,
@@ -3063,10 +3063,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.198,
-        "final_score_pct": 0.163,
-        "sentiment_index": 24.5,
-        "fresh_event_count": 64,
+        "event_overlay_pct": 0.199,
+        "final_score_pct": 0.164,
+        "sentiment_index": 24.7,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -3163,62 +3163,6 @@
         "rank": 27
       },
       {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.3,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.256,
-        "event_overlay_pct": -0.127,
-        "final_score_pct": -0.383,
-        "sentiment_index": -3.5,
-        "fresh_event_count": 137,
-        "pre_5d_ret_pct": 0.4,
-        "pos_60d_pct": 84.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.133
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.104
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "交通运输"
-        ],
-        "rank": 26
-      },
-      {
         "id": "房地产",
         "icon": "📊",
         "name": "房地产",
@@ -3272,7 +3216,7 @@
         "sw_sectors": [
           "房地产"
         ],
-        "rank": 25
+        "rank": 26
       },
       {
         "id": "农林牧渔",
@@ -3328,7 +3272,7 @@
         "sw_sectors": [
           "农林牧渔"
         ],
-        "rank": 24
+        "rank": 25
       },
       {
         "id": "钢铁",
@@ -3383,6 +3327,62 @@
         "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
         "sw_sectors": [
           "钢铁"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.3,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.256,
+        "event_overlay_pct": -0.066,
+        "final_score_pct": -0.322,
+        "sentiment_index": -1.9,
+        "fresh_event_count": 136,
+        "pre_5d_ret_pct": 0.4,
+        "pos_60d_pct": 84.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.133
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.104
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "交通运输"
         ],
         "rank": 23
       }
@@ -3515,10 +3515,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.198,
-        "final_score_pct": 0.163,
-        "sentiment_index": 24.5,
-        "fresh_event_count": 64,
+        "event_overlay_pct": 0.199,
+        "final_score_pct": 0.164,
+        "sentiment_index": 24.7,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -3571,10 +3571,10 @@
         "c2c_excess_pct": -0.12,
         "fwd3_excess_pct": 0.46,
         "quant_score_pct": 0.019,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": 0.293,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 14,
+        "event_overlay_pct": 0.288,
+        "final_score_pct": 0.307,
+        "sentiment_index": 52.5,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.31,
         "pos_60d_pct": 53.0,
         "crowded_5d": false,
@@ -3627,10 +3627,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.236,
-        "final_score_pct": -0.317,
-        "sentiment_index": -36.3,
-        "fresh_event_count": 105,
+        "event_overlay_pct": -0.231,
+        "final_score_pct": -0.312,
+        "sentiment_index": -34.8,
+        "fresh_event_count": 104,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
         "crowded_5d": false,
@@ -3725,7 +3725,7 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "cn_healthcare_bio",
