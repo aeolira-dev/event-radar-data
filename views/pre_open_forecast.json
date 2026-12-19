@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-19T11:37:14+08:00",
-  "as_of_utc8": "2026-12-19T11:35:07+08:00",
+  "generated_at": "2026-12-19T11:50:20+08:00",
+  "as_of_utc8": "2026-12-19T11:48:20+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-19T11:34:19+08:00"
+    "as_of": "2026-12-19T11:47:36+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.11,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.07,
-        "prob_up_pct": 53.6,
+        "prob_up_pct": 53.5,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
         "range_low_pct": -1.11,
-        "range_high_pct": 1.33
+        "range_high_pct": 1.32
       },
       "o2c": {
         "pred_pct": 0.02,
@@ -89,12 +89,12 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
           "range_low_pct": -1.11,
-          "range_high_pct": 1.33
+          "range_high_pct": 1.32
         },
         "o2c": {
           "pred_pct": 0.02,
@@ -138,7 +138,7 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 54.3,
+          "prob_up_pct": 54.2,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -236,7 +236,7 @@
           "pred_pct": 0.2,
           "quant_pred_pct": 0.13,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -290,7 +290,7 @@
           "dir_zh": "偏涨",
           "confidence": "high",
           "range_low_pct": -2.7,
-          "range_high_pct": 4.25
+          "range_high_pct": 4.24
         },
         "o2c": {
           "pred_pct": 0.45,
@@ -358,18 +358,18 @@
         "contrib_pct": -0.09
       },
       {
-        "key": "pit_macro_events",
-        "label": "隔夜宏观/政策消息面",
-        "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 28.4,
-        "contrib_pct": 0.071
-      },
-      {
         "key": "us_tech_growth",
         "label": "美股科技芯片隔夜",
         "hint": "费半SMH与纳指QQQ隔夜表现",
         "raw_pct": 1.04,
         "contrib_pct": 0.07
+      },
+      {
+        "key": "pit_macro_events",
+        "label": "隔夜宏观/政策消息面",
+        "hint": "09:25 前归档官方与权威财经事件情绪合成",
+        "raw_pct": 27.2,
+        "contrib_pct": 0.068
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 28.4
+    "macro_sentiment_index": 27.2
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.238,
-        "final_score_pct": 0.78,
-        "sentiment_index": 37.0,
-        "fresh_event_count": 667,
+        "event_overlay_pct": 0.234,
+        "final_score_pct": 0.776,
+        "sentiment_index": 35.6,
+        "fresh_event_count": 671,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -540,8 +540,8 @@
         "quant_score_pct": -0.19,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.11,
-        "sentiment_index": 61.0,
-        "fresh_event_count": 167,
+        "sentiment_index": 61.5,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -597,8 +597,8 @@
         "quant_score_pct": -0.115,
         "event_overlay_pct": 0.167,
         "final_score_pct": 0.052,
-        "sentiment_index": 14.6,
-        "fresh_event_count": 335,
+        "sentiment_index": 14.7,
+        "fresh_event_count": 338,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
@@ -772,18 +772,18 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": 0.01,
-        "final_score_pct": -0.159,
-        "sentiment_index": -0.2,
-        "fresh_event_count": 187,
+        "event_overlay_pct": -0.063,
+        "final_score_pct": -0.232,
+        "sentiment_index": -1.9,
+        "fresh_event_count": 190,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
@@ -805,9 +805,9 @@
             "contrib_pct": 0.065
           }
         ],
-        "lead_event": "纽约市议会通过《配送保护法案》加强末端配送监管，亚马逊警告市民运费最高或涨5美元。",
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
         "lead_polarity": "negative",
-        "lead_url": "https://www.ithome.com/1/044/384.htm",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
           "食品饮料",
           "家用电器",
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.238,
-        "final_score_pct": 0.78,
-        "sentiment_index": 37.0,
-        "fresh_event_count": 667,
+        "event_overlay_pct": 0.234,
+        "final_score_pct": 0.776,
+        "sentiment_index": 35.6,
+        "fresh_event_count": 671,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -958,8 +958,8 @@
         "quant_score_pct": -0.19,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.11,
-        "sentiment_index": 61.0,
-        "fresh_event_count": 167,
+        "sentiment_index": 61.5,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -1015,18 +1015,18 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": 0.01,
-        "final_score_pct": -0.159,
-        "sentiment_index": -0.2,
-        "fresh_event_count": 187,
+        "event_overlay_pct": -0.063,
+        "final_score_pct": -0.232,
+        "sentiment_index": -1.9,
+        "fresh_event_count": 190,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
@@ -1048,9 +1048,9 @@
             "contrib_pct": 0.065
           }
         ],
-        "lead_event": "纽约市议会通过《配送保护法案》加强末端配送监管，亚马逊警告市民运费最高或涨5美元。",
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
         "lead_polarity": "negative",
-        "lead_url": "https://www.ithome.com/1/044/384.htm",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
           "食品饮料",
           "家用电器",
@@ -1142,10 +1142,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.238,
-        "final_score_pct": 0.78,
-        "sentiment_index": 37.0,
-        "fresh_event_count": 667,
+        "event_overlay_pct": 0.234,
+        "final_score_pct": 0.776,
+        "sentiment_index": 35.6,
+        "fresh_event_count": 671,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1325,10 +1325,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.223,
-        "final_score_pct": 0.765,
-        "sentiment_index": 32.3,
-        "fresh_event_count": 241,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.753,
+        "sentiment_index": 28.5,
+        "fresh_event_count": 243,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1381,9 +1381,9 @@
         "c2c_excess_pct": 0.73,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.48,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.677,
-        "sentiment_index": 23.9,
+        "event_overlay_pct": 0.2,
+        "final_score_pct": 0.68,
+        "sentiment_index": 24.9,
         "fresh_event_count": 79,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.246,
-        "final_score_pct": 0.349,
-        "sentiment_index": 39.4,
-        "fresh_event_count": 302,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 0.339,
+        "sentiment_index": 36.3,
+        "fresh_event_count": 304,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1719,8 +1719,8 @@
         "quant_score_pct": -0.115,
         "event_overlay_pct": 0.248,
         "final_score_pct": 0.133,
-        "sentiment_index": 39.9,
-        "fresh_event_count": 117,
+        "sentiment_index": 40.1,
+        "fresh_event_count": 119,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
@@ -1759,62 +1759,6 @@
         "rank": 8
       },
       {
-        "id": "机械设备",
-        "icon": "📊",
-        "name": "机械设备",
-        "plain": "机械ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.17,
-        "fwd3_excess_pct": -0.49,
-        "quant_score_pct": -0.19,
-        "event_overlay_pct": 0.3,
-        "final_score_pct": 0.11,
-        "sentiment_index": 63.0,
-        "fresh_event_count": 103,
-        "pre_5d_ret_pct": 0.0,
-        "pos_60d_pct": 14.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.056
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.055
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.053
-          }
-        ],
-        "lead_event": "日本半导体制造设备协会数据显示，11月日本芯片制造设备订单额同比增长48.2%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2565927?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "机械设备"
-        ],
-        "rank": 9
-      },
-      {
         "id": "家用电器",
         "icon": "📊",
         "name": "家用电器",
@@ -1829,10 +1773,10 @@
         "c2c_excess_pct": -0.15,
         "fwd3_excess_pct": 0.14,
         "quant_score_pct": -0.088,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.108,
-        "sentiment_index": 29.9,
-        "fresh_event_count": 9,
+        "event_overlay_pct": 0.213,
+        "final_score_pct": 0.125,
+        "sentiment_index": 31.7,
+        "fresh_event_count": 10,
         "pre_5d_ret_pct": -1.8,
         "pos_60d_pct": 80.5,
         "crowded_5d": false,
@@ -1867,6 +1811,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45dFk3MFBXWHBwNHlQeUE3b1p3V25yYVE2VGVrYmdGVVBjU3YtOWFOQlBqYVBlbjNvYld2M0lOUmZHd0VkNUw4d1Y1TzdpdEVrcWgxWXNBUm0?oc=5",
         "sw_sectors": [
           "家用电器"
+        ],
+        "rank": 9
+      },
+      {
+        "id": "机械设备",
+        "icon": "📊",
+        "name": "机械设备",
+        "plain": "机械ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.14,
+        "o2c_excess_pct": -0.3,
+        "c2c_excess_pct": -0.17,
+        "fwd3_excess_pct": -0.49,
+        "quant_score_pct": -0.19,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.11,
+        "sentiment_index": 63.9,
+        "fresh_event_count": 105,
+        "pre_5d_ret_pct": 0.0,
+        "pos_60d_pct": 14.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.056
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.055
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.053
+          }
+        ],
+        "lead_event": "日本半导体制造设备协会数据显示，11月日本芯片制造设备订单额同比增长48.2%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://api3.cls.cn/share/article/2565927?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "机械设备"
         ],
         "rank": 10
       },
@@ -2221,10 +2221,10 @@
         "c2c_excess_pct": -0.43,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.342,
-        "event_overlay_pct": 0.215,
-        "final_score_pct": -0.127,
-        "sentiment_index": 29.8,
-        "fresh_event_count": 122,
+        "event_overlay_pct": 0.216,
+        "final_score_pct": -0.126,
+        "sentiment_index": 29.9,
+        "fresh_event_count": 123,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 57.8,
         "crowded_5d": false,
@@ -2375,62 +2375,6 @@
         "rank": 19
       },
       {
-        "id": "食品饮料",
-        "icon": "📊",
-        "name": "食品饮料",
-        "plain": "食品饮料ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.18,
-        "o2c_excess_pct": -0.13,
-        "c2c_excess_pct": -0.31,
-        "fwd3_excess_pct": -0.12,
-        "quant_score_pct": -0.168,
-        "event_overlay_pct": -0.083,
-        "final_score_pct": -0.251,
-        "sentiment_index": -16.1,
-        "fresh_event_count": 34,
-        "pre_5d_ret_pct": -2.67,
-        "pos_60d_pct": 80.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.203
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.109
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.065
-          }
-        ],
-        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
-        "sw_sectors": [
-          "食品饮料"
-        ],
-        "rank": 20
-      },
-      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -2484,7 +2428,7 @@
         "sw_sectors": [
           "社会服务"
         ],
-        "rank": 21
+        "rank": 20
       },
       {
         "id": "建筑材料",
@@ -2540,7 +2484,7 @@
         "sw_sectors": [
           "建筑材料"
         ],
-        "rank": 22
+        "rank": 21
       },
       {
         "id": "钢铁",
@@ -2596,6 +2540,62 @@
         "sw_sectors": [
           "钢铁"
         ],
+        "rank": 22
+      },
+      {
+        "id": "食品饮料",
+        "icon": "📊",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.18,
+        "o2c_excess_pct": -0.13,
+        "c2c_excess_pct": -0.31,
+        "fwd3_excess_pct": -0.12,
+        "quant_score_pct": -0.168,
+        "event_overlay_pct": -0.15,
+        "final_score_pct": -0.319,
+        "sentiment_index": -24.8,
+        "fresh_event_count": 35,
+        "pre_5d_ret_pct": -2.67,
+        "pos_60d_pct": 80.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.203
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.109
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.065
+          }
+        ],
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
+        "sw_sectors": [
+          "食品饮料"
+        ],
         "rank": 23
       },
       {
@@ -2613,10 +2613,10 @@
         "c2c_excess_pct": -0.61,
         "fwd3_excess_pct": -0.55,
         "quant_score_pct": -0.375,
-        "event_overlay_pct": 0.035,
-        "final_score_pct": -0.34,
-        "sentiment_index": 7.0,
-        "fresh_event_count": 31,
+        "event_overlay_pct": -0.026,
+        "final_score_pct": -0.401,
+        "sentiment_index": 0.3,
+        "fresh_event_count": 32,
         "pre_5d_ret_pct": -1.78,
         "pos_60d_pct": 53.8,
         "crowded_5d": false,
@@ -2839,10 +2839,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.223,
-        "final_score_pct": 0.765,
-        "sentiment_index": 32.3,
-        "fresh_event_count": 241,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.753,
+        "sentiment_index": 28.5,
+        "fresh_event_count": 243,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -2895,9 +2895,9 @@
         "c2c_excess_pct": 0.73,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.48,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.677,
-        "sentiment_index": 23.9,
+        "event_overlay_pct": 0.2,
+        "final_score_pct": 0.68,
+        "sentiment_index": 24.9,
         "fresh_event_count": 79,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.246,
-        "final_score_pct": 0.349,
-        "sentiment_index": 39.4,
-        "fresh_event_count": 302,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 0.339,
+        "sentiment_index": 36.3,
+        "fresh_event_count": 304,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3289,10 +3289,10 @@
         "c2c_excess_pct": -0.61,
         "fwd3_excess_pct": -0.55,
         "quant_score_pct": -0.375,
-        "event_overlay_pct": 0.035,
-        "final_score_pct": -0.34,
-        "sentiment_index": 7.0,
-        "fresh_event_count": 31,
+        "event_overlay_pct": -0.026,
+        "final_score_pct": -0.401,
+        "sentiment_index": 0.3,
+        "fresh_event_count": 32,
         "pre_5d_ret_pct": -1.78,
         "pos_60d_pct": 53.8,
         "crowded_5d": false,
@@ -3331,30 +3331,30 @@
         "rank": 24
       },
       {
-        "id": "钢铁",
+        "id": "食品饮料",
         "icon": "📊",
-        "name": "钢铁",
-        "plain": "钢铁ETF",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "515210.SH",
-        "etf_name": "钢铁ETF",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": -0.43,
-        "c2c_excess_pct": -0.51,
-        "fwd3_excess_pct": -0.85,
-        "quant_score_pct": -0.391,
-        "event_overlay_pct": 0.075,
-        "final_score_pct": -0.316,
-        "sentiment_index": 12.1,
-        "fresh_event_count": 12,
-        "pre_5d_ret_pct": 0.2,
-        "pos_60d_pct": 20.1,
+        "gap_excess_pct": -0.18,
+        "o2c_excess_pct": -0.13,
+        "c2c_excess_pct": -0.31,
+        "fwd3_excess_pct": -0.12,
+        "quant_score_pct": -0.168,
+        "event_overlay_pct": -0.15,
+        "final_score_pct": -0.319,
+        "sentiment_index": -24.8,
+        "fresh_event_count": 35,
+        "pre_5d_ret_pct": -2.67,
+        "pos_60d_pct": 80.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -3363,26 +3363,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.18,
-            "contrib_pct": -0.193
+            "contrib_pct": -0.203
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.04,
-            "contrib_pct": -0.072
+            "contrib_pct": -0.109
           },
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.069
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.065
           }
         ],
-        "lead_event": "加拿大宣布将对含俄罗斯原材料的钢铁和铝征收25%关税。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
-          "钢铁"
+          "食品饮料"
         ],
         "rank": 23
       }
@@ -3403,9 +3403,9 @@
         "c2c_excess_pct": 0.73,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.48,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.677,
-        "sentiment_index": 23.9,
+        "event_overlay_pct": 0.2,
+        "final_score_pct": 0.68,
+        "sentiment_index": 24.9,
         "fresh_event_count": 79,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -3459,10 +3459,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.223,
-        "final_score_pct": 0.765,
-        "sentiment_index": 32.3,
-        "fresh_event_count": 241,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.753,
+        "sentiment_index": 28.5,
+        "fresh_event_count": 243,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -3687,8 +3687,8 @@
         "quant_score_pct": -0.19,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.11,
-        "sentiment_index": 61.0,
-        "fresh_event_count": 167,
+        "sentiment_index": 61.5,
+        "fresh_event_count": 169,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
