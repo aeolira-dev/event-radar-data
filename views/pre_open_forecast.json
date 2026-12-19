@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-19T09:50:28+08:00",
-  "as_of_utc8": "2026-12-19T09:48:12+08:00",
+  "generated_at": "2026-12-19T10:06:38+08:00",
+  "as_of_utc8": "2026-12-19T10:03:44+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-19T09:47:21+08:00"
+    "as_of": "2026-12-19T10:02:41+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.11,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.07,
-        "prob_up_pct": 53.5,
+        "prob_up_pct": 53.6,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
         "range_low_pct": -1.11,
-        "range_high_pct": 1.32
+        "range_high_pct": 1.33
       },
       "o2c": {
         "pred_pct": 0.02,
@@ -89,12 +89,12 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.5,
+          "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
           "range_low_pct": -1.11,
-          "range_high_pct": 1.32
+          "range_high_pct": 1.33
         },
         "o2c": {
           "pred_pct": 0.02,
@@ -138,7 +138,7 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 54.2,
+          "prob_up_pct": 54.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -236,7 +236,7 @@
           "pred_pct": 0.2,
           "quant_pred_pct": 0.13,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.5,
+          "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -358,18 +358,18 @@
         "contrib_pct": -0.09
       },
       {
+        "key": "pit_macro_events",
+        "label": "隔夜宏观/政策消息面",
+        "hint": "09:25 前归档官方与权威财经事件情绪合成",
+        "raw_pct": 28.3,
+        "contrib_pct": 0.071
+      },
+      {
         "key": "us_tech_growth",
         "label": "美股科技芯片隔夜",
         "hint": "费半SMH与纳指QQQ隔夜表现",
         "raw_pct": 1.04,
         "contrib_pct": 0.07
-      },
-      {
-        "key": "pit_macro_events",
-        "label": "隔夜宏观/政策消息面",
-        "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 27.7,
-        "contrib_pct": 0.069
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 27.7
+    "macro_sentiment_index": 28.3
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": 0.791,
-        "sentiment_index": 40.3,
-        "fresh_event_count": 629,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.786,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 639,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -478,9 +478,9 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.113,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.178,
+        "final_score_pct": 0.137,
+        "sentiment_index": 18.2,
         "fresh_event_count": 196,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
@@ -595,10 +595,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.5,
         "quant_score_pct": -0.115,
-        "event_overlay_pct": 0.165,
-        "final_score_pct": 0.05,
-        "sentiment_index": 14.0,
-        "fresh_event_count": 317,
+        "event_overlay_pct": 0.163,
+        "final_score_pct": 0.048,
+        "sentiment_index": 13.5,
+        "fresh_event_count": 319,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
@@ -772,10 +772,10 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": -0.004,
-        "final_score_pct": -0.172,
-        "sentiment_index": -0.4,
-        "fresh_event_count": 181,
+        "event_overlay_pct": -0.012,
+        "final_score_pct": -0.181,
+        "sentiment_index": -0.6,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": 0.791,
-        "sentiment_index": 40.3,
-        "fresh_event_count": 629,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.786,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 639,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -896,9 +896,9 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.113,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.178,
+        "final_score_pct": 0.137,
+        "sentiment_index": 18.2,
         "fresh_event_count": 196,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
@@ -1015,10 +1015,10 @@
         "c2c_excess_pct": -0.31,
         "fwd3_excess_pct": -0.12,
         "quant_score_pct": -0.168,
-        "event_overlay_pct": -0.004,
-        "final_score_pct": -0.172,
-        "sentiment_index": -0.4,
-        "fresh_event_count": 181,
+        "event_overlay_pct": -0.012,
+        "final_score_pct": -0.181,
+        "sentiment_index": -0.6,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -1142,10 +1142,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": 0.791,
-        "sentiment_index": 40.3,
-        "fresh_event_count": 629,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.786,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 639,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1201,9 +1201,9 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.113,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.178,
+        "final_score_pct": 0.137,
+        "sentiment_index": 18.2,
         "fresh_event_count": 196,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
@@ -1325,10 +1325,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.225,
-        "final_score_pct": 0.767,
-        "sentiment_index": 32.8,
-        "fresh_event_count": 231,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": 0.768,
+        "sentiment_index": 33.1,
+        "fresh_event_count": 234,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.264,
-        "final_score_pct": 0.367,
-        "sentiment_index": 45.1,
-        "fresh_event_count": 278,
+        "event_overlay_pct": 0.245,
+        "final_score_pct": 0.348,
+        "sentiment_index": 39.2,
+        "fresh_event_count": 285,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1591,6 +1591,62 @@
         "rank": 5
       },
       {
+        "id": "有色金属",
+        "icon": "📊",
+        "name": "有色金属",
+        "plain": "有色金属ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.35,
+        "o2c_excess_pct": 0.21,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.73,
+        "quant_score_pct": -0.042,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.192,
+        "sentiment_index": 35.4,
+        "fresh_event_count": 50,
+        "pre_5d_ret_pct": 1.22,
+        "pos_60d_pct": 22.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": 0.164
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.083
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.069
+          }
+        ],
+        "lead_event": "稀土及重稀土磁铁供应收紧预计将导致全球车企整车生产线停摆。",
+        "lead_polarity": "negative",
+        "lead_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ieTFGWHgyY3NlT0JEOGREejRUaS1VOUVpaXBzdTJBWTkwel8zeTA3RldVUU5MSjBPSmdrVC1Qckh0Z0U5THZxeEpNakZCeV9KUl9kVUJBd3N6R2dlSG05MElKVUlTU2N1VzdDRVVPZUNzZw?oc=5",
+        "sw_sectors": [
+          "有色金属"
+        ],
+        "rank": 6
+      },
+      {
         "id": "传媒",
         "icon": "📊",
         "name": "传媒",
@@ -1643,62 +1699,6 @@
         "lead_url": "https://finance.eastmoney.com/a/202612183959042559.html",
         "sw_sectors": [
           "传媒"
-        ],
-        "rank": 6
-      },
-      {
-        "id": "有色金属",
-        "icon": "📊",
-        "name": "有色金属",
-        "plain": "有色金属ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.35,
-        "o2c_excess_pct": 0.21,
-        "c2c_excess_pct": -0.14,
-        "fwd3_excess_pct": -0.73,
-        "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.197,
-        "final_score_pct": 0.155,
-        "sentiment_index": 24.1,
-        "fresh_event_count": 50,
-        "pre_5d_ret_pct": 1.22,
-        "pos_60d_pct": 22.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": 0.164
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.083
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.069
-          }
-        ],
-        "lead_event": "稀土及重稀土磁铁供应收紧预计将导致全球车企整车生产线停摆。",
-        "lead_polarity": "negative",
-        "lead_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ieTFGWHgyY3NlT0JEOGREejRUaS1VOUVpaXBzdTJBWTkwel8zeTA3RldVUU5MSjBPSmdrVC1Qckh0Z0U5THZxeEpNakZCeV9KUl9kVUJBd3N6R2dlSG05MElKVUlTU2N1VzdDRVVPZUNzZw?oc=5",
-        "sw_sectors": [
-          "有色金属"
         ],
         "rank": 7
       },
@@ -2053,9 +2053,9 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.082,
-        "event_overlay_pct": 0.018,
-        "final_score_pct": -0.064,
-        "sentiment_index": -11.0,
+        "event_overlay_pct": 0.015,
+        "final_score_pct": -0.067,
+        "sentiment_index": -11.1,
         "fresh_event_count": 78,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
@@ -2151,62 +2151,6 @@
         "rank": 15
       },
       {
-        "id": "汽车",
-        "icon": "📊",
-        "name": "汽车",
-        "plain": "汽车ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516110.SH",
-        "etf_name": "汽车ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": -0.47,
-        "c2c_excess_pct": -0.43,
-        "fwd3_excess_pct": -0.45,
-        "quant_score_pct": -0.342,
-        "event_overlay_pct": 0.228,
-        "final_score_pct": -0.114,
-        "sentiment_index": 33.8,
-        "fresh_event_count": 111,
-        "pre_5d_ret_pct": 2.35,
-        "pos_60d_pct": 57.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.137
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.117
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.04
-          }
-        ],
-        "lead_event": "乘联分会预计12月狭义乘用车零售182万辆，其中新能源124万辆，渗透率68.1%。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2566434?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "汽车"
-        ],
-        "rank": 16
-      },
-      {
         "id": "公用事业",
         "icon": "📊",
         "name": "公用事业",
@@ -2259,6 +2203,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpw0268387.d.html",
         "sw_sectors": [
           "公用事业"
+        ],
+        "rank": 16
+      },
+      {
+        "id": "汽车",
+        "icon": "📊",
+        "name": "汽车",
+        "plain": "汽车ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516110.SH",
+        "etf_name": "汽车ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": -0.47,
+        "c2c_excess_pct": -0.43,
+        "fwd3_excess_pct": -0.45,
+        "quant_score_pct": -0.342,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": -0.121,
+        "sentiment_index": 31.7,
+        "fresh_event_count": 113,
+        "pre_5d_ret_pct": 2.35,
+        "pos_60d_pct": 57.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.137
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.117
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.04
+          }
+        ],
+        "lead_event": "乘联分会预计12月狭义乘用车零售182万辆，其中新能源124万辆，渗透率68.1%。",
+        "lead_polarity": "mixed",
+        "lead_url": "https://api3.cls.cn/share/article/2566434?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "汽车"
         ],
         "rank": 17
       },
@@ -2543,6 +2543,62 @@
         "rank": 22
       },
       {
+        "id": "钢铁",
+        "icon": "📊",
+        "name": "钢铁",
+        "plain": "钢铁ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515210.SH",
+        "etf_name": "钢铁ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": -0.43,
+        "c2c_excess_pct": -0.51,
+        "fwd3_excess_pct": -0.85,
+        "quant_score_pct": -0.391,
+        "event_overlay_pct": 0.075,
+        "final_score_pct": -0.316,
+        "sentiment_index": 12.1,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": 0.2,
+        "pos_60d_pct": 20.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.193
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.072
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.069
+          }
+        ],
+        "lead_event": "加拿大宣布将对含俄罗斯原材料的钢铁和铝征收25%关税。",
+        "lead_polarity": "mixed",
+        "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "钢铁"
+        ],
+        "rank": 23
+      },
+      {
         "id": "农林牧渔",
         "icon": "📊",
         "name": "农林牧渔",
@@ -2596,62 +2652,6 @@
         "sw_sectors": [
           "农林牧渔"
         ],
-        "rank": 23
-      },
-      {
-        "id": "钢铁",
-        "icon": "📊",
-        "name": "钢铁",
-        "plain": "钢铁ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515210.SH",
-        "etf_name": "钢铁ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": -0.43,
-        "c2c_excess_pct": -0.51,
-        "fwd3_excess_pct": -0.85,
-        "quant_score_pct": -0.391,
-        "event_overlay_pct": -0.081,
-        "final_score_pct": -0.472,
-        "sentiment_index": -14.4,
-        "fresh_event_count": 12,
-        "pre_5d_ret_pct": 0.2,
-        "pos_60d_pct": 20.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.193
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.072
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.069
-          }
-        ],
-        "lead_event": "加拿大宣布将对含俄罗斯原材料的钢铁和铝征收25%关税。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "钢铁"
-        ],
         "rank": 24
       },
       {
@@ -2669,9 +2669,9 @@
         "c2c_excess_pct": -0.37,
         "fwd3_excess_pct": -0.19,
         "quant_score_pct": -0.243,
-        "event_overlay_pct": -0.234,
-        "final_score_pct": -0.477,
-        "sentiment_index": -35.7,
+        "event_overlay_pct": -0.235,
+        "final_score_pct": -0.478,
+        "sentiment_index": -35.8,
         "fresh_event_count": 30,
         "pre_5d_ret_pct": -3.41,
         "pos_60d_pct": 19.9,
@@ -2839,10 +2839,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.225,
-        "final_score_pct": 0.767,
-        "sentiment_index": 32.8,
-        "fresh_event_count": 231,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": 0.768,
+        "sentiment_index": 33.1,
+        "fresh_event_count": 234,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.264,
-        "final_score_pct": 0.367,
-        "sentiment_index": 45.1,
-        "fresh_event_count": 278,
+        "event_overlay_pct": 0.245,
+        "final_score_pct": 0.348,
+        "sentiment_index": 39.2,
+        "fresh_event_count": 285,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3233,9 +3233,9 @@
         "c2c_excess_pct": -0.37,
         "fwd3_excess_pct": -0.19,
         "quant_score_pct": -0.243,
-        "event_overlay_pct": -0.234,
-        "final_score_pct": -0.477,
-        "sentiment_index": -35.7,
+        "event_overlay_pct": -0.235,
+        "final_score_pct": -0.478,
+        "sentiment_index": -35.8,
         "fresh_event_count": 30,
         "pre_5d_ret_pct": -3.41,
         "pos_60d_pct": 19.9,
@@ -3273,62 +3273,6 @@
           "房地产"
         ],
         "rank": 25
-      },
-      {
-        "id": "钢铁",
-        "icon": "📊",
-        "name": "钢铁",
-        "plain": "钢铁ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515210.SH",
-        "etf_name": "钢铁ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": -0.43,
-        "c2c_excess_pct": -0.51,
-        "fwd3_excess_pct": -0.85,
-        "quant_score_pct": -0.391,
-        "event_overlay_pct": -0.081,
-        "final_score_pct": -0.472,
-        "sentiment_index": -14.4,
-        "fresh_event_count": 12,
-        "pre_5d_ret_pct": 0.2,
-        "pos_60d_pct": 20.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.18,
-            "contrib_pct": -0.193
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.072
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.069
-          }
-        ],
-        "lead_event": "加拿大宣布将对含俄罗斯原材料的钢铁和铝征收25%关税。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "钢铁"
-        ],
-        "rank": 24
       },
       {
         "id": "农林牧渔",
@@ -3383,6 +3327,62 @@
         "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
           "农林牧渔"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "钢铁",
+        "icon": "📊",
+        "name": "钢铁",
+        "plain": "钢铁ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515210.SH",
+        "etf_name": "钢铁ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": -0.43,
+        "c2c_excess_pct": -0.51,
+        "fwd3_excess_pct": -0.85,
+        "quant_score_pct": -0.391,
+        "event_overlay_pct": 0.075,
+        "final_score_pct": -0.316,
+        "sentiment_index": 12.1,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": 0.2,
+        "pos_60d_pct": 20.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.18,
+            "contrib_pct": -0.193
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.072
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.069
+          }
+        ],
+        "lead_event": "加拿大宣布将对含俄罗斯原材料的钢铁和铝征收25%关税。",
+        "lead_polarity": "mixed",
+        "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "钢铁"
         ],
         "rank": 23
       }
@@ -3459,10 +3459,10 @@
         "c2c_excess_pct": 0.72,
         "fwd3_excess_pct": 1.17,
         "quant_score_pct": 0.542,
-        "event_overlay_pct": 0.225,
-        "final_score_pct": 0.767,
-        "sentiment_index": 32.8,
-        "fresh_event_count": 231,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": 0.768,
+        "sentiment_index": 33.1,
+        "fresh_event_count": 234,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -3515,9 +3515,9 @@
         "c2c_excess_pct": -0.14,
         "fwd3_excess_pct": -0.73,
         "quant_score_pct": -0.042,
-        "event_overlay_pct": 0.197,
-        "final_score_pct": 0.155,
-        "sentiment_index": 24.1,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.192,
+        "sentiment_index": 35.4,
         "fresh_event_count": 50,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
@@ -3554,7 +3554,7 @@
         "sw_sectors": [
           "有色金属"
         ],
-        "rank": 7
+        "rank": 6
       },
       {
         "id": "煤炭",
@@ -3627,9 +3627,9 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.082,
-        "event_overlay_pct": 0.018,
-        "final_score_pct": -0.064,
-        "sentiment_index": -11.0,
+        "event_overlay_pct": 0.015,
+        "final_score_pct": -0.067,
+        "sentiment_index": -11.1,
         "fresh_event_count": 78,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
@@ -3893,7 +3893,7 @@
         "sw_sectors": [
           "传媒"
         ],
-        "rank": 6
+        "rank": 7
       }
     ]
   },
