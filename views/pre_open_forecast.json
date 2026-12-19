@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-20T02:05:42+08:00",
-  "as_of_utc8": "2026-12-20T02:03:42+08:00",
+  "generated_at": "2026-12-20T02:20:56+08:00",
+  "as_of_utc8": "2026-12-20T02:18:20+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-18",
   "cn_prev_date": "2026-12-18",
-  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.09%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
+  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.09%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、高端制造、机器人与军工」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
   "a50_barometer": {
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-20T02:02:54+08:00"
+    "as_of": "2026-12-20T02:17:18+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -38,12 +38,12 @@
       "c2c": {
         "pred_pct": 0.09,
         "quant_pred_pct": 0.04,
-        "event_overlay_pct": 0.06,
+        "event_overlay_pct": 0.05,
         "prob_up_pct": 53.0,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.12,
+        "range_low_pct": -1.13,
         "range_high_pct": 1.31
       },
       "o2c": {
@@ -88,12 +88,12 @@
         "c2c": {
           "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
-          "event_overlay_pct": 0.06,
+          "event_overlay_pct": 0.05,
           "prob_up_pct": 53.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.12,
+          "range_low_pct": -1.13,
           "range_high_pct": 1.31
         },
         "o2c": {
@@ -135,14 +135,14 @@
           "range_high_pct": 0.37
         },
         "c2c": {
-          "pred_pct": 0.1,
+          "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.8,
+          "event_overlay_pct": 0.05,
+          "prob_up_pct": 53.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.91,
+          "range_low_pct": -0.92,
           "range_high_pct": 1.1
         },
         "o2c": {
@@ -184,14 +184,14 @@
           "range_high_pct": 1.41
         },
         "c2c": {
-          "pred_pct": 0.32,
+          "pred_pct": 0.31,
           "quant_pred_pct": 0.26,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 54.4,
+          "event_overlay_pct": 0.05,
+          "prob_up_pct": 54.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.56,
+          "range_low_pct": -2.57,
           "range_high_pct": 3.2
         },
         "o2c": {
@@ -235,8 +235,8 @@
         "c2c": {
           "pred_pct": 0.18,
           "quant_pred_pct": 0.13,
-          "event_overlay_pct": 0.06,
-          "prob_up_pct": 53.3,
+          "event_overlay_pct": 0.05,
+          "prob_up_pct": 53.2,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -282,9 +282,9 @@
           "range_high_pct": 1.63
         },
         "c2c": {
-          "pred_pct": 0.74,
+          "pred_pct": 0.73,
           "quant_pred_pct": 0.68,
-          "event_overlay_pct": 0.06,
+          "event_overlay_pct": 0.05,
           "prob_up_pct": 58.4,
           "direction": "up",
           "dir_zh": "偏涨",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 22.4,
-        "contrib_pct": 0.056
+        "raw_pct": 21.6,
+        "contrib_pct": 0.054
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 22.4
+    "macro_sentiment_index": 21.6
   },
   "sectors": {
     "super_sectors": [
@@ -420,9 +420,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.226,
-        "final_score_pct": 0.754,
-        "sentiment_index": 33.1,
-        "fresh_event_count": 909,
+        "final_score_pct": 0.753,
+        "sentiment_index": 33.0,
+        "fresh_event_count": 910,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -462,66 +462,6 @@
           "传媒"
         ],
         "rank": 1
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.34,
-        "o2c_excess_pct": 0.21,
-        "c2c_excess_pct": -0.13,
-        "fwd3_excess_pct": -0.71,
-        "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.148,
-        "final_score_pct": 0.112,
-        "sentiment_index": 8.6,
-        "fresh_event_count": 253,
-        "pre_5d_ret_pct": 1.22,
-        "pos_60d_pct": 22.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": 0.164
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.083
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.065
-          }
-        ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
-        "rank": 2
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -577,6 +517,66 @@
         "sw_sectors": [
           "机械设备",
           "国防军工"
+        ],
+        "rank": 2
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.34,
+        "o2c_excess_pct": 0.21,
+        "c2c_excess_pct": -0.13,
+        "fwd3_excess_pct": -0.71,
+        "quant_score_pct": -0.035,
+        "event_overlay_pct": 0.144,
+        "final_score_pct": 0.109,
+        "sentiment_index": 7.6,
+        "fresh_event_count": 254,
+        "pre_5d_ret_pct": 1.22,
+        "pos_60d_pct": 22.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": 0.164
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.083
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.065
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
         ],
         "rank": 3
       },
@@ -773,10 +773,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.104,
-        "final_score_pct": -0.269,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 391,
+        "event_overlay_pct": -0.123,
+        "final_score_pct": -0.288,
+        "sentiment_index": -1.0,
+        "fresh_event_count": 392,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -838,9 +838,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.226,
-        "final_score_pct": 0.754,
-        "sentiment_index": 33.1,
-        "fresh_event_count": 909,
+        "final_score_pct": 0.753,
+        "sentiment_index": 33.0,
+        "fresh_event_count": 910,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -880,66 +880,6 @@
           "传媒"
         ],
         "rank": 1
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.34,
-        "o2c_excess_pct": 0.21,
-        "c2c_excess_pct": -0.13,
-        "fwd3_excess_pct": -0.71,
-        "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.148,
-        "final_score_pct": 0.112,
-        "sentiment_index": 8.6,
-        "fresh_event_count": 253,
-        "pre_5d_ret_pct": 1.22,
-        "pos_60d_pct": 22.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": 0.164
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.083
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.065
-          }
-        ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
-        "rank": 2
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -996,6 +936,66 @@
           "机械设备",
           "国防军工"
         ],
+        "rank": 2
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.34,
+        "o2c_excess_pct": 0.21,
+        "c2c_excess_pct": -0.13,
+        "fwd3_excess_pct": -0.71,
+        "quant_score_pct": -0.035,
+        "event_overlay_pct": 0.144,
+        "final_score_pct": 0.109,
+        "sentiment_index": 7.6,
+        "fresh_event_count": 254,
+        "pre_5d_ret_pct": 1.22,
+        "pos_60d_pct": 22.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": 0.164
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.083
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.065
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
+        ],
         "rank": 3
       }
     ],
@@ -1015,10 +1015,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.104,
-        "final_score_pct": -0.269,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 391,
+        "event_overlay_pct": -0.123,
+        "final_score_pct": -0.288,
+        "sentiment_index": -1.0,
+        "fresh_event_count": 392,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -1143,9 +1143,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.226,
-        "final_score_pct": 0.754,
-        "sentiment_index": 33.1,
-        "fresh_event_count": 909,
+        "final_score_pct": 0.753,
+        "sentiment_index": 33.0,
+        "fresh_event_count": 910,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1201,10 +1201,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.148,
-        "final_score_pct": 0.112,
-        "sentiment_index": 8.6,
-        "fresh_event_count": 253,
+        "event_overlay_pct": 0.144,
+        "final_score_pct": 0.109,
+        "sentiment_index": 7.6,
+        "fresh_event_count": 254,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1244,7 +1244,7 @@
           "钢铁",
           "基础化工"
         ],
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "cn_fin_dividend_infra",
@@ -1261,10 +1261,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.104,
-        "final_score_pct": -0.269,
-        "sentiment_index": -0.3,
-        "fresh_event_count": 391,
+        "event_overlay_pct": -0.123,
+        "final_score_pct": -0.288,
+        "sentiment_index": -1.0,
+        "fresh_event_count": 392,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": 0.351,
-        "sentiment_index": 40.3,
-        "fresh_event_count": 415,
+        "event_overlay_pct": 0.248,
+        "final_score_pct": 0.35,
+        "sentiment_index": 40.1,
+        "fresh_event_count": 416,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -2207,62 +2207,6 @@
         "rank": 16
       },
       {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.3,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.256,
-        "event_overlay_pct": 0.061,
-        "final_score_pct": -0.195,
-        "sentiment_index": 5.3,
-        "fresh_event_count": 133,
-        "pre_5d_ret_pct": 0.4,
-        "pos_60d_pct": 84.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.133
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.104
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "2026年1-11月邮政行业业务收入17155.3亿元，同比增长5.1%，快递业务量1869.9亿件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1303671.d.html",
-        "sw_sectors": [
-          "交通运输"
-        ],
-        "rank": 17
-      },
-      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -2316,7 +2260,7 @@
         "sw_sectors": [
           "社会服务"
         ],
-        "rank": 18
+        "rank": 17
       },
       {
         "id": "食品饮料",
@@ -2372,7 +2316,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 19
+        "rank": 18
       },
       {
         "id": "银行",
@@ -2428,63 +2372,7 @@
         "sw_sectors": [
           "银行"
         ],
-        "rank": 20
-      },
-      {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.24,
-        "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": -0.2,
-        "fwd3_excess_pct": -0.24,
-        "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.215,
-        "final_score_pct": -0.296,
-        "sentiment_index": -29.8,
-        "fresh_event_count": 101,
-        "pre_5d_ret_pct": 1.0,
-        "pos_60d_pct": 21.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.101
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.072
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.034
-          }
-        ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
-        "sw_sectors": [
-          "石油石化"
-        ],
-        "rank": 21
+        "rank": 19
       },
       {
         "id": "建筑材料",
@@ -2539,6 +2427,118 @@
         "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225734593&stockCode=603378",
         "sw_sectors": [
           "建筑材料"
+        ],
+        "rank": 20
+      },
+      {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.3,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.256,
+        "event_overlay_pct": -0.055,
+        "final_score_pct": -0.31,
+        "sentiment_index": -0.1,
+        "fresh_event_count": 134,
+        "pre_5d_ret_pct": 0.4,
+        "pos_60d_pct": 84.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.133
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.104
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "2026年1-11月邮政行业业务收入17155.3亿元，同比增长5.1%，快递业务量1869.9亿件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1303671.d.html",
+        "sw_sectors": [
+          "交通运输"
+        ],
+        "rank": 21
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": 0.05,
+        "c2c_excess_pct": -0.2,
+        "fwd3_excess_pct": -0.24,
+        "quant_score_pct": -0.081,
+        "event_overlay_pct": -0.23,
+        "final_score_pct": -0.311,
+        "sentiment_index": -34.5,
+        "fresh_event_count": 102,
+        "pre_5d_ret_pct": 1.0,
+        "pos_60d_pct": 21.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.101
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.072
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.034
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "石油石化"
         ],
         "rank": 22
       },
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": 0.351,
-        "sentiment_index": 40.3,
-        "fresh_event_count": 415,
+        "event_overlay_pct": 0.248,
+        "final_score_pct": 0.35,
+        "sentiment_index": 40.1,
+        "fresh_event_count": 416,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3627,10 +3627,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.215,
-        "final_score_pct": -0.296,
-        "sentiment_index": -29.8,
-        "fresh_event_count": 101,
+        "event_overlay_pct": -0.23,
+        "final_score_pct": -0.311,
+        "sentiment_index": -34.5,
+        "fresh_event_count": 102,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
         "crowded_5d": false,
@@ -3666,7 +3666,7 @@
         "sw_sectors": [
           "石油石化"
         ],
-        "rank": 21
+        "rank": 22
       }
     ],
     "divergences": [
@@ -3725,7 +3725,7 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 3
+        "rank": 2
       },
       {
         "id": "cn_healthcare_bio",
