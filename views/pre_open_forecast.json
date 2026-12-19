@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-20T06:22:15+08:00",
-  "as_of_utc8": "2026-12-20T06:19:45+08:00",
+  "generated_at": "2026-12-20T06:36:13+08:00",
+  "as_of_utc8": "2026-12-20T06:33:25+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-18",
   "cn_prev_date": "2026-12-18",
-  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.09%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、高端制造、机器人与军工」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
+  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.08%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、高端制造、机器人与军工」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
   "a50_barometer": {
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-20T06:18:46+08:00"
+    "as_of": "2026-12-20T06:32:19+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,15 +36,15 @@
         "range_high_pct": 0.57
       },
       "c2c": {
-        "pred_pct": 0.09,
+        "pred_pct": 0.08,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.05,
-        "prob_up_pct": 52.9,
+        "prob_up_pct": 52.7,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
         "range_low_pct": -1.13,
-        "range_high_pct": 1.31
+        "range_high_pct": 1.3
       },
       "o2c": {
         "pred_pct": 0.01,
@@ -86,15 +86,15 @@
           "range_high_pct": 0.57
         },
         "c2c": {
-          "pred_pct": 0.09,
+          "pred_pct": 0.08,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 52.9,
+          "prob_up_pct": 52.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
           "range_low_pct": -1.13,
-          "range_high_pct": 1.31
+          "range_high_pct": 1.3
         },
         "o2c": {
           "pred_pct": 0.01,
@@ -138,7 +138,7 @@
           "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -236,7 +236,7 @@
           "pred_pct": 0.18,
           "quant_pred_pct": 0.13,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 53.2,
+          "prob_up_pct": 53.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 20.7,
-        "contrib_pct": 0.052
+        "raw_pct": 18.9,
+        "contrib_pct": 0.047
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 20.7
+    "macro_sentiment_index": 18.9
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.219,
-        "final_score_pct": 0.747,
-        "sentiment_index": 31.0,
-        "fresh_event_count": 944,
+        "event_overlay_pct": 0.216,
+        "final_score_pct": 0.743,
+        "sentiment_index": 29.9,
+        "fresh_event_count": 946,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -595,16 +595,16 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": 0.068,
-        "sentiment_index": 18.9,
-        "fresh_event_count": 419,
+        "event_overlay_pct": 0.166,
+        "final_score_pct": 0.053,
+        "sentiment_index": 14.3,
+        "fresh_event_count": 420,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
         "signal_code": "neutral",
         "signal_label": "⚪ 中性轮动",
         "signal_tone": "info",
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.219,
-        "final_score_pct": 0.747,
-        "sentiment_index": 31.0,
-        "fresh_event_count": 944,
+        "event_overlay_pct": 0.216,
+        "final_score_pct": 0.743,
+        "sentiment_index": 29.9,
+        "fresh_event_count": 946,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1142,10 +1142,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.219,
-        "final_score_pct": 0.747,
-        "sentiment_index": 31.0,
-        "fresh_event_count": 944,
+        "event_overlay_pct": 0.216,
+        "final_score_pct": 0.743,
+        "sentiment_index": 29.9,
+        "fresh_event_count": 946,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1325,10 +1325,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.723,
-        "sentiment_index": 23.6,
-        "fresh_event_count": 341,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": 0.722,
+        "sentiment_index": 23.2,
+        "fresh_event_count": 342,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.235,
-        "final_score_pct": 0.337,
-        "sentiment_index": 36.0,
-        "fresh_event_count": 432,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.324,
+        "sentiment_index": 31.9,
+        "fresh_event_count": 433,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1647,62 +1647,6 @@
         "rank": 6
       },
       {
-        "id": "电力设备",
-        "icon": "📊",
-        "name": "电力设备",
-        "plain": "新能源ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516160.SH",
-        "etf_name": "新能源ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.01,
-        "o2c_excess_pct": -0.12,
-        "c2c_excess_pct": -0.11,
-        "fwd3_excess_pct": -0.49,
-        "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": 0.155,
-        "sentiment_index": 46.2,
-        "fresh_event_count": 146,
-        "pre_5d_ret_pct": -0.11,
-        "pos_60d_pct": 11.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.06
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 1.09,
-            "contrib_pct": 0.025
-          }
-        ],
-        "lead_event": "中金公司研报称2027年北美四大云厂商资本开支有望增49%，看好液冷和电源环节。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0696845.d.html",
-        "sw_sectors": [
-          "电力设备"
-        ],
-        "rank": 7
-      },
-      {
         "id": "家用电器",
         "icon": "📊",
         "name": "家用电器",
@@ -1756,7 +1700,7 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 8
+        "rank": 7
       },
       {
         "id": "传媒",
@@ -1812,7 +1756,7 @@
         "sw_sectors": [
           "传媒"
         ],
-        "rank": 9
+        "rank": 8
       },
       {
         "id": "机械设备",
@@ -1867,6 +1811,62 @@
         "lead_url": "https://api3.cls.cn/share/article/2565927?os=web&sv=7.7.5",
         "sw_sectors": [
           "机械设备"
+        ],
+        "rank": 9
+      },
+      {
+        "id": "电力设备",
+        "icon": "📊",
+        "name": "电力设备",
+        "plain": "新能源ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516160.SH",
+        "etf_name": "新能源ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.01,
+        "o2c_excess_pct": -0.12,
+        "c2c_excess_pct": -0.11,
+        "fwd3_excess_pct": -0.49,
+        "quant_score_pct": -0.112,
+        "event_overlay_pct": 0.209,
+        "final_score_pct": 0.097,
+        "sentiment_index": 27.9,
+        "fresh_event_count": 147,
+        "pre_5d_ret_pct": -0.11,
+        "pos_60d_pct": 11.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.06
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.043
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": 1.09,
+            "contrib_pct": 0.025
+          }
+        ],
+        "lead_event": "韩国电池巨头突遭网络攻击，导致其全球15个生产基地一度停产。",
+        "lead_polarity": "negative",
+        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXRHo4YXBvZjdYb3JURW43dGRPYU0yUDFYblpnN0gwUE51bmpCaUd2N0xkOEUzQUY2a0tyZXM1UTZHcU5BRWVSeU5tZG5NYlh2YXZJZzRtTTFNbVZBWDJJdw?oc=5",
+        "sw_sectors": [
+          "电力设备"
         ],
         "rank": 10
       },
@@ -2839,10 +2839,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.723,
-        "sentiment_index": 23.6,
-        "fresh_event_count": 341,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": 0.722,
+        "sentiment_index": 23.2,
+        "fresh_event_count": 342,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.235,
-        "final_score_pct": 0.337,
-        "sentiment_index": 36.0,
-        "fresh_event_count": 432,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.324,
+        "sentiment_index": 31.9,
+        "fresh_event_count": 433,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3403,10 +3403,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.723,
-        "sentiment_index": 23.6,
-        "fresh_event_count": 341,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": 0.722,
+        "sentiment_index": 23.2,
+        "fresh_event_count": 342,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -3728,65 +3728,6 @@
         "rank": 2
       },
       {
-        "id": "cn_new_energy_auto",
-        "icon": "⚡",
-        "name": "新能源、电力与汽车",
-        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "516160.SH",
-        "etf_name": "新能源ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.01,
-        "o2c_excess_pct": -0.12,
-        "c2c_excess_pct": -0.11,
-        "fwd3_excess_pct": -0.49,
-        "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": 0.068,
-        "sentiment_index": 18.9,
-        "fresh_event_count": 419,
-        "pre_5d_ret_pct": -0.11,
-        "pos_60d_pct": 11.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.06
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": 1.09,
-            "contrib_pct": 0.025
-          }
-        ],
-        "lead_event": "马斯克称二手特斯拉价格上涨，且配备AI4硬件的Model S和Model X已停产。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PRUU0LWw0cTBPM2FqYks0STl2aTRyaGVJRWZsOWhCS1ctWUdJd3NYNHVrSWw3MFJRU1BRdmw4d0d0UGJxQlF2QXdyT04?oc=5",
-        "sw_sectors": [
-          "电力设备",
-          "汽车",
-          "公用事业",
-          "环保"
-        ],
-        "rank": 4
-      },
-      {
         "id": "cn_healthcare_bio",
         "icon": "💊",
         "name": "医药与生物创新",
@@ -3897,6 +3838,62 @@
           "国防军工"
         ],
         "rank": 6
+      },
+      {
+        "id": "家用电器",
+        "icon": "📊",
+        "name": "家用电器",
+        "plain": "家电ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159996.SZ",
+        "etf_name": "家电ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.04,
+        "o2c_excess_pct": -0.12,
+        "c2c_excess_pct": -0.15,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": -0.087,
+        "event_overlay_pct": 0.236,
+        "final_score_pct": 0.149,
+        "sentiment_index": 36.1,
+        "fresh_event_count": 15,
+        "pre_5d_ret_pct": -1.8,
+        "pos_60d_pct": 80.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.058
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.058
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": -0.042
+          }
+        ],
+        "lead_event": "存储芯片价格连续四个季度上涨，对家电行业成本产生不同程度影响。",
+        "lead_polarity": "mixed",
+        "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45dFk3MFBXWHBwNHlQeUE3b1p3V25yYVE2VGVrYmdGVVBjU3YtOWFOQlBqYVBlbjNvYld2M0lOUmZHd0VkNUw4d1Y1TzdpdEVrcWgxWXNBUm0?oc=5",
+        "sw_sectors": [
+          "家用电器"
+        ],
+        "rank": 7
       }
     ]
   },
