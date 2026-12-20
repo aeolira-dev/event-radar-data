@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-20T09:50:45+08:00",
-  "as_of_utc8": "2026-12-20T09:48:09+08:00",
+  "generated_at": "2026-12-20T09:58:49+08:00",
+  "as_of_utc8": "2026-12-20T09:55:36+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-18",
   "cn_prev_date": "2026-12-18",
-  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.08%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
+  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.08%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「内需消费与出行、金融地产与红利底仓」。",
   "a50_barometer": {
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-20T09:47:14+08:00"
+    "as_of": "2026-12-20T09:54:29+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,7 +39,7 @@
         "pred_pct": 0.08,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.05,
-        "prob_up_pct": 52.7,
+        "prob_up_pct": 52.8,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
@@ -89,7 +89,7 @@
           "pred_pct": 0.08,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 52.7,
+          "prob_up_pct": 52.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 18.9,
-        "contrib_pct": 0.047
+        "raw_pct": 19.1,
+        "contrib_pct": 0.048
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 18.9
+    "macro_sentiment_index": 19.1
   },
   "sectors": {
     "super_sectors": [
@@ -481,7 +481,7 @@
         "event_overlay_pct": 0.153,
         "final_score_pct": 0.118,
         "sentiment_index": 10.3,
-        "fresh_event_count": 261,
+        "fresh_event_count": 262,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -696,6 +696,68 @@
         "rank": 5
       },
       {
+        "id": "cn_fin_dividend_infra",
+        "icon": "🏦",
+        "name": "金融地产与红利底仓",
+        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": 0.027,
+        "final_score_pct": -0.138,
+        "sentiment_index": 2.8,
+        "fresh_event_count": 407,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "银行",
+          "非银金融",
+          "房地产",
+          "建筑装饰",
+          "建筑材料",
+          "交通运输",
+          "综合"
+        ],
+        "rank": 6
+      },
+      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -755,68 +817,6 @@
           "美容护理",
           "轻工制造",
           "纺织服饰"
-        ],
-        "rank": 6
-      },
-      {
-        "id": "cn_fin_dividend_infra",
-        "icon": "🏦",
-        "name": "金融地产与红利底仓",
-        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.044,
-        "final_score_pct": -0.209,
-        "sentiment_index": 2.0,
-        "fresh_event_count": 406,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "银行",
-          "非银金融",
-          "房地产",
-          "建筑装饰",
-          "建筑材料",
-          "交通运输",
-          "综合"
         ],
         "rank": 7
       }
@@ -899,7 +899,7 @@
         "event_overlay_pct": 0.153,
         "final_score_pct": 0.118,
         "sentiment_index": 10.3,
-        "fresh_event_count": 261,
+        "fresh_event_count": 262,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1001,68 +1001,6 @@
     ],
     "top_caution_super": [
       {
-        "id": "cn_fin_dividend_infra",
-        "icon": "🏦",
-        "name": "金融地产与红利底仓",
-        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.044,
-        "final_score_pct": -0.209,
-        "sentiment_index": 2.0,
-        "fresh_event_count": 406,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "银行",
-          "非银金融",
-          "房地产",
-          "建筑装饰",
-          "建筑材料",
-          "交通运输",
-          "综合"
-        ],
-        "rank": 7
-      },
-      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -1122,6 +1060,68 @@
           "美容护理",
           "轻工制造",
           "纺织服饰"
+        ],
+        "rank": 7
+      },
+      {
+        "id": "cn_fin_dividend_infra",
+        "icon": "🏦",
+        "name": "金融地产与红利底仓",
+        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": 0.027,
+        "final_score_pct": -0.138,
+        "sentiment_index": 2.8,
+        "fresh_event_count": 407,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "银行",
+          "非银金融",
+          "房地产",
+          "建筑装饰",
+          "建筑材料",
+          "交通运输",
+          "综合"
         ],
         "rank": 6
       }
@@ -1204,7 +1204,7 @@
         "event_overlay_pct": 0.153,
         "final_score_pct": 0.118,
         "sentiment_index": 10.3,
-        "fresh_event_count": 261,
+        "fresh_event_count": 262,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1261,10 +1261,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.044,
-        "final_score_pct": -0.209,
-        "sentiment_index": 2.0,
-        "fresh_event_count": 406,
+        "event_overlay_pct": 0.027,
+        "final_score_pct": -0.138,
+        "sentiment_index": 2.8,
+        "fresh_event_count": 407,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
@@ -1306,7 +1306,7 @@
           "交通运输",
           "综合"
         ],
-        "rank": 7
+        "rank": 6
       }
     ],
     "sw_sectors": [
@@ -1608,7 +1608,7 @@
         "event_overlay_pct": 0.199,
         "final_score_pct": 0.164,
         "sentiment_index": 24.8,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -2207,6 +2207,62 @@
         "rank": 16
       },
       {
+        "id": "银行",
+        "icon": "📊",
+        "name": "银行",
+        "plain": "银行ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": -0.01,
+        "final_score_pct": -0.174,
+        "sentiment_index": 6.8,
+        "fresh_event_count": 77,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
+          }
+        ],
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
+        "sw_sectors": [
+          "银行"
+        ],
+        "rank": 17
+      },
+      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -2260,7 +2316,7 @@
         "sw_sectors": [
           "社会服务"
         ],
-        "rank": 17
+        "rank": 18
       },
       {
         "id": "食品饮料",
@@ -2315,62 +2371,6 @@
         "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
           "食品饮料"
-        ],
-        "rank": 18
-      },
-      {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.096,
-        "final_score_pct": -0.26,
-        "sentiment_index": 1.4,
-        "fresh_event_count": 76,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "银行"
         ],
         "rank": 19
       },
@@ -3518,7 +3518,7 @@
         "event_overlay_pct": 0.199,
         "final_score_pct": 0.164,
         "sentiment_index": 24.8,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
