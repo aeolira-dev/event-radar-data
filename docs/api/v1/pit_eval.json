@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:24:50+08:00",
+  "generated_at": "2026-12-20T22:35:07+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 11203,
-    "pending_or_unaligned_count": 3003,
+    "pending_or_unaligned_count": 3012,
     "sample_count": 11203,
     "hit_rate_pct": 48.3,
     "mean_gap_pct": -0.18,
@@ -33,15 +33,15 @@
       "key": "policy_macro"
     },
     {
-      "sample_count": 2248,
+      "sample_count": 2247,
       "pos_count": 12,
-      "neg_count": 2236,
+      "neg_count": 2235,
       "mean_gap_pct": -0.16,
       "mean_intraday_pct": -0.01,
       "mean_t1_close_pct": -0.18,
       "mean_pos_t1_pct": -0.34,
       "mean_neg_t1_pct": -0.18,
-      "hit_rate_pct": 56.9,
+      "hit_rate_pct": 56.8,
       "high_open_fade_rate_pct": 100.0,
       "mean_t3_pct": -0.27,
       "key": "risk_negative"
@@ -61,15 +61,15 @@
       "key": "other"
     },
     {
-      "sample_count": 1490,
+      "sample_count": 1491,
       "pos_count": 1131,
-      "neg_count": 359,
+      "neg_count": 360,
       "mean_gap_pct": -0.11,
       "mean_intraday_pct": 0.04,
       "mean_t1_close_pct": -0.08,
       "mean_pos_t1_pct": -0.08,
-      "mean_neg_t1_pct": -0.09,
-      "hit_rate_pct": 48.1,
+      "mean_neg_t1_pct": -0.1,
+      "hit_rate_pct": 48.2,
       "high_open_fade_rate_pct": 62.5,
       "mean_t3_pct": 0.1,
       "key": "industry_supply"
@@ -316,7 +316,7 @@
     "ic_summary": {
       "t1_raw": {
         "n": 41737,
-        "ic": 0.0736,
+        "ic": 0.0735,
         "rank_ic": 0.0546,
         "t_stat": 11.17
       },
@@ -336,7 +336,7 @@
         "n": 41737,
         "ic": 0.0698,
         "rank_ic": 0.0464,
-        "t_stat": 9.49
+        "t_stat": 9.48
       },
       "t3_raw": {
         "n": 29735,
@@ -541,14 +541,14 @@
       },
       {
         "event_type": "industry_supply",
-        "n_t1": 3652,
-        "n_t3": 2117,
-        "n_t5": 1056,
-        "dir_gap_pct": 0.046,
+        "n_t1": 3653,
+        "n_t3": 2118,
+        "n_t5": 1057,
+        "dir_gap_pct": 0.045,
         "dir_t1_pct": 0.033,
         "dir_t3_pct": 0.736,
-        "dir_t5_pct": 1.359,
-        "drift_t1_to_t3_pct": 0.602,
+        "dir_t5_pct": 1.357,
+        "drift_t1_to_t3_pct": 0.601,
         "drift_t3_to_t5_pct": 0.706,
         "suggested_gamma": 0.72,
         "note": "T+1后仍有正向延续，宜保留中长衰减"
@@ -611,15 +611,15 @@
       },
       {
         "event_type": "risk_negative",
-        "n_t1": 4857,
-        "n_t3": 3450,
-        "n_t5": 2181,
+        "n_t1": 4856,
+        "n_t3": 3449,
+        "n_t5": 2180,
         "dir_gap_pct": -0.091,
         "dir_t1_pct": 0.055,
         "dir_t3_pct": -0.307,
         "dir_t5_pct": -0.783,
         "drift_t1_to_t3_pct": -0.301,
-        "drift_t3_to_t5_pct": -0.729,
+        "drift_t3_to_t5_pct": -0.73,
         "suggested_gamma": 0.25,
         "note": "T+1后均值回归/见光死明显，宜快速衰减"
       }
