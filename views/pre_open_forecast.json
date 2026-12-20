@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-20T10:23:36+08:00",
-  "as_of_utc8": "2026-12-20T10:20:06+08:00",
+  "generated_at": "2026-12-20T10:38:12+08:00",
+  "as_of_utc8": "2026-12-20T10:34:58+08:00",
   "target_trade_date": "2026-12-21",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-18",
   "cn_prev_date": "2026-12-18",
-  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.08%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「金融地产与红利底仓、内需消费与出行」。",
+  "summary_zh": "2026-12-21 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 52%），全天预期 +0.09%（收涨概率 53%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、资源周期与黄金大宗」，短期承压方向为「内需消费与出行、金融地产与红利底仓」。",
   "a50_barometer": {
     "price": 12805.4,
     "change_pct": 0.23,
     "trade_date": "2026-12-19",
-    "as_of": "2026-12-20T10:18:53+08:00"
+    "as_of": "2026-12-20T10:33:51+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,10 +36,10 @@
         "range_high_pct": 0.57
       },
       "c2c": {
-        "pred_pct": 0.08,
+        "pred_pct": 0.09,
         "quant_pred_pct": 0.04,
         "event_overlay_pct": 0.05,
-        "prob_up_pct": 52.7,
+        "prob_up_pct": 52.8,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
@@ -86,10 +86,10 @@
           "range_high_pct": 0.57
         },
         "c2c": {
-          "pred_pct": 0.08,
+          "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 52.7,
+          "prob_up_pct": 52.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
@@ -138,12 +138,12 @@
           "pred_pct": 0.09,
           "quant_pred_pct": 0.04,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 53.4,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
           "range_low_pct": -0.92,
-          "range_high_pct": 1.09
+          "range_high_pct": 1.1
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -187,7 +187,7 @@
           "pred_pct": 0.31,
           "quant_pred_pct": 0.26,
           "event_overlay_pct": 0.05,
-          "prob_up_pct": 54.2,
+          "prob_up_pct": 54.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -233,15 +233,15 @@
           "range_high_pct": 0.8
         },
         "c2c": {
-          "pred_pct": 0.17,
+          "pred_pct": 0.18,
           "quant_pred_pct": 0.13,
           "event_overlay_pct": 0.05,
           "prob_up_pct": 53.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -2.08,
-          "range_high_pct": 2.42
+          "range_low_pct": -2.07,
+          "range_high_pct": 2.43
         },
         "o2c": {
           "pred_pct": 0.01,
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 18.6,
-        "contrib_pct": 0.047
+        "raw_pct": 19.4,
+        "contrib_pct": 0.048
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 18.6
+    "macro_sentiment_index": 19.4
   },
   "sectors": {
     "super_sectors": [
@@ -420,9 +420,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.206,
-        "final_score_pct": 0.733,
-        "sentiment_index": 26.8,
-        "fresh_event_count": 1022,
+        "final_score_pct": 0.734,
+        "sentiment_index": 26.9,
+        "fresh_event_count": 1024,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -478,10 +478,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.153,
-        "final_score_pct": 0.118,
-        "sentiment_index": 10.2,
-        "fresh_event_count": 262,
+        "event_overlay_pct": 0.165,
+        "final_score_pct": 0.13,
+        "sentiment_index": 14.0,
+        "fresh_event_count": 263,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -540,8 +540,8 @@
         "quant_score_pct": -0.188,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.112,
-        "sentiment_index": 57.5,
-        "fresh_event_count": 225,
+        "sentiment_index": 56.6,
+        "fresh_event_count": 226,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -595,10 +595,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.158,
-        "final_score_pct": 0.045,
-        "sentiment_index": 11.8,
-        "fresh_event_count": 441,
+        "event_overlay_pct": 0.156,
+        "final_score_pct": 0.043,
+        "sentiment_index": 11.1,
+        "fresh_event_count": 443,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
         "crowded_5d": false,
@@ -654,10 +654,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.09,
         "quant_score_pct": -0.208,
-        "event_overlay_pct": 0.217,
-        "final_score_pct": 0.009,
-        "sentiment_index": 30.2,
-        "fresh_event_count": 115,
+        "event_overlay_pct": 0.219,
+        "final_score_pct": 0.011,
+        "sentiment_index": 30.8,
+        "fresh_event_count": 116,
         "pre_5d_ret_pct": -1.29,
         "pos_60d_pct": 51.6,
         "crowded_5d": false,
@@ -696,6 +696,68 @@
         "rank": 5
       },
       {
+        "id": "cn_fin_dividend_infra",
+        "icon": "🏦",
+        "name": "金融地产与红利底仓",
+        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": 0.1,
+        "final_score_pct": -0.065,
+        "sentiment_index": 0.7,
+        "fresh_event_count": 411,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "银行",
+          "非银金融",
+          "房地产",
+          "建筑装饰",
+          "建筑材料",
+          "交通运输",
+          "综合"
+        ],
+        "rank": 6
+      },
+      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -710,10 +772,10 @@
         "c2c_excess_pct": -0.3,
         "fwd3_excess_pct": -0.11,
         "quant_score_pct": -0.161,
-        "event_overlay_pct": 0.014,
-        "final_score_pct": -0.147,
-        "sentiment_index": -1.1,
-        "fresh_event_count": 233,
+        "event_overlay_pct": 0.025,
+        "final_score_pct": -0.136,
+        "sentiment_index": -0.7,
+        "fresh_event_count": 234,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -756,68 +818,6 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 6
-      },
-      {
-        "id": "cn_fin_dividend_infra",
-        "icon": "🏦",
-        "name": "金融地产与红利底仓",
-        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.008,
-        "final_score_pct": -0.173,
-        "sentiment_index": 2.4,
-        "fresh_event_count": 408,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "银行",
-          "非银金融",
-          "房地产",
-          "建筑装饰",
-          "建筑材料",
-          "交通运输",
-          "综合"
-        ],
         "rank": 7
       }
     ],
@@ -838,9 +838,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.206,
-        "final_score_pct": 0.733,
-        "sentiment_index": 26.8,
-        "fresh_event_count": 1022,
+        "final_score_pct": 0.734,
+        "sentiment_index": 26.9,
+        "fresh_event_count": 1024,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -896,10 +896,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.153,
-        "final_score_pct": 0.118,
-        "sentiment_index": 10.2,
-        "fresh_event_count": 262,
+        "event_overlay_pct": 0.165,
+        "final_score_pct": 0.13,
+        "sentiment_index": 14.0,
+        "fresh_event_count": 263,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -958,8 +958,8 @@
         "quant_score_pct": -0.188,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.112,
-        "sentiment_index": 57.5,
-        "fresh_event_count": 225,
+        "sentiment_index": 56.6,
+        "fresh_event_count": 226,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -1001,68 +1001,6 @@
     ],
     "top_caution_super": [
       {
-        "id": "cn_fin_dividend_infra",
-        "icon": "🏦",
-        "name": "金融地产与红利底仓",
-        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.008,
-        "final_score_pct": -0.173,
-        "sentiment_index": 2.4,
-        "fresh_event_count": 408,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
-        "sw_sectors": [
-          "银行",
-          "非银金融",
-          "房地产",
-          "建筑装饰",
-          "建筑材料",
-          "交通运输",
-          "综合"
-        ],
-        "rank": 7
-      },
-      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -1077,10 +1015,10 @@
         "c2c_excess_pct": -0.3,
         "fwd3_excess_pct": -0.11,
         "quant_score_pct": -0.161,
-        "event_overlay_pct": 0.014,
-        "final_score_pct": -0.147,
-        "sentiment_index": -1.1,
-        "fresh_event_count": 233,
+        "event_overlay_pct": 0.025,
+        "final_score_pct": -0.136,
+        "sentiment_index": -0.7,
+        "fresh_event_count": 234,
         "pre_5d_ret_pct": -2.67,
         "pos_60d_pct": 80.3,
         "crowded_5d": false,
@@ -1123,6 +1061,68 @@
           "轻工制造",
           "纺织服饰"
         ],
+        "rank": 7
+      },
+      {
+        "id": "cn_fin_dividend_infra",
+        "icon": "🏦",
+        "name": "金融地产与红利底仓",
+        "plain": "高股息银行 · 券商保险 · 地产建材 · 交运红利基建",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": 0.1,
+        "final_score_pct": -0.065,
+        "sentiment_index": 0.7,
+        "fresh_event_count": 411,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.144
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "银行",
+          "非银金融",
+          "房地产",
+          "建筑装饰",
+          "建筑材料",
+          "交通运输",
+          "综合"
+        ],
         "rank": 6
       }
     ],
@@ -1143,9 +1143,9 @@
         "fwd3_excess_pct": 1.15,
         "quant_score_pct": 0.528,
         "event_overlay_pct": 0.206,
-        "final_score_pct": 0.733,
-        "sentiment_index": 26.8,
-        "fresh_event_count": 1022,
+        "final_score_pct": 0.734,
+        "sentiment_index": 26.9,
+        "fresh_event_count": 1024,
         "pre_5d_ret_pct": 0.58,
         "pos_60d_pct": 20.6,
         "crowded_5d": false,
@@ -1201,10 +1201,10 @@
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.71,
         "quant_score_pct": -0.035,
-        "event_overlay_pct": 0.153,
-        "final_score_pct": 0.118,
-        "sentiment_index": 10.2,
-        "fresh_event_count": 262,
+        "event_overlay_pct": 0.165,
+        "final_score_pct": 0.13,
+        "sentiment_index": 14.0,
+        "fresh_event_count": 263,
         "pre_5d_ret_pct": 1.22,
         "pos_60d_pct": 22.9,
         "crowded_5d": false,
@@ -1261,19 +1261,19 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.07,
         "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.008,
-        "final_score_pct": -0.173,
-        "sentiment_index": 2.4,
-        "fresh_event_count": 408,
+        "event_overlay_pct": 0.1,
+        "final_score_pct": -0.065,
+        "sentiment_index": 0.7,
+        "fresh_event_count": 411,
         "pre_5d_ret_pct": -0.89,
         "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
         "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "gold",
@@ -1306,7 +1306,7 @@
           "交通运输",
           "综合"
         ],
-        "rank": 7
+        "rank": 6
       }
     ],
     "sw_sectors": [
@@ -1381,9 +1381,9 @@
         "c2c_excess_pct": 0.71,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.47,
-        "event_overlay_pct": -0.059,
-        "final_score_pct": 0.411,
-        "sentiment_index": 19.1,
+        "event_overlay_pct": -0.06,
+        "final_score_pct": 0.41,
+        "sentiment_index": 18.9,
         "fresh_event_count": 124,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -1437,10 +1437,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.212,
-        "final_score_pct": 0.314,
-        "sentiment_index": 28.9,
-        "fresh_event_count": 473,
+        "event_overlay_pct": 0.214,
+        "final_score_pct": 0.316,
+        "sentiment_index": 29.4,
+        "fresh_event_count": 475,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -1661,9 +1661,9 @@
         "c2c_excess_pct": -0.15,
         "fwd3_excess_pct": 0.14,
         "quant_score_pct": -0.087,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": 0.146,
-        "sentiment_index": 35.3,
+        "event_overlay_pct": 0.22,
+        "final_score_pct": 0.133,
+        "sentiment_index": 31.1,
         "fresh_event_count": 17,
         "pre_5d_ret_pct": -1.8,
         "pos_60d_pct": 80.5,
@@ -1775,8 +1775,8 @@
         "quant_score_pct": -0.188,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.112,
-        "sentiment_index": 71.8,
-        "fresh_event_count": 135,
+        "sentiment_index": 70.1,
+        "fresh_event_count": 136,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -1885,9 +1885,9 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.112,
-        "event_overlay_pct": 0.19,
-        "final_score_pct": 0.078,
-        "sentiment_index": 21.9,
+        "event_overlay_pct": 0.182,
+        "final_score_pct": 0.07,
+        "sentiment_index": 19.5,
         "fresh_event_count": 153,
         "pre_5d_ret_pct": -0.11,
         "pos_60d_pct": 11.8,
@@ -1927,62 +1927,6 @@
         "rank": 11
       },
       {
-        "id": "医药生物",
-        "icon": "📊",
-        "name": "医药生物",
-        "plain": "医药ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.09,
-        "o2c_excess_pct": -0.23,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.09,
-        "quant_score_pct": -0.208,
-        "event_overlay_pct": 0.217,
-        "final_score_pct": 0.009,
-        "sentiment_index": 30.2,
-        "fresh_event_count": 115,
-        "pre_5d_ret_pct": -1.29,
-        "pos_60d_pct": 51.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.126
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.123
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.09
-          }
-        ],
-        "lead_event": "美国疾控中心公布，今年美国累计报告麻疹确诊病例达9210例，死亡22例，病例数已超去年全年的4倍。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesami0867869.d.html",
-        "sw_sectors": [
-          "医药生物"
-        ],
-        "rank": 12
-      },
-      {
         "id": "基础化工",
         "icon": "📊",
         "name": "基础化工",
@@ -1997,9 +1941,9 @@
         "c2c_excess_pct": -0.17,
         "fwd3_excess_pct": -0.5,
         "quant_score_pct": -0.143,
-        "event_overlay_pct": 0.077,
-        "final_score_pct": -0.066,
-        "sentiment_index": 5.2,
+        "event_overlay_pct": 0.158,
+        "final_score_pct": 0.015,
+        "sentiment_index": 16.0,
         "fresh_event_count": 57,
         "pre_5d_ret_pct": 0.77,
         "pos_60d_pct": 26.1,
@@ -2036,6 +1980,62 @@
         "sw_sectors": [
           "基础化工"
         ],
+        "rank": 12
+      },
+      {
+        "id": "医药生物",
+        "icon": "📊",
+        "name": "医药生物",
+        "plain": "医药ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.09,
+        "o2c_excess_pct": -0.23,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.09,
+        "quant_score_pct": -0.208,
+        "event_overlay_pct": 0.219,
+        "final_score_pct": 0.011,
+        "sentiment_index": 30.8,
+        "fresh_event_count": 116,
+        "pre_5d_ret_pct": -1.29,
+        "pos_60d_pct": 51.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.126
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.123
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.09
+          }
+        ],
+        "lead_event": "美国疾控中心公布，今年美国累计报告麻疹确诊病例达9210例，死亡22例，病例数已超去年全年的4倍。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesami0867869.d.html",
+        "sw_sectors": [
+          "医药生物"
+        ],
         "rank": 13
       },
       {
@@ -2053,10 +2053,10 @@
         "c2c_excess_pct": -0.42,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.337,
-        "event_overlay_pct": 0.249,
-        "final_score_pct": -0.088,
-        "sentiment_index": 40.4,
-        "fresh_event_count": 165,
+        "event_overlay_pct": 0.248,
+        "final_score_pct": -0.089,
+        "sentiment_index": 40.0,
+        "fresh_event_count": 167,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 57.8,
         "crowded_5d": false,
@@ -2207,62 +2207,6 @@
         "rank": 16
       },
       {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.23,
-        "o2c_excess_pct": -0.09,
-        "c2c_excess_pct": -0.33,
-        "fwd3_excess_pct": -0.07,
-        "quant_score_pct": -0.165,
-        "event_overlay_pct": -0.01,
-        "final_score_pct": -0.174,
-        "sentiment_index": 6.8,
-        "fresh_event_count": 77,
-        "pre_5d_ret_pct": -0.89,
-        "pos_60d_pct": 64.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.144
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.142
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": 0.042
-          }
-        ],
-        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-        "sw_sectors": [
-          "银行"
-        ],
-        "rank": 17
-      },
-      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -2315,6 +2259,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpr0900346.d.html",
         "sw_sectors": [
           "社会服务"
+        ],
+        "rank": 17
+      },
+      {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.3,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.256,
+        "event_overlay_pct": 0.069,
+        "final_score_pct": -0.187,
+        "sentiment_index": 4.9,
+        "fresh_event_count": 141,
+        "pre_5d_ret_pct": 0.4,
+        "pos_60d_pct": 84.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.133
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.104
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "sw_sectors": [
+          "交通运输"
         ],
         "rank": 18
       },
@@ -2375,26 +2375,26 @@
         "rank": 19
       },
       {
-        "id": "建筑装饰",
+        "id": "银行",
         "icon": "📊",
-        "name": "建筑装饰",
-        "plain": "基建ETF",
+        "name": "银行",
+        "plain": "银行ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "516970.SH",
-        "etf_name": "基建ETF",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.1,
-        "o2c_excess_pct": -0.28,
-        "c2c_excess_pct": -0.38,
-        "fwd3_excess_pct": -0.46,
-        "quant_score_pct": -0.266,
-        "event_overlay_pct": -0.032,
-        "final_score_pct": -0.298,
-        "sentiment_index": -11.3,
-        "fresh_event_count": 30,
-        "pre_5d_ret_pct": 0.51,
-        "pos_60d_pct": 31.4,
+        "gap_excess_pct": -0.23,
+        "o2c_excess_pct": -0.09,
+        "c2c_excess_pct": -0.33,
+        "fwd3_excess_pct": -0.07,
+        "quant_score_pct": -0.165,
+        "event_overlay_pct": -0.09,
+        "final_score_pct": -0.255,
+        "sentiment_index": 1.5,
+        "fresh_event_count": 78,
+        "pre_5d_ret_pct": -0.89,
+        "pos_60d_pct": 64.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "quant_headwind",
@@ -2404,31 +2404,87 @@
         "signal_tone": "down",
         "drivers": [
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.134
-          },
-          {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.04,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.144
           },
           {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.38,
-            "contrib_pct": -0.035
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.142
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": 0.042
           }
         ],
         "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
         "lead_polarity": "negative",
         "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
-          "建筑装饰"
+          "银行"
         ],
         "rank": 20
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.24,
+        "o2c_excess_pct": 0.05,
+        "c2c_excess_pct": -0.2,
+        "fwd3_excess_pct": -0.24,
+        "quant_score_pct": -0.081,
+        "event_overlay_pct": -0.206,
+        "final_score_pct": -0.287,
+        "sentiment_index": -26.8,
+        "fresh_event_count": 105,
+        "pre_5d_ret_pct": 1.0,
+        "pos_60d_pct": 21.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.49,
+            "contrib_pct": 0.101
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.072
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.034
+          }
+        ],
+        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "sw_sectors": [
+          "石油石化"
+        ],
+        "rank": 21
       },
       {
         "id": "建筑材料",
@@ -2484,63 +2540,63 @@
         "sw_sectors": [
           "建筑材料"
         ],
-        "rank": 21
+        "rank": 22
       },
       {
-        "id": "石油石化",
+        "id": "农林牧渔",
         "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.24,
-        "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": -0.2,
-        "fwd3_excess_pct": -0.24,
-        "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.232,
-        "final_score_pct": -0.313,
-        "sentiment_index": -35.1,
-        "fresh_event_count": 104,
-        "pre_5d_ret_pct": 1.0,
-        "pos_60d_pct": 21.1,
+        "gap_excess_pct": -0.29,
+        "o2c_excess_pct": -0.3,
+        "c2c_excess_pct": -0.59,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.363,
+        "event_overlay_pct": 0.049,
+        "final_score_pct": -0.315,
+        "sentiment_index": 8.7,
+        "fresh_event_count": 38,
+        "pre_5d_ret_pct": -1.78,
+        "pos_60d_pct": 53.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.101
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.251
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.04,
-            "contrib_pct": -0.072
+            "contrib_pct": -0.139
           },
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.034
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.03
           }
         ],
-        "lead_event": "伊朗国家天然气公司负责人称，因能源短缺加剧，伊朗已切断逾9.1万栋别墅的天然气供应。",
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
         "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9491653.d.html",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
         "sw_sectors": [
-          "石油石化"
+          "农林牧渔"
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "id": "钢铁",
@@ -2595,62 +2651,6 @@
         "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
         "sw_sectors": [
           "钢铁"
-        ],
-        "rank": 23
-      },
-      {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.29,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.59,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.363,
-        "event_overlay_pct": -0.008,
-        "final_score_pct": -0.372,
-        "sentiment_index": 1.3,
-        "fresh_event_count": 37,
-        "pre_5d_ret_pct": -1.78,
-        "pos_60d_pct": 53.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.251
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.139
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
-        "sw_sectors": [
-          "农林牧渔"
         ],
         "rank": 24
       },
@@ -2711,30 +2711,30 @@
         "rank": 25
       },
       {
-        "id": "交通运输",
+        "id": "建筑装饰",
         "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
+        "name": "建筑装饰",
+        "plain": "基建ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
+        "etf_symbol": "516970.SH",
+        "etf_name": "基建ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.3,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.256,
-        "event_overlay_pct": -0.141,
-        "final_score_pct": -0.396,
-        "sentiment_index": -6.5,
-        "fresh_event_count": 139,
-        "pre_5d_ret_pct": 0.4,
-        "pos_60d_pct": 84.2,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.28,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.46,
+        "quant_score_pct": -0.266,
+        "event_overlay_pct": -0.152,
+        "final_score_pct": -0.417,
+        "sentiment_index": -29.5,
+        "fresh_event_count": 30,
+        "pre_5d_ret_pct": 0.51,
+        "pos_60d_pct": 31.4,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -2743,26 +2743,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.17,
-            "contrib_pct": -0.133
+            "contrib_pct": -0.134
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.04,
-            "contrib_pct": -0.104
+            "contrib_pct": -0.058
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.026
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.38,
+            "contrib_pct": -0.035
           }
         ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
-          "交通运输"
+          "建筑装饰"
         ],
         "rank": 26
       },
@@ -2895,9 +2895,9 @@
         "c2c_excess_pct": 0.71,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.47,
-        "event_overlay_pct": -0.059,
-        "final_score_pct": 0.411,
-        "sentiment_index": 19.1,
+        "event_overlay_pct": -0.06,
+        "final_score_pct": 0.41,
+        "sentiment_index": 18.9,
         "fresh_event_count": 124,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -2951,10 +2951,10 @@
         "c2c_excess_pct": 0.17,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.212,
-        "final_score_pct": 0.314,
-        "sentiment_index": 28.9,
-        "fresh_event_count": 473,
+        "event_overlay_pct": 0.214,
+        "final_score_pct": 0.316,
+        "sentiment_index": 29.4,
+        "fresh_event_count": 475,
         "pre_5d_ret_pct": -1.62,
         "pos_60d_pct": 34.9,
         "crowded_5d": false,
@@ -3163,30 +3163,30 @@
         "rank": 27
       },
       {
-        "id": "交通运输",
+        "id": "建筑装饰",
         "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
+        "name": "建筑装饰",
+        "plain": "基建ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
+        "etf_symbol": "516970.SH",
+        "etf_name": "基建ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.36,
-        "c2c_excess_pct": -0.3,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.256,
-        "event_overlay_pct": -0.141,
-        "final_score_pct": -0.396,
-        "sentiment_index": -6.5,
-        "fresh_event_count": 139,
-        "pre_5d_ret_pct": 0.4,
-        "pos_60d_pct": 84.2,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.28,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.46,
+        "quant_score_pct": -0.266,
+        "event_overlay_pct": -0.152,
+        "final_score_pct": -0.417,
+        "sentiment_index": -29.5,
+        "fresh_event_count": 30,
+        "pre_5d_ret_pct": 0.51,
+        "pos_60d_pct": 31.4,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -3195,26 +3195,26 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.17,
-            "contrib_pct": -0.133
+            "contrib_pct": -0.134
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -1.04,
-            "contrib_pct": -0.104
+            "contrib_pct": -0.058
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.49,
-            "contrib_pct": 0.026
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.38,
+            "contrib_pct": -0.035
           }
         ],
-        "lead_event": "国家邮政局称1—11月邮政及快递业务收入同比分别增长5.1%和6.3%，年人均快递使用量将超145件。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9533573.d.html",
+        "lead_event": "财政部公布1-11月全国政府性基金预算收支情况，收入同比下降13.7%，其中国有土地使用权出让收入同比下降22.5%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
         "sw_sectors": [
-          "交通运输"
+          "建筑装饰"
         ],
         "rank": 26
       },
@@ -3275,62 +3275,6 @@
         "rank": 25
       },
       {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.29,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.59,
-        "fwd3_excess_pct": -0.54,
-        "quant_score_pct": -0.363,
-        "event_overlay_pct": -0.008,
-        "final_score_pct": -0.372,
-        "sentiment_index": 1.3,
-        "fresh_event_count": 37,
-        "pre_5d_ret_pct": -1.78,
-        "pos_60d_pct": 53.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.17,
-            "contrib_pct": -0.251
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.04,
-            "contrib_pct": -0.139
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 1.46,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
-        "sw_sectors": [
-          "农林牧渔"
-        ],
-        "rank": 24
-      },
-      {
         "id": "钢铁",
         "icon": "📊",
         "name": "钢铁",
@@ -3383,6 +3327,62 @@
         "lead_url": "https://api3.cls.cn/share/article/2566640?os=web&sv=7.7.5",
         "sw_sectors": [
           "钢铁"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.29,
+        "o2c_excess_pct": -0.3,
+        "c2c_excess_pct": -0.59,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.363,
+        "event_overlay_pct": 0.049,
+        "final_score_pct": -0.315,
+        "sentiment_index": 8.7,
+        "fresh_event_count": 38,
+        "pre_5d_ret_pct": -1.78,
+        "pos_60d_pct": 53.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.17,
+            "contrib_pct": -0.251
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.04,
+            "contrib_pct": -0.139
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 1.46,
+            "contrib_pct": -0.03
+          }
+        ],
+        "lead_event": "市场监管总局回应哈尔滨濒死猪肉事件，国务院食安办已挂牌督办并派工作组指导。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612183959026924.html",
+        "sw_sectors": [
+          "农林牧渔"
         ],
         "rank": 23
       }
@@ -3459,9 +3459,9 @@
         "c2c_excess_pct": 0.71,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.47,
-        "event_overlay_pct": -0.059,
-        "final_score_pct": 0.411,
-        "sentiment_index": 19.1,
+        "event_overlay_pct": -0.06,
+        "final_score_pct": 0.41,
+        "sentiment_index": 18.9,
         "fresh_event_count": 124,
         "pre_5d_ret_pct": 4.23,
         "pos_60d_pct": 16.3,
@@ -3627,10 +3627,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.24,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.232,
-        "final_score_pct": -0.313,
-        "sentiment_index": -35.1,
-        "fresh_event_count": 104,
+        "event_overlay_pct": -0.206,
+        "final_score_pct": -0.287,
+        "sentiment_index": -26.8,
+        "fresh_event_count": 105,
         "pre_5d_ret_pct": 1.0,
         "pos_60d_pct": 21.1,
         "crowded_5d": false,
@@ -3666,7 +3666,7 @@
         "sw_sectors": [
           "石油石化"
         ],
-        "rank": 22
+        "rank": 21
       }
     ],
     "divergences": [
@@ -3687,8 +3687,8 @@
         "quant_score_pct": -0.188,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.112,
-        "sentiment_index": 57.5,
-        "fresh_event_count": 225,
+        "sentiment_index": 56.6,
+        "fresh_event_count": 226,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 14.9,
         "crowded_5d": false,
@@ -3742,10 +3742,10 @@
         "c2c_excess_pct": -0.33,
         "fwd3_excess_pct": -0.09,
         "quant_score_pct": -0.208,
-        "event_overlay_pct": 0.217,
-        "final_score_pct": 0.009,
-        "sentiment_index": 30.2,
-        "fresh_event_count": 115,
+        "event_overlay_pct": 0.219,
+        "final_score_pct": 0.011,
+        "sentiment_index": 30.8,
+        "fresh_event_count": 116,
         "pre_5d_ret_pct": -1.29,
         "pos_60d_pct": 51.6,
         "crowded_5d": false,
@@ -3854,9 +3854,9 @@
         "c2c_excess_pct": -0.15,
         "fwd3_excess_pct": 0.14,
         "quant_score_pct": -0.087,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": 0.146,
-        "sentiment_index": 35.3,
+        "event_overlay_pct": 0.22,
+        "final_score_pct": 0.133,
+        "sentiment_index": 31.1,
         "fresh_event_count": 17,
         "pre_5d_ret_pct": -1.8,
         "pos_60d_pct": 80.5,
