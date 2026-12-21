@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:24:04+08:00",
+  "generated_at": "2026-12-21T15:38:49+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 13873,
-    "pending_or_unaligned_count": 505,
+    "pending_or_unaligned_count": 523,
     "sample_count": 13873,
     "hit_rate_pct": 51.1,
     "mean_gap_pct": -0.15,
@@ -47,15 +47,15 @@
       "key": "policy_macro"
     },
     {
-      "sample_count": 2032,
+      "sample_count": 2031,
       "pos_count": 1576,
-      "neg_count": 456,
+      "neg_count": 455,
       "mean_gap_pct": -0.09,
       "mean_intraday_pct": 0.29,
       "mean_t1_close_pct": 0.19,
       "mean_pos_t1_pct": 0.24,
       "mean_neg_t1_pct": 0.04,
-      "hit_rate_pct": 53.1,
+      "hit_rate_pct": 53.2,
       "high_open_fade_rate_pct": 53.7,
       "mean_t3_pct": 0.17,
       "key": "industry_supply"
@@ -103,15 +103,15 @@
       "key": "capital_action"
     },
     {
-      "sample_count": 627,
+      "sample_count": 628,
       "pos_count": 395,
-      "neg_count": 232,
+      "neg_count": 233,
       "mean_gap_pct": -0.05,
       "mean_intraday_pct": 0.26,
       "mean_t1_close_pct": 0.21,
       "mean_pos_t1_pct": 0.25,
       "mean_neg_t1_pct": 0.14,
-      "hit_rate_pct": 52.6,
+      "hit_rate_pct": 52.5,
       "high_open_fade_rate_pct": 58.1,
       "mean_t3_pct": 0.02,
       "key": "expectation_shift"
@@ -316,9 +316,9 @@
     "ic_summary": {
       "t1_raw": {
         "n": 41729,
-        "ic": 0.0735,
+        "ic": 0.0734,
         "rank_ic": 0.0545,
-        "t_stat": 11.15
+        "t_stat": 11.14
       },
       "t1_gap_excess": {
         "n": 41729,
@@ -330,19 +330,19 @@
         "n": 41729,
         "ic": 0.0357,
         "rank_ic": 0.0224,
-        "t_stat": 4.57
+        "t_stat": 4.58
       },
       "t1_close_excess": {
         "n": 41729,
         "ic": 0.0698,
-        "rank_ic": 0.0463,
-        "t_stat": 9.47
+        "rank_ic": 0.0464,
+        "t_stat": 9.48
       },
       "t3_raw": {
         "n": 29727,
         "ic": 0.1778,
         "rank_ic": 0.1729,
-        "t_stat": 30.27
+        "t_stat": 30.26
       },
       "t3_excess": {
         "n": 29727,
@@ -354,24 +354,24 @@
     "score_buckets": [
       {
         "group_key": "bearish (<0)",
-        "sample_count": 5946,
-        "t1_win_rate_pct": 46.5,
+        "sample_count": 5943,
+        "t1_win_rate_pct": 46.51,
         "t3_win_rate_pct": 41.21,
         "mean_gap_pct": -0.115,
         "mean_t1_pct": -0.11,
         "median_t1_pct": -0.112,
-        "mean_t3_pct": -0.154,
+        "mean_t3_pct": -0.153,
         "median_t3_pct": -0.585,
-        "mean_max_3d_pct": 2.322,
+        "mean_max_3d_pct": 2.323,
         "high_open_count": 208,
         "high_open_fade_rate_pct": 37.02,
-        "excess_sample_count": 5946,
-        "mean_excess_t1_pct": -0.056,
-        "excess_t1_win_rate_pct": 47.65,
+        "excess_sample_count": 5943,
+        "mean_excess_t1_pct": -0.057,
+        "excess_t1_win_rate_pct": 47.64,
         "mean_excess_t1_close_pct": -0.034,
         "mean_excess_t3_pct": 0.068,
-        "mean_excess_t5_pct": 0.483,
-        "mean_pre_5d_pct": -1.328,
+        "mean_excess_t5_pct": 0.485,
+        "mean_pre_5d_pct": -1.327,
         "mean_pre_5d_excess_pct": 0.017
       },
       {
@@ -398,23 +398,23 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 14495,
-        "t1_win_rate_pct": 50.69,
+        "sample_count": 14498,
+        "t1_win_rate_pct": 50.68,
         "t3_win_rate_pct": 47.29,
         "mean_gap_pct": -0.127,
         "mean_t1_pct": -0.008,
         "median_t1_pct": 0.037,
         "mean_t3_pct": 0.306,
         "median_t3_pct": 0.0,
-        "mean_max_3d_pct": 2.513,
+        "mean_max_3d_pct": 2.512,
         "high_open_count": 321,
         "high_open_fade_rate_pct": 35.2,
-        "excess_sample_count": 14495,
+        "excess_sample_count": 14498,
         "mean_excess_t1_pct": -0.006,
         "excess_t1_win_rate_pct": 47.95,
         "mean_excess_t1_close_pct": -0.02,
         "mean_excess_t3_pct": 0.339,
-        "mean_excess_t5_pct": 0.27,
+        "mean_excess_t5_pct": 0.269,
         "mean_pre_5d_pct": -0.797,
         "mean_pre_5d_excess_pct": 0.385
       },
@@ -513,15 +513,15 @@
       },
       {
         "event_type": "expectation_shift",
-        "n_t1": 1382,
-        "n_t3": 729,
-        "n_t5": 93,
-        "dir_gap_pct": 0.128,
-        "dir_t1_pct": 0.005,
-        "dir_t3_pct": 0.027,
-        "dir_t5_pct": -0.254,
-        "drift_t1_to_t3_pct": 0.032,
-        "drift_t3_to_t5_pct": 0.249,
+        "n_t1": 1385,
+        "n_t3": 732,
+        "n_t5": 96,
+        "dir_gap_pct": 0.127,
+        "dir_t1_pct": 0.004,
+        "dir_t3_pct": 0.028,
+        "dir_t5_pct": -0.203,
+        "drift_t1_to_t3_pct": 0.034,
+        "drift_t3_to_t5_pct": 0.282,
         "suggested_gamma": 0.45,
         "note": "T+1基本定价完毕，宜中等衰减"
       },
@@ -541,15 +541,15 @@
       },
       {
         "event_type": "industry_supply",
-        "n_t1": 3648,
-        "n_t3": 2113,
-        "n_t5": 1052,
+        "n_t1": 3645,
+        "n_t3": 2110,
+        "n_t5": 1049,
         "dir_gap_pct": 0.045,
-        "dir_t1_pct": 0.033,
-        "dir_t3_pct": 0.737,
+        "dir_t1_pct": 0.034,
+        "dir_t3_pct": 0.738,
         "dir_t5_pct": 1.368,
         "drift_t1_to_t3_pct": 0.602,
-        "drift_t3_to_t5_pct": 0.714,
+        "drift_t3_to_t5_pct": 0.713,
         "suggested_gamma": 0.72,
         "note": "T+1后仍有正向延续，宜保留中长衰减"
       },
