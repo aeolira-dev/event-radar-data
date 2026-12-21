@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T05:22:13+08:00",
+  "generated_at": "2026-12-22T05:32:01+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 13874,
-    "pending_or_unaligned_count": 1715,
+    "pending_or_unaligned_count": 1736,
     "sample_count": 13874,
     "hit_rate_pct": 51.1,
     "mean_gap_pct": -0.15,
@@ -327,40 +327,40 @@
   "l2_replay_v2": {
     "rules_version": "scoring-v2",
     "benchmark": "primary(CSI300/US_SPY)",
-    "total_samples": 51191,
+    "total_samples": 51190,
     "ic_summary": {
       "t1_raw": {
-        "n": 51191,
+        "n": 51190,
         "ic": 0.0564,
-        "rank_ic": 0.046,
+        "rank_ic": 0.0459,
         "t_stat": 10.41
       },
       "t1_gap_excess": {
-        "n": 51191,
+        "n": 51190,
         "ic": 0.0677,
         "rank_ic": 0.0562,
         "t_stat": 12.74
       },
       "t1_excess": {
-        "n": 51191,
+        "n": 51190,
         "ic": 0.0237,
         "rank_ic": 0.0204,
         "t_stat": 4.62
       },
       "t1_close_excess": {
-        "n": 51191,
+        "n": 51190,
         "ic": 0.0578,
         "rank_ic": 0.0496,
         "t_stat": 11.23
       },
       "t3_raw": {
-        "n": 35761,
+        "n": 35760,
         "ic": 0.1697,
         "rank_ic": 0.1642,
         "t_stat": 31.47
       },
       "t3_excess": {
-        "n": 35761,
+        "n": 35760,
         "ic": 0.0971,
         "rank_ic": 0.0966,
         "t_stat": 18.36
@@ -413,7 +413,7 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 17554,
+        "sample_count": 17553,
         "t1_win_rate_pct": 54.61,
         "t3_win_rate_pct": 49.0,
         "mean_gap_pct": -0.101,
@@ -424,11 +424,11 @@
         "mean_max_3d_pct": 2.489,
         "high_open_count": 387,
         "high_open_fade_rate_pct": 46.25,
-        "excess_sample_count": 17554,
-        "mean_excess_t1_pct": 0.165,
+        "excess_sample_count": 17553,
+        "mean_excess_t1_pct": 0.166,
         "excess_t1_win_rate_pct": 52.99,
         "mean_excess_t1_close_pct": 0.142,
-        "mean_excess_t3_pct": 0.352,
+        "mean_excess_t3_pct": 0.353,
         "mean_excess_t5_pct": 0.603,
         "mean_pre_5d_pct": -0.489,
         "mean_pre_5d_excess_pct": 0.363
