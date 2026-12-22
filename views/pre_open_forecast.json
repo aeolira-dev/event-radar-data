@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-23T06:52:23+08:00",
-  "as_of_utc8": "2026-12-23T06:49:12+08:00",
+  "generated_at": "2026-12-23T07:11:10+08:00",
+  "as_of_utc8": "2026-12-23T07:08:48+08:00",
   "target_trade_date": "2026-12-23",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-22",
   "cn_prev_date": "2026-12-22",
-  "summary_zh": "2026-12-23 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.25%，高开概率 32%），全天预期 -0.99%（收涨概率 20%），盘中形态指向「顺势偏弱承压」，风格偏向「大小盘风格均衡分化」。行业强弱：相对占优方向为「医药与生物创新、硬科技与 AI 算力」，短期承压方向为「金融地产与红利底仓、高端制造、机器人与军工」。",
+  "summary_zh": "2026-12-23 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.25%，高开概率 32%），全天预期 -0.99%（收涨概率 20%），盘中形态指向「顺势偏弱承压」，风格偏向「大小盘风格均衡分化」。行业强弱：相对占优方向为「医药与生物创新、内需消费与出行」，短期承压方向为「金融地产与红利底仓、高端制造、机器人与军工」。",
   "a50_barometer": {
     "price": 12708.3,
     "change_pct": 0.25,
     "trade_date": "2026-12-23",
-    "as_of": "2026-12-23T06:48:06+08:00"
+    "as_of": "2026-12-23T07:07:59+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -368,7 +368,7 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 25.5,
+        "raw_pct": 25.6,
         "contrib_pct": 0.064
       },
       {
@@ -400,7 +400,7 @@
         "contrib_pct": 0.0
       }
     ],
-    "macro_sentiment_index": 25.5
+    "macro_sentiment_index": 25.6
   },
   "sectors": {
     "super_sectors": [
@@ -461,6 +461,69 @@
         "rank": 1
       },
       {
+        "id": "cn_consumer_domestic",
+        "icon": "🛍️",
+        "name": "内需消费与出行",
+        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.17,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.33,
+        "fwd3_excess_pct": 0.57,
+        "quant_score_pct": 0.217,
+        "event_overlay_pct": -0.052,
+        "final_score_pct": 0.166,
+        "sentiment_index": 0.2,
+        "fresh_event_count": 139,
+        "pre_5d_ret_pct": -0.77,
+        "pos_60d_pct": 85.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.076
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.043
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": -0.04
+          }
+        ],
+        "lead_event": "中国进出口银行1—11月发放外贸领域贷款1.2万亿元，近40%投向稳外贸主体和产业链领域。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxu2535956.d.html",
+        "sw_sectors": [
+          "食品饮料",
+          "家用电器",
+          "商贸零售",
+          "社会服务",
+          "农林牧渔",
+          "美容护理",
+          "轻工制造",
+          "纺织服饰"
+        ],
+        "rank": 2
+      },
+      {
         "id": "cn_tech_ai",
         "icon": "💻",
         "name": "硬科技与 AI 算力",
@@ -517,7 +580,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "cn_resources_commodities",
@@ -534,10 +597,10 @@
         "c2c_excess_pct": 0.05,
         "fwd3_excess_pct": -0.18,
         "quant_score_pct": 0.023,
-        "event_overlay_pct": 0.103,
-        "final_score_pct": 0.126,
-        "sentiment_index": -5.4,
-        "fresh_event_count": 159,
+        "event_overlay_pct": 0.101,
+        "final_score_pct": 0.124,
+        "sentiment_index": -6.0,
+        "fresh_event_count": 161,
         "pre_5d_ret_pct": -0.23,
         "pos_60d_pct": 21.0,
         "crowded_5d": false,
@@ -577,69 +640,6 @@
           "钢铁",
           "基础化工"
         ],
-        "rank": 3
-      },
-      {
-        "id": "cn_consumer_domestic",
-        "icon": "🛍️",
-        "name": "内需消费与出行",
-        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.17,
-        "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": 0.33,
-        "fwd3_excess_pct": 0.57,
-        "quant_score_pct": 0.217,
-        "event_overlay_pct": -0.127,
-        "final_score_pct": 0.09,
-        "sentiment_index": -2.2,
-        "fresh_event_count": 138,
-        "pre_5d_ret_pct": -0.77,
-        "pos_60d_pct": 85.5,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.076
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": -0.04
-          }
-        ],
-        "lead_event": "中国进出口银行1—11月发放外贸领域贷款1.2万亿元，近40%投向稳外贸主体和产业链领域。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxu2535956.d.html",
-        "sw_sectors": [
-          "食品饮料",
-          "家用电器",
-          "商贸零售",
-          "社会服务",
-          "农林牧渔",
-          "美容护理",
-          "轻工制造",
-          "纺织服饰"
-        ],
         "rank": 4
       },
       {
@@ -657,10 +657,10 @@
         "c2c_excess_pct": -0.24,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.181,
-        "event_overlay_pct": 0.231,
+        "event_overlay_pct": 0.23,
         "final_score_pct": 0.05,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 183,
+        "sentiment_index": 34.5,
+        "fresh_event_count": 184,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -773,10 +773,10 @@
         "c2c_excess_pct": 0.21,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.162,
-        "final_score_pct": -0.052,
-        "sentiment_index": -13.0,
-        "fresh_event_count": 173,
+        "event_overlay_pct": -0.161,
+        "final_score_pct": -0.051,
+        "sentiment_index": -12.7,
+        "fresh_event_count": 175,
         "pre_5d_ret_pct": 0.78,
         "pos_60d_pct": 70.2,
         "crowded_5d": false,
@@ -806,9 +806,9 @@
             "contrib_pct": -0.023
           }
         ],
-        "lead_event": "交易商协会：前11个月累计支持164家民企在银行间市场发行7333亿元，同比增长33%，其中44家首次发行190亿元、增长55%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3219219",
+        "lead_event": "伊朗外交部称美国袭击伊拉克巴士拉至巴格达公路，致3名伊朗公民和1名伊拉克公民死亡，并威胁报复。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvf7047487.d.html",
         "sw_sectors": [
           "银行",
           "非银金融",
@@ -879,6 +879,69 @@
         "rank": 1
       },
       {
+        "id": "cn_consumer_domestic",
+        "icon": "🛍️",
+        "name": "内需消费与出行",
+        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.17,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.33,
+        "fwd3_excess_pct": 0.57,
+        "quant_score_pct": 0.217,
+        "event_overlay_pct": -0.052,
+        "final_score_pct": 0.166,
+        "sentiment_index": 0.2,
+        "fresh_event_count": 139,
+        "pre_5d_ret_pct": -0.77,
+        "pos_60d_pct": 85.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.076
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.043
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": -0.04
+          }
+        ],
+        "lead_event": "中国进出口银行1—11月发放外贸领域贷款1.2万亿元，近40%投向稳外贸主体和产业链领域。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxu2535956.d.html",
+        "sw_sectors": [
+          "食品饮料",
+          "家用电器",
+          "商贸零售",
+          "社会服务",
+          "农林牧渔",
+          "美容护理",
+          "轻工制造",
+          "纺织服饰"
+        ],
+        "rank": 2
+      },
+      {
         "id": "cn_tech_ai",
         "icon": "💻",
         "name": "硬科技与 AI 算力",
@@ -935,66 +998,6 @@
           "计算机",
           "传媒"
         ],
-        "rank": 2
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": 0.05,
-        "fwd3_excess_pct": -0.18,
-        "quant_score_pct": 0.023,
-        "event_overlay_pct": 0.103,
-        "final_score_pct": 0.126,
-        "sentiment_index": -5.4,
-        "fresh_event_count": 159,
-        "pre_5d_ret_pct": -0.23,
-        "pos_60d_pct": 21.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.095
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": -0.092
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.065
-          }
-        ],
-        "lead_event": "11月美国非农就业意外减少，中国央行连续25个月增持黄金，黄金股ETF国泰标的指数大涨5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcHdHakhvc3pTNVZiaFROWmtWbWJxLWc1am0yOTk1bzdoN0MzR2dmNHJzRjFGa19IRGs1U25KeGh1dVRWTGh2Q2NlZTJfNDBITzdEUElkamNEbU1FZVhxWQ?oc=5",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
         "rank": 3
       }
     ],
@@ -1014,10 +1017,10 @@
         "c2c_excess_pct": 0.21,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.162,
-        "final_score_pct": -0.052,
-        "sentiment_index": -13.0,
-        "fresh_event_count": 173,
+        "event_overlay_pct": -0.161,
+        "final_score_pct": -0.051,
+        "sentiment_index": -12.7,
+        "fresh_event_count": 175,
         "pre_5d_ret_pct": 0.78,
         "pos_60d_pct": 70.2,
         "crowded_5d": false,
@@ -1047,9 +1050,9 @@
             "contrib_pct": -0.023
           }
         ],
-        "lead_event": "交易商协会：前11个月累计支持164家民企在银行间市场发行7333亿元，同比增长33%，其中44家首次发行190亿元、增长55%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3219219",
+        "lead_event": "伊朗外交部称美国袭击伊拉克巴士拉至巴格达公路，致3名伊朗公民和1名伊拉克公民死亡，并威胁报复。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvf7047487.d.html",
         "sw_sectors": [
           "银行",
           "非银金融",
@@ -1177,7 +1180,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "cn_healthcare_bio",
@@ -1250,10 +1253,10 @@
         "c2c_excess_pct": 0.33,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.217,
-        "event_overlay_pct": -0.127,
-        "final_score_pct": 0.09,
-        "sentiment_index": -2.2,
-        "fresh_event_count": 138,
+        "event_overlay_pct": -0.052,
+        "final_score_pct": 0.166,
+        "sentiment_index": 0.2,
+        "fresh_event_count": 139,
         "pre_5d_ret_pct": -0.77,
         "pos_60d_pct": 85.5,
         "crowded_5d": false,
@@ -1296,7 +1299,7 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 4
+        "rank": 2
       }
     ],
     "sw_sectors": [
@@ -1581,6 +1584,62 @@
         "rank": 5
       },
       {
+        "id": "社会服务",
+        "icon": "📊",
+        "name": "社会服务",
+        "plain": "旅游ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159766.SZ",
+        "etf_name": "旅游ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.02,
+        "c2c_excess_pct": 0.03,
+        "fwd3_excess_pct": 0.22,
+        "quant_score_pct": 0.022,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": 0.248,
+        "sentiment_index": 35.9,
+        "fresh_event_count": 10,
+        "pre_5d_ret_pct": -1.61,
+        "pos_60d_pct": 70.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.062
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.19,
+            "contrib_pct": -0.042
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": -0.037
+          }
+        ],
+        "lead_event": "中国驻美国使领馆赴华签证费用调减措施将延续至2027年12月31日。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfaftp1278353.d.html",
+        "sw_sectors": [
+          "社会服务"
+        ],
+        "rank": 6
+      },
+      {
         "id": "食品饮料",
         "icon": "📊",
         "name": "食品饮料",
@@ -1634,7 +1693,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "家用电器",
@@ -1690,7 +1749,7 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "传媒",
@@ -1746,7 +1805,7 @@
         "sw_sectors": [
           "传媒"
         ],
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "建筑装饰",
@@ -1802,7 +1861,7 @@
         "sw_sectors": [
           "建筑装饰"
         ],
-        "rank": 9
+        "rank": 10
       },
       {
         "id": "国防军工",
@@ -1858,7 +1917,7 @@
         "sw_sectors": [
           "国防军工"
         ],
-        "rank": 10
+        "rank": 11
       },
       {
         "id": "基础化工",
@@ -1914,7 +1973,7 @@
         "sw_sectors": [
           "基础化工"
         ],
-        "rank": 11
+        "rank": 12
       },
       {
         "id": "电力设备",
@@ -1933,8 +1992,8 @@
         "quant_score_pct": -0.181,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.119,
-        "sentiment_index": 66.8,
-        "fresh_event_count": 66,
+        "sentiment_index": 66.3,
+        "fresh_event_count": 67,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -1969,62 +2028,6 @@
         "lead_url": "https://wallstreetcn.com/livenews/3218989",
         "sw_sectors": [
           "电力设备"
-        ],
-        "rank": 12
-      },
-      {
-        "id": "社会服务",
-        "icon": "📊",
-        "name": "社会服务",
-        "plain": "旅游ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159766.SZ",
-        "etf_name": "旅游ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.02,
-        "c2c_excess_pct": 0.03,
-        "fwd3_excess_pct": 0.22,
-        "quant_score_pct": 0.022,
-        "event_overlay_pct": 0.096,
-        "final_score_pct": 0.118,
-        "sentiment_index": 16.7,
-        "fresh_event_count": 9,
-        "pre_5d_ret_pct": -1.61,
-        "pos_60d_pct": 70.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.062
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.19,
-            "contrib_pct": -0.042
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": -0.037
-          }
-        ],
-        "lead_event": "今年1-10月北京接待入境游客597.9万人次，同比增长32.3%，旅游花费560亿元，同比增长34.3%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.com.cn/7x24/5296344.shtml",
-        "sw_sectors": [
-          "社会服务"
         ],
         "rank": 13
       },
@@ -2267,10 +2270,10 @@
         "c2c_excess_pct": 0.34,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.176,
-        "event_overlay_pct": -0.168,
-        "final_score_pct": 0.008,
-        "sentiment_index": -15.0,
-        "fresh_event_count": 48,
+        "event_overlay_pct": -0.177,
+        "final_score_pct": -0.001,
+        "sentiment_index": -17.7,
+        "fresh_event_count": 50,
         "pre_5d_ret_pct": 1.54,
         "pos_60d_pct": 26.6,
         "crowded_5d": false,
@@ -2603,10 +2606,10 @@
         "c2c_excess_pct": 0.03,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.044,
-        "event_overlay_pct": -0.255,
-        "final_score_pct": -0.21,
-        "sentiment_index": -42.1,
-        "fresh_event_count": 25,
+        "event_overlay_pct": -0.242,
+        "final_score_pct": -0.198,
+        "sentiment_index": -38.2,
+        "fresh_event_count": 26,
         "pre_5d_ret_pct": -2.79,
         "pos_60d_pct": 19.6,
         "crowded_5d": false,
@@ -2659,18 +2662,18 @@
         "c2c_excess_pct": 0.22,
         "fwd3_excess_pct": 0.29,
         "quant_score_pct": 0.077,
-        "event_overlay_pct": -0.292,
-        "final_score_pct": -0.215,
-        "sentiment_index": -53.6,
-        "fresh_event_count": 37,
+        "event_overlay_pct": -0.298,
+        "final_score_pct": -0.222,
+        "sentiment_index": -55.7,
+        "fresh_event_count": 38,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 87.7,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
@@ -3223,18 +3226,18 @@
         "c2c_excess_pct": 0.22,
         "fwd3_excess_pct": 0.29,
         "quant_score_pct": 0.077,
-        "event_overlay_pct": -0.292,
-        "final_score_pct": -0.215,
-        "sentiment_index": -53.6,
-        "fresh_event_count": 37,
+        "event_overlay_pct": -0.298,
+        "final_score_pct": -0.222,
+        "sentiment_index": -55.7,
+        "fresh_event_count": 38,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 87.7,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
@@ -3279,10 +3282,10 @@
         "c2c_excess_pct": 0.03,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.044,
-        "event_overlay_pct": -0.255,
-        "final_score_pct": -0.21,
-        "sentiment_index": -42.1,
-        "fresh_event_count": 25,
+        "event_overlay_pct": -0.242,
+        "final_score_pct": -0.198,
+        "sentiment_index": -38.2,
+        "fresh_event_count": 26,
         "pre_5d_ret_pct": -2.79,
         "pos_60d_pct": 19.6,
         "crowded_5d": false,
@@ -3656,7 +3659,7 @@
         "sw_sectors": [
           "传媒"
         ],
-        "rank": 8
+        "rank": 9
       }
     ],
     "divergences": [
@@ -3675,10 +3678,10 @@
         "c2c_excess_pct": -0.24,
         "fwd3_excess_pct": -0.45,
         "quant_score_pct": -0.181,
-        "event_overlay_pct": 0.231,
+        "event_overlay_pct": 0.23,
         "final_score_pct": 0.05,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 183,
+        "sentiment_index": 34.5,
+        "fresh_event_count": 184,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -3830,7 +3833,7 @@
         "sw_sectors": [
           "国防军工"
         ],
-        "rank": 10
+        "rank": 11
       },
       {
         "id": "电力设备",
@@ -3849,8 +3852,8 @@
         "quant_score_pct": -0.181,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.119,
-        "sentiment_index": 66.8,
-        "fresh_event_count": 66,
+        "sentiment_index": 66.3,
+        "fresh_event_count": 67,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -3886,7 +3889,7 @@
         "sw_sectors": [
           "电力设备"
         ],
-        "rank": 12
+        "rank": 13
       }
     ]
   },
