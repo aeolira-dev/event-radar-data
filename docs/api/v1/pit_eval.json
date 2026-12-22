@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T04:00:56+08:00",
+  "generated_at": "2026-12-23T04:09:27+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 15503,
-    "pending_or_unaligned_count": 1407,
-    "sample_count": 15503,
+    "aligned_count": 15504,
+    "pending_or_unaligned_count": 1410,
+    "sample_count": 15504,
     "hit_rate_pct": 50.1,
     "mean_gap_pct": -0.15,
     "mean_intraday_pct": 0.11,
@@ -103,17 +103,17 @@
       "key": "other"
     },
     {
-      "sample_count": 729,
-      "pos_count": 460,
+      "sample_count": 730,
+      "pos_count": 461,
       "neg_count": 269,
       "mean_gap_pct": -0.07,
       "mean_intraday_pct": 0.04,
       "mean_t1_close_pct": -0.03,
-      "mean_pos_t1_pct": -0.04,
+      "mean_pos_t1_pct": -0.05,
       "mean_neg_t1_pct": -0.01,
-      "hit_rate_pct": 50.9,
+      "hit_rate_pct": 50.8,
       "high_open_fade_rate_pct": 59.0,
-      "mean_t3_pct": -0.34,
+      "mean_t3_pct": -0.35,
       "key": "expectation_shift"
     },
     {
@@ -189,8 +189,8 @@
       "key": "official"
     },
     {
-      "sample_count": 6390,
-      "pos_count": 3557,
+      "sample_count": 6391,
+      "pos_count": 3558,
       "neg_count": 2833,
       "mean_gap_pct": -0.17,
       "mean_intraday_pct": 0.14,
@@ -351,7 +351,7 @@
         "n": 55417,
         "ic": 0.04,
         "rank_ic": 0.0362,
-        "t_stat": 8.54
+        "t_stat": 8.53
       },
       "t3_raw": {
         "n": 40215,
@@ -528,15 +528,15 @@
       },
       {
         "event_type": "expectation_shift",
-        "n_t1": 2015,
-        "n_t3": 1255,
-        "n_t5": 594,
-        "dir_gap_pct": 0.096,
+        "n_t1": 2016,
+        "n_t3": 1256,
+        "n_t5": 595,
+        "dir_gap_pct": 0.095,
         "dir_t1_pct": -0.034,
-        "dir_t3_pct": -0.021,
-        "dir_t5_pct": -0.026,
-        "drift_t1_to_t3_pct": -0.012,
-        "drift_t3_to_t5_pct": 0.183,
+        "dir_t3_pct": -0.023,
+        "dir_t5_pct": -0.024,
+        "drift_t1_to_t3_pct": -0.013,
+        "drift_t3_to_t5_pct": 0.188,
         "suggested_gamma": 0.45,
         "note": "T+1基本定价完毕，宜中等衰减"
       },
