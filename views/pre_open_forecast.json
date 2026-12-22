@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-23T06:06:51+08:00",
-  "as_of_utc8": "2026-12-23T06:03:55+08:00",
+  "generated_at": "2026-12-23T06:21:22+08:00",
+  "as_of_utc8": "2026-12-23T06:18:22+08:00",
   "target_trade_date": "2026-12-23",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-22",
   "cn_prev_date": "2026-12-22",
-  "summary_zh": "2026-12-23 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.25%，高开概率 32%），全天预期 -0.99%（收涨概率 21%），盘中形态指向「顺势偏弱承压」，风格偏向「大小盘风格均衡分化」。行业强弱：相对占优方向为「医药与生物创新、内需消费与出行」，短期承压方向为「金融地产与红利底仓、高端制造、机器人与军工」。",
+  "summary_zh": "2026-12-23 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.25%，高开概率 32%），全天预期 -0.99%（收涨概率 21%），盘中形态指向「顺势偏弱承压」，风格偏向「大小盘风格均衡分化」。行业强弱：相对占优方向为「医药与生物创新、硬科技与 AI 算力」，短期承压方向为「金融地产与红利底仓、高端制造、机器人与军工」。",
   "a50_barometer": {
     "price": 12708.3,
     "change_pct": 0.25,
     "trade_date": "2026-12-23",
-    "as_of": "2026-12-23T06:02:30+08:00"
+    "as_of": "2026-12-23T06:17:20+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -191,7 +191,7 @@
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -4.61,
+          "range_low_pct": -4.62,
           "range_high_pct": 1.1
         },
         "o2c": {
@@ -240,8 +240,8 @@
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -2.82,
-          "range_high_pct": 1.65
+          "range_low_pct": -2.83,
+          "range_high_pct": 1.64
         },
         "o2c": {
           "pred_pct": -0.42,
@@ -290,7 +290,7 @@
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -4.93,
-          "range_high_pct": 2.0
+          "range_high_pct": 1.99
         },
         "o2c": {
           "pred_pct": -1.24,
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 28.4,
-        "contrib_pct": 0.071
+        "raw_pct": 27.5,
+        "contrib_pct": 0.069
       },
       {
         "key": "cn_mom_1d",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.0
       }
     ],
-    "macro_sentiment_index": 28.4
+    "macro_sentiment_index": 27.5
   },
   "sectors": {
     "super_sectors": [
@@ -461,6 +461,125 @@
         "rank": 1
       },
       {
+        "id": "cn_tech_ai",
+        "icon": "💻",
+        "name": "硬科技与 AI 算力",
+        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.67,
+        "o2c_excess_pct": 0.27,
+        "c2c_excess_pct": -0.4,
+        "fwd3_excess_pct": 0.16,
+        "quant_score_pct": -0.067,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.144,
+        "sentiment_index": 28.4,
+        "fresh_event_count": 454,
+        "pre_5d_ret_pct": -3.99,
+        "pos_60d_pct": 11.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.19,
+            "contrib_pct": -0.057
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.055
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": -0.053
+          }
+        ],
+        "lead_event": "Kimi宣布Kimi K3.2 Flash陆续上线，并已适配华为昇腾950DT、平头哥真武M890等国产芯片。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612223961257469.html",
+        "sw_sectors": [
+          "电子",
+          "通信",
+          "计算机",
+          "传媒"
+        ],
+        "rank": 2
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.0,
+        "o2c_excess_pct": 0.05,
+        "c2c_excess_pct": 0.05,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": 0.023,
+        "event_overlay_pct": 0.105,
+        "final_score_pct": 0.128,
+        "sentiment_index": -4.7,
+        "fresh_event_count": 156,
+        "pre_5d_ret_pct": -0.23,
+        "pos_60d_pct": 21.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.095
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": -0.092
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.065
+          }
+        ],
+        "lead_event": "11月美国非农就业意外减少，中国央行连续25个月增持黄金，黄金股ETF国泰标的指数大涨5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcHdHakhvc3pTNVZiaFROWmtWbWJxLWc1am0yOTk1bzdoN0MzR2dmNHJzRjFGa19IRGs1U25KeGh1dVRWTGh2Q2NlZTJfNDBITzdEUElkamNEbU1FZVhxWQ?oc=5",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
+        ],
+        "rank": 3
+      },
+      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -475,10 +594,10 @@
         "c2c_excess_pct": 0.33,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.217,
-        "event_overlay_pct": -0.025,
-        "final_score_pct": 0.192,
-        "sentiment_index": 0.0,
-        "fresh_event_count": 137,
+        "event_overlay_pct": -0.123,
+        "final_score_pct": 0.095,
+        "sentiment_index": -2.1,
+        "fresh_event_count": 138,
         "pre_5d_ret_pct": -0.77,
         "pos_60d_pct": 85.5,
         "crowded_5d": false,
@@ -521,125 +640,6 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 2
-      },
-      {
-        "id": "cn_tech_ai",
-        "icon": "💻",
-        "name": "硬科技与 AI 算力",
-        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.67,
-        "o2c_excess_pct": 0.27,
-        "c2c_excess_pct": -0.4,
-        "fwd3_excess_pct": 0.16,
-        "quant_score_pct": -0.067,
-        "event_overlay_pct": 0.21,
-        "final_score_pct": 0.143,
-        "sentiment_index": 28.1,
-        "fresh_event_count": 451,
-        "pre_5d_ret_pct": -3.99,
-        "pos_60d_pct": 11.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.19,
-            "contrib_pct": -0.057
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.055
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": -0.053
-          }
-        ],
-        "lead_event": "Kimi宣布Kimi K3.2 Flash陆续上线，并已适配华为昇腾950DT、平头哥真武M890等国产芯片。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612223961257469.html",
-        "sw_sectors": [
-          "电子",
-          "通信",
-          "计算机",
-          "传媒"
-        ],
-        "rank": 3
-      },
-      {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": 0.05,
-        "fwd3_excess_pct": -0.18,
-        "quant_score_pct": 0.023,
-        "event_overlay_pct": 0.105,
-        "final_score_pct": 0.128,
-        "sentiment_index": -4.7,
-        "fresh_event_count": 155,
-        "pre_5d_ret_pct": -0.23,
-        "pos_60d_pct": 21.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.095
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": -0.092
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.065
-          }
-        ],
-        "lead_event": "11月美国非农就业意外减少，中国央行连续25个月增持黄金，黄金股ETF国泰标的指数大涨5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcHdHakhvc3pTNVZiaFROWmtWbWJxLWc1am0yOTk1bzdoN0MzR2dmNHJzRjFGa19IRGs1U25KeGh1dVRWTGh2Q2NlZTJfNDBITzdEUElkamNEbU1FZVhxWQ?oc=5",
-        "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
-        ],
         "rank": 4
       },
       {
@@ -660,7 +660,7 @@
         "event_overlay_pct": 0.238,
         "final_score_pct": 0.058,
         "sentiment_index": 37.0,
-        "fresh_event_count": 178,
+        "fresh_event_count": 179,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -879,69 +879,6 @@
         "rank": 1
       },
       {
-        "id": "cn_consumer_domestic",
-        "icon": "🛍️",
-        "name": "内需消费与出行",
-        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.17,
-        "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": 0.33,
-        "fwd3_excess_pct": 0.57,
-        "quant_score_pct": 0.217,
-        "event_overlay_pct": -0.025,
-        "final_score_pct": 0.192,
-        "sentiment_index": 0.0,
-        "fresh_event_count": 137,
-        "pre_5d_ret_pct": -0.77,
-        "pos_60d_pct": 85.5,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.076
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": -0.04
-          }
-        ],
-        "lead_event": "中国进出口银行1—11月发放外贸领域贷款1.2万亿元，近40%投向稳外贸主体和产业链领域。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxu2535956.d.html",
-        "sw_sectors": [
-          "食品饮料",
-          "家用电器",
-          "商贸零售",
-          "社会服务",
-          "农林牧渔",
-          "美容护理",
-          "轻工制造",
-          "纺织服饰"
-        ],
-        "rank": 2
-      },
-      {
         "id": "cn_tech_ai",
         "icon": "💻",
         "name": "硬科技与 AI 算力",
@@ -956,10 +893,10 @@
         "c2c_excess_pct": -0.4,
         "fwd3_excess_pct": 0.16,
         "quant_score_pct": -0.067,
-        "event_overlay_pct": 0.21,
-        "final_score_pct": 0.143,
-        "sentiment_index": 28.1,
-        "fresh_event_count": 451,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.144,
+        "sentiment_index": 28.4,
+        "fresh_event_count": 454,
         "pre_5d_ret_pct": -3.99,
         "pos_60d_pct": 11.3,
         "crowded_5d": false,
@@ -997,6 +934,66 @@
           "通信",
           "计算机",
           "传媒"
+        ],
+        "rank": 2
+      },
+      {
+        "id": "cn_resources_commodities",
+        "icon": "⛏️",
+        "name": "资源周期与黄金大宗",
+        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "512400.SH",
+        "etf_name": "有色金属ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.0,
+        "o2c_excess_pct": 0.05,
+        "c2c_excess_pct": 0.05,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": 0.023,
+        "event_overlay_pct": 0.105,
+        "final_score_pct": 0.128,
+        "sentiment_index": -4.7,
+        "fresh_event_count": 156,
+        "pre_5d_ret_pct": -0.23,
+        "pos_60d_pct": 21.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.095
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": -0.092
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.065
+          }
+        ],
+        "lead_event": "11月美国非农就业意外减少，中国央行连续25个月增持黄金，黄金股ETF国泰标的指数大涨5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcHdHakhvc3pTNVZiaFROWmtWbWJxLWc1am0yOTk1bzdoN0MzR2dmNHJzRjFGa19IRGs1U25KeGh1dVRWTGh2Q2NlZTJfNDBITzdEUElkamNEbU1FZVhxWQ?oc=5",
+        "sw_sectors": [
+          "有色金属",
+          "石油石化",
+          "煤炭",
+          "钢铁",
+          "基础化工"
         ],
         "rank": 3
       }
@@ -1138,10 +1135,10 @@
         "c2c_excess_pct": -0.4,
         "fwd3_excess_pct": 0.16,
         "quant_score_pct": -0.067,
-        "event_overlay_pct": 0.21,
-        "final_score_pct": 0.143,
-        "sentiment_index": 28.1,
-        "fresh_event_count": 451,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.144,
+        "sentiment_index": 28.4,
+        "fresh_event_count": 454,
         "pre_5d_ret_pct": -3.99,
         "pos_60d_pct": 11.3,
         "crowded_5d": false,
@@ -1180,7 +1177,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 3
+        "rank": 2
       },
       {
         "id": "cn_healthcare_bio",
@@ -1253,10 +1250,10 @@
         "c2c_excess_pct": 0.33,
         "fwd3_excess_pct": 0.57,
         "quant_score_pct": 0.217,
-        "event_overlay_pct": -0.025,
-        "final_score_pct": 0.192,
-        "sentiment_index": 0.0,
-        "fresh_event_count": 137,
+        "event_overlay_pct": -0.123,
+        "final_score_pct": 0.095,
+        "sentiment_index": -2.1,
+        "fresh_event_count": 138,
         "pre_5d_ret_pct": -0.77,
         "pos_60d_pct": 85.5,
         "crowded_5d": false,
@@ -1299,7 +1296,7 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 2
+        "rank": 4
       }
     ],
     "sw_sectors": [
@@ -1376,8 +1373,8 @@
         "quant_score_pct": 0.098,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.398,
-        "sentiment_index": 58.9,
-        "fresh_event_count": 195,
+        "sentiment_index": 59.5,
+        "fresh_event_count": 197,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 41.0,
         "crowded_5d": false,
@@ -1542,10 +1539,10 @@
         "c2c_excess_pct": 0.04,
         "fwd3_excess_pct": 0.39,
         "quant_score_pct": 0.018,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.305,
-        "sentiment_index": 52.3,
-        "fresh_event_count": 61,
+        "event_overlay_pct": 0.288,
+        "final_score_pct": 0.306,
+        "sentiment_index": 52.6,
+        "fresh_event_count": 62,
         "pre_5d_ret_pct": 0.19,
         "pos_60d_pct": 81.9,
         "crowded_5d": false,
@@ -2217,7 +2214,7 @@
         "event_overlay_pct": -0.156,
         "final_score_pct": 0.02,
         "sentiment_index": -11.2,
-        "fresh_event_count": 46,
+        "fresh_event_count": 47,
         "pre_5d_ret_pct": 1.54,
         "pos_60d_pct": 26.6,
         "crowded_5d": false,
@@ -2368,62 +2365,6 @@
         "rank": 19
       },
       {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.01,
-        "o2c_excess_pct": 0.12,
-        "c2c_excess_pct": 0.11,
-        "fwd3_excess_pct": 0.25,
-        "quant_score_pct": 0.1,
-        "event_overlay_pct": -0.186,
-        "final_score_pct": -0.086,
-        "sentiment_index": -20.5,
-        "fresh_event_count": 25,
-        "pre_5d_ret_pct": -1.51,
-        "pos_60d_pct": 63.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": -0.057
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.035
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.025
-          }
-        ],
-        "lead_event": "市场监管总局公证检验数据显示，我国高品质棉花连续三年稳定保持在65%以上，优质棉供给规模稳步扩大。",
-        "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3218969",
-        "sw_sectors": [
-          "农林牧渔"
-        ],
-        "rank": 20
-      },
-      {
         "id": "银行",
         "icon": "📊",
         "name": "银行",
@@ -2477,6 +2418,62 @@
         "sw_sectors": [
           "银行"
         ],
+        "rank": 20
+      },
+      {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": 0.12,
+        "c2c_excess_pct": 0.11,
+        "fwd3_excess_pct": 0.25,
+        "quant_score_pct": 0.1,
+        "event_overlay_pct": -0.24,
+        "final_score_pct": -0.14,
+        "sentiment_index": -37.5,
+        "fresh_event_count": 26,
+        "pre_5d_ret_pct": -1.51,
+        "pos_60d_pct": 63.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": -0.057
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.035
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.025
+          }
+        ],
+        "lead_event": "国际货币基金组织称不能排除乌克兰黑海出口走廊关闭持续至2027年6月之后的可能性。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfaftp1253138.d.html",
+        "sw_sectors": [
+          "农林牧渔"
+        ],
         "rank": 21
       },
       {
@@ -2494,10 +2491,10 @@
         "c2c_excess_pct": -0.84,
         "fwd3_excess_pct": -2.2,
         "quant_score_pct": -0.405,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": -0.144,
-        "sentiment_index": 43.9,
-        "fresh_event_count": 60,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": -0.142,
+        "sentiment_index": 44.7,
+        "fresh_event_count": 61,
         "pre_5d_ret_pct": -3.91,
         "pos_60d_pct": 9.0,
         "crowded_5d": false,
@@ -2890,8 +2887,8 @@
         "quant_score_pct": 0.098,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.398,
-        "sentiment_index": 58.9,
-        "fresh_event_count": 195,
+        "sentiment_index": 59.5,
+        "fresh_event_count": 197,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 41.0,
         "crowded_5d": false,
@@ -3056,10 +3053,10 @@
         "c2c_excess_pct": 0.04,
         "fwd3_excess_pct": 0.39,
         "quant_score_pct": 0.018,
-        "event_overlay_pct": 0.287,
-        "final_score_pct": 0.305,
-        "sentiment_index": 52.3,
-        "fresh_event_count": 61,
+        "event_overlay_pct": 0.288,
+        "final_score_pct": 0.306,
+        "sentiment_index": 52.6,
+        "fresh_event_count": 62,
         "pre_5d_ret_pct": 0.19,
         "pos_60d_pct": 81.9,
         "crowded_5d": false,
@@ -3452,10 +3449,10 @@
         "c2c_excess_pct": -0.84,
         "fwd3_excess_pct": -2.2,
         "quant_score_pct": -0.405,
-        "event_overlay_pct": 0.26,
-        "final_score_pct": -0.144,
-        "sentiment_index": 43.9,
-        "fresh_event_count": 60,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": -0.142,
+        "sentiment_index": 44.7,
+        "fresh_event_count": 61,
         "pre_5d_ret_pct": -3.91,
         "pos_60d_pct": 9.0,
         "crowded_5d": false,
@@ -3681,7 +3678,7 @@
         "event_overlay_pct": 0.238,
         "final_score_pct": 0.058,
         "sentiment_index": 37.0,
-        "fresh_event_count": 178,
+        "fresh_event_count": 179,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
