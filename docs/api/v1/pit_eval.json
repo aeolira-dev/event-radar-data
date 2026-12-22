@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:15:12+08:00",
+  "generated_at": "2026-12-23T00:23:55+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 15503,
-    "pending_or_unaligned_count": 1281,
+    "pending_or_unaligned_count": 1288,
     "sample_count": 15503,
     "hit_rate_pct": 50.1,
     "mean_gap_pct": -0.15,
@@ -327,40 +327,40 @@
   "l2_replay_v2": {
     "rules_version": "scoring-v2",
     "benchmark": "primary(CSI300/US_SPY)",
-    "total_samples": 55418,
+    "total_samples": 55417,
     "ic_summary": {
       "t1_raw": {
-        "n": 55418,
+        "n": 55417,
         "ic": 0.0328,
         "rank_ic": 0.0245,
         "t_stat": 5.78
       },
       "t1_gap_excess": {
-        "n": 55418,
+        "n": 55417,
         "ic": 0.066,
         "rank_ic": 0.0533,
         "t_stat": 12.56
       },
       "t1_excess": {
-        "n": 55418,
-        "ic": 0.006,
+        "n": 55417,
+        "ic": 0.0059,
         "rank_ic": 0.006,
         "t_stat": 1.42
       },
       "t1_close_excess": {
-        "n": 55418,
+        "n": 55417,
         "ic": 0.04,
         "rank_ic": 0.0362,
         "t_stat": 8.54
       },
       "t3_raw": {
-        "n": 40216,
+        "n": 40215,
         "ic": 0.1189,
-        "rank_ic": 0.1185,
+        "rank_ic": 0.1184,
         "t_stat": 23.92
       },
       "t3_excess": {
-        "n": 40216,
+        "n": 40215,
         "ic": 0.0642,
         "rank_ic": 0.0774,
         "t_stat": 15.56
@@ -413,9 +413,9 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 18718,
+        "sample_count": 18717,
         "t1_win_rate_pct": 53.14,
-        "t3_win_rate_pct": 48.46,
+        "t3_win_rate_pct": 48.47,
         "mean_gap_pct": -0.102,
         "mean_t1_pct": 0.082,
         "median_t1_pct": 0.105,
@@ -424,7 +424,7 @@
         "mean_max_3d_pct": 2.397,
         "high_open_count": 387,
         "high_open_fade_rate_pct": 46.25,
-        "excess_sample_count": 18718,
+        "excess_sample_count": 18717,
         "mean_excess_t1_pct": 0.126,
         "excess_t1_win_rate_pct": 52.84,
         "mean_excess_t1_close_pct": 0.107,
