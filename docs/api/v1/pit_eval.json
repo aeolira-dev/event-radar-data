@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:56:18+08:00",
+  "generated_at": "2026-12-23T12:06:53+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 16895,
-    "pending_or_unaligned_count": 166,
+    "pending_or_unaligned_count": 180,
     "sample_count": 16895,
     "hit_rate_pct": 48.7,
     "mean_gap_pct": -0.14,
@@ -47,8 +47,8 @@
       "key": "policy_macro"
     },
     {
-      "sample_count": 2533,
-      "pos_count": 1995,
+      "sample_count": 2534,
+      "pos_count": 1996,
       "neg_count": 538,
       "mean_gap_pct": -0.09,
       "mean_intraday_pct": 0.05,
@@ -117,13 +117,13 @@
       "key": "expectation_shift"
     },
     {
-      "sample_count": 728,
-      "pos_count": 725,
+      "sample_count": 727,
+      "pos_count": 724,
       "neg_count": 3,
       "mean_gap_pct": -0.11,
       "mean_intraday_pct": 0.05,
-      "mean_t1_close_pct": -0.06,
-      "mean_pos_t1_pct": -0.06,
+      "mean_t1_close_pct": -0.05,
+      "mean_pos_t1_pct": -0.05,
       "mean_neg_t1_pct": -0.23,
       "hit_rate_pct": 46.2,
       "high_open_fade_rate_pct": 51.9,
@@ -175,8 +175,8 @@
   ],
   "by_confirmation": [
     {
-      "sample_count": 9275,
-      "pos_count": 5968,
+      "sample_count": 9274,
+      "pos_count": 5967,
       "neg_count": 3307,
       "mean_gap_pct": -0.13,
       "mean_intraday_pct": 0.05,
@@ -189,8 +189,8 @@
       "key": "official"
     },
     {
-      "sample_count": 6980,
-      "pos_count": 3893,
+      "sample_count": 6981,
+      "pos_count": 3894,
       "neg_count": 3087,
       "mean_gap_pct": -0.16,
       "mean_intraday_pct": 0.08,
@@ -332,38 +332,38 @@
       "t1_raw": {
         "n": 56328,
         "ic": 0.0328,
-        "rank_ic": 0.0245,
+        "rank_ic": 0.0246,
         "t_stat": 5.83
       },
       "t1_gap_excess": {
         "n": 56328,
         "ic": 0.0599,
-        "rank_ic": 0.0503,
-        "t_stat": 11.95
+        "rank_ic": 0.0502,
+        "t_stat": 11.94
       },
       "t1_excess": {
         "n": 56328,
         "ic": 0.0062,
         "rank_ic": 0.0061,
-        "t_stat": 1.44
+        "t_stat": 1.45
       },
       "t1_close_excess": {
         "n": 56328,
-        "ic": 0.0386,
+        "ic": 0.0385,
         "rank_ic": 0.0342,
-        "t_stat": 8.13
+        "t_stat": 8.12
       },
       "t3_raw": {
         "n": 41718,
-        "ic": 0.1104,
-        "rank_ic": 0.104,
-        "t_stat": 21.36
+        "ic": 0.1105,
+        "rank_ic": 0.1041,
+        "t_stat": 21.37
       },
       "t3_excess": {
         "n": 41718,
         "ic": 0.0541,
         "rank_ic": 0.0688,
-        "t_stat": 14.09
+        "t_stat": 14.1
       }
     },
     "score_buckets": [
@@ -391,9 +391,9 @@
       },
       {
         "group_key": "high (75-104)",
-        "sample_count": 8543,
+        "sample_count": 8544,
         "t1_win_rate_pct": 51.11,
-        "t3_win_rate_pct": 53.78,
+        "t3_win_rate_pct": 53.79,
         "mean_gap_pct": 0.107,
         "mean_t1_pct": 0.165,
         "median_t1_pct": 0.093,
@@ -402,14 +402,14 @@
         "mean_max_3d_pct": 3.009,
         "high_open_count": 602,
         "high_open_fade_rate_pct": 20.76,
-        "excess_sample_count": 8543,
-        "mean_excess_t1_pct": 0.137,
-        "excess_t1_win_rate_pct": 52.39,
+        "excess_sample_count": 8544,
+        "mean_excess_t1_pct": 0.138,
+        "excess_t1_win_rate_pct": 52.4,
         "mean_excess_t1_close_pct": 0.227,
         "mean_excess_t3_pct": 0.457,
-        "mean_excess_t5_pct": 1.328,
-        "mean_pre_5d_pct": -0.051,
-        "mean_pre_5d_excess_pct": 0.546
+        "mean_excess_t5_pct": 1.33,
+        "mean_pre_5d_pct": -0.053,
+        "mean_pre_5d_excess_pct": 0.545
       },
       {
         "group_key": "low (0-39)",
@@ -435,7 +435,7 @@
       },
       {
         "group_key": "mid (40-74)",
-        "sample_count": 18243,
+        "sample_count": 18242,
         "t1_win_rate_pct": 50.99,
         "t3_win_rate_pct": 52.15,
         "mean_gap_pct": -0.042,
@@ -443,17 +443,17 @@
         "median_t1_pct": 0.063,
         "mean_t3_pct": 0.484,
         "median_t3_pct": 0.142,
-        "mean_max_3d_pct": 2.518,
+        "mean_max_3d_pct": 2.517,
         "high_open_count": 713,
         "high_open_fade_rate_pct": 32.54,
-        "excess_sample_count": 18243,
+        "excess_sample_count": 18242,
         "mean_excess_t1_pct": 0.062,
         "excess_t1_win_rate_pct": 50.09,
         "mean_excess_t1_close_pct": 0.083,
-        "mean_excess_t3_pct": 0.331,
+        "mean_excess_t3_pct": 0.33,
         "mean_excess_t5_pct": 0.794,
         "mean_pre_5d_pct": 0.159,
-        "mean_pre_5d_excess_pct": 0.646
+        "mean_pre_5d_excess_pct": 0.647
       },
       {
         "group_key": "top (>=105)",
@@ -556,29 +556,29 @@
       },
       {
         "event_type": "industry_supply",
-        "n_t1": 5559,
-        "n_t3": 3645,
-        "n_t5": 2110,
-        "dir_gap_pct": 0.008,
+        "n_t1": 5562,
+        "n_t3": 3648,
+        "n_t5": 2113,
+        "dir_gap_pct": 0.007,
         "dir_t1_pct": 0.101,
-        "dir_t3_pct": 0.359,
-        "dir_t5_pct": 0.964,
+        "dir_t3_pct": 0.36,
+        "dir_t5_pct": 0.967,
         "drift_t1_to_t3_pct": 0.326,
-        "drift_t3_to_t5_pct": 0.226,
+        "drift_t3_to_t5_pct": 0.228,
         "suggested_gamma": 0.72,
         "note": "T+1后仍有正向延续，宜保留中长衰减"
       },
       {
         "event_type": "major_order",
-        "n_t1": 1694,
-        "n_t3": 1220,
-        "n_t5": 664,
-        "dir_gap_pct": 0.098,
+        "n_t1": 1691,
+        "n_t3": 1217,
+        "n_t5": 661,
+        "dir_gap_pct": 0.101,
         "dir_t1_pct": 0.239,
-        "dir_t3_pct": 0.259,
-        "dir_t5_pct": 0.789,
-        "drift_t1_to_t3_pct": 0.064,
-        "drift_t3_to_t5_pct": 0.034,
+        "dir_t3_pct": 0.256,
+        "dir_t5_pct": 0.778,
+        "drift_t1_to_t3_pct": 0.062,
+        "drift_t3_to_t5_pct": 0.025,
         "suggested_gamma": 0.45,
         "note": "T+1基本定价完毕，宜中等衰减"
       },
