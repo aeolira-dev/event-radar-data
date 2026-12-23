@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-24T05:36:42+08:00",
-  "as_of_utc8": "2026-12-24T05:33:58+08:00",
+  "generated_at": "2026-12-24T05:52:40+08:00",
+  "as_of_utc8": "2026-12-24T05:50:10+08:00",
   "target_trade_date": "2026-12-24",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12770.9,
     "change_pct": 0.31,
     "trade_date": "2026-12-24",
-    "as_of": "2026-12-24T05:33:04+08:00"
+    "as_of": "2026-12-24T05:49:20+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -38,8 +38,8 @@
       "c2c": {
         "pred_pct": 0.22,
         "quant_pred_pct": 0.16,
-        "event_overlay_pct": 0.05,
-        "prob_up_pct": 57.2,
+        "event_overlay_pct": 0.06,
+        "prob_up_pct": 57.4,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "medium",
@@ -88,8 +88,8 @@
         "c2c": {
           "pred_pct": 0.22,
           "quant_pred_pct": 0.16,
-          "event_overlay_pct": 0.05,
-          "prob_up_pct": 57.2,
+          "event_overlay_pct": 0.06,
+          "prob_up_pct": 57.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -135,15 +135,15 @@
           "range_high_pct": 0.48
         },
         "c2c": {
-          "pred_pct": 0.17,
+          "pred_pct": 0.18,
           "quant_pred_pct": 0.12,
-          "event_overlay_pct": 0.05,
-          "prob_up_pct": 56.8,
+          "event_overlay_pct": 0.06,
+          "prob_up_pct": 57.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
-          "range_low_pct": -0.83,
-          "range_high_pct": 1.17
+          "range_low_pct": -0.82,
+          "range_high_pct": 1.18
         },
         "o2c": {
           "pred_pct": 0.03,
@@ -186,13 +186,13 @@
         "c2c": {
           "pred_pct": 0.43,
           "quant_pred_pct": 0.37,
-          "event_overlay_pct": 0.05,
+          "event_overlay_pct": 0.06,
           "prob_up_pct": 56.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
-          "range_low_pct": -2.43,
-          "range_high_pct": 3.28
+          "range_low_pct": -2.42,
+          "range_high_pct": 3.29
         },
         "o2c": {
           "pred_pct": -0.24,
@@ -233,15 +233,15 @@
           "range_high_pct": 1.02
         },
         "c2c": {
-          "pred_pct": 0.16,
+          "pred_pct": 0.17,
           "quant_pred_pct": 0.11,
-          "event_overlay_pct": 0.05,
-          "prob_up_pct": 52.9,
+          "event_overlay_pct": 0.06,
+          "prob_up_pct": 53.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
           "range_low_pct": -2.07,
-          "range_high_pct": 2.4
+          "range_high_pct": 2.41
         },
         "o2c": {
           "pred_pct": -0.23,
@@ -282,14 +282,14 @@
           "range_high_pct": 2.07
         },
         "c2c": {
-          "pred_pct": 0.8,
+          "pred_pct": 0.81,
           "quant_pred_pct": 0.74,
-          "event_overlay_pct": 0.05,
-          "prob_up_pct": 59.2,
+          "event_overlay_pct": 0.06,
+          "prob_up_pct": 59.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
-          "range_low_pct": -2.63,
+          "range_low_pct": -2.62,
           "range_high_pct": 4.23
         },
         "o2c": {
@@ -365,18 +365,18 @@
         "contrib_pct": 0.068
       },
       {
+        "key": "pit_macro_events",
+        "label": "隔夜宏观/政策消息面",
+        "hint": "09:25 前归档官方与权威财经事件情绪合成",
+        "raw_pct": 24.4,
+        "contrib_pct": 0.061
+      },
+      {
         "key": "cn_bond",
         "label": "中国十年国债",
         "hint": "前一交易日国内债市与流动性冷暖",
         "raw_pct": -0.11,
         "contrib_pct": -0.06
-      },
-      {
-        "key": "pit_macro_events",
-        "label": "隔夜宏观/政策消息面",
-        "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 21.8,
-        "contrib_pct": 0.054
       },
       {
         "key": "us_rates",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.013
       }
     ],
-    "macro_sentiment_index": 21.8
+    "macro_sentiment_index": 24.4
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.189,
-        "final_score_pct": 0.531,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 409,
+        "event_overlay_pct": 0.196,
+        "final_score_pct": 0.538,
+        "sentiment_index": 23.6,
+        "fresh_event_count": 411,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
         "crowded_5d": false,
@@ -534,18 +534,18 @@
         "c2c_excess_pct": -0.0,
         "fwd3_excess_pct": 0.01,
         "quant_score_pct": 0.067,
-        "event_overlay_pct": 0.15,
-        "final_score_pct": 0.217,
-        "sentiment_index": 9.5,
-        "fresh_event_count": 177,
+        "event_overlay_pct": 0.155,
+        "final_score_pct": 0.221,
+        "sentiment_index": 10.8,
+        "fresh_event_count": 178,
         "pre_5d_ret_pct": 2.13,
         "pos_60d_pct": 83.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
@@ -596,10 +596,10 @@
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.14,
         "quant_score_pct": -0.017,
-        "event_overlay_pct": 0.218,
-        "final_score_pct": 0.201,
-        "sentiment_index": 30.7,
-        "fresh_event_count": 106,
+        "event_overlay_pct": 0.224,
+        "final_score_pct": 0.207,
+        "sentiment_index": 32.5,
+        "fresh_event_count": 107,
         "pre_5d_ret_pct": 0.2,
         "pos_60d_pct": 81.6,
         "crowded_5d": false,
@@ -629,9 +629,9 @@
             "contrib_pct": 0.05
           }
         ],
-        "lead_event": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元，惠及超2.8亿人次",
+        "lead_event": "特朗普计划周三签署农业法案，允许更高乙醇含量汽油全年销售，更新农业补贴并为农户兜底，十年支出近1.4万亿美元。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TdVlmTVBlc0xxaGhrOXBNNUJtdVpoSEpoNHRfaW5pejAxVk81OUp3NjhzVkVnR1NtV3VJNGhVcXA1RnkycHdtN0pEUVNxd1NHMnpoTXFGN3Y0WXFDSm40NnFpcUdxa1h3TU5LelV3OA?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1545786.d.html",
         "sw_sectors": [
           "食品饮料",
           "家用电器",
@@ -716,10 +716,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.091,
-        "event_overlay_pct": 0.136,
-        "final_score_pct": 0.045,
-        "sentiment_index": 4.9,
-        "fresh_event_count": 170,
+        "event_overlay_pct": 0.148,
+        "final_score_pct": 0.058,
+        "sentiment_index": 8.9,
+        "fresh_event_count": 174,
         "pre_5d_ret_pct": -2.91,
         "pos_60d_pct": 8.9,
         "crowded_5d": false,
@@ -775,10 +775,10 @@
         "c2c_excess_pct": -0.0,
         "fwd3_excess_pct": -0.26,
         "quant_score_pct": -0.016,
-        "event_overlay_pct": -0.124,
-        "final_score_pct": -0.14,
-        "sentiment_index": -1.4,
-        "fresh_event_count": 191,
+        "event_overlay_pct": -0.116,
+        "final_score_pct": -0.132,
+        "sentiment_index": 1.2,
+        "fresh_event_count": 193,
         "pre_5d_ret_pct": -1.36,
         "pos_60d_pct": 18.8,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.189,
-        "final_score_pct": 0.531,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 409,
+        "event_overlay_pct": 0.196,
+        "final_score_pct": 0.538,
+        "sentiment_index": 23.6,
+        "fresh_event_count": 411,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
         "crowded_5d": false,
@@ -952,18 +952,18 @@
         "c2c_excess_pct": -0.0,
         "fwd3_excess_pct": 0.01,
         "quant_score_pct": 0.067,
-        "event_overlay_pct": 0.15,
-        "final_score_pct": 0.217,
-        "sentiment_index": 9.5,
-        "fresh_event_count": 177,
+        "event_overlay_pct": 0.155,
+        "final_score_pct": 0.221,
+        "sentiment_index": 10.8,
+        "fresh_event_count": 178,
         "pre_5d_ret_pct": 2.13,
         "pos_60d_pct": 83.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
@@ -1016,10 +1016,10 @@
         "c2c_excess_pct": -0.0,
         "fwd3_excess_pct": -0.26,
         "quant_score_pct": -0.016,
-        "event_overlay_pct": -0.124,
-        "final_score_pct": -0.14,
-        "sentiment_index": -1.4,
-        "fresh_event_count": 191,
+        "event_overlay_pct": -0.116,
+        "final_score_pct": -0.132,
+        "sentiment_index": 1.2,
+        "fresh_event_count": 193,
         "pre_5d_ret_pct": -1.36,
         "pos_60d_pct": 18.8,
         "crowded_5d": false,
@@ -1076,10 +1076,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.091,
-        "event_overlay_pct": 0.136,
-        "final_score_pct": 0.045,
-        "sentiment_index": 4.9,
-        "fresh_event_count": 170,
+        "event_overlay_pct": 0.148,
+        "final_score_pct": 0.058,
+        "sentiment_index": 8.9,
+        "fresh_event_count": 174,
         "pre_5d_ret_pct": -2.91,
         "pos_60d_pct": 8.9,
         "crowded_5d": false,
@@ -1137,10 +1137,10 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.189,
-        "final_score_pct": 0.531,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 409,
+        "event_overlay_pct": 0.196,
+        "final_score_pct": 0.538,
+        "sentiment_index": 23.6,
+        "fresh_event_count": 411,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
         "crowded_5d": false,
@@ -1196,18 +1196,18 @@
         "c2c_excess_pct": -0.0,
         "fwd3_excess_pct": 0.01,
         "quant_score_pct": 0.067,
-        "event_overlay_pct": 0.15,
-        "final_score_pct": 0.217,
-        "sentiment_index": 9.5,
-        "fresh_event_count": 177,
+        "event_overlay_pct": 0.155,
+        "final_score_pct": 0.221,
+        "sentiment_index": 10.8,
+        "fresh_event_count": 178,
         "pre_5d_ret_pct": 2.13,
         "pos_60d_pct": 83.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
@@ -1316,9 +1316,9 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.177,
-        "final_score_pct": 0.519,
-        "sentiment_index": 17.7,
+        "event_overlay_pct": 0.17,
+        "final_score_pct": 0.512,
+        "sentiment_index": 15.5,
         "fresh_event_count": 172,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
@@ -1428,10 +1428,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.28,
         "quant_score_pct": 0.051,
-        "event_overlay_pct": 0.273,
-        "final_score_pct": 0.324,
-        "sentiment_index": 47.9,
-        "fresh_event_count": 154,
+        "event_overlay_pct": 0.275,
+        "final_score_pct": 0.326,
+        "sentiment_index": 48.5,
+        "fresh_event_count": 155,
         "pre_5d_ret_pct": -1.72,
         "pos_60d_pct": 34.7,
         "crowded_5d": false,
@@ -1638,6 +1638,62 @@
         "rank": 6
       },
       {
+        "id": "建筑装饰",
+        "icon": "📊",
+        "name": "建筑装饰",
+        "plain": "基建ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516970.SH",
+        "etf_name": "基建ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.04,
+        "o2c_excess_pct": -0.04,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.16,
+        "quant_score_pct": -0.056,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.242,
+        "sentiment_index": 55.6,
+        "fresh_event_count": 19,
+        "pre_5d_ret_pct": -1.92,
+        "pos_60d_pct": 23.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": -0.095
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.6,
+            "contrib_pct": 0.038
+          }
+        ],
+        "lead_event": "国家发改委民营局向民营企业公开推介第五批46个投资项目，涉及水利、铁路、仓储物流等基础设施及制造业、服务业。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7458782.d.html",
+        "sw_sectors": [
+          "建筑装饰"
+        ],
+        "rank": 7
+      },
+      {
         "id": "机械设备",
         "icon": "📊",
         "name": "机械设备",
@@ -1690,62 +1746,6 @@
         "lead_url": "https://api3.cls.cn/share/article/2570636?os=web&sv=7.7.5",
         "sw_sectors": [
           "机械设备"
-        ],
-        "rank": 7
-      },
-      {
-        "id": "建筑装饰",
-        "icon": "📊",
-        "name": "建筑装饰",
-        "plain": "基建ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516970.SH",
-        "etf_name": "基建ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": -0.04,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.16,
-        "quant_score_pct": -0.056,
-        "event_overlay_pct": 0.269,
-        "final_score_pct": 0.214,
-        "sentiment_index": 46.7,
-        "fresh_event_count": 18,
-        "pre_5d_ret_pct": -1.92,
-        "pos_60d_pct": 23.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": -0.095
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.6,
-            "contrib_pct": 0.038
-          }
-        ],
-        "lead_event": "国家发改委民营局向民营企业公开推介第五批46个投资项目，涉及水利、铁路、仓储物流等基础设施及制造业、服务业。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7458782.d.html",
-        "sw_sectors": [
-          "建筑装饰"
         ],
         "rank": 8
       },
@@ -1862,6 +1862,174 @@
         "rank": 10
       },
       {
+        "id": "基础化工",
+        "icon": "📊",
+        "name": "基础化工",
+        "plain": "化工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159870.SZ",
+        "etf_name": "化工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.1,
+        "o2c_excess_pct": -0.01,
+        "c2c_excess_pct": -0.11,
+        "fwd3_excess_pct": -0.26,
+        "quant_score_pct": -0.064,
+        "event_overlay_pct": 0.224,
+        "final_score_pct": 0.16,
+        "sentiment_index": 32.5,
+        "fresh_event_count": 45,
+        "pre_5d_ret_pct": -1.06,
+        "pos_60d_pct": 24.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -3.51,
+            "contrib_pct": 0.107
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": -0.06
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.6,
+            "contrib_pct": 0.054
+          }
+        ],
+        "lead_event": "特朗普称将降低肥料成本、在美国生产肥料，扩大农民信贷至贷款上限100%，并在美国农业部设海鲜办公室。",
+        "lead_polarity": "positive",
+        "lead_url": "https://wallstreetcn.com/livenews/3220020",
+        "sw_sectors": [
+          "基础化工"
+        ],
+        "rank": 11
+      },
+      {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.27,
+        "o2c_excess_pct": 0.04,
+        "c2c_excess_pct": -0.22,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.102,
+        "event_overlay_pct": 0.255,
+        "final_score_pct": 0.152,
+        "sentiment_index": 42.1,
+        "fresh_event_count": 20,
+        "pre_5d_ret_pct": -0.28,
+        "pos_60d_pct": 59.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": -0.188
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.19,
+            "contrib_pct": 0.051
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.6,
+            "contrib_pct": 0.037
+          }
+        ],
+        "lead_event": "特朗普计划周三签署农业法案，允许更高乙醇含量汽油全年销售，更新农业补贴并为农户兜底，十年支出近1.4万亿美元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1545786.d.html",
+        "sw_sectors": [
+          "农林牧渔"
+        ],
+        "rank": 12
+      },
+      {
+        "id": "公用事业",
+        "icon": "📊",
+        "name": "公用事业",
+        "plain": "公用事业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "560190.SH",
+        "etf_name": "公用事业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.16,
+        "o2c_excess_pct": -0.01,
+        "c2c_excess_pct": -0.18,
+        "fwd3_excess_pct": -0.05,
+        "quant_score_pct": -0.075,
+        "event_overlay_pct": 0.202,
+        "final_score_pct": 0.127,
+        "sentiment_index": 25.6,
+        "fresh_event_count": 36,
+        "pre_5d_ret_pct": -1.28,
+        "pos_60d_pct": 13.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": -0.13
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -3.51,
+            "contrib_pct": -0.061
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.34,
+            "contrib_pct": 0.053
+          }
+        ],
+        "lead_event": "国家发改委民营局向民营企业公开推介第五批46个投资项目，涉及水利、铁路、仓储物流等基础设施及制造业、服务业。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7458782.d.html",
+        "sw_sectors": [
+          "公用事业"
+        ],
+        "rank": 13
+      },
+      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -1915,7 +2083,7 @@
         "sw_sectors": [
           "社会服务"
         ],
-        "rank": 11
+        "rank": 14
       },
       {
         "id": "纺织服饰",
@@ -1971,119 +2139,7 @@
         "sw_sectors": [
           "纺织服饰"
         ],
-        "rank": 12
-      },
-      {
-        "id": "公用事业",
-        "icon": "📊",
-        "name": "公用事业",
-        "plain": "公用事业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "560190.SH",
-        "etf_name": "公用事业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.16,
-        "o2c_excess_pct": -0.01,
-        "c2c_excess_pct": -0.18,
-        "fwd3_excess_pct": -0.05,
-        "quant_score_pct": -0.075,
-        "event_overlay_pct": 0.187,
-        "final_score_pct": 0.112,
-        "sentiment_index": 20.9,
-        "fresh_event_count": 35,
-        "pre_5d_ret_pct": -1.28,
-        "pos_60d_pct": 13.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": -0.13
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -3.51,
-            "contrib_pct": -0.061
-          },
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 0.34,
-            "contrib_pct": 0.053
-          }
-        ],
-        "lead_event": "国家发改委民营局向民营企业公开推介第五批46个投资项目，涉及水利、铁路、仓储物流等基础设施及制造业、服务业。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7458782.d.html",
-        "sw_sectors": [
-          "公用事业"
-        ],
-        "rank": 13
-      },
-      {
-        "id": "基础化工",
-        "icon": "📊",
-        "name": "基础化工",
-        "plain": "化工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159870.SZ",
-        "etf_name": "化工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.1,
-        "o2c_excess_pct": -0.01,
-        "c2c_excess_pct": -0.11,
-        "fwd3_excess_pct": -0.26,
-        "quant_score_pct": -0.064,
-        "event_overlay_pct": 0.175,
-        "final_score_pct": 0.111,
-        "sentiment_index": 19.4,
-        "fresh_event_count": 43,
-        "pre_5d_ret_pct": -1.06,
-        "pos_60d_pct": 24.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.107
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": -0.06
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.6,
-            "contrib_pct": 0.054
-          }
-        ],
-        "lead_event": "美国参议院通过关键农业法案，生物燃料获提振，但高比例乙醇汽油销售仍存障碍。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-farmers-biofuels-win-doesn-t-mean-fight-is-over",
-        "sw_sectors": [
-          "基础化工"
-        ],
-        "rank": 14
+        "rank": 15
       },
       {
         "id": "非银金融",
@@ -2138,62 +2194,6 @@
         "lead_url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
         "sw_sectors": [
           "非银金融"
-        ],
-        "rank": 15
-      },
-      {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.27,
-        "o2c_excess_pct": 0.04,
-        "c2c_excess_pct": -0.22,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.102,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.094,
-        "sentiment_index": 29.1,
-        "fresh_event_count": 19,
-        "pre_5d_ret_pct": -0.28,
-        "pos_60d_pct": 59.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": -0.188
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.19,
-            "contrib_pct": 0.051
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.6,
-            "contrib_pct": 0.037
-          }
-        ],
-        "lead_event": "特朗普计划周三签署农业法案，允许更高乙醇含量汽油全年销售，更新农业补贴并为农户兜底，十年支出近1.4万亿美元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1545786.d.html",
-        "sw_sectors": [
-          "农林牧渔"
         ],
         "rank": 16
       },
@@ -2436,19 +2436,19 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.49,
         "quant_score_pct": -0.091,
-        "event_overlay_pct": -0.027,
-        "final_score_pct": -0.118,
-        "sentiment_index": -8.8,
-        "fresh_event_count": 42,
+        "event_overlay_pct": 0.051,
+        "final_score_pct": -0.04,
+        "sentiment_index": 2.6,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.91,
         "pos_60d_pct": 8.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "crude_oil",
@@ -2469,13 +2469,69 @@
             "contrib_pct": 0.04
           }
         ],
-        "lead_event": "*ST亿晶提示股价低于1元且市值低于5亿元，可能终止上市。",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225740513&stockCode=600537",
+        "lead_event": "金融管理部门、机构及地方明确2027年金融发力方向，重点支持科创、六张网、民营中小微及服务消费。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612243962679224.html",
         "sw_sectors": [
           "电力设备"
         ],
         "rank": 21
+      },
+      {
+        "id": "通信",
+        "icon": "📊",
+        "name": "通信",
+        "plain": "通信ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515880.SH",
+        "etf_name": "通信ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.13,
+        "o2c_excess_pct": 0.11,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": -0.5,
+        "quant_score_pct": 0.093,
+        "event_overlay_pct": -0.199,
+        "final_score_pct": -0.106,
+        "sentiment_index": -24.8,
+        "fresh_event_count": 51,
+        "pre_5d_ret_pct": -10.69,
+        "pos_60d_pct": 4.1,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": 0.191
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.82,
+            "contrib_pct": -0.063
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.19,
+            "contrib_pct": -0.056
+          }
+        ],
+        "lead_event": "据报道马斯克因芯片价格分歧多次要求SpaceX暂停采购英伟达芯片数周，并推进Terafab自建芯片工厂。",
+        "lead_polarity": "mixed",
+        "lead_url": "https://api3.cls.cn/share/article/2570636?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "通信"
+        ],
+        "rank": 22
       },
       {
         "id": "环保",
@@ -2530,62 +2586,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1572796.d.html",
         "sw_sectors": [
           "环保"
-        ],
-        "rank": 22
-      },
-      {
-        "id": "通信",
-        "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.13,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.24,
-        "fwd3_excess_pct": -0.5,
-        "quant_score_pct": 0.093,
-        "event_overlay_pct": -0.229,
-        "final_score_pct": -0.136,
-        "sentiment_index": -34.0,
-        "fresh_event_count": 50,
-        "pre_5d_ret_pct": -10.69,
-        "pos_60d_pct": 4.1,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": 0.191
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.82,
-            "contrib_pct": -0.063
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.19,
-            "contrib_pct": -0.056
-          }
-        ],
-        "lead_event": "据报道马斯克因芯片价格分歧多次要求SpaceX暂停采购英伟达芯片数周，并推进Terafab自建芯片工厂。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2570636?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "通信"
         ],
         "rank": 23
       },
@@ -2830,9 +2830,9 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.177,
-        "final_score_pct": 0.519,
-        "sentiment_index": 17.7,
+        "event_overlay_pct": 0.17,
+        "final_score_pct": 0.512,
+        "sentiment_index": 15.5,
         "fresh_event_count": 172,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
@@ -2942,10 +2942,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.28,
         "quant_score_pct": 0.051,
-        "event_overlay_pct": 0.273,
-        "final_score_pct": 0.324,
-        "sentiment_index": 47.9,
-        "fresh_event_count": 154,
+        "event_overlay_pct": 0.275,
+        "final_score_pct": 0.326,
+        "sentiment_index": 48.5,
+        "fresh_event_count": 155,
         "pre_5d_ret_pct": -1.72,
         "pos_60d_pct": 34.7,
         "crowded_5d": false,
@@ -3322,58 +3322,58 @@
         "rank": 24
       },
       {
-        "id": "通信",
+        "id": "环保",
         "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
+        "name": "环保",
+        "plain": "环保ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
+        "etf_symbol": "512580.SH",
+        "etf_name": "环保ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.13,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.24,
-        "fwd3_excess_pct": -0.5,
-        "quant_score_pct": 0.093,
-        "event_overlay_pct": -0.229,
-        "final_score_pct": -0.136,
-        "sentiment_index": -34.0,
-        "fresh_event_count": 50,
-        "pre_5d_ret_pct": -10.69,
-        "pos_60d_pct": 4.1,
+        "gap_excess_pct": -0.02,
+        "o2c_excess_pct": -0.05,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.35,
+        "quant_score_pct": -0.069,
+        "event_overlay_pct": -0.056,
+        "final_score_pct": -0.125,
+        "sentiment_index": -9.2,
+        "fresh_event_count": 17,
+        "pre_5d_ret_pct": -2.62,
+        "pos_60d_pct": 5.4,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
         "signal_code": "mild_bear",
         "signal_label": "🌧️ 偏弱观察",
         "signal_tone": "down",
         "drivers": [
           {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": 1.51,
+            "contrib_pct": 0.054
+          },
+          {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.13,
-            "contrib_pct": 0.191
+            "contrib_pct": -0.043
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.82,
-            "contrib_pct": -0.063
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.19,
-            "contrib_pct": -0.056
+            "contrib_pct": 0.032
           }
         ],
-        "lead_event": "据报道马斯克因芯片价格分歧多次要求SpaceX暂停采购英伟达芯片数周，并推进Terafab自建芯片工厂。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2570636?os=web&sv=7.7.5",
+        "lead_event": "艾布鲁连续三日跌幅偏离值累超30%，公司因涉嫌信息披露违法违规被证监会立案，调查尚在进行。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1572796.d.html",
         "sw_sectors": [
-          "通信"
+          "环保"
         ],
         "rank": 23
       }
@@ -3450,9 +3450,9 @@
         "c2c_excess_pct": 0.46,
         "fwd3_excess_pct": 1.04,
         "quant_score_pct": 0.342,
-        "event_overlay_pct": 0.177,
-        "final_score_pct": 0.519,
-        "sentiment_index": 17.7,
+        "event_overlay_pct": 0.17,
+        "final_score_pct": 0.512,
+        "sentiment_index": 15.5,
         "fresh_event_count": 172,
         "pre_5d_ret_pct": -7.6,
         "pos_60d_pct": 5.0,
@@ -3662,6 +3662,62 @@
     ],
     "divergences": [
       {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.27,
+        "o2c_excess_pct": 0.04,
+        "c2c_excess_pct": -0.22,
+        "fwd3_excess_pct": -0.39,
+        "quant_score_pct": -0.102,
+        "event_overlay_pct": 0.255,
+        "final_score_pct": 0.152,
+        "sentiment_index": 42.1,
+        "fresh_event_count": 20,
+        "pre_5d_ret_pct": -0.28,
+        "pos_60d_pct": 59.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.13,
+            "contrib_pct": -0.188
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.19,
+            "contrib_pct": 0.051
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.6,
+            "contrib_pct": 0.037
+          }
+        ],
+        "lead_event": "特朗普计划周三签署农业法案，允许更高乙醇含量汽油全年销售，更新农业补贴并为农户兜底，十年支出近1.4万亿美元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1545786.d.html",
+        "sw_sectors": [
+          "农林牧渔"
+        ],
+        "rank": 12
+      },
+      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -3715,63 +3771,7 @@
         "sw_sectors": [
           "社会服务"
         ],
-        "rank": 11
-      },
-      {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.27,
-        "o2c_excess_pct": 0.04,
-        "c2c_excess_pct": -0.22,
-        "fwd3_excess_pct": -0.39,
-        "quant_score_pct": -0.102,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.094,
-        "sentiment_index": 29.1,
-        "fresh_event_count": 19,
-        "pre_5d_ret_pct": -0.28,
-        "pos_60d_pct": 59.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.13,
-            "contrib_pct": -0.188
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.19,
-            "contrib_pct": 0.051
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.6,
-            "contrib_pct": 0.037
-          }
-        ],
-        "lead_event": "特朗普计划周三签署农业法案，允许更高乙醇含量汽油全年销售，更新农业补贴并为农户兜底，十年支出近1.4万亿美元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1545786.d.html",
-        "sw_sectors": [
-          "农林牧渔"
-        ],
-        "rank": 16
+        "rank": 14
       }
     ]
   },
