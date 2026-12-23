@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-23T08:42:31+08:00",
-  "as_of_utc8": "2026-12-23T08:39:16+08:00",
+  "generated_at": "2026-12-23T08:52:04+08:00",
+  "as_of_utc8": "2026-12-23T08:50:03+08:00",
   "target_trade_date": "2026-12-23",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12708.3,
     "change_pct": 0.25,
     "trade_date": "2026-12-23",
-    "as_of": "2026-12-23T08:33:48+08:00"
+    "as_of": "2026-12-23T08:49:19+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": -1.0,
         "quant_pred_pct": -1.06,
         "event_overlay_pct": 0.06,
-        "prob_up_pct": 20.3,
+        "prob_up_pct": 20.4,
         "direction": "down",
         "dir_zh": "偏跌",
         "confidence": "high",
         "range_low_pct": -2.2,
-        "range_high_pct": 0.2
+        "range_high_pct": 0.21
       },
       "o2c": {
         "pred_pct": -0.83,
@@ -89,12 +89,12 @@
           "pred_pct": -1.0,
           "quant_pred_pct": -1.06,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 20.3,
+          "prob_up_pct": 20.4,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -2.2,
-          "range_high_pct": 0.2
+          "range_high_pct": 0.21
         },
         "o2c": {
           "pred_pct": -0.83,
@@ -143,7 +143,7 @@
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -1.52,
-          "range_high_pct": 0.48
+          "range_high_pct": 0.49
         },
         "o2c": {
           "pred_pct": -0.38,
@@ -236,7 +236,7 @@
           "pred_pct": -0.6,
           "quant_pred_pct": -0.67,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 39.3,
+          "prob_up_pct": 39.4,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
@@ -285,12 +285,12 @@
           "pred_pct": -1.54,
           "quant_pred_pct": -1.6,
           "event_overlay_pct": 0.06,
-          "prob_up_pct": 32.8,
+          "prob_up_pct": 32.9,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -5.0,
-          "range_high_pct": 1.92
+          "range_high_pct": 1.93
         },
         "o2c": {
           "pred_pct": -1.33,
@@ -368,8 +368,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 24.5,
-        "contrib_pct": 0.061
+        "raw_pct": 25.2,
+        "contrib_pct": 0.063
       },
       {
         "key": "cn_mom_1d",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.003
       }
     ],
-    "macro_sentiment_index": 24.5
+    "macro_sentiment_index": 25.2
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -475,10 +475,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": -0.11,
         "quant_score_pct": 0.044,
-        "event_overlay_pct": 0.097,
-        "final_score_pct": 0.141,
-        "sentiment_index": -7.2,
-        "fresh_event_count": 177,
+        "event_overlay_pct": 0.09,
+        "final_score_pct": 0.134,
+        "sentiment_index": -9.3,
+        "fresh_event_count": 179,
         "pre_5d_ret_pct": -0.23,
         "pos_60d_pct": 21.0,
         "crowded_5d": false,
@@ -521,6 +521,65 @@
         "rank": 2
       },
       {
+        "id": "cn_tech_ai",
+        "icon": "💻",
+        "name": "硬科技与 AI 算力",
+        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.66,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": -0.44,
+        "fwd3_excess_pct": 0.1,
+        "quant_score_pct": -0.104,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": 0.117,
+        "sentiment_index": 31.5,
+        "fresh_event_count": 526,
+        "pre_5d_ret_pct": -3.99,
+        "pos_60d_pct": 11.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.055
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": -0.054
+          }
+        ],
+        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
+        "sw_sectors": [
+          "电子",
+          "通信",
+          "计算机",
+          "传媒"
+        ],
+        "rank": 3
+      },
+      {
         "id": "cn_consumer_domestic",
         "icon": "🛍️",
         "name": "内需消费与出行",
@@ -537,8 +596,8 @@
         "quant_score_pct": 0.238,
         "event_overlay_pct": -0.132,
         "final_score_pct": 0.106,
-        "sentiment_index": -3.8,
-        "fresh_event_count": 147,
+        "sentiment_index": -3.7,
+        "fresh_event_count": 149,
         "pre_5d_ret_pct": -0.77,
         "pos_60d_pct": 85.5,
         "crowded_5d": false,
@@ -581,65 +640,6 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 3
-      },
-      {
-        "id": "cn_tech_ai",
-        "icon": "💻",
-        "name": "硬科技与 AI 算力",
-        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.66,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": -0.44,
-        "fwd3_excess_pct": 0.1,
-        "quant_score_pct": -0.104,
-        "event_overlay_pct": 0.209,
-        "final_score_pct": 0.105,
-        "sentiment_index": 27.8,
-        "fresh_event_count": 520,
-        "pre_5d_ret_pct": -3.99,
-        "pos_60d_pct": 11.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.01,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.055
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": -0.054
-          }
-        ],
-        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
-        "sw_sectors": [
-          "电子",
-          "通信",
-          "计算机",
-          "传媒"
-        ],
         "rank": 4
       },
       {
@@ -657,10 +657,10 @@
         "c2c_excess_pct": -0.24,
         "fwd3_excess_pct": -0.43,
         "quant_score_pct": -0.172,
-        "event_overlay_pct": 0.23,
-        "final_score_pct": 0.058,
-        "sentiment_index": 34.3,
-        "fresh_event_count": 201,
+        "event_overlay_pct": 0.229,
+        "final_score_pct": 0.057,
+        "sentiment_index": 34.1,
+        "fresh_event_count": 204,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -716,10 +716,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.16,
         "quant_score_pct": -0.241,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.05,
-        "sentiment_index": 53.7,
-        "fresh_event_count": 97,
+        "event_overlay_pct": 0.289,
+        "final_score_pct": 0.048,
+        "sentiment_index": 52.9,
+        "fresh_event_count": 99,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 18.1,
         "crowded_5d": false,
@@ -773,10 +773,10 @@
         "c2c_excess_pct": 0.23,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.125,
-        "event_overlay_pct": -0.134,
-        "final_score_pct": -0.009,
-        "sentiment_index": -4.4,
-        "fresh_event_count": 201,
+        "event_overlay_pct": -0.135,
+        "final_score_pct": -0.01,
+        "sentiment_index": -4.6,
+        "fresh_event_count": 206,
         "pre_5d_ret_pct": 0.78,
         "pos_60d_pct": 70.2,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -893,10 +893,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": -0.11,
         "quant_score_pct": 0.044,
-        "event_overlay_pct": 0.097,
-        "final_score_pct": 0.141,
-        "sentiment_index": -7.2,
-        "fresh_event_count": 177,
+        "event_overlay_pct": 0.09,
+        "final_score_pct": 0.134,
+        "sentiment_index": -9.3,
+        "fresh_event_count": 179,
         "pre_5d_ret_pct": -0.23,
         "pos_60d_pct": 21.0,
         "crowded_5d": false,
@@ -939,65 +939,61 @@
         "rank": 2
       },
       {
-        "id": "cn_consumer_domestic",
-        "icon": "🛍️",
-        "name": "内需消费与出行",
-        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
+        "id": "cn_tech_ai",
+        "icon": "💻",
+        "name": "硬科技与 AI 算力",
+        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.16,
-        "o2c_excess_pct": 0.19,
-        "c2c_excess_pct": 0.35,
-        "fwd3_excess_pct": 0.57,
-        "quant_score_pct": 0.238,
-        "event_overlay_pct": -0.132,
-        "final_score_pct": 0.106,
-        "sentiment_index": -3.8,
-        "fresh_event_count": 147,
-        "pre_5d_ret_pct": -0.77,
-        "pos_60d_pct": 85.5,
+        "gap_excess_pct": -0.66,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": -0.44,
+        "fwd3_excess_pct": 0.1,
+        "quant_score_pct": -0.104,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": 0.117,
+        "sentiment_index": 31.5,
+        "fresh_event_count": 526,
+        "pre_5d_ret_pct": -3.99,
+        "pos_60d_pct": 11.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
         "signal_code": "mild_bull",
         "signal_label": "🌤️ 温和占优",
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.076
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -3.51,
-            "contrib_pct": 0.043
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": -0.055
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": -0.51,
-            "contrib_pct": -0.04
+            "contrib_pct": 0.055
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": -0.054
           }
         ],
-        "lead_event": "中国进出口银行1—11月发放外贸领域贷款1.2万亿元，近40%投向稳外贸主体和产业链领域。",
+        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
         "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxu2535956.d.html",
+        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
         "sw_sectors": [
-          "食品饮料",
-          "家用电器",
-          "商贸零售",
-          "社会服务",
-          "农林牧渔",
-          "美容护理",
-          "轻工制造",
-          "纺织服饰"
+          "电子",
+          "通信",
+          "计算机",
+          "传媒"
         ],
         "rank": 3
       }
@@ -1018,10 +1014,10 @@
         "c2c_excess_pct": 0.23,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.125,
-        "event_overlay_pct": -0.134,
-        "final_score_pct": -0.009,
-        "sentiment_index": -4.4,
-        "fresh_event_count": 201,
+        "event_overlay_pct": -0.135,
+        "final_score_pct": -0.01,
+        "sentiment_index": -4.6,
+        "fresh_event_count": 206,
         "pre_5d_ret_pct": 0.78,
         "pos_60d_pct": 70.2,
         "crowded_5d": false,
@@ -1080,10 +1076,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.16,
         "quant_score_pct": -0.241,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.05,
-        "sentiment_index": 53.7,
-        "fresh_event_count": 97,
+        "event_overlay_pct": 0.289,
+        "final_score_pct": 0.048,
+        "sentiment_index": 52.9,
+        "fresh_event_count": 99,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 18.1,
         "crowded_5d": false,
@@ -1139,10 +1135,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1195,10 +1191,10 @@
         "c2c_excess_pct": -0.44,
         "fwd3_excess_pct": 0.1,
         "quant_score_pct": -0.104,
-        "event_overlay_pct": 0.209,
-        "final_score_pct": 0.105,
-        "sentiment_index": 27.8,
-        "fresh_event_count": 520,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": 0.117,
+        "sentiment_index": 31.5,
+        "fresh_event_count": 526,
         "pre_5d_ret_pct": -3.99,
         "pos_60d_pct": 11.3,
         "crowded_5d": false,
@@ -1237,7 +1233,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 4
+        "rank": 3
       },
       {
         "id": "cn_consumer_domestic",
@@ -1256,8 +1252,8 @@
         "quant_score_pct": 0.238,
         "event_overlay_pct": -0.132,
         "final_score_pct": 0.106,
-        "sentiment_index": -3.8,
-        "fresh_event_count": 147,
+        "sentiment_index": -3.7,
+        "fresh_event_count": 149,
         "pre_5d_ret_pct": -0.77,
         "pos_60d_pct": 85.5,
         "crowded_5d": false,
@@ -1300,7 +1296,7 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 3
+        "rank": 4
       }
     ],
     "sw_sectors": [
@@ -1319,10 +1315,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1375,10 +1371,10 @@
         "c2c_excess_pct": 0.0,
         "fwd3_excess_pct": 0.77,
         "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.286,
-        "final_score_pct": 0.378,
-        "sentiment_index": 51.8,
-        "fresh_event_count": 226,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.391,
+        "sentiment_index": 55.7,
+        "fresh_event_count": 229,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 41.0,
         "crowded_5d": false,
@@ -1431,10 +1427,10 @@
         "c2c_excess_pct": 0.19,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.111,
-        "event_overlay_pct": 0.247,
-        "final_score_pct": 0.358,
-        "sentiment_index": 39.7,
-        "fresh_event_count": 49,
+        "event_overlay_pct": 0.25,
+        "final_score_pct": 0.361,
+        "sentiment_index": 40.7,
+        "fresh_event_count": 50,
         "pre_5d_ret_pct": -1.87,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -1487,10 +1483,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.4,
         "quant_score_pct": 0.034,
-        "event_overlay_pct": 0.296,
-        "final_score_pct": 0.33,
-        "sentiment_index": 54.9,
-        "fresh_event_count": 68,
+        "event_overlay_pct": 0.289,
+        "final_score_pct": 0.323,
+        "sentiment_index": 52.9,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": 0.19,
         "pos_60d_pct": 81.9,
         "crowded_5d": false,
@@ -1602,7 +1598,7 @@
         "event_overlay_pct": 0.076,
         "final_score_pct": 0.28,
         "sentiment_index": 7.4,
-        "fresh_event_count": 20,
+        "fresh_event_count": 21,
         "pre_5d_ret_pct": 0.13,
         "pos_60d_pct": 32.0,
         "crowded_5d": false,
@@ -1697,6 +1693,62 @@
         "rank": 7
       },
       {
+        "id": "建筑装饰",
+        "icon": "📊",
+        "name": "建筑装饰",
+        "plain": "基建ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516970.SH",
+        "etf_name": "基建ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.13,
+        "o2c_excess_pct": -0.13,
+        "c2c_excess_pct": -0.0,
+        "fwd3_excess_pct": 0.0,
+        "quant_score_pct": -0.041,
+        "event_overlay_pct": 0.277,
+        "final_score_pct": 0.236,
+        "sentiment_index": 49.1,
+        "fresh_event_count": 27,
+        "pre_5d_ret_pct": -1.7,
+        "pos_60d_pct": 31.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.45,
+            "contrib_pct": -0.041
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.038
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": -0.031
+          }
+        ],
+        "lead_event": "国家发改委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。",
+        "lead_polarity": "positive",
+        "lead_url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410729.html",
+        "sw_sectors": [
+          "建筑装饰"
+        ],
+        "rank": 8
+      },
+      {
         "id": "家用电器",
         "icon": "📊",
         "name": "家用电器",
@@ -1750,7 +1802,7 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "食品饮料",
@@ -1806,62 +1858,6 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 9
-      },
-      {
-        "id": "建筑装饰",
-        "icon": "📊",
-        "name": "建筑装饰",
-        "plain": "基建ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516970.SH",
-        "etf_name": "基建ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.13,
-        "o2c_excess_pct": -0.13,
-        "c2c_excess_pct": -0.0,
-        "fwd3_excess_pct": 0.0,
-        "quant_score_pct": -0.041,
-        "event_overlay_pct": 0.241,
-        "final_score_pct": 0.2,
-        "sentiment_index": 45.1,
-        "fresh_event_count": 26,
-        "pre_5d_ret_pct": -1.7,
-        "pos_60d_pct": 31.5,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.45,
-            "contrib_pct": -0.041
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.038
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": -0.031
-          }
-        ],
-        "lead_event": "国家发改委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。",
-        "lead_polarity": "positive",
-        "lead_url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410729.html",
-        "sw_sectors": [
-          "建筑装饰"
-        ],
         "rank": 10
       },
       {
@@ -1882,7 +1878,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.152,
         "sentiment_index": 58.0,
-        "fresh_event_count": 44,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": 0.73,
         "pos_60d_pct": 28.2,
         "crowded_5d": false,
@@ -1921,62 +1917,6 @@
         "rank": 11
       },
       {
-        "id": "基础化工",
-        "icon": "📊",
-        "name": "基础化工",
-        "plain": "化工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159870.SZ",
-        "etf_name": "化工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.07,
-        "c2c_excess_pct": -0.01,
-        "fwd3_excess_pct": -0.35,
-        "quant_score_pct": -0.05,
-        "event_overlay_pct": 0.186,
-        "final_score_pct": 0.136,
-        "sentiment_index": 20.7,
-        "fresh_event_count": 38,
-        "pre_5d_ret_pct": -0.6,
-        "pos_60d_pct": 28.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": -0.088
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.59,
-            "contrib_pct": 0.052
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.45,
-            "contrib_pct": 0.021
-          }
-        ],
-        "lead_event": "国际原油持续走高，WTI原油突破83美元/桶，布伦特原油突破90美元/桶，美布两油均涨超1.5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3219159",
-        "sw_sectors": [
-          "基础化工"
-        ],
-        "rank": 12
-      },
-      {
         "id": "电力设备",
         "icon": "📊",
         "name": "电力设备",
@@ -1993,8 +1933,8 @@
         "quant_score_pct": -0.172,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.128,
-        "sentiment_index": 63.6,
-        "fresh_event_count": 75,
+        "sentiment_index": 63.8,
+        "fresh_event_count": 76,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -2029,6 +1969,62 @@
         "lead_url": "https://wallstreetcn.com/livenews/3218989",
         "sw_sectors": [
           "电力设备"
+        ],
+        "rank": 12
+      },
+      {
+        "id": "基础化工",
+        "icon": "📊",
+        "name": "基础化工",
+        "plain": "化工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159870.SZ",
+        "etf_name": "化工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.07,
+        "c2c_excess_pct": -0.01,
+        "fwd3_excess_pct": -0.35,
+        "quant_score_pct": -0.05,
+        "event_overlay_pct": 0.142,
+        "final_score_pct": 0.092,
+        "sentiment_index": 12.3,
+        "fresh_event_count": 39,
+        "pre_5d_ret_pct": -0.6,
+        "pos_60d_pct": 28.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": -0.088
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.59,
+            "contrib_pct": 0.052
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.45,
+            "contrib_pct": 0.021
+          }
+        ],
+        "lead_event": "国际原油持续走高，WTI原油突破83美元/桶，布伦特原油突破90美元/桶，美布两油均涨超1.5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://wallstreetcn.com/livenews/3219159",
+        "sw_sectors": [
+          "基础化工"
         ],
         "rank": 13
       },
@@ -2089,6 +2085,62 @@
         "rank": 14
       },
       {
+        "id": "电子",
+        "icon": "📊",
+        "name": "电子",
+        "plain": "电子ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.66,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": -0.44,
+        "fwd3_excess_pct": 0.1,
+        "quant_score_pct": -0.104,
+        "event_overlay_pct": 0.172,
+        "final_score_pct": 0.067,
+        "sentiment_index": 16.1,
+        "fresh_event_count": 208,
+        "pre_5d_ret_pct": -3.99,
+        "pos_60d_pct": 11.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.055
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": -0.054
+          }
+        ],
+        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
+        "sw_sectors": [
+          "电子"
+        ],
+        "rank": 15
+      },
+      {
         "id": "非银金融",
         "icon": "📊",
         "name": "非银金融",
@@ -2141,62 +2193,6 @@
         "lead_url": "https://wallstreetcn.com/livenews/3219219",
         "sw_sectors": [
           "非银金融"
-        ],
-        "rank": 15
-      },
-      {
-        "id": "电子",
-        "icon": "📊",
-        "name": "电子",
-        "plain": "电子ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.66,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": -0.44,
-        "fwd3_excess_pct": 0.1,
-        "quant_score_pct": -0.104,
-        "event_overlay_pct": 0.162,
-        "final_score_pct": 0.058,
-        "sentiment_index": 13.2,
-        "fresh_event_count": 207,
-        "pre_5d_ret_pct": -3.99,
-        "pos_60d_pct": 11.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.01,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.055
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": -0.054
-          }
-        ],
-        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
-        "sw_sectors": [
-          "电子"
         ],
         "rank": 16
       },
@@ -2271,10 +2267,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.16,
         "quant_score_pct": -0.241,
-        "event_overlay_pct": 0.278,
-        "final_score_pct": 0.037,
-        "sentiment_index": 49.4,
-        "fresh_event_count": 53,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 0.032,
+        "sentiment_index": 47.8,
+        "fresh_event_count": 54,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 18.1,
         "crowded_5d": false,
@@ -2327,10 +2323,10 @@
         "c2c_excess_pct": 0.34,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.176,
-        "event_overlay_pct": -0.159,
-        "final_score_pct": 0.017,
-        "sentiment_index": -12.3,
-        "fresh_event_count": 56,
+        "event_overlay_pct": -0.166,
+        "final_score_pct": 0.01,
+        "sentiment_index": -14.4,
+        "fresh_event_count": 57,
         "pre_5d_ret_pct": 1.54,
         "pos_60d_pct": 26.6,
         "crowded_5d": false,
@@ -2383,19 +2379,19 @@
         "c2c_excess_pct": 0.23,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": 0.125,
-        "event_overlay_pct": -0.2,
-        "final_score_pct": -0.076,
-        "sentiment_index": -25.1,
-        "fresh_event_count": 45,
+        "event_overlay_pct": -0.205,
+        "final_score_pct": -0.08,
+        "sentiment_index": -26.6,
+        "fresh_event_count": 47,
         "pre_5d_ret_pct": 0.78,
         "pos_60d_pct": 70.2,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "stealth_quant",
         "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
           {
             "key": "gold",
@@ -2498,7 +2494,7 @@
         "event_overlay_pct": -0.19,
         "final_score_pct": -0.145,
         "sentiment_index": -29.5,
-        "fresh_event_count": 13,
+        "fresh_event_count": 14,
         "pre_5d_ret_pct": -0.8,
         "pos_60d_pct": 89.9,
         "crowded_5d": false,
@@ -2537,6 +2533,62 @@
         "rank": 22
       },
       {
+        "id": "通信",
+        "icon": "📊",
+        "name": "通信",
+        "plain": "通信ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515880.SH",
+        "etf_name": "通信ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -1.16,
+        "o2c_excess_pct": 0.23,
+        "c2c_excess_pct": -0.88,
+        "fwd3_excess_pct": -2.24,
+        "quant_score_pct": -0.438,
+        "event_overlay_pct": 0.27,
+        "final_score_pct": -0.168,
+        "sentiment_index": 46.8,
+        "fresh_event_count": 68,
+        "pre_5d_ret_pct": -3.91,
+        "pos_60d_pct": 9.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.063
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": -0.047
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": 0.046
+          }
+        ],
+        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
+        "sw_sectors": [
+          "通信"
+        ],
+        "rank": 23
+      },
+      {
         "id": "房地产",
         "icon": "📊",
         "name": "房地产",
@@ -2551,9 +2603,9 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.071,
-        "event_overlay_pct": -0.255,
+        "event_overlay_pct": -0.256,
         "final_score_pct": -0.185,
-        "sentiment_index": -42.3,
+        "sentiment_index": -42.4,
         "fresh_event_count": 36,
         "pre_5d_ret_pct": -2.79,
         "pos_60d_pct": 19.6,
@@ -2590,62 +2642,6 @@
         "sw_sectors": [
           "房地产"
         ],
-        "rank": 23
-      },
-      {
-        "id": "通信",
-        "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -1.16,
-        "o2c_excess_pct": 0.23,
-        "c2c_excess_pct": -0.88,
-        "fwd3_excess_pct": -2.24,
-        "quant_score_pct": -0.438,
-        "event_overlay_pct": 0.244,
-        "final_score_pct": -0.194,
-        "sentiment_index": 38.8,
-        "fresh_event_count": 67,
-        "pre_5d_ret_pct": -3.91,
-        "pos_60d_pct": 9.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.063
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.01,
-            "contrib_pct": -0.047
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": 0.046
-          }
-        ],
-        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
-        "sw_sectors": [
-          "通信"
-        ],
         "rank": 24
       },
       {
@@ -2665,8 +2661,8 @@
         "quant_score_pct": 0.093,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.207,
-        "sentiment_index": -57.6,
-        "fresh_event_count": 41,
+        "sentiment_index": -61.1,
+        "fresh_event_count": 43,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 87.7,
         "crowded_5d": false,
@@ -2833,10 +2829,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -2889,10 +2885,10 @@
         "c2c_excess_pct": 0.0,
         "fwd3_excess_pct": 0.77,
         "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.286,
-        "final_score_pct": 0.378,
-        "sentiment_index": 51.8,
-        "fresh_event_count": 226,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.391,
+        "sentiment_index": 55.7,
+        "fresh_event_count": 229,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 41.0,
         "crowded_5d": false,
@@ -2945,10 +2941,10 @@
         "c2c_excess_pct": 0.19,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.111,
-        "event_overlay_pct": 0.247,
-        "final_score_pct": 0.358,
-        "sentiment_index": 39.7,
-        "fresh_event_count": 49,
+        "event_overlay_pct": 0.25,
+        "final_score_pct": 0.361,
+        "sentiment_index": 40.7,
+        "fresh_event_count": 50,
         "pre_5d_ret_pct": -1.87,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -3001,10 +2997,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.4,
         "quant_score_pct": 0.034,
-        "event_overlay_pct": 0.296,
-        "final_score_pct": 0.33,
-        "sentiment_index": 54.9,
-        "fresh_event_count": 68,
+        "event_overlay_pct": 0.289,
+        "final_score_pct": 0.323,
+        "sentiment_index": 52.9,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": 0.19,
         "pos_60d_pct": 81.9,
         "crowded_5d": false,
@@ -3229,8 +3225,8 @@
         "quant_score_pct": 0.093,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.207,
-        "sentiment_index": -57.6,
-        "fresh_event_count": 41,
+        "sentiment_index": -61.1,
+        "fresh_event_count": 43,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 87.7,
         "crowded_5d": false,
@@ -3269,62 +3265,6 @@
         "rank": 25
       },
       {
-        "id": "通信",
-        "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -1.16,
-        "o2c_excess_pct": 0.23,
-        "c2c_excess_pct": -0.88,
-        "fwd3_excess_pct": -2.24,
-        "quant_score_pct": -0.438,
-        "event_overlay_pct": 0.244,
-        "final_score_pct": -0.194,
-        "sentiment_index": 38.8,
-        "fresh_event_count": 67,
-        "pre_5d_ret_pct": -3.91,
-        "pos_60d_pct": 9.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -0.51,
-            "contrib_pct": 0.063
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.01,
-            "contrib_pct": -0.047
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": 3.07,
-            "contrib_pct": 0.046
-          }
-        ],
-        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
-        "sw_sectors": [
-          "通信"
-        ],
-        "rank": 24
-      },
-      {
         "id": "房地产",
         "icon": "📊",
         "name": "房地产",
@@ -3339,9 +3279,9 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.071,
-        "event_overlay_pct": -0.255,
+        "event_overlay_pct": -0.256,
         "final_score_pct": -0.185,
-        "sentiment_index": -42.3,
+        "sentiment_index": -42.4,
         "fresh_event_count": 36,
         "pre_5d_ret_pct": -2.79,
         "pos_60d_pct": 19.6,
@@ -3377,6 +3317,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfamzm1187911.d.html",
         "sw_sectors": [
           "房地产"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "通信",
+        "icon": "📊",
+        "name": "通信",
+        "plain": "通信ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515880.SH",
+        "etf_name": "通信ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -1.16,
+        "o2c_excess_pct": 0.23,
+        "c2c_excess_pct": -0.88,
+        "fwd3_excess_pct": -2.24,
+        "quant_score_pct": -0.438,
+        "event_overlay_pct": 0.27,
+        "final_score_pct": -0.168,
+        "sentiment_index": 46.8,
+        "fresh_event_count": 68,
+        "pre_5d_ret_pct": -3.91,
+        "pos_60d_pct": 9.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -0.51,
+            "contrib_pct": 0.063
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": -0.047
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": 3.07,
+            "contrib_pct": 0.046
+          }
+        ],
+        "lead_event": "中国移动公示2026-2027年AI超节点设备第二批集采结果，两批合计规模超380亿元，单卡均价约从57万元降至约51万元。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.eastmoney.com/a/202612233961625495.html",
+        "sw_sectors": [
+          "通信"
         ],
         "rank": 23
       }
@@ -3453,10 +3449,10 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.17,
         "quant_score_pct": 0.224,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.523,
-        "sentiment_index": 56.0,
-        "fresh_event_count": 72,
+        "event_overlay_pct": 0.291,
+        "final_score_pct": 0.515,
+        "sentiment_index": 53.4,
+        "fresh_event_count": 73,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -3512,7 +3508,7 @@
         "event_overlay_pct": 0.076,
         "final_score_pct": 0.28,
         "sentiment_index": 7.4,
-        "fresh_event_count": 20,
+        "fresh_event_count": 21,
         "pre_5d_ret_pct": 0.13,
         "pos_60d_pct": 32.0,
         "crowded_5d": false,
@@ -3565,10 +3561,10 @@
         "c2c_excess_pct": -0.88,
         "fwd3_excess_pct": -2.24,
         "quant_score_pct": -0.438,
-        "event_overlay_pct": 0.244,
-        "final_score_pct": -0.194,
-        "sentiment_index": 38.8,
-        "fresh_event_count": 67,
+        "event_overlay_pct": 0.27,
+        "final_score_pct": -0.168,
+        "sentiment_index": 46.8,
+        "fresh_event_count": 68,
         "pre_5d_ret_pct": -3.91,
         "pos_60d_pct": 9.0,
         "crowded_5d": false,
@@ -3604,7 +3600,7 @@
         "sw_sectors": [
           "通信"
         ],
-        "rank": 24
+        "rank": 23
       },
       {
         "id": "电子",
@@ -3621,10 +3617,10 @@
         "c2c_excess_pct": -0.44,
         "fwd3_excess_pct": 0.1,
         "quant_score_pct": -0.104,
-        "event_overlay_pct": 0.162,
-        "final_score_pct": 0.058,
-        "sentiment_index": 13.2,
-        "fresh_event_count": 207,
+        "event_overlay_pct": 0.172,
+        "final_score_pct": 0.067,
+        "sentiment_index": 16.1,
+        "fresh_event_count": 208,
         "pre_5d_ret_pct": -3.99,
         "pos_60d_pct": 11.3,
         "crowded_5d": false,
@@ -3660,7 +3656,7 @@
         "sw_sectors": [
           "电子"
         ],
-        "rank": 16
+        "rank": 15
       }
     ],
     "divergences": [
@@ -3679,10 +3675,10 @@
         "c2c_excess_pct": -0.44,
         "fwd3_excess_pct": 0.1,
         "quant_score_pct": -0.104,
-        "event_overlay_pct": 0.209,
-        "final_score_pct": 0.105,
-        "sentiment_index": 27.8,
-        "fresh_event_count": 520,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": 0.117,
+        "sentiment_index": 31.5,
+        "fresh_event_count": 526,
         "pre_5d_ret_pct": -3.99,
         "pos_60d_pct": 11.3,
         "crowded_5d": false,
@@ -3721,7 +3717,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 4
+        "rank": 3
       },
       {
         "id": "cn_new_energy_auto",
@@ -3738,10 +3734,10 @@
         "c2c_excess_pct": -0.24,
         "fwd3_excess_pct": -0.43,
         "quant_score_pct": -0.172,
-        "event_overlay_pct": 0.23,
-        "final_score_pct": 0.058,
-        "sentiment_index": 34.3,
-        "fresh_event_count": 201,
+        "event_overlay_pct": 0.229,
+        "final_score_pct": 0.057,
+        "sentiment_index": 34.1,
+        "fresh_event_count": 204,
         "pre_5d_ret_pct": -0.81,
         "pos_60d_pct": 13.6,
         "crowded_5d": false,
@@ -3797,10 +3793,10 @@
         "c2c_excess_pct": -0.2,
         "fwd3_excess_pct": -0.16,
         "quant_score_pct": -0.241,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.05,
-        "sentiment_index": 53.7,
-        "fresh_event_count": 97,
+        "event_overlay_pct": 0.289,
+        "final_score_pct": 0.048,
+        "sentiment_index": 52.9,
+        "fresh_event_count": 99,
         "pre_5d_ret_pct": 0.0,
         "pos_60d_pct": 18.1,
         "crowded_5d": false,
@@ -3857,7 +3853,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.152,
         "sentiment_index": 58.0,
-        "fresh_event_count": 44,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": 0.73,
         "pos_60d_pct": 28.2,
         "crowded_5d": false,
