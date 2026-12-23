@@ -1,11 +1,11 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-23T09:21:20+08:00",
-  "as_of_utc8": "2026-12-23T09:18:45+08:00",
+  "generated_at": "2026-12-23T09:41:05+08:00",
+  "as_of_utc8": "2026-12-23T09:38:30+08:00",
   "target_trade_date": "2026-12-23",
-  "session_phase": "pre_open_live",
-  "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
+  "session_phase": "intraday_tracking",
+  "session_badge": "☀️ 今日盘前定稿（盘中对照验证，严守开盘前数据）",
   "calibration_mode": "calibrated_wf_ridge",
   "china_adr_enabled": true,
   "train_days_available": 173,
@@ -13,10 +13,10 @@
   "cn_prev_date": "2026-12-22",
   "summary_zh": "2026-12-23 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.24%，高开概率 32%），全天预期 -0.99%（收涨概率 20%），盘中形态指向「顺势偏弱承压」，风格偏向「大小盘风格均衡分化」。行业强弱：相对占优方向为「医药与生物创新、内需消费与出行」，短期承压方向为「金融地产与红利底仓、高端制造、机器人与军工」。",
   "a50_barometer": {
-    "price": 12703.4,
-    "change_pct": 0.21,
+    "price": 12733.1,
+    "change_pct": 0.44,
     "trade_date": "2026-12-23",
-    "as_of": "2026-12-23T09:17:51+08:00"
+    "as_of": "2026-12-23T09:37:43+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -4396,9 +4396,9 @@
   "live_ledger": {
     "total_recorded": 6,
     "graded_count": 6,
-    "gap_hit_pct": 80.0,
+    "gap_hit_pct": 83.3,
     "c2c_hit_pct": 33.3,
-    "sector_ls_mean_pct": 0.03,
+    "sector_ls_mean_pct": -0.01,
     "sector_win_pct": 33.3,
     "rows": [
       {
@@ -4406,13 +4406,13 @@
         "status": "graded",
         "stance_label": "偏空防守",
         "pred_gap_pct": -0.24,
-        "actual_gap_pct": 0.0,
-        "gap_hit": false,
+        "actual_gap_pct": -0.19,
+        "gap_hit": true,
         "pred_c2c_pct": -1.0,
-        "actual_c2c_pct": -0.0,
-        "actual_o2c_pct": -0.0,
+        "actual_c2c_pct": -0.04,
+        "actual_o2c_pct": 0.15,
         "c2c_hit": true,
-        "sector_ls_pct": 0.0
+        "sector_ls_pct": -0.25
       },
       {
         "date": "2026-12-22",
