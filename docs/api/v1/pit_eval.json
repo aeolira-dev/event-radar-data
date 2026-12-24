@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:54:38+08:00",
+  "generated_at": "2026-12-25T03:09:21+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 18219,
-    "pending_or_unaligned_count": 1188,
-    "sample_count": 18219,
+    "aligned_count": 18218,
+    "pending_or_unaligned_count": 1192,
+    "sample_count": 18218,
     "hit_rate_pct": 49.3,
     "mean_gap_pct": -0.12,
     "mean_intraday_pct": 0.02,
@@ -19,9 +19,9 @@
   },
   "by_event_type": [
     {
-      "sample_count": 3715,
+      "sample_count": 3714,
       "pos_count": 33,
-      "neg_count": 3682,
+      "neg_count": 3681,
       "mean_gap_pct": -0.12,
       "mean_intraday_pct": 0.06,
       "mean_t1_close_pct": -0.06,
@@ -29,7 +29,7 @@
       "mean_neg_t1_pct": -0.06,
       "hit_rate_pct": 54.5,
       "high_open_fade_rate_pct": 44.4,
-      "mean_t3_pct": -0.51,
+      "mean_t3_pct": -0.52,
       "key": "risk_negative"
     },
     {
@@ -189,14 +189,14 @@
       "key": "official"
     },
     {
-      "sample_count": 7519,
+      "sample_count": 7518,
       "pos_count": 4206,
-      "neg_count": 3313,
+      "neg_count": 3312,
       "mean_gap_pct": -0.14,
       "mean_intraday_pct": 0.04,
       "mean_t1_close_pct": -0.11,
       "mean_pos_t1_pct": -0.09,
-      "mean_neg_t1_pct": -0.12,
+      "mean_neg_t1_pct": -0.13,
       "hit_rate_pct": 49.6,
       "high_open_fade_rate_pct": 54.6,
       "mean_t3_pct": -0.66,
@@ -327,66 +327,66 @@
   "l2_replay_v2": {
     "rules_version": "scoring-v2",
     "benchmark": "primary(CSI300/US_SPY)",
-    "total_samples": 63245,
+    "total_samples": 63244,
     "ic_summary": {
       "t1_raw": {
-        "n": 63245,
-        "ic": 0.0165,
+        "n": 63244,
+        "ic": 0.0166,
         "rank_ic": 0.01,
-        "t_stat": 2.51
+        "t_stat": 2.52
       },
       "t1_gap_excess": {
-        "n": 63245,
+        "n": 63244,
         "ic": 0.0605,
         "rank_ic": 0.0538,
         "t_stat": 13.55
       },
       "t1_excess": {
-        "n": 63245,
-        "ic": -0.0049,
+        "n": 63244,
+        "ic": -0.0048,
         "rank_ic": -0.0021,
-        "t_stat": -0.53
+        "t_stat": -0.52
       },
       "t1_close_excess": {
-        "n": 63245,
-        "ic": 0.0288,
+        "n": 63244,
+        "ic": 0.0289,
         "rank_ic": 0.0271,
-        "t_stat": 6.81
+        "t_stat": 6.82
       },
       "t3_raw": {
-        "n": 55313,
-        "ic": 0.0489,
+        "n": 55312,
+        "ic": 0.049,
         "rank_ic": 0.0335,
-        "t_stat": 7.88
+        "t_stat": 7.89
       },
       "t3_excess": {
-        "n": 55313,
-        "ic": 0.0098,
-        "rank_ic": 0.0182,
-        "t_stat": 4.29
+        "n": 55312,
+        "ic": 0.0099,
+        "rank_ic": 0.0183,
+        "t_stat": 4.3
       }
     },
     "score_buckets": [
       {
         "group_key": "bearish (<0)",
-        "sample_count": 8864,
+        "sample_count": 8863,
         "t1_win_rate_pct": 49.39,
         "t3_win_rate_pct": 42.16,
         "mean_gap_pct": -0.114,
         "mean_t1_pct": -0.01,
         "median_t1_pct": 0.0,
-        "mean_t3_pct": -0.448,
+        "mean_t3_pct": -0.449,
         "median_t3_pct": -0.395,
-        "mean_max_3d_pct": 2.188,
+        "mean_max_3d_pct": 2.187,
         "high_open_count": 266,
         "high_open_fade_rate_pct": 50.38,
-        "excess_sample_count": 8864,
+        "excess_sample_count": 8863,
         "mean_excess_t1_pct": 0.075,
         "excess_t1_win_rate_pct": 51.97,
         "mean_excess_t1_close_pct": 0.057,
         "mean_excess_t3_pct": -0.069,
-        "mean_excess_t5_pct": 0.319,
-        "mean_pre_5d_pct": -0.456,
+        "mean_excess_t5_pct": 0.318,
+        "mean_pre_5d_pct": -0.457,
         "mean_pre_5d_excess_pct": 0.247
       },
       {
