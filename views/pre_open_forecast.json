@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-25T06:25:10+08:00",
-  "as_of_utc8": "2026-12-25T06:22:15+08:00",
+  "generated_at": "2026-12-25T06:36:13+08:00",
+  "as_of_utc8": "2026-12-25T06:33:32+08:00",
   "target_trade_date": "2026-12-25",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -11,12 +11,12 @@
   "train_days_available": 173,
   "overnight_us_date": "2026-12-24",
   "cn_prev_date": "2026-12-24",
-  "summary_zh": "2026-12-25 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 51%），全天预期 +0.05%（收涨概率 52%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「内需消费与出行、金融地产与红利底仓」，短期承压方向为「硬科技与 AI 算力、资源周期与黄金大宗」。",
+  "summary_zh": "2026-12-25 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 51%），全天预期 +0.06%（收涨概率 52%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「内需消费与出行、金融地产与红利底仓」，短期承压方向为「硬科技与 AI 算力、资源周期与黄金大宗」。",
   "a50_barometer": {
     "price": 12685.5,
     "change_pct": -0.04,
     "trade_date": "2026-12-25",
-    "as_of": "2026-12-25T06:21:17+08:00"
+    "as_of": "2026-12-25T06:32:39+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,15 +36,15 @@
         "range_high_pct": 0.56
       },
       "c2c": {
-        "pred_pct": 0.05,
+        "pred_pct": 0.06,
         "quant_pred_pct": -0.03,
-        "event_overlay_pct": 0.08,
-        "prob_up_pct": 51.7,
-        "direction": "flat",
-        "dir_zh": "震荡走平",
+        "event_overlay_pct": 0.1,
+        "prob_up_pct": 52.1,
+        "direction": "up",
+        "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.15,
-        "range_high_pct": 1.25
+        "range_low_pct": -1.13,
+        "range_high_pct": 1.26
       },
       "o2c": {
         "pred_pct": -0.05,
@@ -86,15 +86,15 @@
           "range_high_pct": 0.56
         },
         "c2c": {
-          "pred_pct": 0.05,
+          "pred_pct": 0.06,
           "quant_pred_pct": -0.03,
-          "event_overlay_pct": 0.08,
-          "prob_up_pct": 51.7,
-          "direction": "flat",
-          "dir_zh": "震荡走平",
+          "event_overlay_pct": 0.1,
+          "prob_up_pct": 52.1,
+          "direction": "up",
+          "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.15,
-          "range_high_pct": 1.25
+          "range_low_pct": -1.13,
+          "range_high_pct": 1.26
         },
         "o2c": {
           "pred_pct": -0.05,
@@ -135,15 +135,15 @@
           "range_high_pct": 0.35
         },
         "c2c": {
-          "pred_pct": 0.11,
+          "pred_pct": 0.13,
           "quant_pred_pct": 0.03,
-          "event_overlay_pct": 0.08,
-          "prob_up_pct": 54.5,
+          "event_overlay_pct": 0.1,
+          "prob_up_pct": 55.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.89,
-          "range_high_pct": 1.11
+          "range_low_pct": -0.87,
+          "range_high_pct": 1.13
         },
         "o2c": {
           "pred_pct": 0.08,
@@ -156,10 +156,10 @@
           "range_low_pct": -0.83,
           "range_high_pct": 0.98
         },
-        "stance_code": "neutral_chop",
-        "stance_label": "震荡分化（低确定性）",
-        "stance_icon": "⚖️",
-        "stance_tone": "warn",
+        "stance_code": "mild_bull",
+        "stance_label": "震荡偏多",
+        "stance_icon": "🌤️",
+        "stance_tone": "up",
         "intraday_scenario": {
           "code": "chop_range",
           "icon": "⚖️",
@@ -184,15 +184,15 @@
           "range_high_pct": 1.31
         },
         "c2c": {
-          "pred_pct": -0.33,
+          "pred_pct": -0.32,
           "quant_pred_pct": -0.42,
-          "event_overlay_pct": 0.08,
-          "prob_up_pct": 45.3,
+          "event_overlay_pct": 0.1,
+          "prob_up_pct": 45.5,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "medium",
-          "range_low_pct": -3.18,
-          "range_high_pct": 2.51
+          "range_low_pct": -3.17,
+          "range_high_pct": 2.53
         },
         "o2c": {
           "pred_pct": -0.57,
@@ -233,15 +233,15 @@
           "range_high_pct": 0.78
         },
         "c2c": {
-          "pred_pct": -0.04,
+          "pred_pct": -0.02,
           "quant_pred_pct": -0.12,
-          "event_overlay_pct": 0.08,
-          "prob_up_pct": 49.3,
+          "event_overlay_pct": 0.1,
+          "prob_up_pct": 49.6,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.28,
-          "range_high_pct": 2.2
+          "range_low_pct": -2.26,
+          "range_high_pct": 2.21
         },
         "o2c": {
           "pred_pct": -0.23,
@@ -282,15 +282,15 @@
           "range_high_pct": 1.68
         },
         "c2c": {
-          "pred_pct": -0.47,
+          "pred_pct": -0.45,
           "quant_pred_pct": -0.55,
-          "event_overlay_pct": 0.08,
-          "prob_up_pct": 44.5,
+          "event_overlay_pct": 0.1,
+          "prob_up_pct": 44.7,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "medium",
-          "range_low_pct": -3.88,
-          "range_high_pct": 2.95
+          "range_low_pct": -3.87,
+          "range_high_pct": 2.96
         },
         "o2c": {
           "pred_pct": -0.86,
@@ -347,8 +347,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 33.5,
-        "contrib_pct": 0.084
+        "raw_pct": 38.9,
+        "contrib_pct": 0.097
       },
       {
         "key": "cn_mom_5d",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 33.5
+    "macro_sentiment_index": 38.9
   },
   "sectors": {
     "super_sectors": [
@@ -482,9 +482,9 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.51,
         "quant_score_pct": 0.355,
-        "event_overlay_pct": 0.179,
-        "final_score_pct": 0.534,
-        "sentiment_index": 18.4,
+        "event_overlay_pct": 0.184,
+        "final_score_pct": 0.539,
+        "sentiment_index": 20.0,
         "fresh_event_count": 175,
         "pre_5d_ret_pct": 2.14,
         "pos_60d_pct": 79.3,
@@ -586,6 +586,63 @@
         "rank": 3
       },
       {
+        "id": "cn_mfg_robot_defense",
+        "icon": "🤖",
+        "name": "高端制造、机器人与军工",
+        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.16,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": 0.01,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": -0.051,
+        "event_overlay_pct": 0.206,
+        "final_score_pct": 0.155,
+        "sentiment_index": 27.0,
+        "fresh_event_count": 90,
+        "pre_5d_ret_pct": -0.56,
+        "pos_60d_pct": 19.4,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.31,
+            "contrib_pct": 0.081
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.043
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.27,
+            "contrib_pct": 0.025
+          }
+        ],
+        "lead_event": "报道称零部件短缺令中国头部DUV光刻机厂商进展受阻，仍落后ASML。",
+        "lead_polarity": "negative",
+        "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnRBbkFDSUwyUFUyakp6UGlLWDd2NG0yMVM2enMwU3pvOUdSUWQxUkFiZERRMllSYmxiYXBON0I2bHlvYTNWZnVyZXZZYkVQU21ZVjhHLXRLajRLeUxuYXJ1ekR0Uk1mQnRLMUhuXy1wcG9uWXgwNW5vRWRScmZQM1pvbVd2MGdqWHJIQXNXWDNnM1FLZzhkUElOZE9UZVVab2ludG1XR2h2Z0p0VW1mSHBFaldmMkJZWXpJUWFVRkQ4YU9ha2NIck03cGbSAcwBQVVfeXFMUHJrbEFhTHFCZnhZb0owRjNLcjFMSVRUXzNCZ3pMZjYyX0RvUUtianIwMGhHXzQyemVFQTgtT0ZyU3pCVGV3YklRQ3dhTFJ3VV9YRkktZ2JVY2VZakRqMThhOW9lODdSdG9ITmNWS1VHUUlkVVJLZ09xVUc5R2tvUllvSkFrZkxHZnM2alRjYURBMnhnTlFnUFBiSkxfa0VWcm9CLTJPbHk3Y3RtN1l0UFBWTzBlY3RuUXZac1BiX2Q0cGpuVVR1RHFMN3Bh?oc=5",
+        "sw_sectors": [
+          "机械设备",
+          "国防军工"
+        ],
+        "rank": 4
+      },
+      {
         "id": "cn_new_energy_auto",
         "icon": "⚡",
         "name": "新能源、电力与汽车",
@@ -603,7 +660,7 @@
         "event_overlay_pct": 0.209,
         "final_score_pct": 0.137,
         "sentiment_index": 27.9,
-        "fresh_event_count": 153,
+        "fresh_event_count": 155,
         "pre_5d_ret_pct": -2.33,
         "pos_60d_pct": 9.5,
         "crowded_5d": false,
@@ -642,63 +699,6 @@
           "公用事业",
           "环保"
         ],
-        "rank": 4
-      },
-      {
-        "id": "cn_mfg_robot_defense",
-        "icon": "🤖",
-        "name": "高端制造、机器人与军工",
-        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.16,
-        "o2c_excess_pct": -0.14,
-        "c2c_excess_pct": 0.01,
-        "fwd3_excess_pct": -0.18,
-        "quant_score_pct": -0.051,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": 0.129,
-        "sentiment_index": 18.8,
-        "fresh_event_count": 89,
-        "pre_5d_ret_pct": -0.56,
-        "pos_60d_pct": 19.4,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.31,
-            "contrib_pct": 0.081
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.043
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.27,
-            "contrib_pct": 0.025
-          }
-        ],
-        "lead_event": "报道称零部件短缺令中国头部DUV光刻机厂商进展受阻，仍落后ASML。",
-        "lead_polarity": "negative",
-        "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnRBbkFDSUwyUFUyakp6UGlLWDd2NG0yMVM2enMwU3pvOUdSUWQxUkFiZERRMllSYmxiYXBON0I2bHlvYTNWZnVyZXZZYkVQU21ZVjhHLXRLajRLeUxuYXJ1ekR0Uk1mQnRLMUhuXy1wcG9uWXgwNW5vRWRScmZQM1pvbVd2MGdqWHJIQXNXWDNnM1FLZzhkUElOZE9UZVVab2ludG1XR2h2Z0p0VW1mSHBFaldmMkJZWXpJUWFVRkQ4YU9ha2NIck03cGbSAcwBQVVfeXFMUHJrbEFhTHFCZnhZb0owRjNLcjFMSVRUXzNCZ3pMZjYyX0RvUUtianIwMGhHXzQyemVFQTgtT0ZyU3pCVGV3YklRQ3dhTFJ3VV9YRkktZ2JVY2VZakRqMThhOW9lODdSdG9ITmNWS1VHUUlkVVJLZ09xVUc5R2tvUllvSkFrZkxHZnM2alRjYURBMnhnTlFnUFBiSkxfa0VWcm9CLTJPbHk3Y3RtN1l0UFBWTzBlY3RuUXZac1BiX2Q0cGpuVVR1RHFMN3Bh?oc=5",
-        "sw_sectors": [
-          "机械设备",
-          "国防军工"
-        ],
         "rank": 5
       },
       {
@@ -716,9 +716,9 @@
         "c2c_excess_pct": 0.25,
         "fwd3_excess_pct": 0.35,
         "quant_score_pct": 0.137,
-        "event_overlay_pct": -0.139,
-        "final_score_pct": -0.001,
-        "sentiment_index": -5.8,
+        "event_overlay_pct": -0.122,
+        "final_score_pct": 0.016,
+        "sentiment_index": -0.5,
         "fresh_event_count": 138,
         "pre_5d_ret_pct": -2.69,
         "pos_60d_pct": 19.8,
@@ -776,10 +776,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": -0.159,
-        "sentiment_index": 35.2,
-        "fresh_event_count": 388,
+        "event_overlay_pct": 0.235,
+        "final_score_pct": -0.157,
+        "sentiment_index": 36.0,
+        "fresh_event_count": 390,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -900,9 +900,9 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.51,
         "quant_score_pct": 0.355,
-        "event_overlay_pct": 0.179,
-        "final_score_pct": 0.534,
-        "sentiment_index": 18.4,
+        "event_overlay_pct": 0.184,
+        "final_score_pct": 0.539,
+        "sentiment_index": 20.0,
         "fresh_event_count": 175,
         "pre_5d_ret_pct": 2.14,
         "pos_60d_pct": 79.3,
@@ -1020,10 +1020,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": -0.159,
-        "sentiment_index": 35.2,
-        "fresh_event_count": 388,
+        "event_overlay_pct": 0.235,
+        "final_score_pct": -0.157,
+        "sentiment_index": 36.0,
+        "fresh_event_count": 390,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -1079,9 +1079,9 @@
         "c2c_excess_pct": 0.25,
         "fwd3_excess_pct": 0.35,
         "quant_score_pct": 0.137,
-        "event_overlay_pct": -0.139,
-        "final_score_pct": -0.001,
-        "sentiment_index": -5.8,
+        "event_overlay_pct": -0.122,
+        "final_score_pct": 0.016,
+        "sentiment_index": -0.5,
         "fresh_event_count": 138,
         "pre_5d_ret_pct": -2.69,
         "pos_60d_pct": 19.8,
@@ -1204,9 +1204,9 @@
         "c2c_excess_pct": 0.35,
         "fwd3_excess_pct": 0.51,
         "quant_score_pct": 0.355,
-        "event_overlay_pct": 0.179,
-        "final_score_pct": 0.534,
-        "sentiment_index": 18.4,
+        "event_overlay_pct": 0.184,
+        "final_score_pct": 0.539,
+        "sentiment_index": 20.0,
         "fresh_event_count": 175,
         "pre_5d_ret_pct": 2.14,
         "pos_60d_pct": 79.3,
@@ -1718,8 +1718,8 @@
         "quant_score_pct": 0.162,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.462,
-        "sentiment_index": 57.2,
-        "fresh_event_count": 50,
+        "sentiment_index": 57.6,
+        "fresh_event_count": 52,
         "pre_5d_ret_pct": 1.7,
         "pos_60d_pct": 87.1,
         "crowded_5d": false,
@@ -1942,7 +1942,7 @@
         "quant_score_pct": 0.026,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.326,
-        "sentiment_index": 59.3,
+        "sentiment_index": 62.1,
         "fresh_event_count": 157,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 43.4,
@@ -2052,9 +2052,9 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": -0.04,
         "quant_score_pct": 0.087,
-        "event_overlay_pct": 0.174,
-        "final_score_pct": 0.261,
-        "sentiment_index": 17.0,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": 0.309,
+        "sentiment_index": 32.0,
         "fresh_event_count": 28,
         "pre_5d_ret_pct": -1.26,
         "pos_60d_pct": 24.6,
@@ -2092,6 +2092,62 @@
           "国防军工"
         ],
         "rank": 14
+      },
+      {
+        "id": "基础化工",
+        "icon": "📊",
+        "name": "基础化工",
+        "plain": "化工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159870.SZ",
+        "etf_name": "化工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.04,
+        "o2c_excess_pct": 0.12,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": -0.12,
+        "quant_score_pct": 0.058,
+        "event_overlay_pct": 0.25,
+        "final_score_pct": 0.308,
+        "sentiment_index": 40.7,
+        "fresh_event_count": 40,
+        "pre_5d_ret_pct": -0.76,
+        "pos_60d_pct": 25.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.31,
+            "contrib_pct": 0.176
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 0.35,
+            "contrib_pct": -0.018
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.012
+          }
+        ],
+        "lead_event": "银禧科技判断一段时间内PPO行业暂不会产能过剩，预计PPO项目明年贡献正利润。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffwtq1234896.d.html",
+        "sw_sectors": [
+          "基础化工"
+        ],
+        "rank": 15
       },
       {
         "id": "房地产",
@@ -2147,7 +2203,7 @@
         "sw_sectors": [
           "房地产"
         ],
-        "rank": 15
+        "rank": 16
       },
       {
         "id": "家用电器",
@@ -2203,62 +2259,6 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 16
-      },
-      {
-        "id": "基础化工",
-        "icon": "📊",
-        "name": "基础化工",
-        "plain": "化工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159870.SZ",
-        "etf_name": "化工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.04,
-        "o2c_excess_pct": 0.12,
-        "c2c_excess_pct": 0.08,
-        "fwd3_excess_pct": -0.12,
-        "quant_score_pct": 0.058,
-        "event_overlay_pct": 0.175,
-        "final_score_pct": 0.233,
-        "sentiment_index": 17.3,
-        "fresh_event_count": 40,
-        "pre_5d_ret_pct": -0.76,
-        "pos_60d_pct": 25.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.31,
-            "contrib_pct": 0.176
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 0.35,
-            "contrib_pct": -0.018
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.012
-          }
-        ],
-        "lead_event": "银禧科技判断一段时间内PPO行业暂不会产能过剩，预计PPO项目明年贡献正利润。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffwtq1234896.d.html",
-        "sw_sectors": [
-          "基础化工"
-        ],
         "rank": 17
       },
       {
@@ -2276,9 +2276,9 @@
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.073,
-        "event_overlay_pct": 0.225,
-        "final_score_pct": 0.152,
-        "sentiment_index": 32.8,
+        "event_overlay_pct": 0.224,
+        "final_score_pct": 0.151,
+        "sentiment_index": 32.5,
         "fresh_event_count": 44,
         "pre_5d_ret_pct": -2.33,
         "pos_60d_pct": 9.5,
@@ -2332,10 +2332,10 @@
         "c2c_excess_pct": 0.01,
         "fwd3_excess_pct": -0.18,
         "quant_score_pct": -0.051,
-        "event_overlay_pct": 0.186,
-        "final_score_pct": 0.135,
-        "sentiment_index": 20.5,
-        "fresh_event_count": 61,
+        "event_overlay_pct": 0.19,
+        "final_score_pct": 0.139,
+        "sentiment_index": 22.0,
+        "fresh_event_count": 62,
         "pre_5d_ret_pct": -0.56,
         "pos_60d_pct": 19.4,
         "crowded_5d": false,
@@ -2486,6 +2486,62 @@
         "rank": 21
       },
       {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.02,
+        "o2c_excess_pct": 0.31,
+        "c2c_excess_pct": 0.33,
+        "fwd3_excess_pct": 0.39,
+        "quant_score_pct": 0.25,
+        "event_overlay_pct": -0.179,
+        "final_score_pct": 0.071,
+        "sentiment_index": -28.2,
+        "fresh_event_count": 26,
+        "pre_5d_ret_pct": 2.14,
+        "pos_60d_pct": 96.5,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.31,
+            "contrib_pct": 0.288
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.27,
+            "contrib_pct": 0.042
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 0.35,
+            "contrib_pct": 0.026
+          }
+        ],
+        "lead_event": "阿曼附近海域两艘锚泊油轮遭不明投射物袭击，一船多人伤亡，暂无环境污染。",
+        "lead_polarity": "negative",
+        "lead_url": "https://api3.cls.cn/share/article/2571959?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "交通运输"
+        ],
+        "rank": 22
+      },
+      {
         "id": "环保",
         "icon": "📊",
         "name": "环保",
@@ -2539,7 +2595,7 @@
         "sw_sectors": [
           "环保"
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "id": "纺织服饰",
@@ -2595,62 +2651,6 @@
         "sw_sectors": [
           "纺织服饰"
         ],
-        "rank": 23
-      },
-      {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.02,
-        "o2c_excess_pct": 0.31,
-        "c2c_excess_pct": 0.33,
-        "fwd3_excess_pct": 0.39,
-        "quant_score_pct": 0.25,
-        "event_overlay_pct": -0.246,
-        "final_score_pct": 0.003,
-        "sentiment_index": -39.4,
-        "fresh_event_count": 26,
-        "pre_5d_ret_pct": 2.14,
-        "pos_60d_pct": 96.5,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.31,
-            "contrib_pct": 0.288
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.27,
-            "contrib_pct": 0.042
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 0.35,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "阿曼附近海域两艘锚泊油轮遭不明投射物袭击，一船多人伤亡，暂无环境污染。",
-        "lead_polarity": "negative",
-        "lead_url": "https://api3.cls.cn/share/article/2571959?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "交通运输"
-        ],
         "rank": 24
       },
       {
@@ -2668,10 +2668,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.193,
-        "final_score_pct": -0.199,
-        "sentiment_index": 22.7,
-        "fresh_event_count": 158,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": -0.198,
+        "sentiment_index": 23.1,
+        "fresh_event_count": 160,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -2726,7 +2726,7 @@
         "quant_score_pct": 0.083,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.217,
-        "sentiment_index": -61.1,
+        "sentiment_index": -57.6,
         "fresh_event_count": 38,
         "pre_5d_ret_pct": 0.84,
         "pos_60d_pct": 24.5,
@@ -3178,7 +3178,7 @@
         "quant_score_pct": 0.083,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.217,
-        "sentiment_index": -61.1,
+        "sentiment_index": -57.6,
         "fresh_event_count": 38,
         "pre_5d_ret_pct": 0.84,
         "pos_60d_pct": 24.5,
@@ -3232,10 +3232,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.193,
-        "final_score_pct": -0.199,
-        "sentiment_index": 22.7,
-        "fresh_event_count": 158,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": -0.198,
+        "sentiment_index": 23.1,
+        "fresh_event_count": 160,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -3272,62 +3272,6 @@
           "电子"
         ],
         "rank": 25
-      },
-      {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.02,
-        "o2c_excess_pct": 0.31,
-        "c2c_excess_pct": 0.33,
-        "fwd3_excess_pct": 0.39,
-        "quant_score_pct": 0.25,
-        "event_overlay_pct": -0.246,
-        "final_score_pct": 0.003,
-        "sentiment_index": -39.4,
-        "fresh_event_count": 26,
-        "pre_5d_ret_pct": 2.14,
-        "pos_60d_pct": 96.5,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.31,
-            "contrib_pct": 0.288
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.27,
-            "contrib_pct": 0.042
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 0.35,
-            "contrib_pct": 0.026
-          }
-        ],
-        "lead_event": "阿曼附近海域两艘锚泊油轮遭不明投射物袭击，一船多人伤亡，暂无环境污染。",
-        "lead_polarity": "negative",
-        "lead_url": "https://api3.cls.cn/share/article/2571959?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "交通运输"
-        ],
-        "rank": 24
       },
       {
         "id": "纺织服饰",
@@ -3382,6 +3326,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffwtq1158615.d.html",
         "sw_sectors": [
           "纺织服饰"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "环保",
+        "icon": "📊",
+        "name": "环保",
+        "plain": "环保ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512580.SH",
+        "etf_name": "环保ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.05,
+        "o2c_excess_pct": 0.04,
+        "c2c_excess_pct": -0.01,
+        "fwd3_excess_pct": -0.18,
+        "quant_score_pct": -0.004,
+        "event_overlay_pct": 0.059,
+        "final_score_pct": 0.055,
+        "sentiment_index": 9.7,
+        "fresh_event_count": 22,
+        "pre_5d_ret_pct": -1.79,
+        "pos_60d_pct": 5.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.31,
+            "contrib_pct": 0.119
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.029
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.27,
+            "contrib_pct": 0.014
+          }
+        ],
+        "lead_event": "深交所就*ST动力微信公众号掺氢锅炉项目文章发出八问询，公司股价已连续10个交易日低于1元。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612243963683980.html",
+        "sw_sectors": [
+          "环保"
         ],
         "rank": 23
       }
@@ -3665,7 +3665,7 @@
         "sw_sectors": [
           "房地产"
         ],
-        "rank": 15
+        "rank": 16
       }
     ],
     "divergences": [
@@ -3684,10 +3684,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.233,
-        "final_score_pct": -0.159,
-        "sentiment_index": 35.2,
-        "fresh_event_count": 388,
+        "event_overlay_pct": 0.235,
+        "final_score_pct": -0.157,
+        "sentiment_index": 36.0,
+        "fresh_event_count": 390,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -3743,10 +3743,10 @@
         "c2c_excess_pct": -0.47,
         "fwd3_excess_pct": -0.57,
         "quant_score_pct": -0.392,
-        "event_overlay_pct": 0.193,
-        "final_score_pct": -0.199,
-        "sentiment_index": 22.7,
-        "fresh_event_count": 158,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": -0.198,
+        "sentiment_index": 23.1,
+        "fresh_event_count": 160,
         "pre_5d_ret_pct": -6.69,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
