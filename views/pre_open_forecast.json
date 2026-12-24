@@ -1,11 +1,11 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-24T09:22:17+08:00",
-  "as_of_utc8": "2026-12-24T09:19:05+08:00",
+  "generated_at": "2026-12-24T09:38:00+08:00",
+  "as_of_utc8": "2026-12-24T09:35:14+08:00",
   "target_trade_date": "2026-12-24",
-  "session_phase": "pre_open_live",
-  "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
+  "session_phase": "intraday_tracking",
+  "session_badge": "☀️ 今日盘前定稿（盘中对照验证，严守开盘前数据）",
   "calibration_mode": "calibrated_wf_ridge",
   "china_adr_enabled": true,
   "train_days_available": 173,
@@ -13,10 +13,10 @@
   "cn_prev_date": "2026-12-23",
   "summary_zh": "2026-12-24 盘前大盘定调【震荡偏多】：沪深300 预计偏高开（+0.19%，高开概率 64%），全天预期 +0.24%（收涨概率 58%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、医药与生物创新」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
   "a50_barometer": {
-    "price": 12761.4,
-    "change_pct": 0.23,
+    "price": 12730.1,
+    "change_pct": -0.01,
     "trade_date": "2026-12-24",
-    "as_of": "2026-12-24T09:18:01+08:00"
+    "as_of": "2026-12-24T09:34:24+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -4168,23 +4168,23 @@
   "live_ledger": {
     "total_recorded": 7,
     "graded_count": 7,
-    "gap_hit_pct": 83.3,
-    "c2c_hit_pct": 33.3,
-    "sector_ls_mean_pct": -0.12,
-    "sector_win_pct": 28.6,
+    "gap_hit_pct": 85.7,
+    "c2c_hit_pct": 42.9,
+    "sector_ls_mean_pct": 0.01,
+    "sector_win_pct": 42.9,
     "rows": [
       {
         "date": "2026-12-24",
         "status": "graded",
         "stance_label": "震荡偏多",
         "pred_gap_pct": 0.19,
-        "actual_gap_pct": 0.0,
-        "gap_hit": false,
+        "actual_gap_pct": 0.1,
+        "gap_hit": true,
         "pred_c2c_pct": 0.23,
-        "actual_c2c_pct": 0.0,
-        "actual_o2c_pct": 0.0,
-        "c2c_hit": false,
-        "sector_ls_pct": 0.0
+        "actual_c2c_pct": 0.01,
+        "actual_o2c_pct": -0.09,
+        "c2c_hit": true,
+        "sector_ls_pct": 0.88
       },
       {
         "date": "2026-12-23",
