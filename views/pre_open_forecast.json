@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T01:39:48+08:00",
-  "as_of_utc8": "2026-12-26T01:36:02+08:00",
+  "generated_at": "2026-12-26T01:51:58+08:00",
+  "as_of_utc8": "2026-12-26T01:48:49+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12684.4,
     "change_pct": 0.0,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T01:34:48+08:00"
+    "as_of": "2026-12-26T01:47:46+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.13,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.1,
-        "prob_up_pct": 54.4,
+        "prob_up_pct": 54.3,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "medium",
-        "range_low_pct": -1.06,
-        "range_high_pct": 1.33
+        "range_low_pct": -1.07,
+        "range_high_pct": 1.32
       },
       "o2c": {
         "pred_pct": 0.07,
@@ -89,12 +89,12 @@
           "pred_pct": 0.13,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 54.4,
+          "prob_up_pct": 54.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -1.06,
-          "range_high_pct": 1.33
+          "range_low_pct": -1.07,
+          "range_high_pct": 1.32
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -138,7 +138,7 @@
           "pred_pct": 0.1,
           "quant_pred_pct": 0.0,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 54.1,
+          "prob_up_pct": 54.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -241,7 +241,7 @@
           "dir_zh": "震荡走平",
           "confidence": "low",
           "range_low_pct": -2.26,
-          "range_high_pct": 2.22
+          "range_high_pct": 2.21
         },
         "o2c": {
           "pred_pct": -0.13,
@@ -347,8 +347,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 40.2,
-        "contrib_pct": 0.101
+        "raw_pct": 39.6,
+        "contrib_pct": 0.099
       },
       {
         "key": "cn_mom_5d",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 40.2
+    "macro_sentiment_index": 39.6
   },
   "sectors": {
     "super_sectors": [
@@ -421,8 +421,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.325,
-        "sentiment_index": 33.8,
-        "fresh_event_count": 304,
+        "sentiment_index": 33.7,
+        "fresh_event_count": 306,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -478,9 +478,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.3,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.299,
+        "sentiment_index": 10.4,
         "fresh_event_count": 152,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -511,9 +511,9 @@
             "contrib_pct": -0.022
           }
         ],
-        "lead_event": "财政部、人社部《全国社会保障基金境内投资管理办法》将于2027年1月1日施行，社保基金托管人范围由商业银行扩大至其他金融机构，为券商等非银机构参",
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573354?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
         "sw_sectors": [
           "银行",
           "非银金融",
@@ -596,10 +596,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.3,
-        "final_score_pct": 0.154,
-        "sentiment_index": 56.5,
-        "fresh_event_count": 139,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.152,
+        "sentiment_index": 55.7,
+        "fresh_event_count": 140,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -839,8 +839,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.325,
-        "sentiment_index": 33.8,
-        "fresh_event_count": 304,
+        "sentiment_index": 33.7,
+        "fresh_event_count": 306,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -896,9 +896,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.3,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.299,
+        "sentiment_index": 10.4,
         "fresh_event_count": 152,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -929,9 +929,9 @@
             "contrib_pct": -0.022
           }
         ],
-        "lead_event": "财政部、人社部《全国社会保障基金境内投资管理办法》将于2027年1月1日施行，社保基金托管人范围由商业银行扩大至其他金融机构，为券商等非银机构参",
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573354?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
         "sw_sectors": [
           "银行",
           "非银金融",
@@ -1135,9 +1135,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.154,
-        "final_score_pct": 0.3,
-        "sentiment_index": 10.7,
+        "event_overlay_pct": 0.153,
+        "final_score_pct": 0.299,
+        "sentiment_index": 10.4,
         "fresh_event_count": 152,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -1168,9 +1168,9 @@
             "contrib_pct": -0.022
           }
         ],
-        "lead_event": "财政部、人社部《全国社会保障基金境内投资管理办法》将于2027年1月1日施行，社保基金托管人范围由商业银行扩大至其他金融机构，为券商等非银机构参",
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573354?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
         "sw_sectors": [
           "银行",
           "非银金融",
@@ -1262,8 +1262,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.325,
-        "sentiment_index": 33.8,
-        "fresh_event_count": 304,
+        "sentiment_index": 33.7,
+        "fresh_event_count": 306,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1321,10 +1321,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.298,
-        "final_score_pct": 0.371,
-        "sentiment_index": 55.6,
-        "fresh_event_count": 105,
+        "event_overlay_pct": 0.296,
+        "final_score_pct": 0.369,
+        "sentiment_index": 55.1,
+        "fresh_event_count": 107,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1435,8 +1435,8 @@
         "quant_score_pct": 0.03,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.33,
-        "sentiment_index": 79.1,
-        "fresh_event_count": 26,
+        "sentiment_index": 76.1,
+        "fresh_event_count": 27,
         "pre_5d_ret_pct": -0.6,
         "pos_60d_pct": 2.3,
         "crowded_5d": false,
@@ -1489,10 +1489,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.047,
-        "event_overlay_pct": 0.234,
-        "final_score_pct": 0.281,
-        "sentiment_index": 35.7,
-        "fresh_event_count": 39,
+        "event_overlay_pct": 0.237,
+        "final_score_pct": 0.284,
+        "sentiment_index": 36.5,
+        "fresh_event_count": 38,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -1522,9 +1522,9 @@
             "contrib_pct": 0.009
           }
         ],
-        "lead_event": "财政部、人社部《全国社会保障基金境内投资管理办法》将于2027年1月1日施行，社保基金托管人范围由商业银行扩大至其他金融机构，为券商等非银机构参",
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573354?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
         "sw_sectors": [
           "非银金融"
         ],
@@ -2315,62 +2315,6 @@
         "rank": 18
       },
       {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.09,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.13,
-        "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.172,
-        "final_score_pct": -0.026,
-        "sentiment_index": -19.4,
-        "fresh_event_count": 24,
-        "pre_5d_ret_pct": 2.35,
-        "pos_60d_pct": 87.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.033
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.031
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.022
-          }
-        ],
-        "lead_event": "日本数字厅称政府My Number门户网站遭黑客入侵，约30万人个人信息可能泄露，已暂停服务",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7127503.d.html",
-        "sw_sectors": [
-          "银行"
-        ],
-        "rank": 19
-      },
-      {
         "id": "社会服务",
         "icon": "📊",
         "name": "社会服务",
@@ -2423,6 +2367,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6564889.d.html",
         "sw_sectors": [
           "社会服务"
+        ],
+        "rank": 19
+      },
+      {
+        "id": "银行",
+        "icon": "📊",
+        "name": "银行",
+        "plain": "银行ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.09,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": 0.13,
+        "fwd3_excess_pct": 0.45,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": -0.192,
+        "final_score_pct": -0.046,
+        "sentiment_index": -22.6,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": 2.35,
+        "pos_60d_pct": 87.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.033
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.031
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.022
+          }
+        ],
+        "lead_event": "日本数字厅称政府My Number门户网站遭黑客入侵，约30万人个人信息可能泄露，已暂停服务",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7127503.d.html",
+        "sw_sectors": [
+          "银行"
         ],
         "rank": 20
       },
@@ -2835,10 +2835,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.298,
-        "final_score_pct": 0.371,
-        "sentiment_index": 55.6,
-        "fresh_event_count": 105,
+        "event_overlay_pct": 0.296,
+        "final_score_pct": 0.369,
+        "sentiment_index": 55.1,
+        "fresh_event_count": 107,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2949,8 +2949,8 @@
         "quant_score_pct": 0.03,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.33,
-        "sentiment_index": 79.1,
-        "fresh_event_count": 26,
+        "sentiment_index": 76.1,
+        "fresh_event_count": 27,
         "pre_5d_ret_pct": -0.6,
         "pos_60d_pct": 2.3,
         "crowded_5d": false,
@@ -3003,10 +3003,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.047,
-        "event_overlay_pct": 0.234,
-        "final_score_pct": 0.281,
-        "sentiment_index": 35.7,
-        "fresh_event_count": 39,
+        "event_overlay_pct": 0.237,
+        "final_score_pct": 0.284,
+        "sentiment_index": 36.5,
+        "fresh_event_count": 38,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -3036,9 +3036,9 @@
             "contrib_pct": 0.009
           }
         ],
-        "lead_event": "财政部、人社部《全国社会保障基金境内投资管理办法》将于2027年1月1日施行，社保基金托管人范围由商业银行扩大至其他金融机构，为券商等非银机构参",
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573354?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
         "sw_sectors": [
           "非银金融"
         ],
@@ -3455,10 +3455,10 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.172,
-        "final_score_pct": -0.026,
-        "sentiment_index": -19.4,
-        "fresh_event_count": 24,
+        "event_overlay_pct": -0.192,
+        "final_score_pct": -0.046,
+        "sentiment_index": -22.6,
+        "fresh_event_count": 25,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -3494,7 +3494,7 @@
         "sw_sectors": [
           "银行"
         ],
-        "rank": 19
+        "rank": 20
       },
       {
         "id": "传媒",
@@ -3681,10 +3681,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.3,
-        "final_score_pct": 0.154,
-        "sentiment_index": 56.5,
-        "fresh_event_count": 139,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.152,
+        "sentiment_index": 55.7,
+        "fresh_event_count": 140,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
