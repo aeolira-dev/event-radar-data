@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T05:38:32+08:00",
-  "as_of_utc8": "2026-12-26T05:34:45+08:00",
+  "generated_at": "2026-12-26T05:56:48+08:00",
+  "as_of_utc8": "2026-12-26T05:52:59+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 174,
   "overnight_us_date": "2026-12-24",
   "cn_prev_date": "2026-12-25",
-  "summary_zh": "2026-12-28 盘前大盘定调【震荡偏多】：沪深300 预计平开附近（-0.04%，高开概率 47%），全天预期 +0.12%（收涨概率 54%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、内需消费与出行」。",
+  "summary_zh": "2026-12-28 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（-0.04%，高开概率 47%），全天预期 +0.11%（收涨概率 54%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、内需消费与出行」。",
   "a50_barometer": {
     "price": 12691.0,
     "change_pct": 0.06,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T05:33:29+08:00"
+    "as_of": "2026-12-26T05:51:45+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -36,10 +36,10 @@
         "range_high_pct": 0.5
       },
       "c2c": {
-        "pred_pct": 0.12,
+        "pred_pct": 0.11,
         "quant_pred_pct": 0.03,
-        "event_overlay_pct": 0.09,
-        "prob_up_pct": 53.9,
+        "event_overlay_pct": 0.08,
+        "prob_up_pct": 53.8,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
@@ -57,10 +57,10 @@
         "range_low_pct": -0.99,
         "range_high_pct": 1.12
       },
-      "stance_code": "mild_bull",
-      "stance_label": "震荡偏多",
-      "stance_icon": "🌤️",
-      "stance_tone": "up",
+      "stance_code": "neutral_chop",
+      "stance_label": "震荡分化（低确定性）",
+      "stance_icon": "⚖️",
+      "stance_tone": "warn",
       "intraday_scenario": {
         "code": "chop_range",
         "icon": "⚖️",
@@ -86,10 +86,10 @@
           "range_high_pct": 0.5
         },
         "c2c": {
-          "pred_pct": 0.12,
+          "pred_pct": 0.11,
           "quant_pred_pct": 0.03,
-          "event_overlay_pct": 0.09,
-          "prob_up_pct": 53.9,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 53.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
@@ -107,10 +107,10 @@
           "range_low_pct": -0.99,
           "range_high_pct": 1.12
         },
-        "stance_code": "mild_bull",
-        "stance_label": "震荡偏多",
-        "stance_icon": "🌤️",
-        "stance_tone": "up",
+        "stance_code": "neutral_chop",
+        "stance_label": "震荡分化（低确定性）",
+        "stance_icon": "⚖️",
+        "stance_tone": "warn",
         "intraday_scenario": {
           "code": "chop_range",
           "icon": "⚖️",
@@ -137,13 +137,13 @@
         "c2c": {
           "pred_pct": 0.09,
           "quant_pred_pct": 0.0,
-          "event_overlay_pct": 0.09,
-          "prob_up_pct": 53.5,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 53.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
           "range_low_pct": -0.91,
-          "range_high_pct": 1.09
+          "range_high_pct": 1.08
         },
         "o2c": {
           "pred_pct": 0.09,
@@ -186,7 +186,7 @@
         "c2c": {
           "pred_pct": 0.05,
           "quant_pred_pct": -0.03,
-          "event_overlay_pct": 0.09,
+          "event_overlay_pct": 0.08,
           "prob_up_pct": 50.7,
           "direction": "flat",
           "dir_zh": "震荡走平",
@@ -235,8 +235,8 @@
         "c2c": {
           "pred_pct": -0.04,
           "quant_pred_pct": -0.12,
-          "event_overlay_pct": 0.09,
-          "prob_up_pct": 49.4,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 49.3,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
@@ -284,7 +284,7 @@
         "c2c": {
           "pred_pct": 0.31,
           "quant_pred_pct": 0.22,
-          "event_overlay_pct": 0.09,
+          "event_overlay_pct": 0.08,
           "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 34.1,
-        "contrib_pct": 0.085
+        "raw_pct": 33.6,
+        "contrib_pct": 0.084
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 34.1
+    "macro_sentiment_index": 33.6
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.324,
         "sentiment_index": 33.6,
-        "fresh_event_count": 319,
+        "fresh_event_count": 320,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -480,8 +480,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.151,
         "final_score_pct": 0.297,
-        "sentiment_index": 9.8,
-        "fresh_event_count": 159,
+        "sentiment_index": 9.7,
+        "fresh_event_count": 162,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -540,10 +540,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.076,
-        "final_score_pct": 0.169,
+        "event_overlay_pct": 0.084,
+        "final_score_pct": 0.176,
         "sentiment_index": -3.7,
-        "fresh_event_count": 62,
+        "fresh_event_count": 63,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -712,10 +712,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.32,
         "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.094,
-        "final_score_pct": 0.02,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 89,
+        "event_overlay_pct": -0.132,
+        "final_score_pct": -0.018,
+        "sentiment_index": -4.8,
+        "fresh_event_count": 90,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -776,9 +776,9 @@
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
         "event_overlay_pct": -0.159,
-        "final_score_pct": -0.24,
-        "sentiment_index": -12.2,
-        "fresh_event_count": 132,
+        "final_score_pct": -0.241,
+        "sentiment_index": -12.3,
+        "fresh_event_count": 133,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.324,
         "sentiment_index": 33.6,
-        "fresh_event_count": 319,
+        "fresh_event_count": 320,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -898,8 +898,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.151,
         "final_score_pct": 0.297,
-        "sentiment_index": 9.8,
-        "fresh_event_count": 159,
+        "sentiment_index": 9.7,
+        "fresh_event_count": 162,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -958,10 +958,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.076,
-        "final_score_pct": 0.169,
+        "event_overlay_pct": 0.084,
+        "final_score_pct": 0.176,
         "sentiment_index": -3.7,
-        "fresh_event_count": 62,
+        "fresh_event_count": 63,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -1017,9 +1017,9 @@
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
         "event_overlay_pct": -0.159,
-        "final_score_pct": -0.24,
-        "sentiment_index": -12.2,
-        "fresh_event_count": 132,
+        "final_score_pct": -0.241,
+        "sentiment_index": -12.3,
+        "fresh_event_count": 133,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -1076,10 +1076,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.32,
         "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.094,
-        "final_score_pct": 0.02,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 89,
+        "event_overlay_pct": -0.132,
+        "final_score_pct": -0.018,
+        "sentiment_index": -4.8,
+        "fresh_event_count": 90,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -1143,8 +1143,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.151,
         "final_score_pct": 0.297,
-        "sentiment_index": 9.8,
-        "fresh_event_count": 159,
+        "sentiment_index": 9.7,
+        "fresh_event_count": 162,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -1203,10 +1203,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.32,
         "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.094,
-        "final_score_pct": 0.02,
-        "sentiment_index": -3.6,
-        "fresh_event_count": 89,
+        "event_overlay_pct": -0.132,
+        "final_score_pct": -0.018,
+        "sentiment_index": -4.8,
+        "fresh_event_count": 90,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -1269,7 +1269,7 @@
         "event_overlay_pct": 0.228,
         "final_score_pct": 0.324,
         "sentiment_index": 33.6,
-        "fresh_event_count": 319,
+        "fresh_event_count": 320,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1385,8 +1385,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.236,
         "final_score_pct": 0.333,
-        "sentiment_index": 36.2,
-        "fresh_event_count": 155,
+        "sentiment_index": 36.3,
+        "fresh_event_count": 156,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1831,10 +1831,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.076,
-        "final_score_pct": 0.169,
+        "event_overlay_pct": 0.084,
+        "final_score_pct": 0.176,
         "sentiment_index": -3.7,
-        "fresh_event_count": 62,
+        "fresh_event_count": 63,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -1929,62 +1929,6 @@
         "rank": 11
       },
       {
-        "id": "农林牧渔",
-        "icon": "📊",
-        "name": "农林牧渔",
-        "plain": "农业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159825.SZ",
-        "etf_name": "农业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.17,
-        "o2c_excess_pct": 0.14,
-        "c2c_excess_pct": -0.03,
-        "fwd3_excess_pct": -0.03,
-        "quant_score_pct": 0.026,
-        "event_overlay_pct": 0.098,
-        "final_score_pct": 0.124,
-        "sentiment_index": 14.5,
-        "fresh_event_count": 16,
-        "pre_5d_ret_pct": -0.7,
-        "pos_60d_pct": 48.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.036
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.032
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.009
-          }
-        ],
-        "lead_event": "美国原木一度被禁止进入中国，现重新获准对华出口。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NakN2bHMtYl9zLWZFWDRqZVVGU1ZnWFdGQnA4bVZtSFJOWGpGT2piQ041TTdBZUJIOFBSVXE2Z3BsbXhZOWtDRURuMnNtSlE0WWREX0hZZHdNV0RXOU4xdDR6VzI5QQ?oc=5",
-        "sw_sectors": [
-          "农林牧渔"
-        ],
-        "rank": 12
-      },
-      {
         "id": "有色金属",
         "icon": "📊",
         "name": "有色金属",
@@ -1999,10 +1943,10 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": 0.199,
-        "final_score_pct": 0.117,
-        "sentiment_index": 24.6,
-        "fresh_event_count": 44,
+        "event_overlay_pct": 0.196,
+        "final_score_pct": 0.115,
+        "sentiment_index": 23.9,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -2038,7 +1982,7 @@
         "sw_sectors": [
           "有色金属"
         ],
-        "rank": 13
+        "rank": 12
       },
       {
         "id": "交通运输",
@@ -2058,7 +2002,7 @@
         "event_overlay_pct": 0.071,
         "final_score_pct": 0.103,
         "sentiment_index": 9.3,
-        "fresh_event_count": 32,
+        "fresh_event_count": 33,
         "pre_5d_ret_pct": 1.21,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -2094,7 +2038,7 @@
         "sw_sectors": [
           "交通运输"
         ],
-        "rank": 14
+        "rank": 13
       },
       {
         "id": "煤炭",
@@ -2149,6 +2093,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5",
         "sw_sectors": [
           "煤炭"
+        ],
+        "rank": 14
+      },
+      {
+        "id": "农林牧渔",
+        "icon": "📊",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.17,
+        "o2c_excess_pct": 0.14,
+        "c2c_excess_pct": -0.03,
+        "fwd3_excess_pct": -0.03,
+        "quant_score_pct": 0.026,
+        "event_overlay_pct": 0.032,
+        "final_score_pct": 0.058,
+        "sentiment_index": 4.5,
+        "fresh_event_count": 17,
+        "pre_5d_ret_pct": -0.7,
+        "pos_60d_pct": 48.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.036
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.032
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.009
+          }
+        ],
+        "lead_event": "美国原木一度被禁止进入中国，现重新获准对华出口。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NakN2bHMtYl9zLWZFWDRqZVVGU1ZnWFdGQnA4bVZtSFJOWGpGT2piQ041TTdBZUJIOFBSVXE2Z3BsbXhZOWtDRURuMnNtSlE0WWREX0hZZHdNV0RXOU4xdDR6VzI5QQ?oc=5",
+        "sw_sectors": [
+          "农林牧渔"
         ],
         "rank": 15
       },
@@ -2282,7 +2282,7 @@
         "event_overlay_pct": 0.079,
         "final_score_pct": 0.029,
         "sentiment_index": 11.3,
-        "fresh_event_count": 27,
+        "fresh_event_count": 28,
         "pre_5d_ret_pct": -2.13,
         "pos_60d_pct": 23.2,
         "crowded_5d": false,
@@ -2319,62 +2319,6 @@
           "建筑装饰"
         ],
         "rank": 18
-      },
-      {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.09,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.13,
-        "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.177,
-        "final_score_pct": -0.031,
-        "sentiment_index": -20.6,
-        "fresh_event_count": 26,
-        "pre_5d_ret_pct": 2.35,
-        "pos_60d_pct": 87.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.033
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.031
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.022
-          }
-        ],
-        "lead_event": "日本数字厅称政府My Number门户网站遭黑客入侵，约30万人个人信息可能泄露，已暂停服务",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7127503.d.html",
-        "sw_sectors": [
-          "银行"
-        ],
-        "rank": 19
       },
       {
         "id": "社会服务",
@@ -2429,6 +2373,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6564889.d.html",
         "sw_sectors": [
           "社会服务"
+        ],
+        "rank": 19
+      },
+      {
+        "id": "银行",
+        "icon": "📊",
+        "name": "银行",
+        "plain": "银行ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.09,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": 0.13,
+        "fwd3_excess_pct": 0.45,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": -0.187,
+        "final_score_pct": -0.041,
+        "sentiment_index": -21.2,
+        "fresh_event_count": 27,
+        "pre_5d_ret_pct": 2.35,
+        "pos_60d_pct": 87.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.033
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.031
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.022
+          }
+        ],
+        "lead_event": "日本数字厅称政府My Number门户网站遭黑客入侵，约30万人个人信息可能泄露，已暂停服务",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7127503.d.html",
+        "sw_sectors": [
+          "银行"
         ],
         "rank": 20
       },
@@ -2899,8 +2899,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.236,
         "final_score_pct": 0.333,
-        "sentiment_index": 36.2,
-        "fresh_event_count": 155,
+        "sentiment_index": 36.3,
+        "fresh_event_count": 156,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3444,7 +3444,7 @@
         "sw_sectors": [
           "煤炭"
         ],
-        "rank": 15
+        "rank": 14
       },
       {
         "id": "银行",
@@ -3461,10 +3461,10 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.177,
-        "final_score_pct": -0.031,
-        "sentiment_index": -20.6,
-        "fresh_event_count": 26,
+        "event_overlay_pct": -0.187,
+        "final_score_pct": -0.041,
+        "sentiment_index": -21.2,
+        "fresh_event_count": 27,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -3500,7 +3500,7 @@
         "sw_sectors": [
           "银行"
         ],
-        "rank": 19
+        "rank": 20
       },
       {
         "id": "传媒",
@@ -3631,8 +3631,8 @@
         "quant_score_pct": 0.097,
         "event_overlay_pct": 0.236,
         "final_score_pct": 0.333,
-        "sentiment_index": 36.2,
-        "fresh_event_count": 155,
+        "sentiment_index": 36.3,
+        "fresh_event_count": 156,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3859,10 +3859,10 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": 0.199,
-        "final_score_pct": 0.117,
-        "sentiment_index": 24.6,
-        "fresh_event_count": 44,
+        "event_overlay_pct": 0.196,
+        "final_score_pct": 0.115,
+        "sentiment_index": 23.9,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -3898,7 +3898,7 @@
         "sw_sectors": [
           "有色金属"
         ],
-        "rank": 13
+        "rank": 12
       }
     ]
   },
