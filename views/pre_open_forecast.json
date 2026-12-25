@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T01:09:30+08:00",
-  "as_of_utc8": "2026-12-26T01:05:42+08:00",
+  "generated_at": "2026-12-26T01:20:14+08:00",
+  "as_of_utc8": "2026-12-26T01:17:01+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12685.2,
     "change_pct": 0.01,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T01:04:26+08:00"
+    "as_of": "2026-12-26T01:15:54+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.13,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.1,
-        "prob_up_pct": 54.3,
+        "prob_up_pct": 54.5,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "medium",
-        "range_low_pct": -1.07,
-        "range_high_pct": 1.32
+        "range_low_pct": -1.06,
+        "range_high_pct": 1.33
       },
       "o2c": {
         "pred_pct": 0.07,
@@ -89,12 +89,12 @@
           "pred_pct": 0.13,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 54.3,
+          "prob_up_pct": 54.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -1.07,
-          "range_high_pct": 1.32
+          "range_low_pct": -1.06,
+          "range_high_pct": 1.33
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -135,14 +135,14 @@
           "range_high_pct": 0.31
         },
         "c2c": {
-          "pred_pct": 0.1,
+          "pred_pct": 0.11,
           "quant_pred_pct": 0.0,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 54.0,
+          "prob_up_pct": 54.2,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.9,
+          "range_low_pct": -0.89,
           "range_high_pct": 1.1
         },
         "o2c": {
@@ -184,15 +184,15 @@
           "range_high_pct": 1.29
         },
         "c2c": {
-          "pred_pct": 0.06,
+          "pred_pct": 0.07,
           "quant_pred_pct": -0.03,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 50.9,
+          "prob_up_pct": 51.0,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
           "range_low_pct": -2.77,
-          "range_high_pct": 2.9
+          "range_high_pct": 2.91
         },
         "o2c": {
           "pred_pct": -0.17,
@@ -236,12 +236,12 @@
           "pred_pct": -0.02,
           "quant_pred_pct": -0.12,
           "event_overlay_pct": 0.1,
-          "prob_up_pct": 49.6,
+          "prob_up_pct": 49.7,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.26,
-          "range_high_pct": 2.21
+          "range_low_pct": -2.25,
+          "range_high_pct": 2.22
         },
         "o2c": {
           "pred_pct": -0.13,
@@ -282,15 +282,15 @@
           "range_high_pct": 1.56
         },
         "c2c": {
-          "pred_pct": 0.32,
+          "pred_pct": 0.33,
           "quant_pred_pct": 0.22,
           "event_overlay_pct": 0.1,
           "prob_up_pct": 53.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -3.08,
-          "range_high_pct": 3.72
+          "range_low_pct": -3.07,
+          "range_high_pct": 3.73
         },
         "o2c": {
           "pred_pct": 0.03,
@@ -347,8 +347,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 39.0,
-        "contrib_pct": 0.098
+        "raw_pct": 41.6,
+        "contrib_pct": 0.104
       },
       {
         "key": "cn_mom_5d",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 39.0
+    "macro_sentiment_index": 41.6
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.327,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 295,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.341,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 301,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -452,9 +452,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -478,9 +478,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.149,
-        "final_score_pct": 0.295,
-        "sentiment_index": 9.1,
+        "event_overlay_pct": 0.15,
+        "final_score_pct": 0.296,
+        "sentiment_index": 9.3,
         "fresh_event_count": 150,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -596,10 +596,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.298,
-        "final_score_pct": 0.152,
-        "sentiment_index": 55.7,
-        "fresh_event_count": 135,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.154,
+        "sentiment_index": 56.4,
+        "fresh_event_count": 136,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.327,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 295,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.341,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 301,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -870,9 +870,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -896,9 +896,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.149,
-        "final_score_pct": 0.295,
-        "sentiment_index": 9.1,
+        "event_overlay_pct": 0.15,
+        "final_score_pct": 0.296,
+        "sentiment_index": 9.3,
         "fresh_event_count": 150,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -1135,9 +1135,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": 0.149,
-        "final_score_pct": 0.295,
-        "sentiment_index": 9.1,
+        "event_overlay_pct": 0.15,
+        "final_score_pct": 0.296,
+        "sentiment_index": 9.3,
         "fresh_event_count": 150,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -1260,10 +1260,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.327,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 295,
+        "event_overlay_pct": 0.244,
+        "final_score_pct": 0.341,
+        "sentiment_index": 38.9,
+        "fresh_event_count": 301,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1293,9 +1293,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子",
           "通信",
@@ -1321,10 +1321,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.296,
-        "final_score_pct": 0.369,
-        "sentiment_index": 55.1,
-        "fresh_event_count": 101,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.373,
+        "sentiment_index": 59.4,
+        "fresh_event_count": 104,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1377,10 +1377,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.339,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 149,
+        "event_overlay_pct": 0.258,
+        "final_score_pct": 0.355,
+        "sentiment_index": 43.2,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1410,9 +1410,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子"
         ],
@@ -1643,6 +1643,62 @@
         "rank": 6
       },
       {
+        "id": "非银金融",
+        "icon": "📊",
+        "name": "非银金融",
+        "plain": "证券保险ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512070.SH",
+        "etf_name": "证券保险ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": 0.06,
+        "c2c_excess_pct": 0.06,
+        "fwd3_excess_pct": 0.09,
+        "quant_score_pct": 0.047,
+        "event_overlay_pct": 0.183,
+        "final_score_pct": 0.23,
+        "sentiment_index": 25.6,
+        "fresh_event_count": 38,
+        "pre_5d_ret_pct": 1.09,
+        "pos_60d_pct": 27.3,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.046
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.027
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.009
+          }
+        ],
+        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
+        "lead_polarity": "positive",
+        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "非银金融"
+        ],
+        "rank": 7
+      },
+      {
         "id": "传媒",
         "icon": "📊",
         "name": "传媒",
@@ -1695,62 +1751,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfivky7056422.d.html",
         "sw_sectors": [
           "传媒"
-        ],
-        "rank": 7
-      },
-      {
-        "id": "非银金融",
-        "icon": "📊",
-        "name": "非银金融",
-        "plain": "证券保险ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512070.SH",
-        "etf_name": "证券保险ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.01,
-        "o2c_excess_pct": 0.06,
-        "c2c_excess_pct": 0.06,
-        "fwd3_excess_pct": 0.09,
-        "quant_score_pct": 0.047,
-        "event_overlay_pct": 0.177,
-        "final_score_pct": 0.225,
-        "sentiment_index": 25.0,
-        "fresh_event_count": 38,
-        "pre_5d_ret_pct": 1.09,
-        "pos_60d_pct": 27.3,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.046
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.027
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.009
-          }
-        ],
-        "lead_event": "证监会与央行、国资委、金融监管总局交流，提出完善资本市场稳市机制并谋划出台更多增量政策。",
-        "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2573220?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "非银金融"
         ],
         "rank": 8
       },
@@ -1939,8 +1939,8 @@
         "quant_score_pct": -0.146,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.154,
-        "sentiment_index": 71.4,
-        "fresh_event_count": 57,
+        "sentiment_index": 74.4,
+        "fresh_event_count": 58,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -2329,9 +2329,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.178,
-        "final_score_pct": -0.032,
-        "sentiment_index": -20.2,
+        "event_overlay_pct": -0.172,
+        "final_score_pct": -0.026,
+        "sentiment_index": -19.4,
         "fresh_event_count": 24,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -2483,6 +2483,62 @@
         "rank": 21
       },
       {
+        "id": "通信",
+        "icon": "📊",
+        "name": "通信",
+        "plain": "通信ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515880.SH",
+        "etf_name": "通信ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.5,
+        "o2c_excess_pct": 0.02,
+        "c2c_excess_pct": -0.46,
+        "fwd3_excess_pct": -1.44,
+        "quant_score_pct": -0.274,
+        "event_overlay_pct": 0.215,
+        "final_score_pct": -0.059,
+        "sentiment_index": 29.6,
+        "fresh_event_count": 33,
+        "pre_5d_ret_pct": -13.6,
+        "pos_60d_pct": 0.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.06
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": 0.039
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": -0.035
+          }
+        ],
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
+        "sw_sectors": [
+          "通信"
+        ],
+        "rank": 22
+      },
+      {
         "id": "建筑材料",
         "icon": "📊",
         "name": "建筑材料",
@@ -2536,7 +2592,7 @@
         "sw_sectors": [
           "建筑材料"
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "id": "石油石化",
@@ -2591,62 +2647,6 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LTEtUHhnQWdhU3QzaTRjaW1oekZFVkIzSHE3TWMwZkpPRzZYXzVNaDVoNjNUOGtVN2p6dXpDN1NJQ2hhcE5LQ3l6WkpkU1YzbnZMYXpPSHg?oc=5",
         "sw_sectors": [
           "石油石化"
-        ],
-        "rank": 23
-      },
-      {
-        "id": "通信",
-        "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.5,
-        "o2c_excess_pct": 0.02,
-        "c2c_excess_pct": -0.46,
-        "fwd3_excess_pct": -1.44,
-        "quant_score_pct": -0.274,
-        "event_overlay_pct": 0.189,
-        "final_score_pct": -0.085,
-        "sentiment_index": 21.7,
-        "fresh_event_count": 31,
-        "pre_5d_ret_pct": -13.6,
-        "pos_60d_pct": 0.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.06
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": 0.039
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": -0.035
-          }
-        ],
-        "lead_event": "晨星预计谷歌、微软、亚马逊、Meta、SpaceX、甲骨文明年合计资本支出1.2万亿美元，增速由87%骤降至约30%。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2572971?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "通信"
         ],
         "rank": 24
       },
@@ -2835,10 +2835,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.296,
-        "final_score_pct": 0.369,
-        "sentiment_index": 55.1,
-        "fresh_event_count": 101,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.373,
+        "sentiment_index": 59.4,
+        "fresh_event_count": 104,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2891,10 +2891,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.339,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 149,
+        "event_overlay_pct": 0.258,
+        "final_score_pct": 0.355,
+        "sentiment_index": 43.2,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -2924,9 +2924,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子"
         ],
@@ -3271,62 +3271,6 @@
         "rank": 25
       },
       {
-        "id": "通信",
-        "icon": "📊",
-        "name": "通信",
-        "plain": "通信ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515880.SH",
-        "etf_name": "通信ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.5,
-        "o2c_excess_pct": 0.02,
-        "c2c_excess_pct": -0.46,
-        "fwd3_excess_pct": -1.44,
-        "quant_score_pct": -0.274,
-        "event_overlay_pct": 0.189,
-        "final_score_pct": -0.085,
-        "sentiment_index": 21.7,
-        "fresh_event_count": 31,
-        "pre_5d_ret_pct": -13.6,
-        "pos_60d_pct": 0.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.06
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": 0.039
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": -0.035
-          }
-        ],
-        "lead_event": "晨星预计谷歌、微软、亚马逊、Meta、SpaceX、甲骨文明年合计资本支出1.2万亿美元，增速由87%骤降至约30%。",
-        "lead_polarity": "mixed",
-        "lead_url": "https://api3.cls.cn/share/article/2572971?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "通信"
-        ],
-        "rank": 24
-      },
-      {
         "id": "石油石化",
         "icon": "📊",
         "name": "石油石化",
@@ -3379,6 +3323,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LTEtUHhnQWdhU3QzaTRjaW1oekZFVkIzSHE3TWMwZkpPRzZYXzVNaDVoNjNUOGtVN2p6dXpDN1NJQ2hhcE5LQ3l6WkpkU1YzbnZMYXpPSHg?oc=5",
         "sw_sectors": [
           "石油石化"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "建筑材料",
+        "icon": "📊",
+        "name": "建筑材料",
+        "plain": "建材ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159745.SZ",
+        "etf_name": "建材ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.03,
+        "o2c_excess_pct": -0.05,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.26,
+        "quant_score_pct": -0.065,
+        "event_overlay_pct": 0.0,
+        "final_score_pct": -0.065,
+        "sentiment_index": -0.3,
+        "fresh_event_count": 8,
+        "pre_5d_ret_pct": -2.94,
+        "pos_60d_pct": 12.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.028
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.026
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.016
+          }
+        ],
+        "lead_event": "*ST亚士控股股东所持部分股份第三次司法处置流拍",
+        "lead_polarity": "negative",
+        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225747288&stockCode=603378",
+        "sw_sectors": [
+          "建筑材料"
         ],
         "rank": 23
       }
@@ -3455,9 +3455,9 @@
         "c2c_excess_pct": 0.13,
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.146,
-        "event_overlay_pct": -0.178,
-        "final_score_pct": -0.032,
-        "sentiment_index": -20.2,
+        "event_overlay_pct": -0.172,
+        "final_score_pct": -0.026,
+        "sentiment_index": -19.4,
         "fresh_event_count": 24,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -3550,7 +3550,7 @@
         "sw_sectors": [
           "传媒"
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "食品饮料",
@@ -3623,10 +3623,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.339,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 149,
+        "event_overlay_pct": 0.258,
+        "final_score_pct": 0.355,
+        "sentiment_index": 43.2,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3656,9 +3656,9 @@
             "contrib_pct": -0.03
           }
         ],
-        "lead_event": "晶圆代工厂产能利用率超90%，台积电、联电上调代工报价。",
+        "lead_event": "马斯克称SpaceX约20天可用22万块GB300训练3.6万亿参数、130万亿token模型。",
         "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUWdIdkl4dFpVbTZ4ck1oT2ZKUkZWZTNWUDVJSkRZWUtCazRldVp1aGVoUkhEMjJwbWl2OFZ1MWtWVV9nOXlyMk04YU12dldxSFpJdjVB?oc=5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
         "sw_sectors": [
           "电子"
         ],
@@ -3681,10 +3681,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.298,
-        "final_score_pct": 0.152,
-        "sentiment_index": 55.7,
-        "fresh_event_count": 135,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.154,
+        "sentiment_index": 56.4,
+        "fresh_event_count": 136,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -3799,8 +3799,8 @@
         "quant_score_pct": -0.146,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.154,
-        "sentiment_index": 71.4,
-        "fresh_event_count": 57,
+        "sentiment_index": 74.4,
+        "fresh_event_count": 58,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
