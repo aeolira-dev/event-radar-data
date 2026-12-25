@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T06:24:54+08:00",
-  "as_of_utc8": "2026-12-26T06:21:52+08:00",
+  "generated_at": "2026-12-26T06:37:19+08:00",
+  "as_of_utc8": "2026-12-26T06:35:07+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T06:20:49+08:00"
+    "as_of": "2026-12-26T06:34:20+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 34.3,
-        "contrib_pct": 0.086
+        "raw_pct": 34.0,
+        "contrib_pct": 0.085
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 34.3
+    "macro_sentiment_index": 34.0
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.229,
         "final_score_pct": 0.326,
         "sentiment_index": 34.1,
-        "fresh_event_count": 326,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -526,62 +526,6 @@
         "rank": 2
       },
       {
-        "id": "cn_healthcare_bio",
-        "icon": "💊",
-        "name": "医药与生物创新",
-        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.084,
-        "final_score_pct": 0.177,
-        "sentiment_index": -3.7,
-        "fresh_event_count": 63,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.029
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "丰原药业及控股股东收到中国证监会立案告知书",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225745387&stockCode=000153",
-        "sw_sectors": [
-          "医药生物"
-        ],
-        "rank": 3
-      },
-      {
         "id": "cn_new_energy_auto",
         "icon": "⚡",
         "name": "新能源、电力与汽车",
@@ -637,6 +581,62 @@
           "汽车",
           "公用事业",
           "环保"
+        ],
+        "rank": 3
+      },
+      {
+        "id": "cn_healthcare_bio",
+        "icon": "💊",
+        "name": "医药与生物创新",
+        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.093,
+        "event_overlay_pct": 0.048,
+        "final_score_pct": 0.141,
+        "sentiment_index": -7.6,
+        "fresh_event_count": 64,
+        "pre_5d_ret_pct": -0.52,
+        "pos_60d_pct": 45.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.029
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "丰原药业及控股股东收到中国证监会立案告知书",
+        "lead_polarity": "negative",
+        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225745387&stockCode=000153",
+        "sw_sectors": [
+          "医药生物"
         ],
         "rank": 4
       },
@@ -775,9 +775,9 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.159,
-        "final_score_pct": -0.241,
-        "sentiment_index": -12.3,
+        "event_overlay_pct": -0.161,
+        "final_score_pct": -0.242,
+        "sentiment_index": -12.8,
         "fresh_event_count": 133,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.229,
         "final_score_pct": 0.326,
         "sentiment_index": 34.1,
-        "fresh_event_count": 326,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -944,58 +944,61 @@
         "rank": 2
       },
       {
-        "id": "cn_healthcare_bio",
-        "icon": "💊",
-        "name": "医药与生物创新",
-        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
+        "id": "cn_new_energy_auto",
+        "icon": "⚡",
+        "name": "新能源、电力与汽车",
+        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "516160.SH",
+        "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.084,
-        "final_score_pct": 0.177,
-        "sentiment_index": -3.7,
-        "fresh_event_count": 63,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
+        "gap_excess_pct": -0.02,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.16,
+        "fwd3_excess_pct": -0.62,
+        "quant_score_pct": -0.146,
+        "event_overlay_pct": 0.292,
+        "final_score_pct": 0.147,
+        "sentiment_index": 53.9,
+        "fresh_event_count": 149,
+        "pre_5d_ret_pct": -1.92,
+        "pos_60d_pct": 6.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
         "signal_code": "mild_bull",
         "signal_label": "🌤️ 温和占优",
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.029
+            "contrib_pct": 0.01
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.008
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
+            "contrib_pct": 0.007
           }
         ],
-        "lead_event": "丰原药业及控股股东收到中国证监会立案告知书",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225745387&stockCode=000153",
+        "lead_event": "欧洲车企加速采用中国零部件，2020年以来中国产基础零部件进口额增135%，进口电机数量增至24倍。",
+        "lead_polarity": "positive",
+        "lead_url": "https://www.ithome.com/1/047/725.htm",
         "sw_sectors": [
-          "医药生物"
+          "电力设备",
+          "汽车",
+          "公用事业",
+          "环保"
         ],
         "rank": 3
       }
@@ -1016,9 +1019,9 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.159,
-        "final_score_pct": -0.241,
-        "sentiment_index": -12.3,
+        "event_overlay_pct": -0.161,
+        "final_score_pct": -0.242,
+        "sentiment_index": -12.8,
         "fresh_event_count": 133,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
@@ -1269,7 +1272,7 @@
         "event_overlay_pct": 0.229,
         "final_score_pct": 0.326,
         "sentiment_index": 34.1,
-        "fresh_event_count": 326,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1329,8 +1332,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
-        "sentiment_index": 59.8,
-        "fresh_event_count": 118,
+        "sentiment_index": 59.9,
+        "fresh_event_count": 119,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1383,9 +1386,9 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.237,
+        "event_overlay_pct": 0.238,
         "final_score_pct": 0.334,
-        "sentiment_index": 36.6,
+        "sentiment_index": 36.8,
         "fresh_event_count": 159,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
@@ -1817,62 +1820,6 @@
         "rank": 9
       },
       {
-        "id": "医药生物",
-        "icon": "📊",
-        "name": "医药生物",
-        "plain": "医药ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.093,
-        "event_overlay_pct": 0.084,
-        "final_score_pct": 0.177,
-        "sentiment_index": -3.7,
-        "fresh_event_count": 63,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.029
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "丰原药业及控股股东收到中国证监会立案告知书",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225745387&stockCode=000153",
-        "sw_sectors": [
-          "医药生物"
-        ],
-        "rank": 10
-      },
-      {
         "id": "电力设备",
         "icon": "📊",
         "name": "电力设备",
@@ -1925,6 +1872,62 @@
         "lead_url": "https://www.ithome.com/1/047/725.htm",
         "sw_sectors": [
           "电力设备"
+        ],
+        "rank": 10
+      },
+      {
+        "id": "医药生物",
+        "icon": "📊",
+        "name": "医药生物",
+        "plain": "医药ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.093,
+        "event_overlay_pct": 0.048,
+        "final_score_pct": 0.141,
+        "sentiment_index": -7.6,
+        "fresh_event_count": 64,
+        "pre_5d_ret_pct": -0.52,
+        "pos_60d_pct": 45.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.029
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "丰原药业及控股股东收到中国证监会立案告知书",
+        "lead_polarity": "negative",
+        "lead_url": "https://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225745387&stockCode=000153",
+        "sw_sectors": [
+          "医药生物"
         ],
         "rank": 11
       },
@@ -2055,9 +2058,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.48,
         "quant_score_pct": 0.164,
-        "event_overlay_pct": -0.065,
-        "final_score_pct": 0.099,
-        "sentiment_index": -8.9,
+        "event_overlay_pct": -0.081,
+        "final_score_pct": 0.083,
+        "sentiment_index": -11.5,
         "fresh_event_count": 10,
         "pre_5d_ret_pct": -1.89,
         "pos_60d_pct": 40.3,
@@ -2843,8 +2846,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
-        "sentiment_index": 59.8,
-        "fresh_event_count": 118,
+        "sentiment_index": 59.9,
+        "fresh_event_count": 119,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2897,9 +2900,9 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.237,
+        "event_overlay_pct": 0.238,
         "final_score_pct": 0.334,
-        "sentiment_index": 36.6,
+        "sentiment_index": 36.8,
         "fresh_event_count": 159,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
@@ -3405,9 +3408,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.48,
         "quant_score_pct": 0.164,
-        "event_overlay_pct": -0.065,
-        "final_score_pct": 0.099,
-        "sentiment_index": -8.9,
+        "event_overlay_pct": -0.081,
+        "final_score_pct": 0.083,
+        "sentiment_index": -11.5,
         "fresh_event_count": 10,
         "pre_5d_ret_pct": -1.89,
         "pos_60d_pct": 40.3,
@@ -3629,9 +3632,9 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.237,
+        "event_overlay_pct": 0.238,
         "final_score_pct": 0.334,
-        "sentiment_index": 36.6,
+        "sentiment_index": 36.8,
         "fresh_event_count": 159,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
@@ -3729,7 +3732,7 @@
           "公用事业",
           "环保"
         ],
-        "rank": 4
+        "rank": 3
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -3842,7 +3845,7 @@
         "sw_sectors": [
           "电力设备"
         ],
-        "rank": 11
+        "rank": 10
       },
       {
         "id": "有色金属",
