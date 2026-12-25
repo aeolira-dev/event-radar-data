@@ -1,11 +1,11 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-25T09:23:59+08:00",
-  "as_of_utc8": "2026-12-25T09:20:22+08:00",
+  "generated_at": "2026-12-25T09:38:55+08:00",
+  "as_of_utc8": "2026-12-25T09:35:36+08:00",
   "target_trade_date": "2026-12-25",
-  "session_phase": "pre_open_live",
-  "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
+  "session_phase": "intraday_tracking",
+  "session_badge": "☀️ 今日盘前定稿（盘中对照验证，严守开盘前数据）",
   "calibration_mode": "calibrated_wf_ridge",
   "china_adr_enabled": true,
   "train_days_available": 173,
@@ -13,10 +13,10 @@
   "cn_prev_date": "2026-12-24",
   "summary_zh": "2026-12-25 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（+0.02%，高开概率 51%），全天预期 +0.07%（收涨概率 52%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「金融地产与红利底仓、内需消费与出行」，短期承压方向为「硬科技与 AI 算力、资源周期与黄金大宗」。",
   "a50_barometer": {
-    "price": 12681.8,
-    "change_pct": -0.06,
+    "price": 12747.0,
+    "change_pct": 0.45,
     "trade_date": "2026-12-25",
-    "as_of": "2026-12-25T09:19:09+08:00"
+    "as_of": "2026-12-25T09:34:36+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -4341,9 +4341,9 @@
   "live_ledger": {
     "total_recorded": 8,
     "graded_count": 8,
-    "gap_hit_pct": 85.7,
-    "c2c_hit_pct": 37.5,
-    "sector_ls_mean_pct": -0.02,
+    "gap_hit_pct": 75.0,
+    "c2c_hit_pct": 50.0,
+    "sector_ls_mean_pct": -0.04,
     "sector_win_pct": 37.5,
     "rows": [
       {
@@ -4351,13 +4351,13 @@
         "status": "graded",
         "stance_label": "震荡分化（低确定性）",
         "pred_gap_pct": 0.02,
-        "actual_gap_pct": 0.0,
+        "actual_gap_pct": -0.29,
         "gap_hit": false,
         "pred_c2c_pct": 0.08,
-        "actual_c2c_pct": -0.0,
-        "actual_o2c_pct": -0.0,
-        "c2c_hit": false,
-        "sector_ls_pct": 0.0
+        "actual_c2c_pct": 0.13,
+        "actual_o2c_pct": 0.42,
+        "c2c_hit": true,
+        "sector_ls_pct": -0.16
       },
       {
         "date": "2026-12-24",
