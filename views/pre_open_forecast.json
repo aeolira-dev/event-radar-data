@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T07:41:59+08:00",
-  "as_of_utc8": "2026-12-26T07:38:05+08:00",
+  "generated_at": "2026-12-26T07:53:29+08:00",
+  "as_of_utc8": "2026-12-26T07:49:39+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T07:36:48+08:00"
+    "as_of": "2026-12-26T07:48:24+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.11,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.08,
-        "prob_up_pct": 53.6,
+        "prob_up_pct": 53.8,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.09,
-        "range_high_pct": 1.3
+        "range_low_pct": -1.08,
+        "range_high_pct": 1.31
       },
       "o2c": {
         "pred_pct": 0.07,
@@ -89,12 +89,12 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.8,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.09,
-          "range_high_pct": 1.3
+          "range_low_pct": -1.08,
+          "range_high_pct": 1.31
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -135,14 +135,14 @@
           "range_high_pct": 0.31
         },
         "c2c": {
-          "pred_pct": 0.08,
+          "pred_pct": 0.09,
           "quant_pred_pct": 0.0,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.2,
+          "prob_up_pct": 53.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.92,
+          "range_low_pct": -0.91,
           "range_high_pct": 1.08
         },
         "o2c": {
@@ -187,12 +187,12 @@
           "pred_pct": 0.05,
           "quant_pred_pct": -0.03,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 50.6,
+          "prob_up_pct": 50.7,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
           "range_low_pct": -2.79,
-          "range_high_pct": 2.88
+          "range_high_pct": 2.89
         },
         "o2c": {
           "pred_pct": -0.17,
@@ -236,12 +236,12 @@
           "pred_pct": -0.04,
           "quant_pred_pct": -0.12,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 49.2,
+          "prob_up_pct": 49.3,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.28,
-          "range_high_pct": 2.19
+          "range_low_pct": -2.27,
+          "range_high_pct": 2.2
         },
         "o2c": {
           "pred_pct": -0.13,
@@ -282,14 +282,14 @@
           "range_high_pct": 1.56
         },
         "c2c": {
-          "pred_pct": 0.3,
+          "pred_pct": 0.31,
           "quant_pred_pct": 0.22,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.5,
+          "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -3.1,
+          "range_low_pct": -3.09,
           "range_high_pct": 3.71
         },
         "o2c": {
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 31.5,
-        "contrib_pct": 0.079
+        "raw_pct": 33.5,
+        "contrib_pct": 0.084
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 31.5
+    "macro_sentiment_index": 33.5
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.226,
         "final_score_pct": 0.322,
         "sentiment_index": 33.0,
-        "fresh_event_count": 333,
+        "fresh_event_count": 335,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -540,10 +540,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.146,
-        "sentiment_index": 53.6,
-        "fresh_event_count": 153,
+        "event_overlay_pct": 0.299,
+        "final_score_pct": 0.153,
+        "sentiment_index": 55.9,
+        "fresh_event_count": 158,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -655,10 +655,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.41,
         "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.096,
-        "sentiment_index": 34.8,
-        "fresh_event_count": 76,
+        "event_overlay_pct": 0.247,
+        "final_score_pct": 0.112,
+        "sentiment_index": 39.8,
+        "fresh_event_count": 77,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.226,
         "final_score_pct": 0.322,
         "sentiment_index": 33.0,
-        "fresh_event_count": 333,
+        "fresh_event_count": 335,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -958,10 +958,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.146,
-        "sentiment_index": 53.6,
-        "fresh_event_count": 153,
+        "event_overlay_pct": 0.299,
+        "final_score_pct": 0.153,
+        "sentiment_index": 55.9,
+        "fresh_event_count": 158,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -1272,7 +1272,7 @@
         "event_overlay_pct": 0.226,
         "final_score_pct": 0.322,
         "sentiment_index": 33.0,
-        "fresh_event_count": 333,
+        "fresh_event_count": 335,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1332,8 +1332,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
-        "sentiment_index": 59.3,
-        "fresh_event_count": 122,
+        "sentiment_index": 59.2,
+        "fresh_event_count": 124,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1445,7 +1445,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.33,
         "sentiment_index": 75.7,
-        "fresh_event_count": 30,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": -0.6,
         "pos_60d_pct": 2.3,
         "crowded_5d": false,
@@ -1556,8 +1556,8 @@
         "quant_score_pct": -0.022,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.278,
-        "sentiment_index": 58.0,
-        "fresh_event_count": 46,
+        "sentiment_index": 67.2,
+        "fresh_event_count": 49,
         "pre_5d_ret_pct": 2.39,
         "pos_60d_pct": 79.3,
         "crowded_5d": false,
@@ -1725,7 +1725,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.154,
         "sentiment_index": 72.9,
-        "fresh_event_count": 65,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -1932,6 +1932,62 @@
         "rank": 11
       },
       {
+        "id": "机械设备",
+        "icon": "📊",
+        "name": "机械设备",
+        "plain": "机械ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.17,
+        "o2c_excess_pct": -0.25,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.41,
+        "quant_score_pct": -0.136,
+        "event_overlay_pct": 0.242,
+        "final_score_pct": 0.106,
+        "sentiment_index": 38.0,
+        "fresh_event_count": 58,
+        "pre_5d_ret_pct": -0.57,
+        "pos_60d_pct": 15.4,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.042
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.014
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.013
+          }
+        ],
+        "lead_event": "报道称三克拉培育钻石中位零售价一年跌30%至2400美元，五克拉钻戒价格降至5000美元以内",
+        "lead_polarity": "negative",
+        "lead_url": "https://wallstreetcn.com/livenews/3221081",
+        "sw_sectors": [
+          "机械设备"
+        ],
+        "rank": 12
+      },
+      {
         "id": "食品饮料",
         "icon": "📊",
         "name": "食品饮料",
@@ -1985,7 +2041,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 12
+        "rank": 13
       },
       {
         "id": "煤炭",
@@ -2041,62 +2097,6 @@
         "sw_sectors": [
           "煤炭"
         ],
-        "rank": 13
-      },
-      {
-        "id": "机械设备",
-        "icon": "📊",
-        "name": "机械设备",
-        "plain": "机械ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.41,
-        "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.21,
-        "final_score_pct": 0.074,
-        "sentiment_index": 28.1,
-        "fresh_event_count": 57,
-        "pre_5d_ret_pct": -0.57,
-        "pos_60d_pct": 15.4,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.042
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.014
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.013
-          }
-        ],
-        "lead_event": "报道称三克拉培育钻石中位零售价一年跌30%至2400美元，五克拉钻戒价格降至5000美元以内",
-        "lead_polarity": "negative",
-        "lead_url": "https://wallstreetcn.com/livenews/3221081",
-        "sw_sectors": [
-          "机械设备"
-        ],
         "rank": 14
       },
       {
@@ -2114,9 +2114,9 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.032,
-        "event_overlay_pct": 0.036,
-        "final_score_pct": 0.068,
-        "sentiment_index": 6.6,
+        "event_overlay_pct": 0.033,
+        "final_score_pct": 0.065,
+        "sentiment_index": 6.3,
         "fresh_event_count": 34,
         "pre_5d_ret_pct": 1.21,
         "pos_60d_pct": 100.0,
@@ -2846,8 +2846,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
-        "sentiment_index": 59.3,
-        "fresh_event_count": 122,
+        "sentiment_index": 59.2,
+        "fresh_event_count": 124,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2959,7 +2959,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.33,
         "sentiment_index": 75.7,
-        "fresh_event_count": 30,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": -0.6,
         "pos_60d_pct": 2.3,
         "crowded_5d": false,
@@ -3070,8 +3070,8 @@
         "quant_score_pct": -0.022,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.278,
-        "sentiment_index": 58.0,
-        "fresh_event_count": 46,
+        "sentiment_index": 67.2,
+        "fresh_event_count": 49,
         "pre_5d_ret_pct": 2.39,
         "pos_60d_pct": 79.3,
         "crowded_5d": false,
@@ -3447,7 +3447,7 @@
         "sw_sectors": [
           "煤炭"
         ],
-        "rank": 13
+        "rank": 14
       },
       {
         "id": "银行",
@@ -3615,7 +3615,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 12
+        "rank": 13
       },
       {
         "id": "电子",
@@ -3690,10 +3690,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.146,
-        "event_overlay_pct": 0.292,
-        "final_score_pct": 0.146,
-        "sentiment_index": 53.6,
-        "fresh_event_count": 153,
+        "event_overlay_pct": 0.299,
+        "final_score_pct": 0.153,
+        "sentiment_index": 55.9,
+        "fresh_event_count": 158,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -3749,10 +3749,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.41,
         "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": 0.096,
-        "sentiment_index": 34.8,
-        "fresh_event_count": 76,
+        "event_overlay_pct": 0.247,
+        "final_score_pct": 0.112,
+        "sentiment_index": 39.8,
+        "fresh_event_count": 77,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -3809,7 +3809,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.154,
         "sentiment_index": 72.9,
-        "fresh_event_count": 65,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
