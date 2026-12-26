@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:10:38+08:00",
+  "generated_at": "2026-12-26T16:24:23+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 19401,
-    "pending_or_unaligned_count": 1362,
+    "pending_or_unaligned_count": 1374,
     "sample_count": 19401,
     "hit_rate_pct": 48.4,
     "mean_gap_pct": -0.12,
@@ -327,41 +327,41 @@
   "l2_replay_v2": {
     "rules_version": "scoring-v2",
     "benchmark": "primary(CSI300/US_SPY)",
-    "total_samples": 66651,
+    "total_samples": 66650,
     "ic_summary": {
       "t1_raw": {
-        "n": 66651,
-        "ic": 0.0073,
+        "n": 66650,
+        "ic": 0.0074,
         "rank_ic": -0.001,
         "t_stat": -0.26
       },
       "t1_gap_excess": {
-        "n": 66651,
+        "n": 66650,
         "ic": 0.0582,
         "rank_ic": 0.0516,
         "t_stat": 13.35
       },
       "t1_excess": {
-        "n": 66651,
-        "ic": -0.0127,
-        "rank_ic": -0.0114,
-        "t_stat": -2.93
+        "n": 66650,
+        "ic": -0.0126,
+        "rank_ic": -0.0113,
+        "t_stat": -2.92
       },
       "t1_close_excess": {
-        "n": 66651,
+        "n": 66650,
         "ic": 0.0206,
         "rank_ic": 0.0182,
-        "t_stat": 4.69
+        "t_stat": 4.7
       },
       "t3_raw": {
-        "n": 59298,
+        "n": 59297,
         "ic": 0.0365,
         "rank_ic": 0.0175,
-        "t_stat": 4.26
+        "t_stat": 4.27
       },
       "t3_excess": {
-        "n": 59298,
-        "ic": 0.0016,
+        "n": 59297,
+        "ic": 0.0017,
         "rank_ic": 0.0085,
         "t_stat": 2.08
       }
@@ -369,22 +369,22 @@
     "score_buckets": [
       {
         "group_key": "bearish (<0)",
-        "sample_count": 9300,
+        "sample_count": 9299,
         "t1_win_rate_pct": 48.74,
-        "t3_win_rate_pct": 41.89,
+        "t3_win_rate_pct": 41.88,
         "mean_gap_pct": -0.115,
         "mean_t1_pct": -0.047,
         "median_t1_pct": 0.0,
-        "mean_t3_pct": -0.488,
+        "mean_t3_pct": -0.489,
         "median_t3_pct": -0.411,
         "mean_max_3d_pct": 2.128,
         "high_open_count": 266,
         "high_open_fade_rate_pct": 50.38,
-        "excess_sample_count": 9300,
-        "mean_excess_t1_pct": 0.044,
+        "excess_sample_count": 9299,
+        "mean_excess_t1_pct": 0.043,
         "excess_t1_win_rate_pct": 51.3,
         "mean_excess_t1_close_pct": 0.028,
-        "mean_excess_t3_pct": -0.103,
+        "mean_excess_t3_pct": -0.104,
         "mean_excess_t5_pct": 0.232,
         "mean_pre_5d_pct": -0.418,
         "mean_pre_5d_excess_pct": 0.245
@@ -413,8 +413,8 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 21871,
-        "t1_win_rate_pct": 50.97,
+        "sample_count": 21872,
+        "t1_win_rate_pct": 50.96,
         "t3_win_rate_pct": 44.78,
         "mean_gap_pct": -0.121,
         "mean_t1_pct": 0.019,
@@ -424,7 +424,7 @@
         "mean_max_3d_pct": 2.159,
         "high_open_count": 386,
         "high_open_fade_rate_pct": 46.37,
-        "excess_sample_count": 21871,
+        "excess_sample_count": 21872,
         "mean_excess_t1_pct": 0.075,
         "excess_t1_win_rate_pct": 51.13,
         "mean_excess_t1_close_pct": 0.04,
@@ -435,25 +435,25 @@
       },
       {
         "group_key": "mid (40-74)",
-        "sample_count": 21657,
+        "sample_count": 21656,
         "t1_win_rate_pct": 48.78,
         "t3_win_rate_pct": 43.48,
         "mean_gap_pct": -0.042,
         "mean_t1_pct": -0.015,
         "median_t1_pct": 0.0,
-        "mean_t3_pct": -0.233,
+        "mean_t3_pct": -0.234,
         "median_t3_pct": -0.26,
         "mean_max_3d_pct": 2.167,
         "high_open_count": 706,
         "high_open_fade_rate_pct": 32.58,
-        "excess_sample_count": 21657,
+        "excess_sample_count": 21656,
         "mean_excess_t1_pct": 0.008,
         "excess_t1_win_rate_pct": 48.37,
         "mean_excess_t1_close_pct": 0.031,
         "mean_excess_t3_pct": -0.03,
         "mean_excess_t5_pct": 0.224,
         "mean_pre_5d_pct": 0.114,
-        "mean_pre_5d_excess_pct": 0.556
+        "mean_pre_5d_excess_pct": 0.557
       },
       {
         "group_key": "top (>=105)",
