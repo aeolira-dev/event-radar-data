@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T13:07:35+08:00",
-  "as_of_utc8": "2026-12-26T13:04:51+08:00",
+  "generated_at": "2026-12-26T13:20:46+08:00",
+  "as_of_utc8": "2026-12-26T13:18:16+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T13:03:59+08:00"
+    "as_of": "2026-12-26T13:17:30+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.1,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.07,
-        "prob_up_pct": 53.4,
+        "prob_up_pct": 53.3,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.09,
-        "range_high_pct": 1.3
+        "range_low_pct": -1.1,
+        "range_high_pct": 1.29
       },
       "o2c": {
         "pred_pct": 0.07,
@@ -89,12 +89,12 @@
           "pred_pct": 0.1,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.4,
+          "prob_up_pct": 53.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.09,
-          "range_high_pct": 1.3
+          "range_low_pct": -1.1,
+          "range_high_pct": 1.29
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -138,10 +138,10 @@
           "pred_pct": 0.07,
           "quant_pred_pct": 0.0,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 52.9,
+          "prob_up_pct": 52.8,
           "direction": "up",
           "dir_zh": "偏涨",
-          "confidence": "medium",
+          "confidence": "low",
           "range_low_pct": -0.93,
           "range_high_pct": 1.07
         },
@@ -187,11 +187,11 @@
           "pred_pct": 0.04,
           "quant_pred_pct": -0.03,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 50.6,
+          "prob_up_pct": 50.5,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.79,
+          "range_low_pct": -2.8,
           "range_high_pct": 2.88
         },
         "o2c": {
@@ -240,8 +240,8 @@
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.28,
-          "range_high_pct": 2.19
+          "range_low_pct": -2.29,
+          "range_high_pct": 2.18
         },
         "o2c": {
           "pred_pct": -0.12,
@@ -282,15 +282,15 @@
           "range_high_pct": 1.56
         },
         "c2c": {
-          "pred_pct": 0.31,
+          "pred_pct": 0.3,
           "quant_pred_pct": 0.23,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
           "range_low_pct": -3.1,
-          "range_high_pct": 3.71
+          "range_high_pct": 3.7
         },
         "o2c": {
           "pred_pct": 0.04,
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 28.4,
-        "contrib_pct": 0.071
+        "raw_pct": 27.0,
+        "contrib_pct": 0.068
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.004
       }
     ],
-    "macro_sentiment_index": 28.4
+    "macro_sentiment_index": 27.0
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.324,
-        "sentiment_index": 31.6,
-        "fresh_event_count": 406,
+        "event_overlay_pct": 0.223,
+        "final_score_pct": 0.326,
+        "sentiment_index": 32.1,
+        "fresh_event_count": 408,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -722,7 +722,7 @@
         "event_overlay_pct": -0.159,
         "final_score_pct": -0.069,
         "sentiment_index": -33.7,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -775,10 +775,10 @@
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.4,
         "quant_score_pct": -0.084,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.234,
-        "sentiment_index": -9.2,
-        "fresh_event_count": 144,
+        "event_overlay_pct": -0.157,
+        "final_score_pct": -0.241,
+        "sentiment_index": -11.6,
+        "fresh_event_count": 145,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.324,
-        "sentiment_index": 31.6,
-        "fresh_event_count": 406,
+        "event_overlay_pct": 0.223,
+        "final_score_pct": 0.326,
+        "sentiment_index": 32.1,
+        "fresh_event_count": 408,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1019,10 +1019,10 @@
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.4,
         "quant_score_pct": -0.084,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.234,
-        "sentiment_index": -9.2,
-        "fresh_event_count": 144,
+        "event_overlay_pct": -0.157,
+        "final_score_pct": -0.241,
+        "sentiment_index": -11.6,
+        "fresh_event_count": 145,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -1082,7 +1082,7 @@
         "event_overlay_pct": -0.159,
         "final_score_pct": -0.069,
         "sentiment_index": -33.7,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -1199,10 +1199,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.221,
-        "final_score_pct": 0.324,
-        "sentiment_index": 31.6,
-        "fresh_event_count": 406,
+        "event_overlay_pct": 0.223,
+        "final_score_pct": 0.326,
+        "sentiment_index": 32.1,
+        "fresh_event_count": 408,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1324,8 +1324,8 @@
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.284,
-        "final_score_pct": 0.357,
-        "sentiment_index": 51.2,
+        "final_score_pct": 0.358,
+        "sentiment_index": 51.3,
         "fresh_event_count": 166,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
@@ -1379,10 +1379,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": 0.34,
-        "sentiment_index": 36.4,
-        "fresh_event_count": 180,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": 0.347,
+        "sentiment_index": 38.5,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1942,7 +1942,7 @@
         "event_overlay_pct": 0.21,
         "final_score_pct": 0.125,
         "sentiment_index": 28.0,
-        "fresh_event_count": 48,
+        "fresh_event_count": 49,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
         "crowded_5d": false,
@@ -2093,62 +2093,6 @@
         "rank": 14
       },
       {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.2,
-        "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": -0.04,
-        "fwd3_excess_pct": -0.0,
-        "quant_score_pct": 0.03,
-        "event_overlay_pct": 0.036,
-        "final_score_pct": 0.066,
-        "sentiment_index": 12.8,
-        "fresh_event_count": 30,
-        "pre_5d_ret_pct": 0.23,
-        "pos_60d_pct": 23.6,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.032
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.016
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.006
-          }
-        ],
-        "lead_event": "中国石油兰州石化232.53亿元乙烯改造项目获核准并取得建设用地。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LTEtUHhnQWdhU3QzaTRjaW1oekZFVkIzSHE3TWMwZkpPRzZYXzVNaDVoNjNUOGtVN2p6dXpDN1NJQ2hhcE5LQ3l6WkpkU1YzbnZMYXpPSHg?oc=5",
-        "sw_sectors": [
-          "石油石化"
-        ],
-        "rank": 15
-      },
-      {
         "id": "食品饮料",
         "icon": "📊",
         "name": "食品饮料",
@@ -2201,6 +2145,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5946907.d.html",
         "sw_sectors": [
           "食品饮料"
+        ],
+        "rank": 15
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.2,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": -0.04,
+        "fwd3_excess_pct": -0.0,
+        "quant_score_pct": 0.03,
+        "event_overlay_pct": -0.003,
+        "final_score_pct": 0.027,
+        "sentiment_index": 0.8,
+        "fresh_event_count": 30,
+        "pre_5d_ret_pct": 0.23,
+        "pos_60d_pct": 23.6,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.032
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.016
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.006
+          }
+        ],
+        "lead_event": "中国石油兰州石化232.53亿元乙烯改造项目获核准并取得建设用地。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LTEtUHhnQWdhU3QzaTRjaW1oekZFVkIzSHE3TWMwZkpPRzZYXzVNaDVoNjNUOGtVN2p6dXpDN1NJQ2hhcE5LQ3l6WkpkU1YzbnZMYXpPSHg?oc=5",
+        "sw_sectors": [
+          "石油石化"
         ],
         "rank": 16
       },
@@ -2390,7 +2390,7 @@
         "event_overlay_pct": -0.159,
         "final_score_pct": -0.069,
         "sentiment_index": -33.7,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
@@ -2838,8 +2838,8 @@
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.284,
-        "final_score_pct": 0.357,
-        "sentiment_index": 51.2,
+        "final_score_pct": 0.358,
+        "sentiment_index": 51.3,
         "fresh_event_count": 166,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
@@ -2893,10 +2893,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": 0.34,
-        "sentiment_index": 36.4,
-        "fresh_event_count": 180,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": 0.347,
+        "sentiment_index": 38.5,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3513,10 +3513,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.236,
-        "final_score_pct": 0.34,
-        "sentiment_index": 36.4,
-        "fresh_event_count": 180,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": 0.347,
+        "sentiment_index": 38.5,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3611,26 +3611,26 @@
         "rank": 8
       },
       {
-        "id": "石油石化",
+        "id": "食品饮料",
         "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.2,
+        "gap_excess_pct": -0.06,
         "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": -0.04,
-        "fwd3_excess_pct": -0.0,
-        "quant_score_pct": 0.03,
-        "event_overlay_pct": 0.036,
-        "final_score_pct": 0.066,
-        "sentiment_index": 12.8,
-        "fresh_event_count": 30,
-        "pre_5d_ret_pct": 0.23,
-        "pos_60d_pct": 23.6,
+        "c2c_excess_pct": 0.1,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.11,
+        "event_overlay_pct": -0.063,
+        "final_score_pct": 0.048,
+        "sentiment_index": -8.3,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": -0.2,
+        "pos_60d_pct": 78.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
@@ -3640,29 +3640,29 @@
         "signal_tone": "info",
         "drivers": [
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.032
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.016
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.04
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.04,
-            "contrib_pct": -0.006
+            "contrib_pct": -0.033
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
           }
         ],
-        "lead_event": "中国石油兰州石化232.53亿元乙烯改造项目获核准并取得建设用地。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LTEtUHhnQWdhU3QzaTRjaW1oekZFVkIzSHE3TWMwZkpPRzZYXzVNaDVoNjNUOGtVN2p6dXpDN1NJQ2hhcE5LQ3l6WkpkU1YzbnZMYXpPSHg?oc=5",
+        "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5946907.d.html",
         "sw_sectors": [
-          "石油石化"
+          "食品饮料"
         ],
         "rank": 15
       }
@@ -3802,7 +3802,7 @@
         "event_overlay_pct": -0.159,
         "final_score_pct": -0.069,
         "sentiment_index": -33.7,
-        "fresh_event_count": 68,
+        "fresh_event_count": 69,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
         "crowded_5d": false,
