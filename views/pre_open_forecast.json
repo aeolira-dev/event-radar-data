@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T16:22:55+08:00",
-  "as_of_utc8": "2026-12-26T16:19:14+08:00",
+  "generated_at": "2026-12-26T16:40:01+08:00",
+  "as_of_utc8": "2026-12-26T16:35:21+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T16:18:11+08:00"
+    "as_of": "2026-12-26T16:34:06+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -240,7 +240,7 @@
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.27,
+          "range_low_pct": -2.28,
           "range_high_pct": 2.2
         },
         "o2c": {
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 32.3,
-        "contrib_pct": 0.081
+        "raw_pct": 32.0,
+        "contrib_pct": 0.08
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.004
       }
     ],
-    "macro_sentiment_index": 32.3
+    "macro_sentiment_index": 32.0
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.235,
-        "final_score_pct": 0.339,
-        "sentiment_index": 36.0,
-        "fresh_event_count": 442,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.337,
+        "sentiment_index": 35.4,
+        "fresh_event_count": 446,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -542,8 +542,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.298,
         "final_score_pct": 0.161,
-        "sentiment_index": 55.6,
-        "fresh_event_count": 93,
+        "sentiment_index": 55.5,
+        "fresh_event_count": 94,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.235,
-        "final_score_pct": 0.339,
-        "sentiment_index": 36.0,
-        "fresh_event_count": 442,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.337,
+        "sentiment_index": 35.4,
+        "fresh_event_count": 446,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -960,8 +960,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.298,
         "final_score_pct": 0.161,
-        "sentiment_index": 55.6,
-        "fresh_event_count": 93,
+        "sentiment_index": 55.5,
+        "fresh_event_count": 94,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -1197,10 +1197,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.235,
-        "final_score_pct": 0.339,
-        "sentiment_index": 36.0,
-        "fresh_event_count": 442,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.337,
+        "sentiment_index": 35.4,
+        "fresh_event_count": 446,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1307,62 +1307,6 @@
     ],
     "sw_sectors": [
       {
-        "id": "电子",
-        "icon": "📊",
-        "name": "电子",
-        "plain": "电子ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.258,
-        "final_score_pct": 0.362,
-        "sentiment_index": 43.2,
-        "fresh_event_count": 198,
-        "pre_5d_ret_pct": -9.24,
-        "pos_60d_pct": 0.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.057
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": 0.054
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "AI需求推动台积电产能利用率升至97%，明年先进制程预计涨价5%至10%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaEdidDc5akRTbEZtN0JFMGM5M1hvdkNyQVdDb2FBYlFhU1RNcXR2V3JkX2piYXRsdlowZ0xKQWNuYXFKSzBTUFp5RFd3WURWV0s0RkU3ZzFSRU1KWm0xREtUcGRXYzlaQUE?oc=5",
-        "sw_sectors": [
-          "电子"
-        ],
-        "rank": 1
-      },
-      {
         "id": "计算机",
         "icon": "📊",
         "name": "计算机",
@@ -1379,8 +1323,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.284,
         "final_score_pct": 0.357,
-        "sentiment_index": 51.2,
-        "fresh_event_count": 177,
+        "sentiment_index": 51.1,
+        "fresh_event_count": 178,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1415,6 +1359,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyu7008756.d.html",
         "sw_sectors": [
           "计算机"
+        ],
+        "rank": 1
+      },
+      {
+        "id": "电子",
+        "icon": "📊",
+        "name": "电子",
+        "plain": "电子ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.17,
+        "c2c_excess_pct": 0.09,
+        "fwd3_excess_pct": 0.27,
+        "quant_score_pct": 0.103,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.1,
+        "fresh_event_count": 200,
+        "pre_5d_ret_pct": -9.24,
+        "pos_60d_pct": 0.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.057
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": 0.054
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": -0.03
+          }
+        ],
+        "lead_event": "AI需求推动台积电产能利用率升至97%，明年先进制程预计涨价5%至10%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaEdidDc5akRTbEZtN0JFMGM5M1hvdkNyQVdDb2FBYlFhU1RNcXR2V3JkX2piYXRsdlowZ0xKQWNuYXFKSzBTUFp5RFd3WURWV0s0RkU3ZzFSRU1KWm0xREtUcGRXYzlaQUE?oc=5",
+        "sw_sectors": [
+          "电子"
         ],
         "rank": 2
       },
@@ -1883,8 +1883,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.164,
-        "sentiment_index": 57.0,
-        "fresh_event_count": 70,
+        "sentiment_index": 56.8,
+        "fresh_event_count": 71,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -2388,7 +2388,7 @@
         "event_overlay_pct": 0.224,
         "final_score_pct": -0.045,
         "sentiment_index": 32.5,
-        "fresh_event_count": 44,
+        "fresh_event_count": 45,
         "pre_5d_ret_pct": -13.6,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -2821,62 +2821,6 @@
     ],
     "top_bullish_sw": [
       {
-        "id": "电子",
-        "icon": "📊",
-        "name": "电子",
-        "plain": "电子ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.258,
-        "final_score_pct": 0.362,
-        "sentiment_index": 43.2,
-        "fresh_event_count": 198,
-        "pre_5d_ret_pct": -9.24,
-        "pos_60d_pct": 0.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.057
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": 0.054
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": -0.03
-          }
-        ],
-        "lead_event": "AI需求推动台积电产能利用率升至97%，明年先进制程预计涨价5%至10%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaEdidDc5akRTbEZtN0JFMGM5M1hvdkNyQVdDb2FBYlFhU1RNcXR2V3JkX2piYXRsdlowZ0xKQWNuYXFKSzBTUFp5RFd3WURWV0s0RkU3ZzFSRU1KWm0xREtUcGRXYzlaQUE?oc=5",
-        "sw_sectors": [
-          "电子"
-        ],
-        "rank": 1
-      },
-      {
         "id": "计算机",
         "icon": "📊",
         "name": "计算机",
@@ -2893,8 +2837,8 @@
         "quant_score_pct": 0.073,
         "event_overlay_pct": 0.284,
         "final_score_pct": 0.357,
-        "sentiment_index": 51.2,
-        "fresh_event_count": 177,
+        "sentiment_index": 51.1,
+        "fresh_event_count": 178,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2929,6 +2873,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyu7008756.d.html",
         "sw_sectors": [
           "计算机"
+        ],
+        "rank": 1
+      },
+      {
+        "id": "电子",
+        "icon": "📊",
+        "name": "电子",
+        "plain": "电子ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.17,
+        "c2c_excess_pct": 0.09,
+        "fwd3_excess_pct": 0.27,
+        "quant_score_pct": 0.103,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.1,
+        "fresh_event_count": 200,
+        "pre_5d_ret_pct": -9.24,
+        "pos_60d_pct": 0.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.057
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": 0.054
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": -0.03
+          }
+        ],
+        "lead_event": "AI需求推动台积电产能利用率升至97%，明年先进制程预计涨价5%至10%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaEdidDc5akRTbEZtN0JFMGM5M1hvdkNyQVdDb2FBYlFhU1RNcXR2V3JkX2piYXRsdlowZ0xKQWNuYXFKSzBTUFp5RFd3WURWV0s0RkU3ZzFSRU1KWm0xREtUcGRXYzlaQUE?oc=5",
+        "sw_sectors": [
+          "电子"
         ],
         "rank": 2
       },
@@ -3511,10 +3511,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.258,
-        "final_score_pct": 0.362,
-        "sentiment_index": 43.2,
-        "fresh_event_count": 198,
+        "event_overlay_pct": 0.252,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.1,
+        "fresh_event_count": 200,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3550,7 +3550,7 @@
         "sw_sectors": [
           "电子"
         ],
-        "rank": 1
+        "rank": 2
       },
       {
         "id": "传媒",
@@ -3683,8 +3683,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.298,
         "final_score_pct": 0.161,
-        "sentiment_index": 55.6,
-        "fresh_event_count": 93,
+        "sentiment_index": 55.5,
+        "fresh_event_count": 94,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -3855,8 +3855,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.164,
-        "sentiment_index": 57.0,
-        "fresh_event_count": 70,
+        "sentiment_index": 56.8,
+        "fresh_event_count": 71,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
