@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-26T08:07:38+08:00",
-  "as_of_utc8": "2026-12-26T08:05:01+08:00",
+  "generated_at": "2026-12-26T08:23:41+08:00",
+  "as_of_utc8": "2026-12-26T08:20:11+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 174,
   "overnight_us_date": "2026-12-24",
   "cn_prev_date": "2026-12-25",
-  "summary_zh": "2026-12-28 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（-0.04%，高开概率 47%），全天预期 +0.11%（收涨概率 54%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、内需消费与出行」。",
+  "summary_zh": "2026-12-28 盘前大盘定调【震荡分化（低确定性）】：沪深300 预计平开附近（-0.04%，高开概率 47%），全天预期 +0.11%（收涨概率 54%），盘中形态指向「窄幅震荡分化」，风格偏向「科创/中小成长弹性占优」。行业强弱：相对占优方向为「硬科技与 AI 算力、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、医药与生物创新」。",
   "a50_barometer": {
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-26T08:04:08+08:00"
+    "as_of": "2026-12-26T08:19:02+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": 0.11,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.08,
-        "prob_up_pct": 53.6,
+        "prob_up_pct": 53.7,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.09,
-        "range_high_pct": 1.3
+        "range_low_pct": -1.08,
+        "range_high_pct": 1.31
       },
       "o2c": {
         "pred_pct": 0.07,
@@ -89,12 +89,12 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.6,
+          "prob_up_pct": 53.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.09,
-          "range_high_pct": 1.3
+          "range_low_pct": -1.08,
+          "range_high_pct": 1.31
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -138,7 +138,7 @@
           "pred_pct": 0.08,
           "quant_pred_pct": 0.0,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.2,
+          "prob_up_pct": 53.3,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -187,7 +187,7 @@
           "pred_pct": 0.05,
           "quant_pred_pct": -0.03,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 50.6,
+          "prob_up_pct": 50.7,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
@@ -236,12 +236,12 @@
           "pred_pct": -0.04,
           "quant_pred_pct": -0.12,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 49.2,
+          "prob_up_pct": 49.3,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
           "range_low_pct": -2.28,
-          "range_high_pct": 2.19
+          "range_high_pct": 2.2
         },
         "o2c": {
           "pred_pct": -0.13,
@@ -282,10 +282,10 @@
           "range_high_pct": 1.56
         },
         "c2c": {
-          "pred_pct": 0.3,
+          "pred_pct": 0.31,
           "quant_pred_pct": 0.22,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.5,
+          "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 31.5,
-        "contrib_pct": 0.079
+        "raw_pct": 32.6,
+        "contrib_pct": 0.082
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 31.5
+    "macro_sentiment_index": 32.6
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.227,
-        "final_score_pct": 0.324,
-        "sentiment_index": 33.5,
-        "fresh_event_count": 337,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.33,
+        "sentiment_index": 35.3,
+        "fresh_event_count": 343,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -480,8 +480,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.14,
         "final_score_pct": 0.286,
-        "sentiment_index": 6.3,
-        "fresh_event_count": 174,
+        "sentiment_index": 6.2,
+        "fresh_event_count": 176,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -599,10 +599,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.41,
         "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.25,
-        "final_score_pct": 0.114,
-        "sentiment_index": 40.6,
-        "fresh_event_count": 78,
+        "event_overlay_pct": 0.259,
+        "final_score_pct": 0.123,
+        "sentiment_index": 43.4,
+        "fresh_event_count": 79,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -640,6 +640,69 @@
           "国防军工"
         ],
         "rank": 4
+      },
+      {
+        "id": "cn_consumer_domestic",
+        "icon": "🛍️",
+        "name": "内需消费与出行",
+        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
+        "style": "cyclical",
+        "style_zh": "周期资源",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.06,
+        "o2c_excess_pct": 0.17,
+        "c2c_excess_pct": 0.11,
+        "fwd3_excess_pct": 0.32,
+        "quant_score_pct": 0.114,
+        "event_overlay_pct": -0.147,
+        "final_score_pct": -0.033,
+        "sentiment_index": -8.5,
+        "fresh_event_count": 95,
+        "pre_5d_ret_pct": -0.2,
+        "pos_60d_pct": 78.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.028
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "特朗普签署法案授权美国农业部协助贸易代表争取美农产品在海外使用欧洲知名食品名称，意大利农民协会谴责该做法。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmcea0570472.d.html",
+        "sw_sectors": [
+          "食品饮料",
+          "家用电器",
+          "商贸零售",
+          "社会服务",
+          "农林牧渔",
+          "美容护理",
+          "轻工制造",
+          "纺织服饰"
+        ],
+        "rank": 5
       },
       {
         "id": "cn_healthcare_bio",
@@ -695,69 +758,6 @@
         "sw_sectors": [
           "医药生物"
         ],
-        "rank": 5
-      },
-      {
-        "id": "cn_consumer_domestic",
-        "icon": "🛍️",
-        "name": "内需消费与出行",
-        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.11,
-        "fwd3_excess_pct": 0.32,
-        "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.036,
-        "sentiment_index": -9.2,
-        "fresh_event_count": 94,
-        "pre_5d_ret_pct": -0.2,
-        "pos_60d_pct": 78.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.028
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "特朗普签署法案授权美国农业部协助贸易代表争取美农产品在海外使用欧洲知名食品名称，意大利农民协会谴责该做法。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmcea0570472.d.html",
-        "sw_sectors": [
-          "食品饮料",
-          "家用电器",
-          "商贸零售",
-          "社会服务",
-          "农林牧渔",
-          "美容护理",
-          "轻工制造",
-          "纺织服饰"
-        ],
         "rank": 6
       },
       {
@@ -775,9 +775,9 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.154,
+        "event_overlay_pct": -0.155,
         "final_score_pct": -0.236,
-        "sentiment_index": -10.7,
+        "sentiment_index": -10.9,
         "fresh_event_count": 137,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.227,
-        "final_score_pct": 0.324,
-        "sentiment_index": 33.5,
-        "fresh_event_count": 337,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.33,
+        "sentiment_index": 35.3,
+        "fresh_event_count": 343,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -898,8 +898,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.14,
         "final_score_pct": 0.286,
-        "sentiment_index": 6.3,
-        "fresh_event_count": 174,
+        "sentiment_index": 6.2,
+        "fresh_event_count": 176,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -1019,9 +1019,9 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": -0.154,
+        "event_overlay_pct": -0.155,
         "final_score_pct": -0.236,
-        "sentiment_index": -10.7,
+        "sentiment_index": -10.9,
         "fresh_event_count": 137,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
@@ -1065,30 +1065,30 @@
         "rank": 7
       },
       {
-        "id": "cn_consumer_domestic",
-        "icon": "🛍️",
-        "name": "内需消费与出行",
-        "plain": "白酒食饮 · 家电以旧换新 · 零售旅游 · 猪周期与美护",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
+        "id": "cn_healthcare_bio",
+        "icon": "💊",
+        "name": "医药与生物创新",
+        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.11,
-        "fwd3_excess_pct": 0.32,
-        "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.036,
-        "sentiment_index": -9.2,
-        "fresh_event_count": 94,
-        "pre_5d_ret_pct": -0.2,
-        "pos_60d_pct": 78.9,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.093,
+        "event_overlay_pct": -0.128,
+        "final_score_pct": -0.035,
+        "sentiment_index": -30.8,
+        "fresh_event_count": 65,
+        "pre_5d_ret_pct": -0.52,
+        "pos_60d_pct": 45.2,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
+        "resonance_code": "stealth_quant",
+        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
         "signal_code": "neutral",
         "signal_label": "⚪ 中性轮动",
         "signal_tone": "info",
@@ -1097,13 +1097,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.04
+            "contrib_pct": -0.055
           },
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.028
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.029
           },
           {
             "key": "gold",
@@ -1112,18 +1112,11 @@
             "contrib_pct": 0.023
           }
         ],
-        "lead_event": "特朗普签署法案授权美国农业部协助贸易代表争取美农产品在海外使用欧洲知名食品名称，意大利农民协会谴责该做法。",
+        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
         "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmcea0570472.d.html",
+        "lead_url": "https://www.ithome.com/1/047/774.htm",
         "sw_sectors": [
-          "食品饮料",
-          "家用电器",
-          "商贸零售",
-          "社会服务",
-          "农林牧渔",
-          "美容护理",
-          "轻工制造",
-          "纺织服饰"
+          "医药生物"
         ],
         "rank": 6
       }
@@ -1146,8 +1139,8 @@
         "quant_score_pct": 0.146,
         "event_overlay_pct": 0.14,
         "final_score_pct": 0.286,
-        "sentiment_index": 6.3,
-        "fresh_event_count": 174,
+        "sentiment_index": 6.2,
+        "fresh_event_count": 176,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -1206,10 +1199,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.32,
         "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.036,
-        "sentiment_index": -9.2,
-        "fresh_event_count": 94,
+        "event_overlay_pct": -0.147,
+        "final_score_pct": -0.033,
+        "sentiment_index": -8.5,
+        "fresh_event_count": 95,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -1252,7 +1245,7 @@
           "轻工制造",
           "纺织服饰"
         ],
-        "rank": 6
+        "rank": 5
       },
       {
         "id": "cn_tech_ai",
@@ -1269,10 +1262,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.097,
-        "event_overlay_pct": 0.227,
-        "final_score_pct": 0.324,
-        "sentiment_index": 33.5,
-        "fresh_event_count": 337,
+        "event_overlay_pct": 0.233,
+        "final_score_pct": 0.33,
+        "sentiment_index": 35.3,
+        "fresh_event_count": 343,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1330,10 +1323,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.291,
-        "final_score_pct": 0.364,
-        "sentiment_index": 53.5,
-        "fresh_event_count": 125,
+        "event_overlay_pct": 0.296,
+        "final_score_pct": 0.368,
+        "sentiment_index": 54.9,
+        "fresh_event_count": 128,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1389,7 +1382,7 @@
         "event_overlay_pct": 0.24,
         "final_score_pct": 0.337,
         "sentiment_index": 37.6,
-        "fresh_event_count": 162,
+        "fresh_event_count": 164,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1498,10 +1491,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.047,
-        "event_overlay_pct": 0.275,
-        "final_score_pct": 0.322,
-        "sentiment_index": 48.3,
-        "fresh_event_count": 45,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 0.32,
+        "sentiment_index": 47.9,
+        "fresh_event_count": 47,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -1610,10 +1603,10 @@
         "c2c_excess_pct": 0.05,
         "fwd3_excess_pct": 0.05,
         "quant_score_pct": 0.074,
-        "event_overlay_pct": 0.147,
-        "final_score_pct": 0.221,
-        "sentiment_index": 21.9,
-        "fresh_event_count": 16,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": 0.268,
+        "sentiment_index": 27.6,
+        "fresh_event_count": 17,
         "pre_5d_ret_pct": -0.68,
         "pos_60d_pct": 15.3,
         "crowded_5d": false,
@@ -1764,6 +1757,118 @@
         "rank": 8
       },
       {
+        "id": "食品饮料",
+        "icon": "📊",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.06,
+        "o2c_excess_pct": 0.17,
+        "c2c_excess_pct": 0.11,
+        "fwd3_excess_pct": 0.32,
+        "quant_score_pct": 0.114,
+        "event_overlay_pct": 0.024,
+        "final_score_pct": 0.138,
+        "sentiment_index": 5.2,
+        "fresh_event_count": 21,
+        "pre_5d_ret_pct": -0.2,
+        "pos_60d_pct": 78.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.028
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "特朗普签署法案授权美国农业部协助贸易代表争取美农产品在海外使用欧洲知名食品名称，意大利农民协会谴责该做法。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmcea0570472.d.html",
+        "sw_sectors": [
+          "食品饮料"
+        ],
+        "rank": 9
+      },
+      {
+        "id": "机械设备",
+        "icon": "📊",
+        "name": "机械设备",
+        "plain": "机械ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.17,
+        "o2c_excess_pct": -0.25,
+        "c2c_excess_pct": -0.08,
+        "fwd3_excess_pct": -0.41,
+        "quant_score_pct": -0.136,
+        "event_overlay_pct": 0.265,
+        "final_score_pct": 0.129,
+        "sentiment_index": 45.2,
+        "fresh_event_count": 60,
+        "pre_5d_ret_pct": -0.57,
+        "pos_60d_pct": 15.4,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.042
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.014
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.013
+          }
+        ],
+        "lead_event": "报道称三克拉培育钻石中位零售价一年跌30%至2400美元，五克拉钻戒价格降至5000美元以内",
+        "lead_polarity": "negative",
+        "lead_url": "https://wallstreetcn.com/livenews/3221081",
+        "sw_sectors": [
+          "机械设备"
+        ],
+        "rank": 10
+      },
+      {
         "id": "房地产",
         "icon": "📊",
         "name": "房地产",
@@ -1817,7 +1922,7 @@
         "sw_sectors": [
           "房地产"
         ],
-        "rank": 9
+        "rank": 11
       },
       {
         "id": "有色金属",
@@ -1834,9 +1939,9 @@
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.39,
         "quant_score_pct": -0.081,
-        "event_overlay_pct": 0.196,
-        "final_score_pct": 0.115,
-        "sentiment_index": 23.8,
+        "event_overlay_pct": 0.193,
+        "final_score_pct": 0.112,
+        "sentiment_index": 22.9,
         "fresh_event_count": 45,
         "pre_5d_ret_pct": -2.93,
         "pos_60d_pct": 18.6,
@@ -1867,123 +1972,11 @@
             "contrib_pct": -0.013
           }
         ],
-        "lead_event": "外媒调查显示华尔街分析师预计2027年末金价中值为4500美元/盎司，较当前涨逾20%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhk0745825.d.html",
+        "lead_event": "精艺股份因涉嫌信息披露违法违规收到证监会立案告知书，公司称经营活动正常。",
+        "lead_polarity": "negative",
+        "lead_url": "https://api3.cls.cn/share/article/2573164?os=web&sv=7.7.5",
         "sw_sectors": [
           "有色金属"
-        ],
-        "rank": 10
-      },
-      {
-        "id": "机械设备",
-        "icon": "📊",
-        "name": "机械设备",
-        "plain": "机械ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.41,
-        "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.247,
-        "final_score_pct": 0.112,
-        "sentiment_index": 39.8,
-        "fresh_event_count": 59,
-        "pre_5d_ret_pct": -0.57,
-        "pos_60d_pct": 15.4,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.042
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.014
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.013
-          }
-        ],
-        "lead_event": "报道称三克拉培育钻石中位零售价一年跌30%至2400美元，五克拉钻戒价格降至5000美元以内",
-        "lead_polarity": "negative",
-        "lead_url": "https://wallstreetcn.com/livenews/3221081",
-        "sw_sectors": [
-          "机械设备"
-        ],
-        "rank": 11
-      },
-      {
-        "id": "食品饮料",
-        "icon": "📊",
-        "name": "食品饮料",
-        "plain": "食品饮料ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.11,
-        "fwd3_excess_pct": 0.32,
-        "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.02,
-        "final_score_pct": 0.094,
-        "sentiment_index": -1.1,
-        "fresh_event_count": 20,
-        "pre_5d_ret_pct": -0.2,
-        "pos_60d_pct": 78.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.028
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "特朗普签署法案授权美国农业部协助贸易代表争取美农产品在海外使用欧洲知名食品名称，意大利农民协会谴责该做法。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmcea0570472.d.html",
-        "sw_sectors": [
-          "食品饮料"
         ],
         "rank": 12
       },
@@ -2844,10 +2837,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.291,
-        "final_score_pct": 0.364,
-        "sentiment_index": 53.5,
-        "fresh_event_count": 125,
+        "event_overlay_pct": 0.296,
+        "final_score_pct": 0.368,
+        "sentiment_index": 54.9,
+        "fresh_event_count": 128,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2903,7 +2896,7 @@
         "event_overlay_pct": 0.24,
         "final_score_pct": 0.337,
         "sentiment_index": 37.6,
-        "fresh_event_count": 162,
+        "fresh_event_count": 164,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3012,10 +3005,10 @@
         "c2c_excess_pct": 0.06,
         "fwd3_excess_pct": 0.09,
         "quant_score_pct": 0.047,
-        "event_overlay_pct": 0.275,
-        "final_score_pct": 0.322,
-        "sentiment_index": 48.3,
-        "fresh_event_count": 45,
+        "event_overlay_pct": 0.273,
+        "final_score_pct": 0.32,
+        "sentiment_index": 47.9,
+        "fresh_event_count": 47,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -3520,10 +3513,10 @@
         "c2c_excess_pct": 0.05,
         "fwd3_excess_pct": 0.05,
         "quant_score_pct": 0.074,
-        "event_overlay_pct": 0.147,
-        "final_score_pct": 0.221,
-        "sentiment_index": 21.9,
-        "fresh_event_count": 16,
+        "event_overlay_pct": 0.194,
+        "final_score_pct": 0.268,
+        "sentiment_index": 27.6,
+        "fresh_event_count": 17,
         "pre_5d_ret_pct": -0.68,
         "pos_60d_pct": 15.3,
         "crowded_5d": false,
@@ -3576,10 +3569,10 @@
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.32,
         "quant_score_pct": 0.114,
-        "event_overlay_pct": -0.02,
-        "final_score_pct": 0.094,
-        "sentiment_index": -1.1,
-        "fresh_event_count": 20,
+        "event_overlay_pct": 0.024,
+        "final_score_pct": 0.138,
+        "sentiment_index": 5.2,
+        "fresh_event_count": 21,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -3615,7 +3608,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 12
+        "rank": 9
       },
       {
         "id": "电子",
@@ -3635,7 +3628,7 @@
         "event_overlay_pct": 0.24,
         "final_score_pct": 0.337,
         "sentiment_index": 37.6,
-        "fresh_event_count": 162,
+        "fresh_event_count": 164,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3749,10 +3742,10 @@
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.41,
         "quant_score_pct": -0.136,
-        "event_overlay_pct": 0.25,
-        "final_score_pct": 0.114,
-        "sentiment_index": 40.6,
-        "fresh_event_count": 78,
+        "event_overlay_pct": 0.259,
+        "final_score_pct": 0.123,
+        "sentiment_index": 43.4,
+        "fresh_event_count": 79,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -3845,7 +3838,7 @@
         "sw_sectors": [
           "医药生物"
         ],
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "电力设备",
