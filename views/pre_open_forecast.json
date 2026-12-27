@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-28T06:53:00+08:00",
-  "as_of_utc8": "2026-12-28T06:48:52+08:00",
+  "generated_at": "2026-12-28T07:06:42+08:00",
+  "as_of_utc8": "2026-12-28T07:04:08+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-28T06:47:33+08:00"
+    "as_of": "2026-12-28T07:03:17+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 29.5,
-        "contrib_pct": 0.074
+        "raw_pct": 29.4,
+        "contrib_pct": 0.073
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.003
       }
     ],
-    "macro_sentiment_index": 29.5
+    "macro_sentiment_index": 29.4
   },
   "sectors": {
     "super_sectors": [
@@ -415,14 +415,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.255,
-        "final_score_pct": 0.357,
-        "sentiment_index": 42.2,
-        "fresh_event_count": 819,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.254,
+        "final_score_pct": 0.355,
+        "sentiment_index": 42.0,
+        "fresh_event_count": 827,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -437,7 +437,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -449,7 +449,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -477,11 +477,11 @@
         "o2c_excess_pct": 0.22,
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.145,
-        "event_overlay_pct": 0.155,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": 0.154,
         "final_score_pct": 0.3,
-        "sentiment_index": 10.8,
-        "fresh_event_count": 329,
+        "sentiment_index": 10.7,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -496,13 +496,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.034
+            "contrib_pct": 0.036
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.031
+            "contrib_pct": 0.028
           },
           {
             "key": "fx_dollar",
@@ -558,19 +558,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.055
+            "contrib_pct": -0.054
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.029
+            "contrib_pct": 0.03
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
@@ -592,7 +592,7 @@
         "etf_name": "机械ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
+        "o2c_excess_pct": -0.26,
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.137,
@@ -614,7 +614,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.042
+            "contrib_pct": 0.041
           },
           {
             "key": "china_overnight",
@@ -652,7 +652,7 @@
         "o2c_excess_pct": -0.14,
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.63,
-        "quant_score_pct": -0.147,
+        "quant_score_pct": -0.148,
         "event_overlay_pct": 0.263,
         "final_score_pct": 0.116,
         "sentiment_index": 44.7,
@@ -680,9 +680,9 @@
             "contrib_pct": 0.01
           },
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
             "contrib_pct": 0.006
           }
         ],
@@ -711,7 +711,7 @@
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.111,
+        "quant_score_pct": 0.112,
         "event_overlay_pct": -0.113,
         "final_score_pct": -0.002,
         "sentiment_index": -1.1,
@@ -730,7 +730,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.041
+            "contrib_pct": 0.043
           },
           {
             "key": "fx_dollar",
@@ -739,10 +739,10 @@
             "contrib_pct": -0.034
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
@@ -771,7 +771,7 @@
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.03,
-        "o2c_excess_pct": -0.07,
+        "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.4,
         "quant_score_pct": -0.085,
@@ -793,13 +793,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.037
+            "contrib_pct": -0.035
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.026
+            "contrib_pct": 0.025
           },
           {
             "key": "fx_dollar",
@@ -833,14 +833,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.255,
-        "final_score_pct": 0.357,
-        "sentiment_index": 42.2,
-        "fresh_event_count": 819,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.254,
+        "final_score_pct": 0.355,
+        "sentiment_index": 42.0,
+        "fresh_event_count": 827,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -855,7 +855,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -867,7 +867,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -895,11 +895,11 @@
         "o2c_excess_pct": 0.22,
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.145,
-        "event_overlay_pct": 0.155,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": 0.154,
         "final_score_pct": 0.3,
-        "sentiment_index": 10.8,
-        "fresh_event_count": 329,
+        "sentiment_index": 10.7,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -914,13 +914,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.034
+            "contrib_pct": 0.036
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.031
+            "contrib_pct": 0.028
           },
           {
             "key": "fx_dollar",
@@ -976,19 +976,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.055
+            "contrib_pct": -0.054
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.029
+            "contrib_pct": 0.03
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
@@ -1012,7 +1012,7 @@
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.03,
-        "o2c_excess_pct": -0.07,
+        "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.4,
         "quant_score_pct": -0.085,
@@ -1034,13 +1034,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.037
+            "contrib_pct": -0.035
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.026
+            "contrib_pct": 0.025
           },
           {
             "key": "fx_dollar",
@@ -1075,7 +1075,7 @@
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.111,
+        "quant_score_pct": 0.112,
         "event_overlay_pct": -0.113,
         "final_score_pct": -0.002,
         "sentiment_index": -1.1,
@@ -1094,7 +1094,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.041
+            "contrib_pct": 0.043
           },
           {
             "key": "fx_dollar",
@@ -1103,10 +1103,10 @@
             "contrib_pct": -0.034
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
@@ -1140,11 +1140,11 @@
         "o2c_excess_pct": 0.22,
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.145,
-        "event_overlay_pct": 0.155,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": 0.154,
         "final_score_pct": 0.3,
-        "sentiment_index": 10.8,
-        "fresh_event_count": 329,
+        "sentiment_index": 10.7,
+        "fresh_event_count": 330,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -1159,13 +1159,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.034
+            "contrib_pct": 0.036
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.031
+            "contrib_pct": 0.028
           },
           {
             "key": "fx_dollar",
@@ -1199,14 +1199,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.255,
-        "final_score_pct": 0.357,
-        "sentiment_index": 42.2,
-        "fresh_event_count": 819,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.254,
+        "final_score_pct": 0.355,
+        "sentiment_index": 42.0,
+        "fresh_event_count": 827,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1221,7 +1221,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -1233,7 +1233,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -1261,7 +1261,7 @@
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.111,
+        "quant_score_pct": 0.112,
         "event_overlay_pct": -0.113,
         "final_score_pct": -0.002,
         "sentiment_index": -1.1,
@@ -1280,7 +1280,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.041
+            "contrib_pct": 0.043
           },
           {
             "key": "fx_dollar",
@@ -1289,10 +1289,10 @@
             "contrib_pct": -0.034
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
@@ -1345,19 +1345,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.02
+            "contrib_pct": -0.019
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.013
+            "contrib_pct": 0.012
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": -0.012
+            "contrib_pct": -0.011
           }
         ],
         "lead_event": "报道称2026年以旧换新政策收官，累计2.4万亿元资金撬动消费提质升级。",
@@ -1382,11 +1382,11 @@
         "o2c_excess_pct": 0.04,
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
-        "quant_score_pct": 0.07,
-        "event_overlay_pct": 0.294,
-        "final_score_pct": 0.364,
-        "sentiment_index": 54.4,
-        "fresh_event_count": 320,
+        "quant_score_pct": 0.068,
+        "event_overlay_pct": 0.293,
+        "final_score_pct": 0.362,
+        "sentiment_index": 54.2,
+        "fresh_event_count": 324,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1401,7 +1401,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.029
           },
           {
             "key": "us_tech_semi",
@@ -1435,14 +1435,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.344,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 378,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.242,
+        "final_score_pct": 0.343,
+        "sentiment_index": 38.1,
+        "fresh_event_count": 381,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1457,7 +1457,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -1469,7 +1469,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -1513,7 +1513,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.05
+            "contrib_pct": 0.051
           },
           {
             "key": "fx_dollar",
@@ -1631,7 +1631,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.019
+            "contrib_pct": 0.018
           },
           {
             "key": "us_rates",
@@ -1664,7 +1664,7 @@
         "fwd3_excess_pct": -0.05,
         "quant_score_pct": -0.025,
         "event_overlay_pct": 0.276,
-        "final_score_pct": 0.252,
+        "final_score_pct": 0.251,
         "sentiment_index": 48.9,
         "fresh_event_count": 142,
         "pre_5d_ret_pct": 2.39,
@@ -1681,7 +1681,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.026
+            "contrib_pct": 0.025
           },
           {
             "key": "fx_dollar",
@@ -1693,7 +1693,7 @@
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": -0.008
+            "contrib_pct": -0.007
           }
         ],
         "lead_event": "欧洲车企加速采用中国零部件，2020年以来中国产基础零部件进口额增135%，进口电机数量增至24倍。",
@@ -1743,13 +1743,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.013
+            "contrib_pct": 0.012
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.01
+            "contrib_pct": 0.011
           }
         ],
         "lead_event": "中国化学1-11月累计新签合同额3741.52亿元，其中化学工程3313.18亿元，境外1314.15亿元。",
@@ -1793,19 +1793,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.055
+            "contrib_pct": -0.054
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.029
+            "contrib_pct": 0.03
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
@@ -1855,7 +1855,7 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.04,
-            "contrib_pct": -0.011
+            "contrib_pct": -0.01
           },
           {
             "key": "us_tech_semi",
@@ -1883,7 +1883,7 @@
         "etf_name": "机械ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
+        "o2c_excess_pct": -0.26,
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.137,
@@ -1905,7 +1905,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.042
+            "contrib_pct": 0.041
           },
           {
             "key": "china_overnight",
@@ -1942,9 +1942,9 @@
         "o2c_excess_pct": -0.14,
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.63,
-        "quant_score_pct": -0.147,
+        "quant_score_pct": -0.148,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.153,
+        "final_score_pct": 0.152,
         "sentiment_index": 73.5,
         "fresh_event_count": 120,
         "pre_5d_ret_pct": -1.92,
@@ -1970,9 +1970,9 @@
             "contrib_pct": 0.01
           },
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
             "contrib_pct": 0.006
           }
         ],
@@ -2017,19 +2017,19 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.045
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.019
+            "contrib_pct": 0.042
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.017
+            "contrib_pct": 0.018
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.017
           }
         ],
         "lead_event": "统计局：1—11月采矿业利润总额10981.2亿元增38.3%，制造业利润56885.4亿元增16.4%，电力热力燃气水行业利润6682.0亿元",
@@ -2054,7 +2054,7 @@
         "o2c_excess_pct": 0.02,
         "c2c_excess_pct": -0.01,
         "fwd3_excess_pct": -0.15,
-        "quant_score_pct": -0.011,
+        "quant_score_pct": -0.01,
         "event_overlay_pct": 0.121,
         "final_score_pct": 0.11,
         "sentiment_index": 17.3,
@@ -2073,19 +2073,19 @@
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.04,
-            "contrib_pct": -0.043
+            "contrib_pct": -0.044
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.021
+            "contrib_pct": 0.019
           },
           {
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.015
+            "contrib_pct": 0.017
           }
         ],
         "lead_event": "中央经济工作会议提出按学龄人口变化配置教育资源，多渠道增加普通高中和高等教育学位供给，预计高中学龄人口2029年达峰。",
@@ -2107,12 +2107,12 @@
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.03,
-        "o2c_excess_pct": -0.07,
+        "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.1,
         "fwd3_excess_pct": -0.4,
         "quant_score_pct": -0.085,
         "event_overlay_pct": 0.19,
-        "final_score_pct": 0.105,
+        "final_score_pct": 0.106,
         "sentiment_index": 22.0,
         "fresh_event_count": 75,
         "pre_5d_ret_pct": -2.93,
@@ -2129,13 +2129,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.037
+            "contrib_pct": -0.035
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.026
+            "contrib_pct": 0.025
           },
           {
             "key": "fx_dollar",
@@ -2166,9 +2166,9 @@
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.111,
+        "quant_score_pct": 0.112,
         "event_overlay_pct": -0.082,
-        "final_score_pct": 0.029,
+        "final_score_pct": 0.03,
         "sentiment_index": -11.4,
         "fresh_event_count": 53,
         "pre_5d_ret_pct": -0.2,
@@ -2185,7 +2185,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.041
+            "contrib_pct": 0.043
           },
           {
             "key": "fx_dollar",
@@ -2194,10 +2194,10 @@
             "contrib_pct": -0.034
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
@@ -2207,6 +2207,62 @@
           "食品饮料"
         ],
         "rank": 16
+      },
+      {
+        "id": "银行",
+        "icon": "📊",
+        "name": "银行",
+        "plain": "银行ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512800.SH",
+        "etf_name": "银行ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.09,
+        "o2c_excess_pct": 0.22,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.45,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": -0.172,
+        "final_score_pct": -0.026,
+        "sentiment_index": -16.1,
+        "fresh_event_count": 63,
+        "pre_5d_ret_pct": 2.35,
+        "pos_60d_pct": 87.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.036
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.028
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.026
+          }
+        ],
+        "lead_event": "日本数字厅称政务平台Mynaportal遭非法访问，约30万人姓名、地址及约9000人“我的号码”、1.1万人银行账号信息可能泄露。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmyiy6533723.d.html",
+        "sw_sectors": [
+          "银行"
+        ],
+        "rank": 17
       },
       {
         "id": "房地产",
@@ -2222,9 +2278,9 @@
         "o2c_excess_pct": 0.04,
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.16,
-        "quant_score_pct": -0.032,
+        "quant_score_pct": -0.033,
         "event_overlay_pct": 0.007,
-        "final_score_pct": -0.025,
+        "final_score_pct": -0.026,
         "sentiment_index": -0.1,
         "fresh_event_count": 33,
         "pre_5d_ret_pct": -5.54,
@@ -2253,7 +2309,7 @@
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.022
+            "contrib_pct": 0.023
           }
         ],
         "lead_event": "深交所发布通知优化REITs发行交易机制；公募REITs上市已达百只，首发规模超2000亿元",
@@ -2261,62 +2317,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfiztf7048384.d.html",
         "sw_sectors": [
           "房地产"
-        ],
-        "rank": 17
-      },
-      {
-        "id": "银行",
-        "icon": "📊",
-        "name": "银行",
-        "plain": "银行ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512800.SH",
-        "etf_name": "银行ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.09,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.145,
-        "event_overlay_pct": -0.172,
-        "final_score_pct": -0.026,
-        "sentiment_index": -16.1,
-        "fresh_event_count": 63,
-        "pre_5d_ret_pct": 2.35,
-        "pos_60d_pct": 87.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.034
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.031
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.026
-          }
-        ],
-        "lead_event": "日本数字厅称政务平台Mynaportal遭非法访问，约30万人姓名、地址及约9000人“我的号码”、1.1万人银行账号信息可能泄露。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmyiy6533723.d.html",
-        "sw_sectors": [
-          "银行"
         ],
         "rank": 18
       },
@@ -2334,11 +2334,11 @@
         "o2c_excess_pct": 0.02,
         "c2c_excess_pct": -0.46,
         "fwd3_excess_pct": -1.43,
-        "quant_score_pct": -0.274,
-        "event_overlay_pct": 0.223,
-        "final_score_pct": -0.051,
-        "sentiment_index": 32.1,
-        "fresh_event_count": 86,
+        "quant_score_pct": -0.275,
+        "event_overlay_pct": 0.222,
+        "final_score_pct": -0.053,
+        "sentiment_index": 31.9,
+        "fresh_event_count": 87,
         "pre_5d_ret_pct": -13.6,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -2353,19 +2353,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.061
+            "contrib_pct": -0.068
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
             "raw_pct": 0.04,
-            "contrib_pct": 0.045
+            "contrib_pct": 0.047
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.036
+            "contrib_pct": -0.03
           }
         ],
         "lead_event": "报道称黄仁勋回归后报喜，CPO（共封装光学）出货放量，带动16家相关厂商。",
@@ -2390,7 +2390,7 @@
         "o2c_excess_pct": -0.06,
         "c2c_excess_pct": -0.09,
         "fwd3_excess_pct": -0.26,
-        "quant_score_pct": -0.07,
+        "quant_score_pct": -0.071,
         "event_overlay_pct": 0.0,
         "final_score_pct": -0.07,
         "sentiment_index": -0.3,
@@ -2415,7 +2415,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.026
+            "contrib_pct": 0.024
           },
           {
             "key": "us_broad",
@@ -2465,7 +2465,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.028
+            "contrib_pct": 0.029
           },
           {
             "key": "fx_dollar",
@@ -2474,10 +2474,10 @@
             "contrib_pct": -0.009
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.007
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -0.11,
+            "contrib_pct": -0.006
           }
         ],
         "lead_event": "生态环境部等四部门联合印发县城黑臭水体治理攻坚行动计划，目标2030年基本消除县城黑臭水体。",
@@ -2503,10 +2503,10 @@
         "c2c_excess_pct": 0.08,
         "fwd3_excess_pct": 0.19,
         "quant_score_pct": 0.031,
-        "event_overlay_pct": -0.15,
-        "final_score_pct": -0.119,
-        "sentiment_index": -9.6,
-        "fresh_event_count": 84,
+        "event_overlay_pct": -0.152,
+        "final_score_pct": -0.121,
+        "sentiment_index": -9.9,
+        "fresh_event_count": 85,
         "pre_5d_ret_pct": 1.21,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -2527,13 +2527,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.022
+            "contrib_pct": 0.02
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.014
+            "contrib_pct": 0.015
           }
         ],
         "lead_event": "上海航运交易所称本周全球原油运输VLCC运价小幅升温，中国进口VLCC运价止跌反弹，CTFI报9486.38点，较12月17日上涨5.2%。",
@@ -2554,7 +2554,7 @@
         "etf_symbol": "561360.SH",
         "etf_name": "石油ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.2,
+        "gap_excess_pct": -0.19,
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": -0.04,
         "fwd3_excess_pct": -0.0,
@@ -2577,13 +2577,13 @@
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.034
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.016
+            "contrib_pct": 0.014
           },
           {
             "key": "fx_dollar",
@@ -2633,13 +2633,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.027
+            "contrib_pct": -0.026
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.014
+            "contrib_pct": 0.013
           },
           {
             "key": "fx_dollar",
@@ -2695,13 +2695,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.032
+            "contrib_pct": 0.03
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.01
+            "contrib_pct": 0.011
           }
         ],
         "lead_event": "受超强厄尔尼诺影响，刚果（金）金沙萨强降雨洪灾致115人死亡，莫桑比克部分地区严重干旱影响农民生计。",
@@ -2745,7 +2745,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.032
+            "contrib_pct": -0.031
           },
           {
             "key": "fx_dollar",
@@ -2757,7 +2757,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.017
+            "contrib_pct": 0.016
           }
         ],
         "lead_event": "巴西外贸秘书处对原产于韩国的冷轧板卷启动反倾销调查。",
@@ -2859,19 +2859,19 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.02
+            "contrib_pct": -0.019
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.013
+            "contrib_pct": 0.012
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": -0.012
+            "contrib_pct": -0.011
           }
         ],
         "lead_event": "报道称2026年以旧换新政策收官，累计2.4万亿元资金撬动消费提质升级。",
@@ -2896,11 +2896,11 @@
         "o2c_excess_pct": 0.04,
         "c2c_excess_pct": 0.11,
         "fwd3_excess_pct": 0.22,
-        "quant_score_pct": 0.07,
-        "event_overlay_pct": 0.294,
-        "final_score_pct": 0.364,
-        "sentiment_index": 54.4,
-        "fresh_event_count": 320,
+        "quant_score_pct": 0.068,
+        "event_overlay_pct": 0.293,
+        "final_score_pct": 0.362,
+        "sentiment_index": 54.2,
+        "fresh_event_count": 324,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2915,7 +2915,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.029
           },
           {
             "key": "us_tech_semi",
@@ -2949,14 +2949,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.344,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 378,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.242,
+        "final_score_pct": 0.343,
+        "sentiment_index": 38.1,
+        "fresh_event_count": 381,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -2971,7 +2971,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -2983,7 +2983,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -3027,7 +3027,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.05
+            "contrib_pct": 0.051
           },
           {
             "key": "fx_dollar",
@@ -3197,7 +3197,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.032
+            "contrib_pct": -0.031
           },
           {
             "key": "fx_dollar",
@@ -3209,7 +3209,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.017
+            "contrib_pct": 0.016
           }
         ],
         "lead_event": "巴西外贸秘书处对原产于韩国的冷轧板卷启动反倾销调查。",
@@ -3259,13 +3259,13 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.032
+            "contrib_pct": 0.03
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.01
+            "contrib_pct": 0.011
           }
         ],
         "lead_event": "受超强厄尔尼诺影响，刚果（金）金沙萨强降雨洪灾致115人死亡，莫桑比克部分地区严重干旱影响农民生计。",
@@ -3309,13 +3309,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.027
+            "contrib_pct": -0.026
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.014
+            "contrib_pct": 0.013
           },
           {
             "key": "fx_dollar",
@@ -3342,7 +3342,7 @@
         "etf_symbol": "561360.SH",
         "etf_name": "石油ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.2,
+        "gap_excess_pct": -0.19,
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": -0.04,
         "fwd3_excess_pct": -0.0,
@@ -3365,13 +3365,13 @@
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.033
+            "contrib_pct": 0.034
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.016
+            "contrib_pct": 0.014
           },
           {
             "key": "fx_dollar",
@@ -3423,19 +3423,19 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.045
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.019
+            "contrib_pct": 0.042
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.017
+            "contrib_pct": 0.018
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.017
           }
         ],
         "lead_event": "统计局：1—11月采矿业利润总额10981.2亿元增38.3%，制造业利润56885.4亿元增16.4%，电力热力燃气水行业利润6682.0亿元",
@@ -3460,7 +3460,7 @@
         "o2c_excess_pct": 0.22,
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.45,
-        "quant_score_pct": 0.145,
+        "quant_score_pct": 0.146,
         "event_overlay_pct": -0.172,
         "final_score_pct": -0.026,
         "sentiment_index": -16.1,
@@ -3479,13 +3479,13 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.034
+            "contrib_pct": 0.036
           },
           {
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": 0.031
+            "contrib_pct": 0.028
           },
           {
             "key": "fx_dollar",
@@ -3500,7 +3500,7 @@
         "sw_sectors": [
           "银行"
         ],
-        "rank": 18
+        "rank": 17
       },
       {
         "id": "电子",
@@ -3513,14 +3513,14 @@
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": 0.27,
-        "quant_score_pct": 0.102,
-        "event_overlay_pct": 0.243,
-        "final_score_pct": 0.344,
-        "sentiment_index": 38.3,
-        "fresh_event_count": 378,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.26,
+        "quant_score_pct": 0.101,
+        "event_overlay_pct": 0.242,
+        "final_score_pct": 0.343,
+        "sentiment_index": 38.1,
+        "fresh_event_count": 381,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3535,7 +3535,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": -0.058
+            "contrib_pct": -0.061
           },
           {
             "key": "fx_dollar",
@@ -3547,7 +3547,7 @@
             "key": "gold",
             "label": "国际黄金(XAU)",
             "raw_pct": 0.08,
-            "contrib_pct": -0.031
+            "contrib_pct": -0.028
           }
         ],
         "lead_event": "SK海力士完成AI用HBM4E研发并启动8-High版本量产，可向全球客户提供量产级产品送认证。",
@@ -3591,7 +3591,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.05
+            "contrib_pct": 0.051
           },
           {
             "key": "fx_dollar",
@@ -3628,9 +3628,9 @@
         "o2c_excess_pct": 0.16,
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.111,
+        "quant_score_pct": 0.112,
         "event_overlay_pct": -0.082,
-        "final_score_pct": 0.029,
+        "final_score_pct": 0.03,
         "sentiment_index": -11.4,
         "fresh_event_count": 53,
         "pre_5d_ret_pct": -0.2,
@@ -3647,7 +3647,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.041
+            "contrib_pct": 0.043
           },
           {
             "key": "fx_dollar",
@@ -3656,10 +3656,10 @@
             "contrib_pct": -0.034
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.021
           }
         ],
         "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
@@ -3683,7 +3683,7 @@
         "etf_name": "机械ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
+        "o2c_excess_pct": -0.26,
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.137,
@@ -3705,7 +3705,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.042
+            "contrib_pct": 0.041
           },
           {
             "key": "china_overnight",
@@ -3743,7 +3743,7 @@
         "o2c_excess_pct": -0.14,
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.63,
-        "quant_score_pct": -0.147,
+        "quant_score_pct": -0.148,
         "event_overlay_pct": 0.263,
         "final_score_pct": 0.116,
         "sentiment_index": 44.7,
@@ -3771,9 +3771,9 @@
             "contrib_pct": 0.01
           },
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
             "contrib_pct": 0.006
           }
         ],
@@ -3799,7 +3799,7 @@
         "etf_name": "机械ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.17,
-        "o2c_excess_pct": -0.25,
+        "o2c_excess_pct": -0.26,
         "c2c_excess_pct": -0.08,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.137,
@@ -3821,7 +3821,7 @@
             "key": "us_broad",
             "label": "标普500大盘(SPX)",
             "raw_pct": 0.71,
-            "contrib_pct": 0.042
+            "contrib_pct": 0.041
           },
           {
             "key": "china_overnight",
@@ -3858,9 +3858,9 @@
         "o2c_excess_pct": -0.14,
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.63,
-        "quant_score_pct": -0.147,
+        "quant_score_pct": -0.148,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.153,
+        "final_score_pct": 0.152,
         "sentiment_index": 73.5,
         "fresh_event_count": 120,
         "pre_5d_ret_pct": -1.92,
@@ -3886,9 +3886,9 @@
             "contrib_pct": 0.01
           },
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
             "contrib_pct": 0.006
           }
         ],
@@ -4269,132 +4269,132 @@
       "gap": {
         "n_days": 129,
         "top_k": 2,
-        "rank_ic": 0.37,
-        "t_stat": 8.44,
-        "top_excess_pct": 0.348,
-        "bot_excess_pct": -0.427,
-        "ls_spread_pct": 0.775,
-        "top_beats_bot_pct": 77.5,
-        "top_beats_bm_pct": 73.6,
+        "rank_ic": 0.375,
+        "t_stat": 8.61,
+        "top_excess_pct": 0.361,
+        "bot_excess_pct": -0.431,
+        "ls_spread_pct": 0.792,
+        "top_beats_bot_pct": 79.1,
+        "top_beats_bm_pct": 72.9,
         "high_conf_n": 63,
-        "high_conf_ls_pct": 1.246,
+        "high_conf_ls_pct": 1.253,
         "high_conf_win_pct": 92.1,
-        "h1_rank_ic": 0.305,
+        "h1_rank_ic": 0.315,
         "h2_rank_ic": 0.435
       },
       "o2c": {
         "n_days": 129,
         "top_k": 2,
-        "rank_ic": 0.176,
-        "t_stat": 4.32,
-        "top_excess_pct": 0.353,
+        "rank_ic": 0.17,
+        "t_stat": 4.23,
+        "top_excess_pct": 0.331,
         "bot_excess_pct": -0.304,
-        "ls_spread_pct": 0.656,
-        "top_beats_bot_pct": 65.1,
+        "ls_spread_pct": 0.635,
+        "top_beats_bot_pct": 64.3,
         "top_beats_bm_pct": 62.8,
-        "high_conf_n": 54,
-        "high_conf_ls_pct": 0.641,
-        "high_conf_win_pct": 64.8,
-        "h1_rank_ic": 0.149,
-        "h2_rank_ic": 0.203
+        "high_conf_n": 56,
+        "high_conf_ls_pct": 0.76,
+        "high_conf_win_pct": 66.1,
+        "h1_rank_ic": 0.139,
+        "h2_rank_ic": 0.201
       },
       "c2c": {
         "n_days": 129,
         "top_k": 2,
-        "rank_ic": 0.102,
-        "t_stat": 2.69,
-        "top_excess_pct": 0.214,
-        "bot_excess_pct": -0.198,
-        "ls_spread_pct": 0.411,
-        "top_beats_bot_pct": 58.9,
-        "top_beats_bm_pct": 56.6,
-        "high_conf_n": 54,
-        "high_conf_ls_pct": 0.588,
-        "high_conf_win_pct": 59.3,
-        "h1_rank_ic": 0.07,
-        "h2_rank_ic": 0.135
+        "rank_ic": 0.092,
+        "t_stat": 2.39,
+        "top_excess_pct": 0.206,
+        "bot_excess_pct": -0.166,
+        "ls_spread_pct": 0.372,
+        "top_beats_bot_pct": 57.4,
+        "top_beats_bm_pct": 55.8,
+        "high_conf_n": 55,
+        "high_conf_ls_pct": 0.574,
+        "high_conf_win_pct": 60.0,
+        "h1_rank_ic": 0.051,
+        "h2_rank_ic": 0.133
       },
       "fwd3": {
         "n_days": 125,
         "top_k": 2,
-        "rank_ic": 0.112,
-        "t_stat": 2.75,
-        "top_excess_pct": 0.331,
-        "bot_excess_pct": -0.18,
-        "ls_spread_pct": 0.511,
+        "rank_ic": 0.107,
+        "t_stat": 2.6,
+        "top_excess_pct": 0.322,
+        "bot_excess_pct": -0.164,
+        "ls_spread_pct": 0.486,
         "top_beats_bot_pct": 56.0,
         "top_beats_bm_pct": 53.6,
         "high_conf_n": 32,
         "high_conf_ls_pct": 0.345,
         "high_conf_win_pct": 53.1,
-        "h1_rank_ic": 0.059,
-        "h2_rank_ic": 0.164
+        "h1_rank_ic": 0.062,
+        "h2_rank_ic": 0.151
       }
     },
     "sw_sectors": {
       "gap": {
         "n_days": 129,
         "top_k": 5,
-        "rank_ic": 0.307,
-        "t_stat": 12.2,
-        "top_excess_pct": 0.323,
-        "bot_excess_pct": -0.475,
-        "ls_spread_pct": 0.798,
-        "top_beats_bot_pct": 82.9,
-        "top_beats_bm_pct": 75.2,
+        "rank_ic": 0.308,
+        "t_stat": 12.28,
+        "top_excess_pct": 0.324,
+        "bot_excess_pct": -0.477,
+        "ls_spread_pct": 0.8,
+        "top_beats_bot_pct": 83.7,
+        "top_beats_bm_pct": 76.0,
         "high_conf_n": 64,
-        "high_conf_ls_pct": 1.072,
-        "high_conf_win_pct": 87.5,
-        "h1_rank_ic": 0.25,
-        "h2_rank_ic": 0.364
+        "high_conf_ls_pct": 1.073,
+        "high_conf_win_pct": 89.1,
+        "h1_rank_ic": 0.253,
+        "h2_rank_ic": 0.363
       },
       "o2c": {
         "n_days": 129,
         "top_k": 5,
-        "rank_ic": 0.08,
-        "t_stat": 2.9,
-        "top_excess_pct": 0.228,
-        "bot_excess_pct": -0.128,
-        "ls_spread_pct": 0.356,
-        "top_beats_bot_pct": 62.0,
-        "top_beats_bm_pct": 61.2,
+        "rank_ic": 0.077,
+        "t_stat": 2.83,
+        "top_excess_pct": 0.197,
+        "bot_excess_pct": -0.098,
+        "ls_spread_pct": 0.295,
+        "top_beats_bot_pct": 59.7,
+        "top_beats_bm_pct": 58.1,
         "high_conf_n": 52,
-        "high_conf_ls_pct": 0.593,
+        "high_conf_ls_pct": 0.553,
         "high_conf_win_pct": 67.3,
-        "h1_rank_ic": 0.049,
-        "h2_rank_ic": 0.11
+        "h1_rank_ic": 0.045,
+        "h2_rank_ic": 0.108
       },
       "c2c": {
         "n_days": 129,
         "top_k": 5,
-        "rank_ic": 0.082,
-        "t_stat": 2.76,
-        "top_excess_pct": 0.211,
-        "bot_excess_pct": -0.178,
-        "ls_spread_pct": 0.39,
+        "rank_ic": 0.079,
+        "t_stat": 2.67,
+        "top_excess_pct": 0.222,
+        "bot_excess_pct": -0.167,
+        "ls_spread_pct": 0.389,
         "top_beats_bot_pct": 61.2,
-        "top_beats_bm_pct": 60.5,
-        "high_conf_n": 52,
-        "high_conf_ls_pct": 0.378,
-        "high_conf_win_pct": 63.5,
-        "h1_rank_ic": 0.038,
-        "h2_rank_ic": 0.124
+        "top_beats_bm_pct": 61.2,
+        "high_conf_n": 51,
+        "high_conf_ls_pct": 0.427,
+        "high_conf_win_pct": 64.7,
+        "h1_rank_ic": 0.035,
+        "h2_rank_ic": 0.123
       },
       "fwd3": {
         "n_days": 125,
         "top_k": 5,
-        "rank_ic": 0.065,
-        "t_stat": 2.26,
-        "top_excess_pct": 0.041,
+        "rank_ic": 0.064,
+        "t_stat": 2.22,
+        "top_excess_pct": 0.045,
         "bot_excess_pct": -0.059,
-        "ls_spread_pct": 0.099,
-        "top_beats_bot_pct": 54.4,
+        "ls_spread_pct": 0.103,
+        "top_beats_bot_pct": 53.6,
         "top_beats_bm_pct": 59.2,
         "high_conf_n": 33,
-        "high_conf_ls_pct": 0.151,
-        "high_conf_win_pct": 57.6,
-        "h1_rank_ic": 0.0,
-        "h2_rank_ic": 0.129
+        "high_conf_ls_pct": 0.159,
+        "high_conf_win_pct": 54.5,
+        "h1_rank_ic": 0.001,
+        "h2_rank_ic": 0.127
       }
     }
   },
