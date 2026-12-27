@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:25:19+08:00",
+  "generated_at": "2026-12-28T00:40:02+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
     "aligned_count": 19405,
-    "pending_or_unaligned_count": 2155,
+    "pending_or_unaligned_count": 2158,
     "sample_count": 19405,
     "hit_rate_pct": 48.3,
     "mean_gap_pct": -0.12,
@@ -19,9 +19,9 @@
   },
   "by_event_type": [
     {
-      "sample_count": 3953,
+      "sample_count": 3954,
       "pos_count": 39,
-      "neg_count": 3914,
+      "neg_count": 3915,
       "mean_gap_pct": -0.12,
       "mean_intraday_pct": 0.0,
       "mean_t1_close_pct": -0.12,
@@ -47,9 +47,9 @@
       "key": "policy_macro"
     },
     {
-      "sample_count": 2934,
+      "sample_count": 2933,
       "pos_count": 2311,
-      "neg_count": 623,
+      "neg_count": 622,
       "mean_gap_pct": -0.08,
       "mean_intraday_pct": -0.06,
       "mean_t1_close_pct": -0.14,
@@ -337,7 +337,7 @@
       },
       "t1_gap_excess": {
         "n": 66638,
-        "ic": 0.0582,
+        "ic": 0.0583,
         "rank_ic": 0.0516,
         "t_stat": 13.34
       },
@@ -349,19 +349,19 @@
       },
       "t1_close_excess": {
         "n": 66638,
-        "ic": 0.0205,
-        "rank_ic": 0.0181,
+        "ic": 0.0206,
+        "rank_ic": 0.0182,
         "t_stat": 4.69
       },
       "t3_raw": {
         "n": 59285,
         "ic": 0.0365,
-        "rank_ic": 0.0177,
+        "rank_ic": 0.0176,
         "t_stat": 4.3
       },
       "t3_excess": {
         "n": 59285,
-        "ic": 0.0017,
+        "ic": 0.0018,
         "rank_ic": 0.0087,
         "t_stat": 2.12
       }
@@ -556,13 +556,13 @@
       },
       {
         "event_type": "industry_supply",
-        "n_t1": 6603,
-        "n_t3": 5868,
-        "n_t5": 4659,
+        "n_t1": 6601,
+        "n_t3": 5866,
+        "n_t5": 4657,
         "dir_gap_pct": 0.01,
         "dir_t1_pct": 0.037,
         "dir_t3_pct": 0.016,
-        "dir_t5_pct": 0.116,
+        "dir_t5_pct": 0.115,
         "drift_t1_to_t3_pct": -0.032,
         "drift_t3_to_t5_pct": -0.166,
         "suggested_gamma": 0.45,
@@ -626,9 +626,9 @@
       },
       {
         "event_type": "risk_negative",
-        "n_t1": 8444,
-        "n_t3": 7413,
-        "n_t5": 5976,
+        "n_t1": 8446,
+        "n_t3": 7415,
+        "n_t5": 5978,
         "dir_gap_pct": -0.023,
         "dir_t1_pct": -0.036,
         "dir_t3_pct": 0.102,
