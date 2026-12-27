@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-28T03:51:50+08:00",
-  "as_of_utc8": "2026-12-28T03:48:33+08:00",
+  "generated_at": "2026-12-28T04:08:01+08:00",
+  "as_of_utc8": "2026-12-28T04:04:45+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-28T03:47:28+08:00"
+    "as_of": "2026-12-28T04:03:41+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -142,7 +142,7 @@
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
-          "range_low_pct": -0.93,
+          "range_low_pct": -0.92,
           "range_high_pct": 1.07
         },
         "o2c": {
@@ -191,7 +191,7 @@
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.8,
+          "range_low_pct": -2.79,
           "range_high_pct": 2.88
         },
         "o2c": {
@@ -236,11 +236,11 @@
           "pred_pct": -0.05,
           "quant_pred_pct": -0.12,
           "event_overlay_pct": 0.07,
-          "prob_up_pct": 49.1,
+          "prob_up_pct": 49.2,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -2.29,
+          "range_low_pct": -2.28,
           "range_high_pct": 2.19
         },
         "o2c": {
@@ -282,7 +282,7 @@
           "range_high_pct": 1.56
         },
         "c2c": {
-          "pred_pct": 0.3,
+          "pred_pct": 0.31,
           "quant_pred_pct": 0.23,
           "event_overlay_pct": 0.07,
           "prob_up_pct": 53.6,
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 28.1,
-        "contrib_pct": 0.07
+        "raw_pct": 28.8,
+        "contrib_pct": 0.072
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.004
       }
     ],
-    "macro_sentiment_index": 28.1
+    "macro_sentiment_index": 28.8
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.258,
         "final_score_pct": 0.362,
         "sentiment_index": 43.2,
-        "fresh_event_count": 789,
+        "fresh_event_count": 790,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -481,7 +481,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.295,
         "sentiment_index": 9.9,
-        "fresh_event_count": 323,
+        "fresh_event_count": 324,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -540,9 +540,9 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.115,
+        "event_overlay_pct": 0.116,
         "final_score_pct": 0.206,
-        "sentiment_index": -1.5,
+        "sentiment_index": -1.3,
         "fresh_event_count": 106,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
@@ -653,9 +653,9 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.147,
-        "event_overlay_pct": 0.257,
-        "final_score_pct": 0.11,
-        "sentiment_index": 42.9,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.116,
+        "sentiment_index": 44.6,
         "fresh_event_count": 332,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
@@ -712,9 +712,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.125,
-        "final_score_pct": -0.015,
-        "sentiment_index": -1.7,
+        "event_overlay_pct": -0.115,
+        "final_score_pct": -0.005,
+        "sentiment_index": -1.0,
         "fresh_event_count": 194,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.258,
         "final_score_pct": 0.362,
         "sentiment_index": 43.2,
-        "fresh_event_count": 789,
+        "fresh_event_count": 790,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -899,7 +899,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.295,
         "sentiment_index": 9.9,
-        "fresh_event_count": 323,
+        "fresh_event_count": 324,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -958,9 +958,9 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.115,
+        "event_overlay_pct": 0.116,
         "final_score_pct": 0.206,
-        "sentiment_index": -1.5,
+        "sentiment_index": -1.3,
         "fresh_event_count": 106,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
@@ -1076,9 +1076,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.125,
-        "final_score_pct": -0.015,
-        "sentiment_index": -1.7,
+        "event_overlay_pct": -0.115,
+        "final_score_pct": -0.005,
+        "sentiment_index": -1.0,
         "fresh_event_count": 194,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
@@ -1144,7 +1144,7 @@
         "event_overlay_pct": 0.152,
         "final_score_pct": 0.295,
         "sentiment_index": 9.9,
-        "fresh_event_count": 323,
+        "fresh_event_count": 324,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
         "crowded_5d": false,
@@ -1206,7 +1206,7 @@
         "event_overlay_pct": 0.258,
         "final_score_pct": 0.362,
         "sentiment_index": 43.2,
-        "fresh_event_count": 789,
+        "fresh_event_count": 790,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1262,9 +1262,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.125,
-        "final_score_pct": -0.015,
-        "sentiment_index": -1.7,
+        "event_overlay_pct": -0.115,
+        "final_score_pct": -0.005,
+        "sentiment_index": -1.0,
         "fresh_event_count": 194,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
@@ -1330,7 +1330,7 @@
         "event_overlay_pct": 0.297,
         "final_score_pct": 0.37,
         "sentiment_index": 55.2,
-        "fresh_event_count": 306,
+        "fresh_event_count": 307,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1554,7 +1554,7 @@
         "event_overlay_pct": 0.283,
         "final_score_pct": 0.326,
         "sentiment_index": 50.8,
-        "fresh_event_count": 84,
+        "fresh_event_count": 85,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -1666,7 +1666,7 @@
         "event_overlay_pct": 0.276,
         "final_score_pct": 0.252,
         "sentiment_index": 48.7,
-        "fresh_event_count": 137,
+        "fresh_event_count": 138,
         "pre_5d_ret_pct": 2.39,
         "pos_60d_pct": 79.3,
         "crowded_5d": false,
@@ -1775,9 +1775,9 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.115,
+        "event_overlay_pct": 0.116,
         "final_score_pct": 0.206,
-        "sentiment_index": -1.5,
+        "sentiment_index": -1.3,
         "fresh_event_count": 106,
         "pre_5d_ret_pct": -0.52,
         "pos_60d_pct": 45.2,
@@ -1945,8 +1945,8 @@
         "quant_score_pct": -0.147,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.153,
-        "sentiment_index": 66.6,
-        "fresh_event_count": 120,
+        "sentiment_index": 73.3,
+        "fresh_event_count": 119,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -2153,6 +2153,62 @@
         "rank": 15
       },
       {
+        "id": "食品饮料",
+        "icon": "📊",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.06,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.1,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.11,
+        "event_overlay_pct": -0.082,
+        "final_score_pct": 0.028,
+        "sentiment_index": -11.4,
+        "fresh_event_count": 52,
+        "pre_5d_ret_pct": -0.2,
+        "pos_60d_pct": 78.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.033
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5946907.d.html",
+        "sw_sectors": [
+          "食品饮料"
+        ],
+        "rank": 16
+      },
+      {
         "id": "银行",
         "icon": "📊",
         "name": "银行",
@@ -2205,62 +2261,6 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmyiy6533723.d.html",
         "sw_sectors": [
           "银行"
-        ],
-        "rank": 16
-      },
-      {
-        "id": "食品饮料",
-        "icon": "📊",
-        "name": "食品饮料",
-        "plain": "食品饮料ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": 0.1,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.134,
-        "final_score_pct": -0.024,
-        "sentiment_index": -17.2,
-        "fresh_event_count": 52,
-        "pre_5d_ret_pct": -0.2,
-        "pos_60d_pct": 78.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.033
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "世界气象组织称强厄尔尼诺将持续至2027年一季度，世行数据显示三季度国际可可价格环比涨46%，巧克力制造商承压。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5946907.d.html",
-        "sw_sectors": [
-          "食品饮料"
         ],
         "rank": 17
       },
@@ -2844,7 +2844,7 @@
         "event_overlay_pct": 0.297,
         "final_score_pct": 0.37,
         "sentiment_index": 55.2,
-        "fresh_event_count": 306,
+        "fresh_event_count": 307,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -3068,7 +3068,7 @@
         "event_overlay_pct": 0.283,
         "final_score_pct": 0.326,
         "sentiment_index": 50.8,
-        "fresh_event_count": 84,
+        "fresh_event_count": 85,
         "pre_5d_ret_pct": 1.09,
         "pos_60d_pct": 27.3,
         "crowded_5d": false,
@@ -3500,7 +3500,7 @@
         "sw_sectors": [
           "银行"
         ],
-        "rank": 16
+        "rank": 17
       },
       {
         "id": "电子",
@@ -3629,9 +3629,9 @@
         "c2c_excess_pct": 0.1,
         "fwd3_excess_pct": 0.31,
         "quant_score_pct": 0.11,
-        "event_overlay_pct": -0.134,
-        "final_score_pct": -0.024,
-        "sentiment_index": -17.2,
+        "event_overlay_pct": -0.082,
+        "final_score_pct": 0.028,
+        "sentiment_index": -11.4,
         "fresh_event_count": 52,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
@@ -3668,7 +3668,7 @@
         "sw_sectors": [
           "食品饮料"
         ],
-        "rank": 17
+        "rank": 16
       }
     ],
     "divergences": [
@@ -3744,9 +3744,9 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.147,
-        "event_overlay_pct": 0.257,
-        "final_score_pct": 0.11,
-        "sentiment_index": 42.9,
+        "event_overlay_pct": 0.263,
+        "final_score_pct": 0.116,
+        "sentiment_index": 44.6,
         "fresh_event_count": 332,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
@@ -3861,8 +3861,8 @@
         "quant_score_pct": -0.147,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.153,
-        "sentiment_index": 66.6,
-        "fresh_event_count": 120,
+        "sentiment_index": 73.3,
+        "fresh_event_count": 119,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
