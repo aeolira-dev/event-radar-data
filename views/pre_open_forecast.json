@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-27T14:45:43+08:00",
-  "as_of_utc8": "2026-12-27T14:42:33+08:00",
+  "generated_at": "2026-12-27T14:55:31+08:00",
+  "as_of_utc8": "2026-12-27T14:51:07+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-27T14:41:37+08:00"
+    "as_of": "2026-12-27T14:49:50+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -43,7 +43,7 @@
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
-        "range_low_pct": -1.09,
+        "range_low_pct": -1.08,
         "range_high_pct": 1.3
       },
       "o2c": {
@@ -93,7 +93,7 @@
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -1.09,
+          "range_low_pct": -1.08,
           "range_high_pct": 1.3
         },
         "o2c": {
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 31.3,
-        "contrib_pct": 0.078
+        "raw_pct": 31.4,
+        "contrib_pct": 0.079
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.004
       }
     ],
-    "macro_sentiment_index": 31.3
+    "macro_sentiment_index": 31.4
   },
   "sectors": {
     "super_sectors": [
@@ -422,7 +422,7 @@
         "event_overlay_pct": 0.249,
         "final_score_pct": 0.352,
         "sentiment_index": 40.2,
-        "fresh_event_count": 655,
+        "fresh_event_count": 656,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -479,8 +479,8 @@
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.144,
         "event_overlay_pct": 0.158,
-        "final_score_pct": 0.301,
-        "sentiment_index": 11.8,
+        "final_score_pct": 0.302,
+        "sentiment_index": 11.9,
         "fresh_event_count": 279,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -840,7 +840,7 @@
         "event_overlay_pct": 0.249,
         "final_score_pct": 0.352,
         "sentiment_index": 40.2,
-        "fresh_event_count": 655,
+        "fresh_event_count": 656,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -897,8 +897,8 @@
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.144,
         "event_overlay_pct": 0.158,
-        "final_score_pct": 0.301,
-        "sentiment_index": 11.8,
+        "final_score_pct": 0.302,
+        "sentiment_index": 11.9,
         "fresh_event_count": 279,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -1143,8 +1143,8 @@
         "fwd3_excess_pct": 0.45,
         "quant_score_pct": 0.144,
         "event_overlay_pct": 0.158,
-        "final_score_pct": 0.301,
-        "sentiment_index": 11.8,
+        "final_score_pct": 0.302,
+        "sentiment_index": 11.9,
         "fresh_event_count": 279,
         "pre_5d_ret_pct": 2.35,
         "pos_60d_pct": 87.0,
@@ -1207,7 +1207,7 @@
         "event_overlay_pct": 0.249,
         "final_score_pct": 0.352,
         "sentiment_index": 40.2,
-        "fresh_event_count": 655,
+        "fresh_event_count": 656,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1331,7 +1331,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
         "sentiment_index": 56.8,
-        "fresh_event_count": 250,
+        "fresh_event_count": 251,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2378,6 +2378,62 @@
         "rank": 19
       },
       {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.12,
+        "o2c_excess_pct": -0.04,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": 0.19,
+        "quant_score_pct": 0.03,
+        "event_overlay_pct": -0.069,
+        "final_score_pct": -0.039,
+        "sentiment_index": -5.6,
+        "fresh_event_count": 71,
+        "pre_5d_ret_pct": 1.21,
+        "pos_60d_pct": 100.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.024
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.022
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.013
+          }
+        ],
+        "lead_event": "上海航运交易所称本周全球原油运输VLCC运价小幅升温，中国进口VLCC运价止跌反弹，CTFI报9486.38点，较12月17日上涨5.2%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfminh6728023.d.html",
+        "sw_sectors": [
+          "交通运输"
+        ],
+        "rank": 20
+      },
+      {
         "id": "通信",
         "icon": "📊",
         "name": "通信",
@@ -2430,62 +2486,6 @@
         "lead_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CY3lHR1RtY2dHYlVwRTJ3V0c0bVFmLWhnaFRuNGFxX2ZZQ3hBMFA4cmkyRnE5aW1HaXlHRjlOenVvc25famoydlNjek1PVkVRdXFhY0hNRmtCUHhVbkQ4cS1NSWJYX0FNMFhoczB3ZXA1M1hHQzdaWGphMG92Q3c?oc=5",
         "sw_sectors": [
           "通信"
-        ],
-        "rank": 20
-      },
-      {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.12,
-        "o2c_excess_pct": -0.04,
-        "c2c_excess_pct": 0.08,
-        "fwd3_excess_pct": 0.19,
-        "quant_score_pct": 0.03,
-        "event_overlay_pct": -0.078,
-        "final_score_pct": -0.048,
-        "sentiment_index": -5.9,
-        "fresh_event_count": 71,
-        "pre_5d_ret_pct": 1.21,
-        "pos_60d_pct": 100.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.04,
-            "contrib_pct": -0.024
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.022
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.013
-          }
-        ],
-        "lead_event": "上海航运交易所称本周全球原油运输VLCC运价小幅升温，中国进口VLCC运价止跌反弹，CTFI报9486.38点，较12月17日上涨5.2%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfminh6728023.d.html",
-        "sw_sectors": [
-          "交通运输"
         ],
         "rank": 21
       },
@@ -2845,7 +2845,7 @@
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.373,
         "sentiment_index": 56.8,
-        "fresh_event_count": 250,
+        "fresh_event_count": 251,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
