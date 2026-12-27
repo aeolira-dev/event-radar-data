@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-27T11:53:09+08:00",
-  "as_of_utc8": "2026-12-27T11:49:11+08:00",
+  "generated_at": "2026-12-27T12:09:52+08:00",
+  "as_of_utc8": "2026-12-27T12:06:48+08:00",
   "target_trade_date": "2026-12-28",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12578.7,
     "change_pct": -0.05,
     "trade_date": "2026-12-26",
-    "as_of": "2026-12-27T11:48:02+08:00"
+    "as_of": "2026-12-27T12:05:53+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,7 +39,7 @@
         "pred_pct": 0.11,
         "quant_pred_pct": 0.03,
         "event_overlay_pct": 0.08,
-        "prob_up_pct": 53.8,
+        "prob_up_pct": 53.7,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "low",
@@ -89,7 +89,7 @@
           "pred_pct": 0.11,
           "quant_pred_pct": 0.03,
           "event_overlay_pct": 0.08,
-          "prob_up_pct": 53.8,
+          "prob_up_pct": 53.7,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
@@ -354,8 +354,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 32.6,
-        "contrib_pct": 0.082
+        "raw_pct": 32.4,
+        "contrib_pct": 0.081
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": 0.004
       }
     ],
-    "macro_sentiment_index": 32.6
+    "macro_sentiment_index": 32.4
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.253,
+        "event_overlay_pct": 0.252,
         "final_score_pct": 0.356,
-        "sentiment_index": 41.6,
-        "fresh_event_count": 618,
+        "sentiment_index": 41.4,
+        "fresh_event_count": 623,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -526,62 +526,6 @@
         "rank": 2
       },
       {
-        "id": "cn_healthcare_bio",
-        "icon": "💊",
-        "name": "医药与生物创新",
-        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.049,
-        "final_score_pct": 0.14,
-        "sentiment_index": -12.4,
-        "fresh_event_count": 82,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.029
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.ithome.com/1/047/774.htm",
-        "sw_sectors": [
-          "医药生物"
-        ],
-        "rank": 3
-      },
-      {
         "id": "cn_new_energy_auto",
         "icon": "⚡",
         "name": "新能源、电力与汽车",
@@ -596,10 +540,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.147,
-        "event_overlay_pct": 0.28,
+        "event_overlay_pct": 0.281,
         "final_score_pct": 0.134,
-        "sentiment_index": 50.1,
-        "fresh_event_count": 273,
+        "sentiment_index": 50.3,
+        "fresh_event_count": 274,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -638,7 +582,7 @@
           "公用事业",
           "环保"
         ],
-        "rank": 4
+        "rank": 3
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -658,7 +602,7 @@
         "event_overlay_pct": 0.27,
         "final_score_pct": 0.134,
         "sentiment_index": 47.0,
-        "fresh_event_count": 124,
+        "fresh_event_count": 125,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -695,6 +639,62 @@
           "机械设备",
           "国防军工"
         ],
+        "rank": 4
+      },
+      {
+        "id": "cn_healthcare_bio",
+        "icon": "💊",
+        "name": "医药与生物创新",
+        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
+        "style": "defensive",
+        "style_zh": "稳健防御",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.091,
+        "event_overlay_pct": 0.007,
+        "final_score_pct": 0.098,
+        "sentiment_index": -15.6,
+        "fresh_event_count": 83,
+        "pre_5d_ret_pct": -0.52,
+        "pos_60d_pct": 45.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.029
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
+        "lead_polarity": "negative",
+        "lead_url": "https://www.ithome.com/1/047/774.htm",
+        "sw_sectors": [
+          "医药生物"
+        ],
         "rank": 5
       },
       {
@@ -715,7 +715,7 @@
         "event_overlay_pct": -0.124,
         "final_score_pct": -0.014,
         "sentiment_index": -1.7,
-        "fresh_event_count": 149,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.253,
+        "event_overlay_pct": 0.252,
         "final_score_pct": 0.356,
-        "sentiment_index": 41.6,
-        "fresh_event_count": 618,
+        "sentiment_index": 41.4,
+        "fresh_event_count": 623,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -944,58 +944,61 @@
         "rank": 2
       },
       {
-        "id": "cn_healthcare_bio",
-        "icon": "💊",
-        "name": "医药与生物创新",
-        "plain": "创新药出海 · CXO · 医疗器械与康复设备",
-        "style": "defensive",
-        "style_zh": "稳健防御",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
+        "id": "cn_new_energy_auto",
+        "icon": "⚡",
+        "name": "新能源、电力与汽车",
+        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "516160.SH",
+        "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.049,
-        "final_score_pct": 0.14,
-        "sentiment_index": -12.4,
-        "fresh_event_count": 82,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
+        "gap_excess_pct": -0.02,
+        "o2c_excess_pct": -0.14,
+        "c2c_excess_pct": -0.16,
+        "fwd3_excess_pct": -0.62,
+        "quant_score_pct": -0.147,
+        "event_overlay_pct": 0.281,
+        "final_score_pct": 0.134,
+        "sentiment_index": 50.3,
+        "fresh_event_count": 274,
+        "pre_5d_ret_pct": -1.92,
+        "pos_60d_pct": 6.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
         "signal_code": "mild_bull",
         "signal_label": "🌤️ 温和占优",
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": 0.16,
-            "contrib_pct": 0.029
+            "contrib_pct": 0.01
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.04,
+            "contrib_pct": -0.01
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.0,
+            "contrib_pct": 0.007
           }
         ],
-        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.ithome.com/1/047/774.htm",
+        "lead_event": "欧洲车企加速采用中国零部件，2020年以来中国产基础零部件进口额增135%，进口电机数量增至24倍。",
+        "lead_polarity": "positive",
+        "lead_url": "https://www.ithome.com/1/047/725.htm",
         "sw_sectors": [
-          "医药生物"
+          "电力设备",
+          "汽车",
+          "公用事业",
+          "环保"
         ],
         "rank": 3
       }
@@ -1079,7 +1082,7 @@
         "event_overlay_pct": -0.124,
         "final_score_pct": -0.014,
         "sentiment_index": -1.7,
-        "fresh_event_count": 149,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -1203,10 +1206,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.253,
+        "event_overlay_pct": 0.252,
         "final_score_pct": 0.356,
-        "sentiment_index": 41.6,
-        "fresh_event_count": 618,
+        "sentiment_index": 41.4,
+        "fresh_event_count": 623,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1265,7 +1268,7 @@
         "event_overlay_pct": -0.124,
         "final_score_pct": -0.014,
         "sentiment_index": -1.7,
-        "fresh_event_count": 149,
+        "fresh_event_count": 150,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -1327,10 +1330,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.372,
-        "sentiment_index": 55.8,
-        "fresh_event_count": 236,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.371,
+        "sentiment_index": 55.5,
+        "fresh_event_count": 239,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -1383,10 +1386,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.252,
-        "final_score_pct": 0.356,
-        "sentiment_index": 41.4,
-        "fresh_event_count": 282,
+        "event_overlay_pct": 0.251,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.0,
+        "fresh_event_count": 284,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -1663,10 +1666,10 @@
         "c2c_excess_pct": -0.01,
         "fwd3_excess_pct": -0.05,
         "quant_score_pct": -0.024,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": 0.25,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 104,
+        "event_overlay_pct": 0.277,
+        "final_score_pct": 0.253,
+        "sentiment_index": 49.0,
+        "fresh_event_count": 105,
         "pre_5d_ret_pct": 2.39,
         "pos_60d_pct": 79.3,
         "crowded_5d": false,
@@ -1945,8 +1948,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.164,
-        "sentiment_index": 58.5,
-        "fresh_event_count": 87,
+        "sentiment_index": 58.7,
+        "fresh_event_count": 88,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -2041,62 +2044,6 @@
         "rank": 13
       },
       {
-        "id": "医药生物",
-        "icon": "📊",
-        "name": "医药生物",
-        "plain": "医药ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512010.SH",
-        "etf_name": "医药ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.04,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": 0.31,
-        "quant_score_pct": 0.091,
-        "event_overlay_pct": 0.049,
-        "final_score_pct": 0.14,
-        "sentiment_index": -12.4,
-        "fresh_event_count": 82,
-        "pre_5d_ret_pct": -0.52,
-        "pos_60d_pct": 45.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": 0.71,
-            "contrib_pct": -0.055
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.16,
-            "contrib_pct": 0.029
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.023
-          }
-        ],
-        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
-        "lead_polarity": "negative",
-        "lead_url": "https://www.ithome.com/1/047/774.htm",
-        "sw_sectors": [
-          "医药生物"
-        ],
-        "rank": 14
-      },
-      {
         "id": "有色金属",
         "icon": "📊",
         "name": "有色金属",
@@ -2149,6 +2096,62 @@
         "lead_url": "https://api3.cls.cn/share/article/2573590?os=web&sv=7.7.5",
         "sw_sectors": [
           "有色金属"
+        ],
+        "rank": 14
+      },
+      {
+        "id": "医药生物",
+        "icon": "📊",
+        "name": "医药生物",
+        "plain": "医药ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512010.SH",
+        "etf_name": "医药ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.04,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.12,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.091,
+        "event_overlay_pct": 0.007,
+        "final_score_pct": 0.098,
+        "sentiment_index": -15.6,
+        "fresh_event_count": 83,
+        "pre_5d_ret_pct": -0.52,
+        "pos_60d_pct": 45.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": 0.71,
+            "contrib_pct": -0.055
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.16,
+            "contrib_pct": 0.029
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.08,
+            "contrib_pct": 0.023
+          }
+        ],
+        "lead_event": "《科学》研究测试13款AI模型，首次回答医疗建议安全率96%，患者质疑后超八成改口。",
+        "lead_polarity": "negative",
+        "lead_url": "https://www.ithome.com/1/047/774.htm",
+        "sw_sectors": [
+          "医药生物"
         ],
         "rank": 15
       },
@@ -2226,7 +2229,7 @@
         "event_overlay_pct": -0.078,
         "final_score_pct": 0.032,
         "sentiment_index": -12.8,
-        "fresh_event_count": 41,
+        "fresh_event_count": 42,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -2841,10 +2844,10 @@
         "c2c_excess_pct": 0.12,
         "fwd3_excess_pct": 0.22,
         "quant_score_pct": 0.073,
-        "event_overlay_pct": 0.299,
-        "final_score_pct": 0.372,
-        "sentiment_index": 55.8,
-        "fresh_event_count": 236,
+        "event_overlay_pct": 0.298,
+        "final_score_pct": 0.371,
+        "sentiment_index": 55.5,
+        "fresh_event_count": 239,
         "pre_5d_ret_pct": -0.1,
         "pos_60d_pct": 44.9,
         "crowded_5d": false,
@@ -2897,10 +2900,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.252,
-        "final_score_pct": 0.356,
-        "sentiment_index": 41.4,
-        "fresh_event_count": 282,
+        "event_overlay_pct": 0.251,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.0,
+        "fresh_event_count": 284,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3517,10 +3520,10 @@
         "c2c_excess_pct": 0.09,
         "fwd3_excess_pct": 0.27,
         "quant_score_pct": 0.103,
-        "event_overlay_pct": 0.252,
-        "final_score_pct": 0.356,
-        "sentiment_index": 41.4,
-        "fresh_event_count": 282,
+        "event_overlay_pct": 0.251,
+        "final_score_pct": 0.355,
+        "sentiment_index": 41.0,
+        "fresh_event_count": 284,
         "pre_5d_ret_pct": -9.24,
         "pos_60d_pct": 0.9,
         "crowded_5d": false,
@@ -3632,7 +3635,7 @@
         "event_overlay_pct": -0.078,
         "final_score_pct": 0.032,
         "sentiment_index": -12.8,
-        "fresh_event_count": 41,
+        "fresh_event_count": 42,
         "pre_5d_ret_pct": -0.2,
         "pos_60d_pct": 78.9,
         "crowded_5d": false,
@@ -3687,10 +3690,10 @@
         "c2c_excess_pct": -0.16,
         "fwd3_excess_pct": -0.62,
         "quant_score_pct": -0.147,
-        "event_overlay_pct": 0.28,
+        "event_overlay_pct": 0.281,
         "final_score_pct": 0.134,
-        "sentiment_index": 50.1,
-        "fresh_event_count": 273,
+        "sentiment_index": 50.3,
+        "fresh_event_count": 274,
         "pre_5d_ret_pct": -1.92,
         "pos_60d_pct": 6.8,
         "crowded_5d": false,
@@ -3729,7 +3732,7 @@
           "公用事业",
           "环保"
         ],
-        "rank": 4
+        "rank": 3
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -3749,7 +3752,7 @@
         "event_overlay_pct": 0.27,
         "final_score_pct": 0.134,
         "sentiment_index": 47.0,
-        "fresh_event_count": 124,
+        "fresh_event_count": 125,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
@@ -3786,7 +3789,7 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 5
+        "rank": 4
       },
       {
         "id": "机械设备",
@@ -3805,8 +3808,8 @@
         "quant_score_pct": -0.136,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.164,
-        "sentiment_index": 58.5,
-        "fresh_event_count": 87,
+        "sentiment_index": 58.7,
+        "fresh_event_count": 88,
         "pre_5d_ret_pct": -0.57,
         "pos_60d_pct": 15.4,
         "crowded_5d": false,
