@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T19:55:12+08:00",
+  "generated_at": "2026-12-27T20:11:10+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 19404,
-    "pending_or_unaligned_count": 2058,
-    "sample_count": 19404,
+    "aligned_count": 19405,
+    "pending_or_unaligned_count": 2063,
+    "sample_count": 19405,
     "hit_rate_pct": 48.3,
     "mean_gap_pct": -0.12,
     "mean_intraday_pct": -0.05,
@@ -33,9 +33,9 @@
       "key": "risk_negative"
     },
     {
-      "sample_count": 3637,
+      "sample_count": 3638,
       "pos_count": 1863,
-      "neg_count": 1774,
+      "neg_count": 1775,
       "mean_gap_pct": -0.16,
       "mean_intraday_pct": -0.03,
       "mean_t1_close_pct": -0.2,
@@ -189,9 +189,9 @@
       "key": "official"
     },
     {
-      "sample_count": 7977,
+      "sample_count": 7978,
       "pos_count": 4484,
-      "neg_count": 3493,
+      "neg_count": 3494,
       "mean_gap_pct": -0.14,
       "mean_intraday_pct": -0.03,
       "mean_t1_close_pct": -0.18,
@@ -339,7 +339,7 @@
         "n": 66639,
         "ic": 0.0582,
         "rank_ic": 0.0516,
-        "t_stat": 13.34
+        "t_stat": 13.33
       },
       "t1_excess": {
         "n": 66639,
@@ -369,9 +369,9 @@
     "score_buckets": [
       {
         "group_key": "bearish (<0)",
-        "sample_count": 9297,
-        "t1_win_rate_pct": 48.73,
-        "t3_win_rate_pct": 41.87,
+        "sample_count": 9298,
+        "t1_win_rate_pct": 48.72,
+        "t3_win_rate_pct": 41.88,
         "mean_gap_pct": -0.115,
         "mean_t1_pct": -0.047,
         "median_t1_pct": 0.0,
@@ -380,9 +380,9 @@
         "mean_max_3d_pct": 2.128,
         "high_open_count": 266,
         "high_open_fade_rate_pct": 50.38,
-        "excess_sample_count": 9297,
+        "excess_sample_count": 9298,
         "mean_excess_t1_pct": 0.043,
-        "excess_t1_win_rate_pct": 51.29,
+        "excess_t1_win_rate_pct": 51.28,
         "mean_excess_t1_close_pct": 0.028,
         "mean_excess_t3_pct": -0.104,
         "mean_excess_t5_pct": 0.231,
@@ -413,7 +413,7 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 21867,
+        "sample_count": 21866,
         "t1_win_rate_pct": 50.96,
         "t3_win_rate_pct": 44.76,
         "mean_gap_pct": -0.121,
@@ -424,12 +424,12 @@
         "mean_max_3d_pct": 2.16,
         "high_open_count": 386,
         "high_open_fade_rate_pct": 46.37,
-        "excess_sample_count": 21867,
+        "excess_sample_count": 21866,
         "mean_excess_t1_pct": 0.075,
-        "excess_t1_win_rate_pct": 51.12,
+        "excess_t1_win_rate_pct": 51.13,
         "mean_excess_t1_close_pct": 0.04,
         "mean_excess_t3_pct": 0.113,
-        "mean_excess_t5_pct": 0.258,
+        "mean_excess_t5_pct": 0.257,
         "mean_pre_5d_pct": -0.238,
         "mean_pre_5d_excess_pct": 0.376
       },
@@ -598,15 +598,15 @@
       },
       {
         "event_type": "policy_macro",
-        "n_t1": 5880,
-        "n_t3": 5193,
-        "n_t5": 4183,
+        "n_t1": 5881,
+        "n_t3": 5194,
+        "n_t5": 4184,
         "dir_gap_pct": 0.075,
         "dir_t1_pct": 0.051,
         "dir_t3_pct": 0.069,
         "dir_t5_pct": -0.041,
         "drift_t1_to_t3_pct": 0.016,
-        "drift_t3_to_t5_pct": 0.047,
+        "drift_t3_to_t5_pct": 0.046,
         "suggested_gamma": 0.45,
         "note": "T+1基本定价完毕，宜中等衰减"
       },
