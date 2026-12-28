@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:55:59+08:00",
+  "generated_at": "2026-12-29T00:11:12+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 21337,
-    "pending_or_unaligned_count": 1188,
-    "sample_count": 21337,
+    "aligned_count": 21336,
+    "pending_or_unaligned_count": 1200,
+    "sample_count": 21336,
     "hit_rate_pct": 47.9,
     "mean_gap_pct": -0.14,
     "mean_intraday_pct": -0.06,
@@ -33,9 +33,9 @@
       "key": "risk_negative"
     },
     {
-      "sample_count": 3913,
+      "sample_count": 3912,
       "pos_count": 2032,
-      "neg_count": 1881,
+      "neg_count": 1880,
       "mean_gap_pct": -0.17,
       "mean_intraday_pct": -0.04,
       "mean_t1_close_pct": -0.21,
@@ -189,9 +189,9 @@
       "key": "official"
     },
     {
-      "sample_count": 8861,
+      "sample_count": 8860,
       "pos_count": 5033,
-      "neg_count": 3828,
+      "neg_count": 3827,
       "mean_gap_pct": -0.15,
       "mean_intraday_pct": -0.06,
       "mean_t1_close_pct": -0.22,
@@ -327,40 +327,40 @@
   "l2_replay_v2": {
     "rules_version": "scoring-v2",
     "benchmark": "primary(CSI300/US_SPY)",
-    "total_samples": 70995,
+    "total_samples": 70989,
     "ic_summary": {
       "t1_raw": {
-        "n": 70995,
+        "n": 70989,
         "ic": 0.0045,
         "rank_ic": -0.005,
-        "t_stat": -1.34
+        "t_stat": -1.35
       },
       "t1_gap_excess": {
-        "n": 70995,
+        "n": 70989,
         "ic": 0.054,
         "rank_ic": 0.0424,
         "t_stat": 11.29
       },
       "t1_excess": {
-        "n": 70995,
+        "n": 70989,
         "ic": -0.0172,
         "rank_ic": -0.0182,
         "t_stat": -4.86
       },
       "t1_close_excess": {
-        "n": 70995,
+        "n": 70989,
         "ic": 0.0142,
         "rank_ic": 0.0095,
         "t_stat": 2.54
       },
       "t3_raw": {
-        "n": 62239,
+        "n": 62233,
         "ic": 0.0276,
         "rank_ic": 0.0052,
         "t_stat": 1.29
       },
       "t3_excess": {
-        "n": 62239,
+        "n": 62233,
         "ic": -0.0047,
         "rank_ic": -0.001,
         "t_stat": -0.25
@@ -369,7 +369,7 @@
     "score_buckets": [
       {
         "group_key": "bearish (<0)",
-        "sample_count": 9787,
+        "sample_count": 9786,
         "t1_win_rate_pct": 48.35,
         "t3_win_rate_pct": 41.2,
         "mean_gap_pct": -0.121,
@@ -380,9 +380,9 @@
         "mean_max_3d_pct": 2.1,
         "high_open_count": 266,
         "high_open_fade_rate_pct": 50.38,
-        "excess_sample_count": 9787,
+        "excess_sample_count": 9786,
         "mean_excess_t1_pct": 0.027,
-        "excess_t1_win_rate_pct": 50.18,
+        "excess_t1_win_rate_pct": 50.17,
         "mean_excess_t1_close_pct": 0.014,
         "mean_excess_t3_pct": -0.118,
         "mean_excess_t5_pct": 0.083,
@@ -413,8 +413,8 @@
       },
       {
         "group_key": "low (0-39)",
-        "sample_count": 23049,
-        "t1_win_rate_pct": 50.27,
+        "sample_count": 23045,
+        "t1_win_rate_pct": 50.26,
         "t3_win_rate_pct": 43.94,
         "mean_gap_pct": -0.126,
         "mean_t1_pct": 0.008,
@@ -424,19 +424,19 @@
         "mean_max_3d_pct": 2.132,
         "high_open_count": 386,
         "high_open_fade_rate_pct": 46.37,
-        "excess_sample_count": 23049,
+        "excess_sample_count": 23045,
         "mean_excess_t1_pct": 0.05,
-        "excess_t1_win_rate_pct": 50.02,
+        "excess_t1_win_rate_pct": 50.01,
         "mean_excess_t1_close_pct": 0.021,
         "mean_excess_t3_pct": 0.095,
         "mean_excess_t5_pct": 0.158,
-        "mean_pre_5d_pct": -0.317,
+        "mean_pre_5d_pct": -0.316,
         "mean_pre_5d_excess_pct": 0.379
       },
       {
         "group_key": "mid (40-74)",
-        "sample_count": 23011,
-        "t1_win_rate_pct": 48.06,
+        "sample_count": 23010,
+        "t1_win_rate_pct": 48.07,
         "t3_win_rate_pct": 42.01,
         "mean_gap_pct": -0.056,
         "mean_t1_pct": -0.024,
@@ -446,12 +446,12 @@
         "mean_max_3d_pct": 2.129,
         "high_open_count": 706,
         "high_open_fade_rate_pct": 32.58,
-        "excess_sample_count": 23011,
+        "excess_sample_count": 23010,
         "mean_excess_t1_pct": -0.015,
-        "excess_t1_win_rate_pct": 47.43,
+        "excess_t1_win_rate_pct": 47.42,
         "mean_excess_t1_close_pct": 0.008,
         "mean_excess_t3_pct": -0.055,
-        "mean_excess_t5_pct": 0.015,
+        "mean_excess_t5_pct": 0.016,
         "mean_pre_5d_pct": -0.059,
         "mean_pre_5d_excess_pct": 0.487
       },
@@ -603,7 +603,7 @@
         "n_t5": 4547,
         "dir_gap_pct": 0.073,
         "dir_t1_pct": 0.047,
-        "dir_t3_pct": 0.085,
+        "dir_t3_pct": 0.086,
         "dir_t5_pct": 0.051,
         "drift_t1_to_t3_pct": 0.026,
         "drift_t3_to_t5_pct": 0.073,
