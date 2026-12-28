@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-29T06:09:23+08:00",
-  "as_of_utc8": "2026-12-29T06:05:13+08:00",
+  "generated_at": "2026-12-29T06:22:35+08:00",
+  "as_of_utc8": "2026-12-29T06:18:53+08:00",
   "target_trade_date": "2026-12-29",
   "session_phase": "pre_open_live",
   "session_badge": "🌅 今日开盘前定稿（09:25 严格 PIT）",
@@ -16,7 +16,7 @@
     "price": 12582.2,
     "change_pct": 0.51,
     "trade_date": "2026-12-29",
-    "as_of": "2026-12-29T06:03:24+08:00"
+    "as_of": "2026-12-29T06:17:42+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,7 +39,7 @@
         "pred_pct": 0.13,
         "quant_pred_pct": 0.14,
         "event_overlay_pct": -0.01,
-        "prob_up_pct": 54.5,
+        "prob_up_pct": 54.4,
         "direction": "up",
         "dir_zh": "偏涨",
         "confidence": "medium",
@@ -89,7 +89,7 @@
           "pred_pct": 0.13,
           "quant_pred_pct": 0.14,
           "event_overlay_pct": -0.01,
-          "prob_up_pct": 54.5,
+          "prob_up_pct": 54.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -135,10 +135,10 @@
           "range_high_pct": 0.32
         },
         "c2c": {
-          "pred_pct": 0.09,
+          "pred_pct": 0.08,
           "quant_pred_pct": 0.1,
           "event_overlay_pct": -0.01,
-          "prob_up_pct": 53.5,
+          "prob_up_pct": 53.4,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -187,7 +187,7 @@
           "pred_pct": 0.26,
           "quant_pred_pct": 0.27,
           "event_overlay_pct": -0.01,
-          "prob_up_pct": 53.7,
+          "prob_up_pct": 53.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "medium",
@@ -236,12 +236,12 @@
           "pred_pct": 0.09,
           "quant_pred_pct": 0.1,
           "event_overlay_pct": -0.01,
-          "prob_up_pct": 51.6,
+          "prob_up_pct": 51.5,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
           "range_low_pct": -2.15,
-          "range_high_pct": 2.33
+          "range_high_pct": 2.32
         },
         "o2c": {
           "pred_pct": 0.07,
@@ -289,8 +289,8 @@
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
-          "range_low_pct": -2.81,
-          "range_high_pct": 4.0
+          "range_low_pct": -2.82,
+          "range_high_pct": 3.99
         },
         "o2c": {
           "pred_pct": 0.45,
@@ -382,8 +382,8 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": -4.3,
-        "contrib_pct": -0.011
+        "raw_pct": -4.9,
+        "contrib_pct": -0.012
       },
       {
         "key": "fx_dollar",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.001
       }
     ],
-    "macro_sentiment_index": -4.3
+    "macro_sentiment_index": -4.9
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.176,
+        "event_overlay_pct": 0.177,
         "final_score_pct": 0.48,
-        "sentiment_index": 17.6,
-        "fresh_event_count": 329,
+        "sentiment_index": 17.9,
+        "fresh_event_count": 339,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -534,10 +534,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": 0.06,
         "quant_score_pct": -0.058,
-        "event_overlay_pct": 0.13,
-        "final_score_pct": 0.072,
-        "sentiment_index": 3.8,
-        "fresh_event_count": 100,
+        "event_overlay_pct": 0.133,
+        "final_score_pct": 0.075,
+        "sentiment_index": 4.0,
+        "fresh_event_count": 101,
         "pre_5d_ret_pct": -0.39,
         "pos_60d_pct": 75.0,
         "crowded_5d": false,
@@ -597,10 +597,10 @@
         "c2c_excess_pct": -0.22,
         "fwd3_excess_pct": -0.55,
         "quant_score_pct": -0.171,
-        "event_overlay_pct": 0.174,
-        "final_score_pct": 0.003,
-        "sentiment_index": 16.9,
-        "fresh_event_count": 150,
+        "event_overlay_pct": 0.172,
+        "final_score_pct": 0.001,
+        "sentiment_index": 16.4,
+        "fresh_event_count": 154,
         "pre_5d_ret_pct": -2.98,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -656,10 +656,10 @@
         "c2c_excess_pct": -0.05,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": -0.017,
-        "event_overlay_pct": -0.14,
-        "final_score_pct": -0.157,
-        "sentiment_index": -6.2,
-        "fresh_event_count": 117,
+        "event_overlay_pct": -0.142,
+        "final_score_pct": -0.159,
+        "sentiment_index": -6.8,
+        "fresh_event_count": 118,
         "pre_5d_ret_pct": 3.5,
         "pos_60d_pct": 88.4,
         "crowded_5d": false,
@@ -778,10 +778,10 @@
         "c2c_excess_pct": -0.23,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.238,
-        "event_overlay_pct": -0.11,
-        "final_score_pct": -0.348,
-        "sentiment_index": -3.9,
-        "fresh_event_count": 82,
+        "event_overlay_pct": -0.138,
+        "final_score_pct": -0.375,
+        "sentiment_index": -5.5,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.4,
         "pos_60d_pct": 16.9,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.176,
+        "event_overlay_pct": 0.177,
         "final_score_pct": 0.48,
-        "sentiment_index": 17.6,
-        "fresh_event_count": 329,
+        "sentiment_index": 17.9,
+        "fresh_event_count": 339,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -952,10 +952,10 @@
         "c2c_excess_pct": -0.11,
         "fwd3_excess_pct": 0.06,
         "quant_score_pct": -0.058,
-        "event_overlay_pct": 0.13,
-        "final_score_pct": 0.072,
-        "sentiment_index": 3.8,
-        "fresh_event_count": 100,
+        "event_overlay_pct": 0.133,
+        "final_score_pct": 0.075,
+        "sentiment_index": 4.0,
+        "fresh_event_count": 101,
         "pre_5d_ret_pct": -0.39,
         "pos_60d_pct": 75.0,
         "crowded_5d": false,
@@ -1017,10 +1017,10 @@
         "c2c_excess_pct": -0.23,
         "fwd3_excess_pct": -0.42,
         "quant_score_pct": -0.238,
-        "event_overlay_pct": -0.11,
-        "final_score_pct": -0.348,
-        "sentiment_index": -3.9,
-        "fresh_event_count": 82,
+        "event_overlay_pct": -0.138,
+        "final_score_pct": -0.375,
+        "sentiment_index": -5.5,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.4,
         "pos_60d_pct": 16.9,
         "crowded_5d": false,
@@ -1136,10 +1136,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.176,
+        "event_overlay_pct": 0.177,
         "final_score_pct": 0.48,
-        "sentiment_index": 17.6,
-        "fresh_event_count": 329,
+        "sentiment_index": 17.9,
+        "fresh_event_count": 339,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -1313,10 +1313,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.213,
-        "final_score_pct": 0.516,
-        "sentiment_index": 29.0,
-        "fresh_event_count": 143,
+        "event_overlay_pct": 0.215,
+        "final_score_pct": 0.518,
+        "sentiment_index": 29.6,
+        "fresh_event_count": 147,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -1425,10 +1425,10 @@
         "c2c_excess_pct": -0.02,
         "fwd3_excess_pct": 0.2,
         "quant_score_pct": -0.011,
-        "event_overlay_pct": 0.204,
-        "final_score_pct": 0.192,
-        "sentiment_index": 26.1,
-        "fresh_event_count": 131,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.2,
+        "sentiment_index": 28.4,
+        "fresh_event_count": 135,
         "pre_5d_ret_pct": -4.55,
         "pos_60d_pct": 40.7,
         "crowded_5d": false,
@@ -1595,8 +1595,8 @@
         "quant_score_pct": -0.171,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.129,
-        "sentiment_index": 74.6,
-        "fresh_event_count": 61,
+        "sentiment_index": 75.1,
+        "fresh_event_count": 62,
         "pre_5d_ret_pct": -2.98,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
@@ -1649,10 +1649,10 @@
         "c2c_excess_pct": 0.38,
         "fwd3_excess_pct": -0.13,
         "quant_score_pct": 0.26,
-        "event_overlay_pct": -0.167,
-        "final_score_pct": 0.093,
-        "sentiment_index": -14.8,
-        "fresh_event_count": 37,
+        "event_overlay_pct": -0.173,
+        "final_score_pct": 0.087,
+        "sentiment_index": -16.6,
+        "fresh_event_count": 39,
         "pre_5d_ret_pct": -13.0,
         "pos_60d_pct": 2.2,
         "crowded_5d": false,
@@ -1817,10 +1817,10 @@
         "c2c_excess_pct": -0.12,
         "fwd3_excess_pct": 0.08,
         "quant_score_pct": -0.097,
-        "event_overlay_pct": 0.094,
-        "final_score_pct": -0.003,
-        "sentiment_index": 16.1,
-        "fresh_event_count": 14,
+        "event_overlay_pct": 0.103,
+        "final_score_pct": 0.005,
+        "sentiment_index": 17.3,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": -2.24,
         "pos_60d_pct": 64.2,
         "crowded_5d": false,
@@ -2153,10 +2153,10 @@
         "c2c_excess_pct": -0.05,
         "fwd3_excess_pct": 0.18,
         "quant_score_pct": -0.017,
-        "event_overlay_pct": -0.135,
-        "final_score_pct": -0.152,
-        "sentiment_index": -4.7,
-        "fresh_event_count": 27,
+        "event_overlay_pct": -0.15,
+        "final_score_pct": -0.167,
+        "sentiment_index": -9.3,
+        "fresh_event_count": 28,
         "pre_5d_ret_pct": 3.5,
         "pos_60d_pct": 88.4,
         "crowded_5d": false,
@@ -2363,62 +2363,6 @@
         "rank": 19
       },
       {
-        "id": "公用事业",
-        "icon": "📊",
-        "name": "公用事业",
-        "plain": "公用事业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "560190.SH",
-        "etf_name": "公用事业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.08,
-        "c2c_excess_pct": -0.14,
-        "fwd3_excess_pct": 0.12,
-        "quant_score_pct": -0.069,
-        "event_overlay_pct": -0.149,
-        "final_score_pct": -0.219,
-        "sentiment_index": -18.6,
-        "fresh_event_count": 31,
-        "pre_5d_ret_pct": 0.7,
-        "pos_60d_pct": 15.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.1,
-            "contrib_pct": -0.099
-          },
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.28,
-            "contrib_pct": -0.099
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.44,
-            "contrib_pct": 0.028
-          }
-        ],
-        "lead_event": "美国天然气期货暴跌15%，创2月初以来最大跌幅，因天气预报显示未来几周气温明显回升，取暖和发电需求前景下降，库存已较五年均值高6.6%。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5050693.d.html",
-        "sw_sectors": [
-          "公用事业"
-        ],
-        "rank": 20
-      },
-      {
         "id": "基础化工",
         "icon": "📊",
         "name": "基础化工",
@@ -2472,7 +2416,7 @@
         "sw_sectors": [
           "基础化工"
         ],
-        "rank": 21
+        "rank": 20
       },
       {
         "id": "有色金属",
@@ -2527,6 +2471,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6038442.d.html",
         "sw_sectors": [
           "有色金属"
+        ],
+        "rank": 21
+      },
+      {
+        "id": "公用事业",
+        "icon": "📊",
+        "name": "公用事业",
+        "plain": "公用事业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "560190.SH",
+        "etf_name": "公用事业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.06,
+        "o2c_excess_pct": -0.08,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": 0.12,
+        "quant_score_pct": -0.069,
+        "event_overlay_pct": -0.199,
+        "final_score_pct": -0.269,
+        "sentiment_index": -24.8,
+        "fresh_event_count": 32,
+        "pre_5d_ret_pct": 0.7,
+        "pos_60d_pct": 15.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.1,
+            "contrib_pct": -0.099
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.28,
+            "contrib_pct": -0.099
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.44,
+            "contrib_pct": 0.028
+          }
+        ],
+        "lead_event": "美国天然气期货暴跌15%，创2月初以来最大跌幅，因天气预报显示未来几周气温明显回升，取暖和发电需求前景下降，库存已较五年均值高6.6%。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5050693.d.html",
+        "sw_sectors": [
+          "公用事业"
         ],
         "rank": 22
       },
@@ -2587,6 +2587,62 @@
         "rank": 23
       },
       {
+        "id": "汽车",
+        "icon": "📊",
+        "name": "汽车",
+        "plain": "汽车ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516110.SH",
+        "etf_name": "汽车ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.31,
+        "c2c_excess_pct": -0.25,
+        "fwd3_excess_pct": -0.1,
+        "quant_score_pct": -0.2,
+        "event_overlay_pct": -0.135,
+        "final_score_pct": -0.335,
+        "sentiment_index": -15.1,
+        "fresh_event_count": 53,
+        "pre_5d_ret_pct": -1.87,
+        "pos_60d_pct": 62.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.28,
+            "contrib_pct": -0.139
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.1,
+            "contrib_pct": -0.068
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.44,
+            "contrib_pct": -0.019
+          }
+        ],
+        "lead_event": "台积电与三星暂停车载芯片供给，中国车企面临芯片供应困局",
+        "lead_polarity": "negative",
+        "lead_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxVTNwTi11dXB3VUt3dTNmS2x6YlBZOHcxNTFMR2hReFJVZ2R1TDRUeFNZS0dZX21tV3l2RjFPQXZKYXdUUjdla3EtUDVIcTRmb0E?oc=5",
+        "sw_sectors": [
+          "汽车"
+        ],
+        "rank": 24
+      },
+      {
         "id": "非银金融",
         "icon": "📊",
         "name": "非银金融",
@@ -2640,7 +2696,7 @@
         "sw_sectors": [
           "非银金融"
         ],
-        "rank": 24
+        "rank": 25
       },
       {
         "id": "交通运输",
@@ -2696,62 +2752,6 @@
         "sw_sectors": [
           "交通运输"
         ],
-        "rank": 25
-      },
-      {
-        "id": "汽车",
-        "icon": "📊",
-        "name": "汽车",
-        "plain": "汽车ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516110.SH",
-        "etf_name": "汽车ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.31,
-        "c2c_excess_pct": -0.25,
-        "fwd3_excess_pct": -0.1,
-        "quant_score_pct": -0.2,
-        "event_overlay_pct": -0.176,
-        "final_score_pct": -0.376,
-        "sentiment_index": -19.1,
-        "fresh_event_count": 51,
-        "pre_5d_ret_pct": -1.87,
-        "pos_60d_pct": 62.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.28,
-            "contrib_pct": -0.139
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.1,
-            "contrib_pct": -0.068
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.44,
-            "contrib_pct": -0.019
-          }
-        ],
-        "lead_event": "台积电与三星暂停车载芯片供给，中国车企面临芯片供应困局",
-        "lead_polarity": "negative",
-        "lead_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxVTNwTi11dXB3VUt3dTNmS2x6YlBZOHcxNTFMR2hReFJVZ2R1TDRUeFNZS0dZX21tV3l2RjFPQXZKYXdUUjdla3EtUDVIcTRmb0E?oc=5",
-        "sw_sectors": [
-          "汽车"
-        ],
         "rank": 26
       },
       {
@@ -2771,8 +2771,8 @@
         "quant_score_pct": -0.104,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.404,
-        "sentiment_index": -61.4,
-        "fresh_event_count": 29,
+        "sentiment_index": -64.5,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": -3.88,
         "pos_60d_pct": 27.1,
         "crowded_5d": false,
@@ -2827,10 +2827,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.213,
-        "final_score_pct": 0.516,
-        "sentiment_index": 29.0,
-        "fresh_event_count": 143,
+        "event_overlay_pct": 0.215,
+        "final_score_pct": 0.518,
+        "sentiment_index": 29.6,
+        "fresh_event_count": 147,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -2939,10 +2939,10 @@
         "c2c_excess_pct": -0.02,
         "fwd3_excess_pct": 0.2,
         "quant_score_pct": -0.011,
-        "event_overlay_pct": 0.204,
-        "final_score_pct": 0.192,
-        "sentiment_index": 26.1,
-        "fresh_event_count": 131,
+        "event_overlay_pct": 0.211,
+        "final_score_pct": 0.2,
+        "sentiment_index": 28.4,
+        "fresh_event_count": 135,
         "pre_5d_ret_pct": -4.55,
         "pos_60d_pct": 40.7,
         "crowded_5d": false,
@@ -3111,8 +3111,8 @@
         "quant_score_pct": -0.104,
         "event_overlay_pct": -0.3,
         "final_score_pct": -0.404,
-        "sentiment_index": -61.4,
-        "fresh_event_count": 29,
+        "sentiment_index": -64.5,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": -3.88,
         "pos_60d_pct": 27.1,
         "crowded_5d": false,
@@ -3149,62 +3149,6 @@
           "国防军工"
         ],
         "rank": 27
-      },
-      {
-        "id": "汽车",
-        "icon": "📊",
-        "name": "汽车",
-        "plain": "汽车ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "516110.SH",
-        "etf_name": "汽车ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.31,
-        "c2c_excess_pct": -0.25,
-        "fwd3_excess_pct": -0.1,
-        "quant_score_pct": -0.2,
-        "event_overlay_pct": -0.176,
-        "final_score_pct": -0.376,
-        "sentiment_index": -19.1,
-        "fresh_event_count": 51,
-        "pre_5d_ret_pct": -1.87,
-        "pos_60d_pct": 62.9,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bear",
-        "resonance_label": "❄️ 外盘与消息共振承压",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": -1.28,
-            "contrib_pct": -0.139
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": 0.1,
-            "contrib_pct": -0.068
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": 0.44,
-            "contrib_pct": -0.019
-          }
-        ],
-        "lead_event": "台积电与三星暂停车载芯片供给，中国车企面临芯片供应困局",
-        "lead_polarity": "negative",
-        "lead_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxVTNwTi11dXB3VUt3dTNmS2x6YlBZOHcxNTFMR2hReFJVZ2R1TDRUeFNZS0dZX21tV3l2RjFPQXZKYXdUUjdla3EtUDVIcTRmb0E?oc=5",
-        "sw_sectors": [
-          "汽车"
-        ],
-        "rank": 26
       },
       {
         "id": "交通运输",
@@ -3260,7 +3204,7 @@
         "sw_sectors": [
           "交通运输"
         ],
-        "rank": 25
+        "rank": 26
       },
       {
         "id": "非银金融",
@@ -3315,6 +3259,62 @@
         "lead_url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1669620.d.html",
         "sw_sectors": [
           "非银金融"
+        ],
+        "rank": 25
+      },
+      {
+        "id": "汽车",
+        "icon": "📊",
+        "name": "汽车",
+        "plain": "汽车ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "516110.SH",
+        "etf_name": "汽车ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.06,
+        "o2c_excess_pct": -0.31,
+        "c2c_excess_pct": -0.25,
+        "fwd3_excess_pct": -0.1,
+        "quant_score_pct": -0.2,
+        "event_overlay_pct": -0.135,
+        "final_score_pct": -0.335,
+        "sentiment_index": -15.1,
+        "fresh_event_count": 53,
+        "pre_5d_ret_pct": -1.87,
+        "pos_60d_pct": 62.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bear",
+        "resonance_label": "❄️ 外盘与消息共振承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": -1.28,
+            "contrib_pct": -0.139
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": 0.1,
+            "contrib_pct": -0.068
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": 0.44,
+            "contrib_pct": -0.019
+          }
+        ],
+        "lead_event": "台积电与三星暂停车载芯片供给，中国车企面临芯片供应困局",
+        "lead_polarity": "negative",
+        "lead_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxVTNwTi11dXB3VUt3dTNmS2x6YlBZOHcxNTFMR2hReFJVZ2R1TDRUeFNZS0dZX21tV3l2RjFPQXZKYXdUUjdla3EtUDVIcTRmb0E?oc=5",
+        "sw_sectors": [
+          "汽车"
         ],
         "rank": 24
       },
@@ -3391,10 +3391,10 @@
         "c2c_excess_pct": 0.31,
         "fwd3_excess_pct": 0.5,
         "quant_score_pct": 0.303,
-        "event_overlay_pct": 0.213,
-        "final_score_pct": 0.516,
-        "sentiment_index": 29.0,
-        "fresh_event_count": 143,
+        "event_overlay_pct": 0.215,
+        "final_score_pct": 0.518,
+        "sentiment_index": 29.6,
+        "fresh_event_count": 147,
         "pre_5d_ret_pct": -10.51,
         "pos_60d_pct": 0.0,
         "crowded_5d": false,
@@ -3447,10 +3447,10 @@
         "c2c_excess_pct": 0.38,
         "fwd3_excess_pct": -0.13,
         "quant_score_pct": 0.26,
-        "event_overlay_pct": -0.167,
-        "final_score_pct": 0.093,
-        "sentiment_index": -14.8,
-        "fresh_event_count": 37,
+        "event_overlay_pct": -0.173,
+        "final_score_pct": 0.087,
+        "sentiment_index": -16.6,
+        "fresh_event_count": 39,
         "pre_5d_ret_pct": -13.0,
         "pos_60d_pct": 2.2,
         "crowded_5d": false,
@@ -3542,7 +3542,7 @@
         "sw_sectors": [
           "有色金属"
         ],
-        "rank": 22
+        "rank": 21
       },
       {
         "id": "石油石化",
@@ -3731,8 +3731,8 @@
         "quant_score_pct": -0.171,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.129,
-        "sentiment_index": 74.6,
-        "fresh_event_count": 61,
+        "sentiment_index": 75.1,
+        "fresh_event_count": 62,
         "pre_5d_ret_pct": -2.98,
         "pos_60d_pct": 8.4,
         "crowded_5d": false,
