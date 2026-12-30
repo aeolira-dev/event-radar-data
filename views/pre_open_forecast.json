@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2026-12-30T17:39:03+08:00",
-  "as_of_utc8": "2026-12-30T17:34:45+08:00",
+  "generated_at": "2026-12-30T17:53:33+08:00",
+  "as_of_utc8": "2026-12-30T17:49:36+08:00",
   "target_trade_date": "2026-12-31",
   "session_phase": "next_session_preview",
   "session_badge": "🌙 下一交易日盘前前瞻（待明早 08:30 美股收盘后定稿）",
@@ -11,12 +11,12 @@
   "train_days_available": 174,
   "overnight_us_date": "2026-12-29",
   "cn_prev_date": "2026-12-30",
-  "summary_zh": "2026-12-31 盘前大盘定调【震荡偏空】：沪深300 预计偏低开（-0.45%，高开概率 20%），全天预期 -0.34%（收涨概率 38%），盘中形态指向「窄幅震荡分化」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「医药与生物创新、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
+  "summary_zh": "2026-12-31 盘前大盘定调【震荡偏空】：沪深300 预计偏低开（-0.46%，高开概率 20%），全天预期 -0.33%（收涨概率 39%），盘中形态指向「低开看承接修复」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「医药与生物创新、金融地产与红利底仓」，短期承压方向为「资源周期与黄金大宗、高端制造、机器人与军工」。",
   "a50_barometer": {
-    "price": 12897.3,
-    "change_pct": 0.02,
+    "price": 12890.8,
+    "change_pct": -0.03,
     "trade_date": "2026-12-30",
-    "as_of": "2026-12-30T17:33:37+08:00"
+    "as_of": "2026-12-30T17:48:31+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -25,10 +25,10 @@
       "name": "沪深300",
       "role": "大盘核心总锚（300大龙头）",
       "gap": {
-        "pred_pct": -0.45,
-        "quant_pred_pct": -0.45,
+        "pred_pct": -0.46,
+        "quant_pred_pct": -0.46,
         "event_overlay_pct": 0.0,
-        "prob_up_pct": 19.8,
+        "prob_up_pct": 19.6,
         "direction": "down",
         "dir_zh": "偏低开",
         "confidence": "high",
@@ -36,25 +36,25 @@
         "range_high_pct": 0.08
       },
       "c2c": {
-        "pred_pct": -0.34,
+        "pred_pct": -0.33,
         "quant_pred_pct": -0.41,
-        "event_overlay_pct": 0.07,
-        "prob_up_pct": 38.3,
+        "event_overlay_pct": 0.08,
+        "prob_up_pct": 38.8,
         "direction": "down",
         "dir_zh": "偏跌",
         "confidence": "high",
-        "range_low_pct": -1.5,
-        "range_high_pct": 0.82
+        "range_low_pct": -1.49,
+        "range_high_pct": 0.83
       },
       "o2c": {
-        "pred_pct": 0.04,
-        "quant_pred_pct": 0.04,
+        "pred_pct": 0.05,
+        "quant_pred_pct": 0.05,
         "event_overlay_pct": 0.0,
-        "prob_up_pct": 51.6,
+        "prob_up_pct": 51.8,
         "direction": "flat",
         "dir_zh": "震荡走平",
         "confidence": "low",
-        "range_low_pct": -0.98,
+        "range_low_pct": -0.97,
         "range_high_pct": 1.06
       },
       "stance_code": "mild_bear",
@@ -62,11 +62,11 @@
       "stance_icon": "🌧️",
       "stance_tone": "down",
       "intraday_scenario": {
-        "code": "chop_range",
-        "icon": "⚖️",
-        "label": "窄幅震荡分化",
-        "tone": "warn",
-        "hint": "多空因子力量接近，大盘指数波动空间有限，重心偏向行业结构轮动。"
+        "code": "gap_down_rebound",
+        "icon": "🔄",
+        "label": "低开看承接修复",
+        "tone": "info",
+        "hint": "预计早盘受外盘情绪拖累偏低开，但模型显示盘中有一定承接修复概率，关注前 30 分钟企稳信号。"
       }
     },
     "indices": [
@@ -75,10 +75,10 @@
         "name": "沪深300",
         "role": "大盘核心总锚（300大龙头）",
         "gap": {
-          "pred_pct": -0.45,
-          "quant_pred_pct": -0.45,
+          "pred_pct": -0.46,
+          "quant_pred_pct": -0.46,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 19.8,
+          "prob_up_pct": 19.6,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
@@ -86,25 +86,25 @@
           "range_high_pct": 0.08
         },
         "c2c": {
-          "pred_pct": -0.34,
+          "pred_pct": -0.33,
           "quant_pred_pct": -0.41,
-          "event_overlay_pct": 0.07,
-          "prob_up_pct": 38.3,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 38.8,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -1.5,
-          "range_high_pct": 0.82
+          "range_low_pct": -1.49,
+          "range_high_pct": 0.83
         },
         "o2c": {
-          "pred_pct": 0.04,
-          "quant_pred_pct": 0.04,
+          "pred_pct": 0.05,
+          "quant_pred_pct": 0.05,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 51.6,
+          "prob_up_pct": 51.8,
           "direction": "flat",
           "dir_zh": "震荡走平",
           "confidence": "low",
-          "range_low_pct": -0.98,
+          "range_low_pct": -0.97,
           "range_high_pct": 1.06
         },
         "stance_code": "mild_bear",
@@ -112,11 +112,11 @@
         "stance_icon": "🌧️",
         "stance_tone": "down",
         "intraday_scenario": {
-          "code": "chop_range",
-          "icon": "⚖️",
-          "label": "窄幅震荡分化",
-          "tone": "warn",
-          "hint": "多空因子力量接近，大盘指数波动空间有限，重心偏向行业结构轮动。"
+          "code": "gap_down_rebound",
+          "icon": "🔄",
+          "label": "低开看承接修复",
+          "tone": "info",
+          "hint": "预计早盘受外盘情绪拖累偏低开，但模型显示盘中有一定承接修复概率，关注前 30 分钟企稳信号。"
         }
       },
       {
@@ -127,7 +127,7 @@
           "pred_pct": -0.41,
           "quant_pred_pct": -0.41,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 15.2,
+          "prob_up_pct": 15.0,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
@@ -135,21 +135,21 @@
           "range_high_pct": -0.01
         },
         "c2c": {
-          "pred_pct": -0.18,
+          "pred_pct": -0.17,
           "quant_pred_pct": -0.25,
-          "event_overlay_pct": 0.07,
-          "prob_up_pct": 42.8,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 43.2,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -1.17,
-          "range_high_pct": 0.81
+          "range_low_pct": -1.15,
+          "range_high_pct": 0.82
         },
         "o2c": {
           "pred_pct": 0.16,
           "quant_pred_pct": 0.16,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 57.0,
+          "prob_up_pct": 57.1,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "high",
@@ -176,34 +176,34 @@
           "pred_pct": -0.82,
           "quant_pred_pct": -0.82,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 23.8,
+          "prob_up_pct": 23.7,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
-          "range_low_pct": -1.97,
+          "range_low_pct": -1.98,
           "range_high_pct": 0.33
         },
         "c2c": {
-          "pred_pct": -0.89,
-          "quant_pred_pct": -0.96,
-          "event_overlay_pct": 0.07,
-          "prob_up_pct": 37.6,
+          "pred_pct": -0.86,
+          "quant_pred_pct": -0.94,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 37.9,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -3.69,
-          "range_high_pct": 1.92
+          "range_low_pct": -3.67,
+          "range_high_pct": 1.94
         },
         "o2c": {
-          "pred_pct": -0.14,
-          "quant_pred_pct": -0.14,
+          "pred_pct": -0.13,
+          "quant_pred_pct": -0.13,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 47.7,
+          "prob_up_pct": 48.0,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "medium",
-          "range_low_pct": -2.65,
-          "range_high_pct": 2.37
+          "range_low_pct": -2.63,
+          "range_high_pct": 2.38
         },
         "stance_code": "strong_bear",
         "stance_label": "偏空防守",
@@ -225,34 +225,34 @@
           "pred_pct": -0.58,
           "quant_pred_pct": -0.58,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 19.7,
+          "prob_up_pct": 19.5,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
           "range_low_pct": -1.26,
-          "range_high_pct": 0.1
+          "range_high_pct": 0.09
         },
         "c2c": {
-          "pred_pct": -0.43,
+          "pred_pct": -0.42,
           "quant_pred_pct": -0.5,
-          "event_overlay_pct": 0.07,
-          "prob_up_pct": 42.3,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 42.6,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -2.66,
-          "range_high_pct": 1.79
+          "range_low_pct": -2.64,
+          "range_high_pct": 1.81
         },
         "o2c": {
-          "pred_pct": 0.07,
-          "quant_pred_pct": 0.07,
+          "pred_pct": 0.08,
+          "quant_pred_pct": 0.08,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 51.4,
+          "prob_up_pct": 51.6,
           "direction": "up",
           "dir_zh": "偏涨",
           "confidence": "low",
-          "range_low_pct": -2.01,
-          "range_high_pct": 2.15
+          "range_low_pct": -2.0,
+          "range_high_pct": 2.16
         },
         "stance_code": "strong_bear",
         "stance_label": "偏空防守",
@@ -271,37 +271,37 @@
         "name": "科创50",
         "role": "硬科技芯片与国产算力",
         "gap": {
-          "pred_pct": -0.91,
-          "quant_pred_pct": -0.91,
+          "pred_pct": -0.92,
+          "quant_pred_pct": -0.92,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 25.1,
+          "prob_up_pct": 24.9,
           "direction": "down",
           "dir_zh": "偏低开",
           "confidence": "high",
-          "range_low_pct": -2.27,
-          "range_high_pct": 0.45
+          "range_low_pct": -2.28,
+          "range_high_pct": 0.44
         },
         "c2c": {
-          "pred_pct": -0.64,
-          "quant_pred_pct": -0.71,
-          "event_overlay_pct": 0.07,
-          "prob_up_pct": 42.5,
+          "pred_pct": -0.6,
+          "quant_pred_pct": -0.68,
+          "event_overlay_pct": 0.08,
+          "prob_up_pct": 43.0,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -4.02,
-          "range_high_pct": 2.74
+          "range_low_pct": -3.98,
+          "range_high_pct": 2.78
         },
         "o2c": {
-          "pred_pct": 0.2,
-          "quant_pred_pct": 0.2,
+          "pred_pct": 0.24,
+          "quant_pred_pct": 0.24,
           "event_overlay_pct": 0.0,
-          "prob_up_pct": 52.6,
+          "prob_up_pct": 53.1,
           "direction": "up",
           "dir_zh": "偏涨",
-          "confidence": "low",
-          "range_low_pct": -2.85,
-          "range_high_pct": 3.25
+          "confidence": "medium",
+          "range_low_pct": -2.81,
+          "range_high_pct": 3.29
         },
         "stance_code": "strong_bear",
         "stance_label": "偏空防守",
@@ -327,13 +327,13 @@
         "key": "STAR50",
         "label": "科创硬科技 vs 沪深300",
         "gap_spread_pct": -0.46,
-        "c2c_spread_pct": -0.29
+        "c2c_spread_pct": -0.27
       },
       {
         "key": "CYB",
         "label": "创业板成长 vs 沪深300",
-        "gap_spread_pct": -0.36,
-        "c2c_spread_pct": -0.54
+        "gap_spread_pct": -0.37,
+        "c2c_spread_pct": -0.53
       },
       {
         "key": "CSI1000",
@@ -358,18 +358,18 @@
         "contrib_pct": -0.085
       },
       {
+        "key": "pit_macro_events",
+        "label": "隔夜宏观/政策消息面",
+        "hint": "09:25 前归档官方与权威财经事件情绪合成",
+        "raw_pct": 33.1,
+        "contrib_pct": 0.083
+      },
+      {
         "key": "us_rates",
         "label": "10Y美债利率变动",
         "hint": "全球无风险利率变动（上行偏压制估值）",
         "raw_pct": 0.56,
         "contrib_pct": -0.071
-      },
-      {
-        "key": "pit_macro_events",
-        "label": "隔夜宏观/政策消息面",
-        "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 28.3,
-        "contrib_pct": 0.071
       },
       {
         "key": "cn_mom_5d",
@@ -396,11 +396,11 @@
         "key": "fx_dollar",
         "label": "美元与离岸汇率",
         "hint": "美元指数DXY与离岸人民币变动（走强偏压制外资）",
-        "raw_pct": -0.02,
-        "contrib_pct": -0.005
+        "raw_pct": -0.01,
+        "contrib_pct": -0.003
       }
     ],
-    "macro_sentiment_index": 28.3
+    "macro_sentiment_index": 33.1
   },
   "sectors": {
     "super_sectors": [
@@ -418,11 +418,11 @@
         "o2c_excess_pct": 0.2,
         "c2c_excess_pct": 0.36,
         "fwd3_excess_pct": 0.78,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.195,
-        "final_score_pct": 0.453,
-        "sentiment_index": 23.5,
-        "fresh_event_count": 27,
+        "quant_score_pct": 0.257,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.437,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.52,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -442,8 +442,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.06
+            "raw_pct": 1.54,
+            "contrib_pct": 0.066
           },
           {
             "key": "us_broad",
@@ -470,15 +470,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.139,
-        "final_score_pct": 0.364,
-        "sentiment_index": -5.8,
-        "fresh_event_count": 75,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.136,
+        "final_score_pct": 0.363,
+        "sentiment_index": -5.0,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -498,14 +498,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "英国海上贸易行动办公室通报，阿联酋富查伊拉以东约5海里一艘汽车运输船遭不明投射物击中起火。",
@@ -532,15 +532,15 @@
         "etf_symbol": "515170.SH",
         "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.25,
-        "fwd3_excess_pct": 0.63,
-        "quant_score_pct": 0.176,
-        "event_overlay_pct": 0.098,
-        "final_score_pct": 0.275,
+        "gap_excess_pct": 0.15,
+        "o2c_excess_pct": 0.09,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": 0.61,
+        "quant_score_pct": 0.166,
+        "event_overlay_pct": 0.095,
+        "final_score_pct": 0.261,
         "sentiment_index": 7.3,
-        "fresh_event_count": 63,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": 0.98,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -560,8 +560,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.05
+            "raw_pct": -0.01,
+            "contrib_pct": 0.036
           },
           {
             "key": "us_broad",
@@ -595,30 +595,30 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.37,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": -0.2,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.065,
-        "event_overlay_pct": 0.244,
-        "final_score_pct": 0.179,
-        "sentiment_index": 38.8,
-        "fresh_event_count": 132,
+        "gap_excess_pct": -0.36,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": -0.17,
+        "fwd3_excess_pct": -0.49,
+        "quant_score_pct": -0.041,
+        "event_overlay_pct": 0.267,
+        "final_score_pct": 0.226,
+        "sentiment_index": 45.9,
+        "fresh_event_count": 147,
         "pre_5d_ret_pct": -2.56,
         "pos_60d_pct": 2.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": -0.081
+            "raw_pct": -0.01,
+            "contrib_pct": -0.058
           },
           {
             "key": "china_overnight",
@@ -645,63 +645,6 @@
         "rank": 4
       },
       {
-        "id": "cn_mfg_robot_defense",
-        "icon": "🤖",
-        "name": "高端制造、机器人与军工",
-        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.23,
-        "o2c_excess_pct": -0.38,
-        "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.57,
-        "quant_score_pct": -0.211,
-        "event_overlay_pct": 0.09,
-        "final_score_pct": -0.121,
-        "sentiment_index": 22.9,
-        "fresh_event_count": 21,
-        "pre_5d_ret_pct": 0.71,
-        "pos_60d_pct": 23.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.045
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.04
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -1.18,
-            "contrib_pct": -0.036
-          }
-        ],
-        "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOWdKODk4WTJ3U2xESDlsaTEwWGR1bndDVlIzLWxaWXBLdTRZRVh2c3YyR3J4VS0yQnN0RUJ3b1FDSUctTVVjaUdvZXJjZVo4X1dzVGd3NFpnUXV6dlUtWnAzT1hlb2w5?oc=5",
-        "sw_sectors": [
-          "机械设备",
-          "国防军工"
-        ],
-        "rank": 5
-      },
-      {
         "id": "cn_new_energy_auto",
         "icon": "⚡",
         "name": "新能源、电力与汽车",
@@ -711,15 +654,15 @@
         "etf_symbol": "516160.SH",
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
+        "gap_excess_pct": -0.05,
         "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.97,
-        "quant_score_pct": -0.294,
-        "event_overlay_pct": 0.127,
-        "final_score_pct": -0.168,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 73,
+        "c2c_excess_pct": -0.36,
+        "fwd3_excess_pct": -0.99,
+        "quant_score_pct": -0.299,
+        "event_overlay_pct": 0.204,
+        "final_score_pct": -0.095,
+        "sentiment_index": 26.2,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.22,
         "pos_60d_pct": 5.6,
         "crowded_5d": false,
@@ -733,8 +676,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.067
+            "raw_pct": 1.54,
+            "contrib_pct": -0.073
           },
           {
             "key": "us_rates",
@@ -758,6 +701,63 @@
           "公用事业",
           "环保"
         ],
+        "rank": 5
+      },
+      {
+        "id": "cn_mfg_robot_defense",
+        "icon": "🤖",
+        "name": "高端制造、机器人与军工",
+        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.23,
+        "o2c_excess_pct": -0.38,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.59,
+        "quant_score_pct": -0.21,
+        "event_overlay_pct": -0.084,
+        "final_score_pct": -0.294,
+        "sentiment_index": 4.8,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": 0.71,
+        "pos_60d_pct": 23.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.053
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.04
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.18,
+            "contrib_pct": -0.036
+          }
+        ],
+        "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOWdKODk4WTJ3U2xESDlsaTEwWGR1bndDVlIzLWxaWXBLdTRZRVh2c3YyR3J4VS0yQnN0RUJ3b1FDSUctTVVjaUdvZXJjZVo4X1dzVGd3NFpnUXV6dlUtWnAzT1hlb2w5?oc=5",
+        "sw_sectors": [
+          "机械设备",
+          "国防军工"
+        ],
         "rank": 6
       },
       {
@@ -770,15 +770,15 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.35,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.74,
-        "quant_score_pct": -0.301,
-        "event_overlay_pct": -0.044,
-        "final_score_pct": -0.345,
-        "sentiment_index": -1.0,
-        "fresh_event_count": 52,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.76,
+        "quant_score_pct": -0.311,
+        "event_overlay_pct": -0.083,
+        "final_score_pct": -0.394,
+        "sentiment_index": -2.7,
+        "fresh_event_count": 59,
         "pre_5d_ret_pct": -0.92,
         "pos_60d_pct": 19.3,
         "crowded_5d": false,
@@ -792,8 +792,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.167
+            "raw_pct": 1.54,
+            "contrib_pct": -0.184
           },
           {
             "key": "china_overnight",
@@ -836,11 +836,11 @@
         "o2c_excess_pct": 0.2,
         "c2c_excess_pct": 0.36,
         "fwd3_excess_pct": 0.78,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.195,
-        "final_score_pct": 0.453,
-        "sentiment_index": 23.5,
-        "fresh_event_count": 27,
+        "quant_score_pct": 0.257,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.437,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.52,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -860,8 +860,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.06
+            "raw_pct": 1.54,
+            "contrib_pct": 0.066
           },
           {
             "key": "us_broad",
@@ -888,15 +888,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.139,
-        "final_score_pct": 0.364,
-        "sentiment_index": -5.8,
-        "fresh_event_count": 75,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.136,
+        "final_score_pct": 0.363,
+        "sentiment_index": -5.0,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -916,14 +916,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "英国海上贸易行动办公室通报，阿联酋富查伊拉以东约5海里一艘汽车运输船遭不明投射物击中起火。",
@@ -950,15 +950,15 @@
         "etf_symbol": "515170.SH",
         "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.25,
-        "fwd3_excess_pct": 0.63,
-        "quant_score_pct": 0.176,
-        "event_overlay_pct": 0.098,
-        "final_score_pct": 0.275,
+        "gap_excess_pct": 0.15,
+        "o2c_excess_pct": 0.09,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": 0.61,
+        "quant_score_pct": 0.166,
+        "event_overlay_pct": 0.095,
+        "final_score_pct": 0.261,
         "sentiment_index": 7.3,
-        "fresh_event_count": 63,
+        "fresh_event_count": 66,
         "pre_5d_ret_pct": 0.98,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -978,8 +978,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.05
+            "raw_pct": -0.01,
+            "contrib_pct": 0.036
           },
           {
             "key": "us_broad",
@@ -1015,15 +1015,15 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.35,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.74,
-        "quant_score_pct": -0.301,
-        "event_overlay_pct": -0.044,
-        "final_score_pct": -0.345,
-        "sentiment_index": -1.0,
-        "fresh_event_count": 52,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.76,
+        "quant_score_pct": -0.311,
+        "event_overlay_pct": -0.083,
+        "final_score_pct": -0.394,
+        "sentiment_index": -2.7,
+        "fresh_event_count": 59,
         "pre_5d_ret_pct": -0.92,
         "pos_60d_pct": 19.3,
         "crowded_5d": false,
@@ -1037,8 +1037,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.167
+            "raw_pct": 1.54,
+            "contrib_pct": -0.184
           },
           {
             "key": "china_overnight",
@@ -1066,61 +1066,59 @@
         "rank": 7
       },
       {
-        "id": "cn_new_energy_auto",
-        "icon": "⚡",
-        "name": "新能源、电力与汽车",
-        "plain": "锂电储能 · 光伏电网 · 新能源车与汽零 · 电力公用",
+        "id": "cn_mfg_robot_defense",
+        "icon": "🤖",
+        "name": "高端制造、机器人与军工",
+        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
         "style": "offensive",
         "style_zh": "进攻成长",
-        "etf_symbol": "516160.SH",
-        "etf_name": "新能源ETF",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.97,
-        "quant_score_pct": -0.294,
-        "event_overlay_pct": 0.127,
-        "final_score_pct": -0.168,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 73,
-        "pre_5d_ret_pct": -1.22,
-        "pos_60d_pct": 5.6,
+        "gap_excess_pct": 0.23,
+        "o2c_excess_pct": -0.38,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.59,
+        "quant_score_pct": -0.21,
+        "event_overlay_pct": -0.084,
+        "final_score_pct": -0.294,
+        "sentiment_index": 4.8,
+        "fresh_event_count": 25,
+        "pre_5d_ret_pct": 0.71,
+        "pos_60d_pct": 23.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
         "signal_tone": "down",
         "drivers": [
           {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.067
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.053
           },
           {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 0.56,
-            "contrib_pct": -0.057
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.04
           },
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
             "raw_pct": -1.18,
-            "contrib_pct": -0.029
+            "contrib_pct": -0.036
           }
         ],
-        "lead_event": "华菱线缆公告近期在电力新能源、轨道交通、海洋工程等领域合计中标12.08亿元，占2025年经审计营收26.81%。",
+        "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
         "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3223219",
+        "lead_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOWdKODk4WTJ3U2xESDlsaTEwWGR1bndDVlIzLWxaWXBLdTRZRVh2c3YyR3J4VS0yQnN0RUJ3b1FDSUctTVVjaUdvZXJjZVo4X1dzVGd3NFpnUXV6dlUtWnAzT1hlb2w5?oc=5",
         "sw_sectors": [
-          "电力设备",
-          "汽车",
-          "公用事业",
-          "环保"
+          "机械设备",
+          "国防军工"
         ],
         "rank": 6
       }
@@ -1136,15 +1134,15 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.139,
-        "final_score_pct": 0.364,
-        "sentiment_index": -5.8,
-        "fresh_event_count": 75,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.136,
+        "final_score_pct": 0.363,
+        "sentiment_index": -5.0,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
@@ -1164,14 +1162,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "英国海上贸易行动办公室通报，阿联酋富查伊拉以东约5海里一艘汽车运输船遭不明投射物击中起火。",
@@ -1202,11 +1200,11 @@
         "o2c_excess_pct": 0.2,
         "c2c_excess_pct": 0.36,
         "fwd3_excess_pct": 0.78,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.195,
-        "final_score_pct": 0.453,
-        "sentiment_index": 23.5,
-        "fresh_event_count": 27,
+        "quant_score_pct": 0.257,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.437,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.52,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1226,8 +1224,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.06
+            "raw_pct": 1.54,
+            "contrib_pct": 0.066
           },
           {
             "key": "us_broad",
@@ -1254,30 +1252,30 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.37,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": -0.2,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.065,
-        "event_overlay_pct": 0.244,
-        "final_score_pct": 0.179,
-        "sentiment_index": 38.8,
-        "fresh_event_count": 132,
+        "gap_excess_pct": -0.36,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": -0.17,
+        "fwd3_excess_pct": -0.49,
+        "quant_score_pct": -0.041,
+        "event_overlay_pct": 0.267,
+        "final_score_pct": 0.226,
+        "sentiment_index": 45.9,
+        "fresh_event_count": 147,
         "pre_5d_ret_pct": -2.56,
         "pos_60d_pct": 2.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": -0.081
+            "raw_pct": -0.01,
+            "contrib_pct": -0.058
           },
           {
             "key": "china_overnight",
@@ -1319,11 +1317,11 @@
         "o2c_excess_pct": 0.2,
         "c2c_excess_pct": 0.36,
         "fwd3_excess_pct": 0.78,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.195,
-        "final_score_pct": 0.453,
-        "sentiment_index": 23.5,
-        "fresh_event_count": 27,
+        "quant_score_pct": 0.257,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.437,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.52,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -1343,8 +1341,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.06
+            "raw_pct": 1.54,
+            "contrib_pct": 0.066
           },
           {
             "key": "us_broad",
@@ -1371,13 +1369,13 @@
         "etf_symbol": "159766.SZ",
         "etf_name": "旅游ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.03,
+        "gap_excess_pct": 0.04,
         "o2c_excess_pct": 0.17,
         "c2c_excess_pct": 0.21,
-        "fwd3_excess_pct": 0.3,
-        "quant_score_pct": 0.156,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.154,
         "event_overlay_pct": 0.274,
-        "final_score_pct": 0.43,
+        "final_score_pct": 0.428,
         "sentiment_index": 48.1,
         "fresh_event_count": 5,
         "pre_5d_ret_pct": -3.7,
@@ -1393,14 +1391,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.096
+            "raw_pct": 1.54,
+            "contrib_pct": 0.106
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.061
+            "raw_pct": -0.01,
+            "contrib_pct": 0.044
           },
           {
             "key": "china_overnight",
@@ -1427,21 +1425,21 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.141,
-        "final_score_pct": 0.361,
-        "sentiment_index": -20.7,
-        "fresh_event_count": 16,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.105,
+        "final_score_pct": 0.394,
+        "sentiment_index": -16.2,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
         "signal_code": "strong_bull",
         "signal_label": "🟢 重点看强",
         "signal_tone": "up",
@@ -1455,14 +1453,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "2026-12-30 行业资金：净流入前列 银行55.80亿元、电池35.57亿元、白酒19.39亿元；净流出前列 通信设备37.11亿元、通用",
@@ -1485,13 +1483,13 @@
         "etf_is_proxy": false,
         "gap_excess_pct": 0.06,
         "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.28,
         "fwd3_excess_pct": 0.38,
-        "quant_score_pct": 0.2,
+        "quant_score_pct": 0.204,
         "event_overlay_pct": 0.152,
-        "final_score_pct": 0.352,
+        "final_score_pct": 0.356,
         "sentiment_index": 41.6,
-        "fresh_event_count": 12,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": -2.42,
         "pos_60d_pct": 44.4,
         "crowded_5d": false,
@@ -1511,14 +1509,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.027
+            "raw_pct": 1.54,
+            "contrib_pct": 0.03
           },
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.02
+            "raw_pct": -1.69,
+            "contrib_pct": 0.024
           }
         ],
         "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
@@ -1528,6 +1526,62 @@
           "家用电器"
         ],
         "rank": 4
+      },
+      {
+        "id": "公用事业",
+        "icon": "📊",
+        "name": "公用事业",
+        "plain": "公用事业ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "560190.SH",
+        "etf_name": "公用事业ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.18,
+        "o2c_excess_pct": 0.25,
+        "c2c_excess_pct": 0.43,
+        "fwd3_excess_pct": 0.56,
+        "quant_score_pct": 0.284,
+        "event_overlay_pct": 0.071,
+        "final_score_pct": 0.355,
+        "sentiment_index": 22.6,
+        "fresh_event_count": 15,
+        "pre_5d_ret_pct": 0.2,
+        "pos_60d_pct": 25.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.107
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.56,
+            "contrib_pct": 0.092
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.032
+          }
+        ],
+        "lead_event": "安徽省发改委通知省内管输价格分两价区，70公里以内0.136元/立方米、70公里（含）以上0.17元/立方米，2027年1月1日起执行，皖天然气",
+        "lead_polarity": "negative",
+        "lead_url": "https://wallstreetcn.com/livenews/3223129",
+        "sw_sectors": [
+          "公用事业"
+        ],
+        "rank": 5
       },
       {
         "id": "建筑装饰",
@@ -1540,14 +1594,14 @@
         "etf_name": "基建ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.16,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.26,
+        "o2c_excess_pct": 0.12,
+        "c2c_excess_pct": 0.27,
         "fwd3_excess_pct": 0.08,
-        "quant_score_pct": 0.143,
-        "event_overlay_pct": 0.186,
+        "quant_score_pct": 0.149,
+        "event_overlay_pct": 0.181,
         "final_score_pct": 0.329,
-        "sentiment_index": 32.5,
-        "fresh_event_count": 8,
+        "sentiment_index": 30.8,
+        "fresh_event_count": 9,
         "pre_5d_ret_pct": 0.82,
         "pos_60d_pct": 34.1,
         "crowded_5d": false,
@@ -1561,8 +1615,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.144
+            "raw_pct": 1.54,
+            "contrib_pct": 0.158
           },
           {
             "key": "china_overnight",
@@ -1583,62 +1637,6 @@
         "sw_sectors": [
           "建筑装饰"
         ],
-        "rank": 5
-      },
-      {
-        "id": "公用事业",
-        "icon": "📊",
-        "name": "公用事业",
-        "plain": "公用事业ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "560190.SH",
-        "etf_name": "公用事业ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.18,
-        "o2c_excess_pct": 0.26,
-        "c2c_excess_pct": 0.44,
-        "fwd3_excess_pct": 0.57,
-        "quant_score_pct": 0.291,
-        "event_overlay_pct": -0.007,
-        "final_score_pct": 0.285,
-        "sentiment_index": 12.6,
-        "fresh_event_count": 11,
-        "pre_5d_ret_pct": 0.2,
-        "pos_60d_pct": 25.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.097
-          },
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 0.56,
-            "contrib_pct": 0.092
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.045
-          }
-        ],
-        "lead_event": "安徽省发改委通知省内管输价格分两价区，70公里以内0.136元/立方米、70公里（含）以上0.17元/立方米，2027年1月1日起执行，皖天然气",
-        "lead_polarity": "negative",
-        "lead_url": "https://wallstreetcn.com/livenews/3223129",
-        "sw_sectors": [
-          "公用事业"
-        ],
         "rank": 6
       },
       {
@@ -1651,15 +1649,15 @@
         "etf_symbol": "159997.SZ",
         "etf_name": "电子ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.37,
-        "o2c_excess_pct": 0.17,
-        "c2c_excess_pct": -0.2,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.065,
+        "gap_excess_pct": -0.36,
+        "o2c_excess_pct": 0.2,
+        "c2c_excess_pct": -0.17,
+        "fwd3_excess_pct": -0.49,
+        "quant_score_pct": -0.041,
         "event_overlay_pct": 0.3,
-        "final_score_pct": 0.235,
-        "sentiment_index": 64.5,
-        "fresh_event_count": 48,
+        "final_score_pct": 0.259,
+        "sentiment_index": 65.1,
+        "fresh_event_count": 55,
         "pre_5d_ret_pct": -2.56,
         "pos_60d_pct": 2.8,
         "crowded_5d": false,
@@ -1673,8 +1671,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": -0.081
+            "raw_pct": -0.01,
+            "contrib_pct": -0.058
           },
           {
             "key": "china_overnight",
@@ -1707,30 +1705,30 @@
         "etf_symbol": "512720.SH",
         "etf_name": "计算机ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.07,
-        "o2c_excess_pct": -0.01,
-        "c2c_excess_pct": -0.08,
-        "fwd3_excess_pct": -0.53,
-        "quant_score_pct": -0.07,
-        "event_overlay_pct": 0.273,
-        "final_score_pct": 0.203,
-        "sentiment_index": 47.7,
-        "fresh_event_count": 56,
+        "gap_excess_pct": -0.06,
+        "o2c_excess_pct": -0.0,
+        "c2c_excess_pct": -0.07,
+        "fwd3_excess_pct": -0.55,
+        "quant_score_pct": -0.066,
+        "event_overlay_pct": 0.3,
+        "final_score_pct": 0.234,
+        "sentiment_index": 57.7,
+        "fresh_event_count": 57,
         "pre_5d_ret_pct": 1.34,
         "pos_60d_pct": 54.4,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
         "signal_tone": "up",
         "drivers": [
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.066
+            "raw_pct": 1.54,
+            "contrib_pct": 0.072
           },
           {
             "key": "us_rates",
@@ -1765,12 +1763,12 @@
         "etf_is_proxy": true,
         "gap_excess_pct": 0.24,
         "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": 0.28,
-        "fwd3_excess_pct": 0.23,
-        "quant_score_pct": 0.143,
-        "event_overlay_pct": 0.034,
-        "final_score_pct": 0.177,
-        "sentiment_index": 6.8,
+        "c2c_excess_pct": 0.29,
+        "fwd3_excess_pct": 0.22,
+        "quant_score_pct": 0.146,
+        "event_overlay_pct": 0.036,
+        "final_score_pct": 0.182,
+        "sentiment_index": 7.2,
         "fresh_event_count": 4,
         "pre_5d_ret_pct": -0.43,
         "pos_60d_pct": 73.0,
@@ -1785,8 +1783,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.086
+            "raw_pct": 1.54,
+            "contrib_pct": 0.095
           },
           {
             "key": "china_overnight",
@@ -1795,15 +1793,15 @@
             "contrib_pct": -0.027
           },
           {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 0.56,
-            "contrib_pct": 0.021
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.025
           }
         ],
-        "lead_event": "江南高纤董事长提议以2000万元至3000万元回购公司股份。",
+        "lead_event": "江南高纤实控人陶冶提议以自有资金集中竞价回购公司A股，回购金额不低于2000万元、不超过3000万元。",
         "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3223310",
+        "lead_url": "https://finance.eastmoney.com/a/202612303968069541.html",
         "sw_sectors": [
           "纺织服饰"
         ],
@@ -1819,15 +1817,15 @@
         "etf_symbol": "159825.SZ",
         "etf_name": "农业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.26,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.32,
-        "quant_score_pct": 0.205,
+        "gap_excess_pct": 0.0,
+        "o2c_excess_pct": 0.25,
+        "c2c_excess_pct": 0.25,
+        "fwd3_excess_pct": 0.3,
+        "quant_score_pct": 0.193,
         "event_overlay_pct": -0.06,
-        "final_score_pct": 0.145,
+        "final_score_pct": 0.133,
         "sentiment_index": -11.8,
-        "fresh_event_count": 5,
+        "fresh_event_count": 6,
         "pre_5d_ret_pct": -2.23,
         "pos_60d_pct": 25.5,
         "crowded_5d": false,
@@ -1839,16 +1837,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.065
-          },
-          {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.052
+            "raw_pct": 1.54,
+            "contrib_pct": 0.057
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": 0.046
           },
           {
             "key": "china_overnight",
@@ -1878,11 +1876,11 @@
         "gap_excess_pct": 0.09,
         "o2c_excess_pct": 0.09,
         "c2c_excess_pct": 0.18,
-        "fwd3_excess_pct": -0.01,
-        "quant_score_pct": 0.1,
-        "event_overlay_pct": 0.038,
-        "final_score_pct": 0.138,
-        "sentiment_index": 23.2,
+        "fwd3_excess_pct": -0.02,
+        "quant_score_pct": 0.098,
+        "event_overlay_pct": 0.033,
+        "final_score_pct": 0.131,
+        "sentiment_index": 22.8,
         "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.76,
         "pos_60d_pct": 76.7,
@@ -1897,8 +1895,8 @@
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.04
+            "raw_pct": -1.69,
+            "contrib_pct": 0.047
           },
           {
             "key": "us_tech_semi",
@@ -1909,8 +1907,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.03
+            "raw_pct": -0.01,
+            "contrib_pct": 0.022
           }
         ],
         "lead_event": "富瑞称中国2027汽车政策支持收窄，新能源车出口退税下调拖累利润率",
@@ -1931,13 +1929,13 @@
         "etf_symbol": "512200.SH",
         "etf_name": "房地产ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
+        "gap_excess_pct": -0.05,
         "o2c_excess_pct": 0.18,
-        "c2c_excess_pct": 0.12,
-        "fwd3_excess_pct": -0.13,
-        "quant_score_pct": 0.093,
+        "c2c_excess_pct": 0.13,
+        "fwd3_excess_pct": -0.14,
+        "quant_score_pct": 0.096,
         "event_overlay_pct": 0.024,
-        "final_score_pct": 0.117,
+        "final_score_pct": 0.12,
         "sentiment_index": 4.9,
         "fresh_event_count": 5,
         "pre_5d_ret_pct": -6.45,
@@ -1953,8 +1951,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.137
+            "raw_pct": 1.54,
+            "contrib_pct": 0.151
           },
           {
             "key": "china_overnight",
@@ -1965,8 +1963,8 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.051
+            "raw_pct": -0.01,
+            "contrib_pct": 0.037
           }
         ],
         "lead_event": "北辰实业控股股东北辰集团获北京银行北辰路支行出具贷款承诺函，金额不超8100万元，专项用于增持公司A股。",
@@ -1976,6 +1974,62 @@
           "房地产"
         ],
         "rank": 12
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.23,
+        "c2c_excess_pct": 0.15,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": 0.141,
+        "event_overlay_pct": -0.044,
+        "final_score_pct": 0.097,
+        "sentiment_index": -5.1,
+        "fresh_event_count": 10,
+        "pre_5d_ret_pct": 1.89,
+        "pos_60d_pct": 39.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.14
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.111
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.034
+          }
+        ],
+        "lead_event": "印度发布可持续航空燃料政策草案，计划2027年起国际航班掺混1%国产SAF，2030年提至5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuk0805468.d.html",
+        "sw_sectors": [
+          "石油石化"
+        ],
+        "rank": 13
       },
       {
         "id": "非银金融",
@@ -1988,29 +2042,29 @@
         "etf_name": "证券保险ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.13,
-        "o2c_excess_pct": 0.05,
-        "c2c_excess_pct": 0.18,
-        "fwd3_excess_pct": 0.35,
-        "quant_score_pct": 0.109,
-        "event_overlay_pct": 0.006,
-        "final_score_pct": 0.115,
-        "sentiment_index": 1.2,
-        "fresh_event_count": 12,
+        "o2c_excess_pct": 0.03,
+        "c2c_excess_pct": 0.17,
+        "fwd3_excess_pct": 0.34,
+        "quant_score_pct": 0.099,
+        "event_overlay_pct": -0.024,
+        "final_score_pct": 0.075,
+        "sentiment_index": -4.5,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": 1.08,
         "pos_60d_pct": 40.9,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.049
+            "raw_pct": -0.01,
+            "contrib_pct": 0.035
           },
           {
             "key": "us_broad",
@@ -2031,7 +2085,7 @@
         "sw_sectors": [
           "非银金融"
         ],
-        "rank": 13
+        "rank": 14
       },
       {
         "id": "煤炭",
@@ -2043,30 +2097,30 @@
         "etf_symbol": "515220.SH",
         "etf_name": "煤炭ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.12,
-        "o2c_excess_pct": 0.19,
-        "c2c_excess_pct": 0.06,
-        "fwd3_excess_pct": 0.16,
-        "quant_score_pct": 0.091,
+        "gap_excess_pct": -0.13,
+        "o2c_excess_pct": 0.17,
+        "c2c_excess_pct": 0.03,
+        "fwd3_excess_pct": 0.15,
+        "quant_score_pct": 0.073,
         "event_overlay_pct": 0.0,
-        "final_score_pct": 0.091,
+        "final_score_pct": 0.073,
         "sentiment_index": 0.0,
-        "fresh_event_count": 2,
+        "fresh_event_count": 4,
         "pre_5d_ret_pct": -0.98,
         "pos_60d_pct": 48.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bull",
-        "signal_label": "🌤️ 温和占优",
-        "signal_tone": "up",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
         "drivers": [
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": -0.063
+            "raw_pct": -1.69,
+            "contrib_pct": -0.074
           },
           {
             "key": "china_overnight",
@@ -2075,10 +2129,10 @@
             "contrib_pct": -0.049
           },
           {
-            "key": "gold",
-            "label": "国际黄金(XAU)",
-            "raw_pct": 0.08,
-            "contrib_pct": 0.042
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.18,
+            "contrib_pct": -0.041
           }
         ],
         "lead_event": "美锦能源披露共同发起设立股权投资基金的进展。",
@@ -2087,7 +2141,7 @@
         "sw_sectors": [
           "煤炭"
         ],
-        "rank": 14
+        "rank": 15
       },
       {
         "id": "钢铁",
@@ -2100,12 +2154,12 @@
         "etf_name": "钢铁ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.05,
-        "o2c_excess_pct": 0.04,
-        "c2c_excess_pct": 0.09,
-        "fwd3_excess_pct": -0.12,
-        "quant_score_pct": 0.039,
+        "o2c_excess_pct": 0.03,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": -0.14,
+        "quant_score_pct": 0.034,
         "event_overlay_pct": 0.026,
-        "final_score_pct": 0.065,
+        "final_score_pct": 0.06,
         "sentiment_index": 5.3,
         "fresh_event_count": 2,
         "pre_5d_ret_pct": 1.11,
@@ -2131,10 +2185,10 @@
             "contrib_pct": 0.052
           },
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.042
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.038
           }
         ],
         "lead_event": "杭钢股份公告投资建设浙江云计算数据中心项目（南区）。",
@@ -2143,85 +2197,29 @@
         "sw_sectors": [
           "钢铁"
         ],
-        "rank": 15
-      },
-      {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.16,
-        "fwd3_excess_pct": 0.15,
-        "quant_score_pct": 0.141,
-        "event_overlay_pct": -0.096,
-        "final_score_pct": 0.044,
-        "sentiment_index": -12.3,
-        "fresh_event_count": 9,
-        "pre_5d_ret_pct": 1.89,
-        "pos_60d_pct": 39.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.127
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.111
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.029
-          }
-        ],
-        "lead_event": "印度发布可持续航空燃料政策草案，计划2027年起国际航班掺混1%国产SAF，2030年提至5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuk0805468.d.html",
-        "sw_sectors": [
-          "石油石化"
-        ],
         "rank": 16
       },
       {
-        "id": "食品饮料",
+        "id": "交通运输",
         "icon": "📊",
-        "name": "食品饮料",
-        "plain": "食品饮料ETF",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "515170.SH",
-        "etf_name": "食品饮料ETF",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.14,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.25,
-        "fwd3_excess_pct": 0.63,
-        "quant_score_pct": 0.176,
-        "event_overlay_pct": -0.143,
-        "final_score_pct": 0.033,
-        "sentiment_index": -23.4,
-        "fresh_event_count": 11,
-        "pre_5d_ret_pct": 0.98,
-        "pos_60d_pct": 88.0,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.16,
+        "c2c_excess_pct": 0.36,
+        "fwd3_excess_pct": 0.71,
+        "quant_score_pct": 0.236,
+        "event_overlay_pct": -0.194,
+        "final_score_pct": 0.043,
+        "sentiment_index": -23.0,
+        "fresh_event_count": 28,
+        "pre_5d_ret_pct": 2.99,
+        "pos_60d_pct": 100.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "stealth_quant",
@@ -2231,29 +2229,29 @@
         "signal_tone": "info",
         "drivers": [
           {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.108
+          },
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 0.56,
+            "contrib_pct": 0.065
+          },
+          {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.5,
-            "contrib_pct": -0.065
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.05
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -0.34,
-            "contrib_pct": -0.021
+            "contrib_pct": -0.031
           }
         ],
-        "lead_event": "2026-12-30 行业资金：净流入前列 银行55.80亿元、电池35.57亿元、白酒19.39亿元；净流出前列 通信设备37.11亿元、通用",
-        "lead_polarity": "mixed",
-        "lead_url": "https://data.10jqka.com.cn/funds/hyzjl?er_fact=sector_flow%3A2026-12-30",
+        "lead_event": "英国海上贸易行动办公室通报，阿联酋富查伊拉以东约5海里一艘汽车运输船遭不明投射物击中起火。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.eastmoney.com/a/202612303968056796.html",
         "sw_sectors": [
-          "食品饮料"
+          "交通运输"
         ],
         "rank": 17
       },
@@ -2269,13 +2267,13 @@
         "etf_is_proxy": false,
         "gap_excess_pct": -0.26,
         "o2c_excess_pct": 0.2,
-        "c2c_excess_pct": -0.07,
-        "fwd3_excess_pct": -0.61,
-        "quant_score_pct": -0.008,
-        "event_overlay_pct": 0.038,
-        "final_score_pct": 0.03,
-        "sentiment_index": 8.3,
-        "fresh_event_count": 7,
+        "c2c_excess_pct": -0.06,
+        "fwd3_excess_pct": -0.65,
+        "quant_score_pct": -0.007,
+        "event_overlay_pct": 0.049,
+        "final_score_pct": 0.042,
+        "sentiment_index": 10.5,
+        "fresh_event_count": 10,
         "pre_5d_ret_pct": -4.26,
         "pos_60d_pct": 9.3,
         "crowded_5d": false,
@@ -2289,8 +2287,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.081
+            "raw_pct": 1.54,
+            "contrib_pct": 0.089
           },
           {
             "key": "us_tech_semi",
@@ -2314,26 +2312,26 @@
         "rank": 18
       },
       {
-        "id": "交通运输",
+        "id": "食品饮料",
         "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
+        "name": "食品饮料",
+        "plain": "食品饮料ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
+        "etf_symbol": "515170.SH",
+        "etf_name": "食品饮料ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.2,
-        "o2c_excess_pct": 0.16,
-        "c2c_excess_pct": 0.36,
-        "fwd3_excess_pct": 0.71,
-        "quant_score_pct": 0.238,
-        "event_overlay_pct": -0.229,
-        "final_score_pct": 0.009,
-        "sentiment_index": -34.0,
-        "fresh_event_count": 25,
-        "pre_5d_ret_pct": 2.99,
-        "pos_60d_pct": 100.0,
+        "gap_excess_pct": 0.15,
+        "o2c_excess_pct": 0.09,
+        "c2c_excess_pct": 0.24,
+        "fwd3_excess_pct": 0.61,
+        "quant_score_pct": 0.166,
+        "event_overlay_pct": -0.143,
+        "final_score_pct": 0.023,
+        "sentiment_index": -23.4,
+        "fresh_event_count": 11,
+        "pre_5d_ret_pct": 0.98,
+        "pos_60d_pct": 88.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "stealth_quant",
@@ -2343,29 +2341,29 @@
         "signal_tone": "info",
         "drivers": [
           {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.098
-          },
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 0.56,
-            "contrib_pct": 0.065
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.065
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.035
+            "raw_pct": -0.01,
+            "contrib_pct": 0.036
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.34,
+            "contrib_pct": -0.021
           }
         ],
-        "lead_event": "英国海上贸易行动办公室通报，阿联酋富查伊拉以东约5海里一艘汽车运输船遭不明投射物击中起火。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.eastmoney.com/a/202612303968056796.html",
+        "lead_event": "2026-12-30 行业资金：净流入前列 银行55.80亿元、电池35.57亿元、白酒19.39亿元；净流出前列 通信设备37.11亿元、通用",
+        "lead_polarity": "mixed",
+        "lead_url": "https://data.10jqka.com.cn/funds/hyzjl?er_fact=sector_flow%3A2026-12-30",
         "sw_sectors": [
-          "交通运输"
+          "食品饮料"
         ],
         "rank": 19
       },
@@ -2379,15 +2377,15 @@
         "etf_symbol": "516160.SH",
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
+        "gap_excess_pct": -0.05,
         "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.97,
-        "quant_score_pct": -0.294,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": -0.02,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 27,
+        "c2c_excess_pct": -0.36,
+        "fwd3_excess_pct": -0.99,
+        "quant_score_pct": -0.299,
+        "event_overlay_pct": 0.292,
+        "final_score_pct": -0.008,
+        "sentiment_index": 53.6,
+        "fresh_event_count": 32,
         "pre_5d_ret_pct": -1.22,
         "pos_60d_pct": 5.6,
         "crowded_5d": false,
@@ -2401,8 +2399,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.067
+            "raw_pct": 1.54,
+            "contrib_pct": -0.073
           },
           {
             "key": "us_rates",
@@ -2435,30 +2433,30 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.35,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.74,
-        "quant_score_pct": -0.301,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": -0.034,
-        "sentiment_index": 46.2,
-        "fresh_event_count": 12,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.76,
+        "quant_score_pct": -0.311,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": -0.085,
+        "sentiment_index": 34.0,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": -0.92,
         "pos_60d_pct": 19.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
         "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.167
+            "raw_pct": 1.54,
+            "contrib_pct": -0.184
           },
           {
             "key": "china_overnight",
@@ -2482,58 +2480,58 @@
         "rank": 21
       },
       {
-        "id": "国防军工",
+        "id": "建筑材料",
         "icon": "📊",
-        "name": "国防军工",
-        "plain": "军工ETF",
+        "name": "建筑材料",
+        "plain": "建材ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "512660.SH",
-        "etf_name": "军工ETF",
+        "etf_symbol": "159745.SZ",
+        "etf_name": "建材ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.08,
-        "o2c_excess_pct": 0.02,
-        "c2c_excess_pct": -0.06,
-        "fwd3_excess_pct": -0.46,
-        "quant_score_pct": -0.048,
-        "event_overlay_pct": 0.007,
-        "final_score_pct": -0.041,
-        "sentiment_index": 1.4,
-        "fresh_event_count": 10,
-        "pre_5d_ret_pct": 0.53,
-        "pos_60d_pct": 29.9,
+        "gap_excess_pct": -0.0,
+        "o2c_excess_pct": 0.08,
+        "c2c_excess_pct": 0.08,
+        "fwd3_excess_pct": -0.06,
+        "quant_score_pct": 0.051,
+        "event_overlay_pct": -0.149,
+        "final_score_pct": -0.098,
+        "sentiment_index": -27.1,
+        "fresh_event_count": 9,
+        "pre_5d_ret_pct": -2.54,
+        "pos_60d_pct": 8.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "neutral",
         "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.073
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.054
+          },
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.084
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -1.18,
-            "contrib_pct": -0.034
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -0.34,
-            "contrib_pct": -0.026
+            "raw_pct": 1.54,
+            "contrib_pct": 0.038
           }
         ],
-        "lead_event": "上海市经信委印发新型信息基础设施行动方案（2027-2030年），推动低轨、中轨星座加速部署并探索算力星座。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuk0853188.d.html",
+        "lead_event": "*ST纳川孙公司江苏纳川破产清算出表，预计增归母净利1853.42万元，但被动对外担保预计减利3702.67万元。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.com.cn/7x24/5310961.shtml",
         "sw_sectors": [
-          "国防军工"
+          "建筑材料"
         ],
         "rank": 22
       },
@@ -2549,28 +2547,28 @@
         "etf_is_proxy": false,
         "gap_excess_pct": 0.23,
         "o2c_excess_pct": -0.38,
-        "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.57,
-        "quant_score_pct": -0.211,
-        "event_overlay_pct": 0.156,
-        "final_score_pct": -0.055,
-        "sentiment_index": 44.4,
-        "fresh_event_count": 11,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.59,
+        "quant_score_pct": -0.21,
+        "event_overlay_pct": 0.106,
+        "final_score_pct": -0.103,
+        "sentiment_index": 36.7,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": 0.71,
         "pos_60d_pct": 23.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
         "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.045
+            "raw_pct": -1.69,
+            "contrib_pct": 0.053
           },
           {
             "key": "china_overnight",
@@ -2594,62 +2592,6 @@
         "rank": 23
       },
       {
-        "id": "建筑材料",
-        "icon": "📊",
-        "name": "建筑材料",
-        "plain": "建材ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159745.SZ",
-        "etf_name": "建材ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.08,
-        "fwd3_excess_pct": -0.06,
-        "quant_score_pct": 0.052,
-        "event_overlay_pct": -0.133,
-        "final_score_pct": -0.08,
-        "sentiment_index": -24.6,
-        "fresh_event_count": 5,
-        "pre_5d_ret_pct": -2.54,
-        "pos_60d_pct": 8.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.062
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.054
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.049
-          }
-        ],
-        "lead_event": "*ST纳川孙公司江苏纳川破产清算出表，预计增归母净利1853.42万元，但被动对外担保预计减利3702.67万元。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.com.cn/7x24/5310961.shtml",
-        "sw_sectors": [
-          "建筑材料"
-        ],
-        "rank": 24
-      },
-      {
         "id": "环保",
         "icon": "📊",
         "name": "环保",
@@ -2660,14 +2602,14 @@
         "etf_name": "环保ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.2,
+        "o2c_excess_pct": -0.21,
         "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.52,
-        "quant_score_pct": -0.154,
-        "event_overlay_pct": 0.012,
-        "final_score_pct": -0.142,
-        "sentiment_index": 2.3,
-        "fresh_event_count": 4,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.159,
+        "event_overlay_pct": 0.032,
+        "final_score_pct": -0.126,
+        "sentiment_index": 5.9,
+        "fresh_event_count": 5,
         "pre_5d_ret_pct": -0.21,
         "pos_60d_pct": 6.4,
         "crowded_5d": false,
@@ -2693,8 +2635,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.022
+            "raw_pct": 1.54,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "四川省对酒类制造行业开展生态环境问题排查整治，推动白酒产业绿色发展。",
@@ -2702,6 +2644,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15NndiX1VYVzNybFZwT3ZTSk9FZ3pRUTZqUHJMRmhza1pIUkV0UEs1Nmt2YVptTWR1RC1LRnMxa0NleWpET2x3V1ZPbnBHdw?oc=5",
         "sw_sectors": [
           "环保"
+        ],
+        "rank": 24
+      },
+      {
+        "id": "国防军工",
+        "icon": "📊",
+        "name": "国防军工",
+        "plain": "军工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512660.SH",
+        "etf_name": "军工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.02,
+        "c2c_excess_pct": -0.05,
+        "fwd3_excess_pct": -0.47,
+        "quant_score_pct": -0.045,
+        "event_overlay_pct": -0.176,
+        "final_score_pct": -0.221,
+        "sentiment_index": -27.2,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": 0.53,
+        "pos_60d_pct": 29.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.092
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.18,
+            "contrib_pct": -0.034
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.34,
+            "contrib_pct": -0.026
+          }
+        ],
+        "lead_event": "泽连斯基称俄罗斯发射55枚导弹和约350架无人机，袭击乌克兰能源基础设施。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfae5181110.d.html",
+        "sw_sectors": [
+          "国防军工"
         ],
         "rank": 25
       },
@@ -2716,14 +2714,14 @@
         "etf_name": "化工ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.05,
-        "o2c_excess_pct": -0.17,
+        "o2c_excess_pct": -0.18,
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.26,
-        "quant_score_pct": -0.12,
-        "event_overlay_pct": -0.261,
-        "final_score_pct": -0.381,
-        "sentiment_index": -44.2,
-        "fresh_event_count": 27,
+        "quant_score_pct": -0.124,
+        "event_overlay_pct": -0.272,
+        "final_score_pct": -0.396,
+        "sentiment_index": -47.5,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 30.5,
         "crowded_5d": false,
@@ -2737,8 +2735,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.073
+            "raw_pct": 1.54,
+            "contrib_pct": -0.081
           },
           {
             "key": "us_rates",
@@ -2749,8 +2747,8 @@
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.046
+            "raw_pct": -1.69,
+            "contrib_pct": 0.054
           }
         ],
         "lead_event": "巴西应Rhodia Brasil申请对进口自中国和美国的乙酸正丁酯启动反倾销调查，倾销调查期为2025年4月至2026年3月。",
@@ -2771,15 +2769,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -1.26,
-        "o2c_excess_pct": -0.14,
-        "c2c_excess_pct": -1.35,
-        "fwd3_excess_pct": -3.03,
-        "quant_score_pct": -0.79,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": -0.559,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 21,
+        "gap_excess_pct": -1.27,
+        "o2c_excess_pct": -0.13,
+        "c2c_excess_pct": -1.34,
+        "fwd3_excess_pct": -3.02,
+        "quant_score_pct": -0.781,
+        "event_overlay_pct": 0.28,
+        "final_score_pct": -0.5,
+        "sentiment_index": 50.1,
+        "fresh_event_count": 25,
         "pre_5d_ret_pct": -2.13,
         "pos_60d_pct": 2.6,
         "crowded_5d": false,
@@ -2799,14 +2797,14 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": -0.068
+            "raw_pct": -0.01,
+            "contrib_pct": -0.049
           },
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.038
+            "raw_pct": 1.54,
+            "contrib_pct": -0.041
           }
         ],
         "lead_event": "TrendForce预估2026-2031年光达雷射产值年复合增速19%，2031年红外线感测市场规模达21.97亿美元。",
@@ -2833,11 +2831,11 @@
         "o2c_excess_pct": 0.2,
         "c2c_excess_pct": 0.36,
         "fwd3_excess_pct": 0.78,
-        "quant_score_pct": 0.258,
-        "event_overlay_pct": 0.195,
-        "final_score_pct": 0.453,
-        "sentiment_index": 23.5,
-        "fresh_event_count": 27,
+        "quant_score_pct": 0.257,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.437,
+        "sentiment_index": 18.7,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 0.52,
         "pos_60d_pct": 58.1,
         "crowded_5d": false,
@@ -2857,8 +2855,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.06
+            "raw_pct": 1.54,
+            "contrib_pct": 0.066
           },
           {
             "key": "us_broad",
@@ -2885,13 +2883,13 @@
         "etf_symbol": "159766.SZ",
         "etf_name": "旅游ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.03,
+        "gap_excess_pct": 0.04,
         "o2c_excess_pct": 0.17,
         "c2c_excess_pct": 0.21,
-        "fwd3_excess_pct": 0.3,
-        "quant_score_pct": 0.156,
+        "fwd3_excess_pct": 0.31,
+        "quant_score_pct": 0.154,
         "event_overlay_pct": 0.274,
-        "final_score_pct": 0.43,
+        "final_score_pct": 0.428,
         "sentiment_index": 48.1,
         "fresh_event_count": 5,
         "pre_5d_ret_pct": -3.7,
@@ -2907,14 +2905,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.096
+            "raw_pct": 1.54,
+            "contrib_pct": 0.106
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.061
+            "raw_pct": -0.01,
+            "contrib_pct": 0.044
           },
           {
             "key": "china_overnight",
@@ -2941,21 +2939,21 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.141,
-        "final_score_pct": 0.361,
-        "sentiment_index": -20.7,
-        "fresh_event_count": 16,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.105,
+        "final_score_pct": 0.394,
+        "sentiment_index": -16.2,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
         "signal_code": "strong_bull",
         "signal_label": "🟢 重点看强",
         "signal_tone": "up",
@@ -2969,14 +2967,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "2026-12-30 行业资金：净流入前列 银行55.80亿元、电池35.57亿元、白酒19.39亿元；净流出前列 通信设备37.11亿元、通用",
@@ -2999,13 +2997,13 @@
         "etf_is_proxy": false,
         "gap_excess_pct": 0.06,
         "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.28,
         "fwd3_excess_pct": 0.38,
-        "quant_score_pct": 0.2,
+        "quant_score_pct": 0.204,
         "event_overlay_pct": 0.152,
-        "final_score_pct": 0.352,
+        "final_score_pct": 0.356,
         "sentiment_index": 41.6,
-        "fresh_event_count": 12,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": -2.42,
         "pos_60d_pct": 44.4,
         "crowded_5d": false,
@@ -3025,14 +3023,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.027
+            "raw_pct": 1.54,
+            "contrib_pct": 0.03
           },
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.02
+            "raw_pct": -1.69,
+            "contrib_pct": 0.024
           }
         ],
         "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
@@ -3044,26 +3042,26 @@
         "rank": 4
       },
       {
-        "id": "建筑装饰",
+        "id": "公用事业",
         "icon": "📊",
-        "name": "建筑装饰",
-        "plain": "基建ETF",
+        "name": "公用事业",
+        "plain": "公用事业ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "516970.SH",
-        "etf_name": "基建ETF",
+        "etf_symbol": "560190.SH",
+        "etf_name": "公用事业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.16,
-        "o2c_excess_pct": 0.11,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.08,
-        "quant_score_pct": 0.143,
-        "event_overlay_pct": 0.186,
-        "final_score_pct": 0.329,
-        "sentiment_index": 32.5,
-        "fresh_event_count": 8,
-        "pre_5d_ret_pct": 0.82,
-        "pos_60d_pct": 34.1,
+        "gap_excess_pct": 0.18,
+        "o2c_excess_pct": 0.25,
+        "c2c_excess_pct": 0.43,
+        "fwd3_excess_pct": 0.56,
+        "quant_score_pct": 0.284,
+        "event_overlay_pct": 0.071,
+        "final_score_pct": 0.355,
+        "sentiment_index": 22.6,
+        "fresh_event_count": 15,
+        "pre_5d_ret_pct": 0.2,
+        "pos_60d_pct": 25.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "resonant_bull",
@@ -3075,27 +3073,27 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.144
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.031
+            "raw_pct": 1.54,
+            "contrib_pct": 0.107
           },
           {
             "key": "us_rates",
             "label": "10Y美债利率",
             "raw_pct": 0.56,
-            "contrib_pct": 0.031
+            "contrib_pct": 0.092
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.032
           }
         ],
-        "lead_event": "中国中铁中标8个海外重大工程，中标价合计约716.11亿元，约占2025年营业收入的6.57%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://wallstreetcn.com/livenews/3223197",
+        "lead_event": "安徽省发改委通知省内管输价格分两价区，70公里以内0.136元/立方米、70公里（含）以上0.17元/立方米，2027年1月1日起执行，皖天然气",
+        "lead_polarity": "negative",
+        "lead_url": "https://wallstreetcn.com/livenews/3223129",
         "sw_sectors": [
-          "建筑装饰"
+          "公用事业"
         ],
         "rank": 5
       }
@@ -3111,15 +3109,15 @@
         "etf_symbol": "515880.SH",
         "etf_name": "通信ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -1.26,
-        "o2c_excess_pct": -0.14,
-        "c2c_excess_pct": -1.35,
-        "fwd3_excess_pct": -3.03,
-        "quant_score_pct": -0.79,
-        "event_overlay_pct": 0.231,
-        "final_score_pct": -0.559,
-        "sentiment_index": 34.6,
-        "fresh_event_count": 21,
+        "gap_excess_pct": -1.27,
+        "o2c_excess_pct": -0.13,
+        "c2c_excess_pct": -1.34,
+        "fwd3_excess_pct": -3.02,
+        "quant_score_pct": -0.781,
+        "event_overlay_pct": 0.28,
+        "final_score_pct": -0.5,
+        "sentiment_index": 50.1,
+        "fresh_event_count": 25,
         "pre_5d_ret_pct": -2.13,
         "pos_60d_pct": 2.6,
         "crowded_5d": false,
@@ -3139,14 +3137,14 @@
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": -0.068
+            "raw_pct": -0.01,
+            "contrib_pct": -0.049
           },
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.038
+            "raw_pct": 1.54,
+            "contrib_pct": -0.041
           }
         ],
         "lead_event": "TrendForce预估2026-2031年光达雷射产值年复合增速19%，2031年红外线感测市场规模达21.97亿美元。",
@@ -3168,14 +3166,14 @@
         "etf_name": "化工ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.05,
-        "o2c_excess_pct": -0.17,
+        "o2c_excess_pct": -0.18,
         "c2c_excess_pct": -0.13,
         "fwd3_excess_pct": -0.26,
-        "quant_score_pct": -0.12,
-        "event_overlay_pct": -0.261,
-        "final_score_pct": -0.381,
-        "sentiment_index": -44.2,
-        "fresh_event_count": 27,
+        "quant_score_pct": -0.124,
+        "event_overlay_pct": -0.272,
+        "final_score_pct": -0.396,
+        "sentiment_index": -47.5,
+        "fresh_event_count": 30,
         "pre_5d_ret_pct": 0.61,
         "pos_60d_pct": 30.5,
         "crowded_5d": false,
@@ -3189,8 +3187,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.073
+            "raw_pct": 1.54,
+            "contrib_pct": -0.081
           },
           {
             "key": "us_rates",
@@ -3201,8 +3199,8 @@
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.046
+            "raw_pct": -1.69,
+            "contrib_pct": 0.054
           }
         ],
         "lead_event": "巴西应Rhodia Brasil申请对进口自中国和美国的乙酸正丁酯启动反倾销调查，倾销调查期为2025年4月至2026年3月。",
@@ -3212,6 +3210,62 @@
           "基础化工"
         ],
         "rank": 26
+      },
+      {
+        "id": "国防军工",
+        "icon": "📊",
+        "name": "国防军工",
+        "plain": "军工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512660.SH",
+        "etf_name": "军工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.02,
+        "c2c_excess_pct": -0.05,
+        "fwd3_excess_pct": -0.47,
+        "quant_score_pct": -0.045,
+        "event_overlay_pct": -0.176,
+        "final_score_pct": -0.221,
+        "sentiment_index": -27.2,
+        "fresh_event_count": 12,
+        "pre_5d_ret_pct": 0.53,
+        "pos_60d_pct": 29.9,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "neutral",
+        "resonance_label": "⚖️ 因子均衡分化",
+        "signal_code": "strong_bear",
+        "signal_label": "🔴 短期承压",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.092
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.18,
+            "contrib_pct": -0.034
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.34,
+            "contrib_pct": -0.026
+          }
+        ],
+        "lead_event": "泽连斯基称俄罗斯发射55枚导弹和约350架无人机，袭击乌克兰能源基础设施。",
+        "lead_polarity": "negative",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfae5181110.d.html",
+        "sw_sectors": [
+          "国防军工"
+        ],
+        "rank": 25
       },
       {
         "id": "环保",
@@ -3224,14 +3278,14 @@
         "etf_name": "环保ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.06,
-        "o2c_excess_pct": -0.2,
+        "o2c_excess_pct": -0.21,
         "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.52,
-        "quant_score_pct": -0.154,
-        "event_overlay_pct": 0.012,
-        "final_score_pct": -0.142,
-        "sentiment_index": 2.3,
-        "fresh_event_count": 4,
+        "fwd3_excess_pct": -0.54,
+        "quant_score_pct": -0.159,
+        "event_overlay_pct": 0.032,
+        "final_score_pct": -0.126,
+        "sentiment_index": 5.9,
+        "fresh_event_count": 5,
         "pre_5d_ret_pct": -0.21,
         "pos_60d_pct": 6.4,
         "crowded_5d": false,
@@ -3257,8 +3311,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.022
+            "raw_pct": 1.54,
+            "contrib_pct": -0.024
           }
         ],
         "lead_event": "四川省对酒类制造行业开展生态环境问题排查整治，推动白酒产业绿色发展。",
@@ -3266,62 +3320,6 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15NndiX1VYVzNybFZwT3ZTSk9FZ3pRUTZqUHJMRmhza1pIUkV0UEs1Nmt2YVptTWR1RC1LRnMxa0NleWpET2x3V1ZPbnBHdw?oc=5",
         "sw_sectors": [
           "环保"
-        ],
-        "rank": 25
-      },
-      {
-        "id": "建筑材料",
-        "icon": "📊",
-        "name": "建筑材料",
-        "plain": "建材ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159745.SZ",
-        "etf_name": "建材ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.08,
-        "c2c_excess_pct": 0.08,
-        "fwd3_excess_pct": -0.06,
-        "quant_score_pct": 0.052,
-        "event_overlay_pct": -0.133,
-        "final_score_pct": -0.08,
-        "sentiment_index": -24.6,
-        "fresh_event_count": 5,
-        "pre_5d_ret_pct": -2.54,
-        "pos_60d_pct": 8.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "neutral",
-        "resonance_label": "⚖️ 因子均衡分化",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.062
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.054
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.049
-          }
-        ],
-        "lead_event": "*ST纳川孙公司江苏纳川破产清算出表，预计增归母净利1853.42万元，但被动对外担保预计减利3702.67万元。",
-        "lead_polarity": "negative",
-        "lead_url": "https://finance.sina.com.cn/7x24/5310961.shtml",
-        "sw_sectors": [
-          "建筑材料"
         ],
         "rank": 24
       },
@@ -3337,28 +3335,28 @@
         "etf_is_proxy": false,
         "gap_excess_pct": 0.23,
         "o2c_excess_pct": -0.38,
-        "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.57,
-        "quant_score_pct": -0.211,
-        "event_overlay_pct": 0.156,
-        "final_score_pct": -0.055,
-        "sentiment_index": 44.4,
-        "fresh_event_count": 11,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.59,
+        "quant_score_pct": -0.21,
+        "event_overlay_pct": 0.106,
+        "final_score_pct": -0.103,
+        "sentiment_index": 36.7,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": 0.71,
         "pos_60d_pct": 23.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
         "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.045
+            "raw_pct": -1.69,
+            "contrib_pct": 0.053
           },
           {
             "key": "china_overnight",
@@ -3393,21 +3391,21 @@
         "etf_symbol": "512800.SH",
         "etf_name": "银行ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.19,
-        "o2c_excess_pct": 0.48,
+        "gap_excess_pct": 0.2,
+        "o2c_excess_pct": 0.47,
         "c2c_excess_pct": 0.67,
         "fwd3_excess_pct": 1.33,
-        "quant_score_pct": 0.503,
-        "event_overlay_pct": -0.141,
-        "final_score_pct": 0.361,
-        "sentiment_index": -20.7,
-        "fresh_event_count": 16,
+        "quant_score_pct": 0.499,
+        "event_overlay_pct": -0.105,
+        "final_score_pct": 0.394,
+        "sentiment_index": -16.2,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 3.18,
         "pos_60d_pct": 100.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "stealth_quant",
-        "resonance_label": "👀 消息偏冷但跨市场模型偏强",
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
         "signal_code": "strong_bull",
         "signal_label": "🟢 重点看强",
         "signal_tone": "up",
@@ -3421,14 +3419,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.079
+            "raw_pct": 1.54,
+            "contrib_pct": 0.087
           },
           {
             "key": "fx_dollar",
             "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.038
+            "raw_pct": -0.01,
+            "contrib_pct": 0.027
           }
         ],
         "lead_event": "2026-12-30 行业资金：净流入前列 银行55.80亿元、电池35.57亿元、白酒19.39亿元；净流出前列 通信设备37.11亿元、通用",
@@ -3450,20 +3448,20 @@
         "etf_name": "公用事业ETF",
         "etf_is_proxy": false,
         "gap_excess_pct": 0.18,
-        "o2c_excess_pct": 0.26,
-        "c2c_excess_pct": 0.44,
-        "fwd3_excess_pct": 0.57,
-        "quant_score_pct": 0.291,
-        "event_overlay_pct": -0.007,
-        "final_score_pct": 0.285,
-        "sentiment_index": 12.6,
-        "fresh_event_count": 11,
+        "o2c_excess_pct": 0.25,
+        "c2c_excess_pct": 0.43,
+        "fwd3_excess_pct": 0.56,
+        "quant_score_pct": 0.284,
+        "event_overlay_pct": 0.071,
+        "final_score_pct": 0.355,
+        "sentiment_index": 22.6,
+        "fresh_event_count": 15,
         "pre_5d_ret_pct": 0.2,
         "pos_60d_pct": 25.0,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
+        "resonance_code": "resonant_bull",
+        "resonance_label": "🔥 外盘与消息共振偏强",
         "signal_code": "strong_bull",
         "signal_label": "🟢 重点看强",
         "signal_tone": "up",
@@ -3471,8 +3469,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.097
+            "raw_pct": 1.54,
+            "contrib_pct": 0.107
           },
           {
             "key": "us_rates",
@@ -3481,10 +3479,10 @@
             "contrib_pct": 0.092
           },
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.045
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.032
           }
         ],
         "lead_event": "安徽省发改委通知省内管输价格分两价区，70公里以内0.136元/立方米、70公里（含）以上0.17元/立方米，2027年1月1日起执行，皖天然气",
@@ -3493,7 +3491,7 @@
         "sw_sectors": [
           "公用事业"
         ],
-        "rank": 6
+        "rank": 5
       },
       {
         "id": "农林牧渔",
@@ -3505,15 +3503,15 @@
         "etf_symbol": "159825.SZ",
         "etf_name": "农业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.0,
-        "o2c_excess_pct": 0.26,
-        "c2c_excess_pct": 0.26,
-        "fwd3_excess_pct": 0.32,
-        "quant_score_pct": 0.205,
+        "gap_excess_pct": 0.0,
+        "o2c_excess_pct": 0.25,
+        "c2c_excess_pct": 0.25,
+        "fwd3_excess_pct": 0.3,
+        "quant_score_pct": 0.193,
         "event_overlay_pct": -0.06,
-        "final_score_pct": 0.145,
+        "final_score_pct": 0.133,
         "sentiment_index": -11.8,
-        "fresh_event_count": 5,
+        "fresh_event_count": 6,
         "pre_5d_ret_pct": -2.23,
         "pos_60d_pct": 25.5,
         "crowded_5d": false,
@@ -3525,16 +3523,16 @@
         "signal_tone": "up",
         "drivers": [
           {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.02,
-            "contrib_pct": 0.065
-          },
-          {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.052
+            "raw_pct": 1.54,
+            "contrib_pct": 0.057
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.01,
+            "contrib_pct": 0.046
           },
           {
             "key": "china_overnight",
@@ -3552,6 +3550,62 @@
         "rank": 10
       },
       {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.08,
+        "o2c_excess_pct": 0.23,
+        "c2c_excess_pct": 0.15,
+        "fwd3_excess_pct": 0.14,
+        "quant_score_pct": 0.141,
+        "event_overlay_pct": -0.044,
+        "final_score_pct": 0.097,
+        "sentiment_index": -5.1,
+        "fresh_event_count": 10,
+        "pre_5d_ret_pct": 1.89,
+        "pos_60d_pct": 39.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": 1.54,
+            "contrib_pct": 0.14
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.111
+          },
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.034
+          }
+        ],
+        "lead_event": "印度发布可持续航空燃料政策草案，计划2027年起国际航班掺混1%国产SAF，2030年提至5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuk0805468.d.html",
+        "sw_sectors": [
+          "石油石化"
+        ],
+        "rank": 13
+      },
+      {
         "id": "家用电器",
         "icon": "📊",
         "name": "家用电器",
@@ -3563,13 +3617,13 @@
         "etf_is_proxy": false,
         "gap_excess_pct": 0.06,
         "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.28,
         "fwd3_excess_pct": 0.38,
-        "quant_score_pct": 0.2,
+        "quant_score_pct": 0.204,
         "event_overlay_pct": 0.152,
-        "final_score_pct": 0.352,
+        "final_score_pct": 0.356,
         "sentiment_index": 41.6,
-        "fresh_event_count": 12,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": -2.42,
         "pos_60d_pct": 44.4,
         "crowded_5d": false,
@@ -3589,14 +3643,14 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.027
+            "raw_pct": 1.54,
+            "contrib_pct": 0.03
           },
           {
             "key": "crude_oil",
             "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.02
+            "raw_pct": -1.69,
+            "contrib_pct": 0.024
           }
         ],
         "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
@@ -3606,122 +3660,9 @@
           "家用电器"
         ],
         "rank": 4
-      },
-      {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
-        "o2c_excess_pct": 0.22,
-        "c2c_excess_pct": 0.16,
-        "fwd3_excess_pct": 0.15,
-        "quant_score_pct": 0.141,
-        "event_overlay_pct": -0.096,
-        "final_score_pct": 0.044,
-        "sentiment_index": -12.3,
-        "fresh_event_count": 9,
-        "pre_5d_ret_pct": 1.89,
-        "pos_60d_pct": 39.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": 0.127
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.111
-          },
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.029
-          }
-        ],
-        "lead_event": "印度发布可持续航空燃料政策草案，计划2027年起国际航班掺混1%国产SAF，2030年提至5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuk0805468.d.html",
-        "sw_sectors": [
-          "石油石化"
-        ],
-        "rank": 16
       }
     ],
     "divergences": [
-      {
-        "id": "cn_mfg_robot_defense",
-        "icon": "🤖",
-        "name": "高端制造、机器人与军工",
-        "plain": "人形机器人 · 工业母机设备 · 航空航天与国防军工",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159886.SZ",
-        "etf_name": "机械ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.23,
-        "o2c_excess_pct": -0.38,
-        "c2c_excess_pct": -0.15,
-        "fwd3_excess_pct": -0.57,
-        "quant_score_pct": -0.211,
-        "event_overlay_pct": 0.09,
-        "final_score_pct": -0.121,
-        "sentiment_index": 22.9,
-        "fresh_event_count": 21,
-        "pre_5d_ret_pct": 0.71,
-        "pos_60d_pct": 23.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "crude_oil",
-            "label": "布伦特原油(BRENT)",
-            "raw_pct": -1.45,
-            "contrib_pct": 0.045
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.5,
-            "contrib_pct": -0.04
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -1.18,
-            "contrib_pct": -0.036
-          }
-        ],
-        "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOWdKODk4WTJ3U2xESDlsaTEwWGR1bndDVlIzLWxaWXBLdTRZRVh2c3YyR3J4VS0yQnN0RUJ3b1FDSUctTVVjaUdvZXJjZVo4X1dzVGd3NFpnUXV6dlUtWnAzT1hlb2w5?oc=5",
-        "sw_sectors": [
-          "机械设备",
-          "国防军工"
-        ],
-        "rank": 5
-      },
       {
         "id": "cn_new_energy_auto",
         "icon": "⚡",
@@ -3732,15 +3673,15 @@
         "etf_symbol": "516160.SH",
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
+        "gap_excess_pct": -0.05,
         "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.97,
-        "quant_score_pct": -0.294,
-        "event_overlay_pct": 0.127,
-        "final_score_pct": -0.168,
-        "sentiment_index": 21.6,
-        "fresh_event_count": 73,
+        "c2c_excess_pct": -0.36,
+        "fwd3_excess_pct": -0.99,
+        "quant_score_pct": -0.299,
+        "event_overlay_pct": 0.204,
+        "final_score_pct": -0.095,
+        "sentiment_index": 26.2,
+        "fresh_event_count": 83,
         "pre_5d_ret_pct": -1.22,
         "pos_60d_pct": 5.6,
         "crowded_5d": false,
@@ -3754,8 +3695,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.067
+            "raw_pct": 1.54,
+            "contrib_pct": -0.073
           },
           {
             "key": "us_rates",
@@ -3779,7 +3720,7 @@
           "公用事业",
           "环保"
         ],
-        "rank": 6
+        "rank": 5
       },
       {
         "id": "电力设备",
@@ -3791,15 +3732,15 @@
         "etf_symbol": "516160.SH",
         "etf_name": "新能源ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.06,
+        "gap_excess_pct": -0.05,
         "o2c_excess_pct": -0.3,
-        "c2c_excess_pct": -0.35,
-        "fwd3_excess_pct": -0.97,
-        "quant_score_pct": -0.294,
-        "event_overlay_pct": 0.274,
-        "final_score_pct": -0.02,
-        "sentiment_index": 48.2,
-        "fresh_event_count": 27,
+        "c2c_excess_pct": -0.36,
+        "fwd3_excess_pct": -0.99,
+        "quant_score_pct": -0.299,
+        "event_overlay_pct": 0.292,
+        "final_score_pct": -0.008,
+        "sentiment_index": 53.6,
+        "fresh_event_count": 32,
         "pre_5d_ret_pct": -1.22,
         "pos_60d_pct": 5.6,
         "crowded_5d": false,
@@ -3813,8 +3754,8 @@
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.067
+            "raw_pct": 1.54,
+            "contrib_pct": -0.073
           },
           {
             "key": "us_rates",
@@ -3847,30 +3788,30 @@
         "etf_symbol": "512400.SH",
         "etf_name": "有色金属ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.02,
-        "o2c_excess_pct": -0.35,
-        "c2c_excess_pct": -0.37,
-        "fwd3_excess_pct": -0.74,
-        "quant_score_pct": -0.301,
-        "event_overlay_pct": 0.268,
-        "final_score_pct": -0.034,
-        "sentiment_index": 46.2,
-        "fresh_event_count": 12,
+        "gap_excess_pct": -0.01,
+        "o2c_excess_pct": -0.36,
+        "c2c_excess_pct": -0.38,
+        "fwd3_excess_pct": -0.76,
+        "quant_score_pct": -0.311,
+        "event_overlay_pct": 0.226,
+        "final_score_pct": -0.085,
+        "sentiment_index": 34.0,
+        "fresh_event_count": 13,
         "pre_5d_ret_pct": -0.92,
         "pos_60d_pct": 19.3,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
         "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
         "drivers": [
           {
             "key": "copper",
             "label": "国际伦铜(LME_CU)",
-            "raw_pct": 1.4,
-            "contrib_pct": -0.167
+            "raw_pct": 1.54,
+            "contrib_pct": -0.184
           },
           {
             "key": "china_overnight",
@@ -3892,6 +3833,62 @@
           "有色金属"
         ],
         "rank": 21
+      },
+      {
+        "id": "机械设备",
+        "icon": "📊",
+        "name": "机械设备",
+        "plain": "机械ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159886.SZ",
+        "etf_name": "机械ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.23,
+        "o2c_excess_pct": -0.38,
+        "c2c_excess_pct": -0.14,
+        "fwd3_excess_pct": -0.59,
+        "quant_score_pct": -0.21,
+        "event_overlay_pct": 0.106,
+        "final_score_pct": -0.103,
+        "sentiment_index": 36.7,
+        "fresh_event_count": 13,
+        "pre_5d_ret_pct": 0.71,
+        "pos_60d_pct": 23.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "crude_oil",
+            "label": "布伦特原油(BRENT)",
+            "raw_pct": -1.69,
+            "contrib_pct": 0.053
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.5,
+            "contrib_pct": -0.04
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.18,
+            "contrib_pct": -0.036
+          }
+        ],
+        "lead_event": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOWdKODk4WTJ3U2xESDlsaTEwWGR1bndDVlIzLWxaWXBLdTRZRVh2c3YyR3J4VS0yQnN0RUJ3b1FDSUctTVVjaUdvZXJjZVo4X1dzVGd3NFpnUXV6dlUtWnAzT1hlb2w5?oc=5",
+        "sw_sectors": [
+          "机械设备"
+        ],
+        "rank": 23
       }
     ]
   },
