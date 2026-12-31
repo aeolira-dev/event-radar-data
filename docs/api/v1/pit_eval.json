@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:41:23+08:00",
+  "generated_at": "2027-01-01T01:56:32+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 25388,
-    "pending_or_unaligned_count": 1237,
-    "sample_count": 25388,
+    "aligned_count": 25389,
+    "pending_or_unaligned_count": 1244,
+    "sample_count": 25389,
     "hit_rate_pct": 48.6,
     "mean_gap_pct": -0.13,
     "mean_intraday_pct": 0.13,
@@ -33,15 +33,15 @@
       "key": "risk_negative"
     },
     {
-      "sample_count": 4567,
+      "sample_count": 4568,
       "pos_count": 2415,
-      "neg_count": 2152,
+      "neg_count": 2153,
       "mean_gap_pct": -0.16,
       "mean_intraday_pct": 0.12,
       "mean_t1_close_pct": -0.04,
       "mean_pos_t1_pct": 0.04,
       "mean_neg_t1_pct": -0.13,
-      "hit_rate_pct": 49.7,
+      "hit_rate_pct": 49.8,
       "high_open_fade_rate_pct": 49.9,
       "mean_t3_pct": -0.45,
       "key": "policy_macro"
@@ -189,9 +189,9 @@
       "key": "official"
     },
     {
-      "sample_count": 10409,
+      "sample_count": 10410,
       "pos_count": 5890,
-      "neg_count": 4519,
+      "neg_count": 4520,
       "mean_gap_pct": -0.14,
       "mean_intraday_pct": 0.12,
       "mean_t1_close_pct": -0.02,
@@ -264,15 +264,15 @@
       "label": "央行利率 / 信贷流动性"
     },
     {
-      "sample_count": 412,
+      "sample_count": 413,
       "pos_count": 104,
-      "neg_count": 308,
-      "mean_gap_pct": -0.16,
+      "neg_count": 309,
+      "mean_gap_pct": -0.17,
       "mean_intraday_pct": -0.46,
       "mean_t1_close_pct": -0.62,
       "mean_pos_t1_pct": -0.03,
       "mean_neg_t1_pct": -0.82,
-      "hit_rate_pct": 55.1,
+      "hit_rate_pct": 55.2,
       "high_open_fade_rate_pct": 40.7,
       "mean_t3_pct": -1.76,
       "key": "export_compliance",
@@ -339,7 +339,7 @@
         "n": 82991,
         "ic": 0.0371,
         "rank_ic": 0.0229,
-        "t_stat": 6.6
+        "t_stat": 6.61
       },
       "t1_excess": {
         "n": 82991,
@@ -598,13 +598,13 @@
       },
       {
         "event_type": "policy_macro",
-        "n_t1": 7301,
-        "n_t3": 6548,
-        "n_t5": 5820,
+        "n_t1": 7304,
+        "n_t3": 6551,
+        "n_t5": 5823,
         "dir_gap_pct": 0.061,
         "dir_t1_pct": 0.035,
         "dir_t3_pct": 0.051,
-        "dir_t5_pct": 0.134,
+        "dir_t5_pct": 0.135,
         "drift_t1_to_t3_pct": 0.02,
         "drift_t3_to_t5_pct": 0.071,
         "suggested_gamma": 0.45,
