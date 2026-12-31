@@ -1,9 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:56:19+08:00",
-  "latest_date": "2026-12-31",
+  "generated_at": "2027-01-01T00:09:28+08:00",
+  "latest_date": "2027-01-01",
   "available_dates": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
@@ -16,10 +15,12 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "available_event_months": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "weight_semantics": "events_pit.impact_weight / rule_weight are deterministically derived from rules/sentiment_v1.toml; L1 contains zero subjective LLM scores.",
   "files": {
@@ -32,11 +33,6 @@
       "path": "chains.json",
       "bytes": 372157,
       "records": 6
-    },
-    "daily/2026-12-18.json": {
-      "path": "daily/2026-12-18.json",
-      "bytes": 124999,
-      "records": 31
     },
     "daily/2026-12-19.json": {
       "path": "daily/2026-12-19.json",
@@ -100,32 +96,42 @@
     },
     "daily/2026-12-31.json": {
       "path": "daily/2026-12-31.json",
-      "bytes": 132483,
+      "bytes": 130636,
+      "records": 31
+    },
+    "daily/2027-01-01.json": {
+      "path": "daily/2027-01-01.json",
+      "bytes": 124723,
       "records": 31
     },
     "events_pit/2026-12.jsonl": {
       "path": "events_pit/2026-12.jsonl",
-      "bytes": 33054173,
-      "records": 58815
+      "bytes": 33051779,
+      "records": 58810
+    },
+    "events_pit/2027-01.jsonl": {
+      "path": "events_pit/2027-01.jsonl",
+      "bytes": 14302,
+      "records": 26
     },
     "latest.json": {
       "path": "latest.json",
-      "bytes": 132483,
+      "bytes": 124723,
       "records": 31
     },
     "pit_eval.json": {
       "path": "pit_eval.json",
-      "bytes": 18205,
-      "records": 82995
+      "bytes": 18206,
+      "records": 82991
     },
     "pre_open_brief.json": {
       "path": "pre_open_brief.json",
-      "bytes": 5747,
+      "bytes": 4964,
       "records": 1
     },
     "pre_open_forecast.json": {
       "path": "pre_open_forecast.json",
-      "bytes": 96579,
+      "bytes": 98103,
       "records": 1
     }
   }
