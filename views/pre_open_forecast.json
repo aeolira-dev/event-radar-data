@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2027-01-01T12:31:07+08:00",
-  "as_of_utc8": "2027-01-01T12:27:03+08:00",
+  "generated_at": "2027-01-01T12:43:07+08:00",
+  "as_of_utc8": "2027-01-01T12:38:46+08:00",
   "target_trade_date": "2027-01-04",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -11,12 +11,12 @@
   "train_days_available": 174,
   "overnight_us_date": "2026-12-31",
   "cn_prev_date": "2026-12-31",
-  "summary_zh": "2027-01-04 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.43%，高开概率 21%），全天预期 -0.77%（收涨概率 26%），盘中形态指向「顺势偏弱承压」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「金融地产与红利底仓、医药与生物创新」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
+  "summary_zh": "2027-01-04 盘前大盘定调【偏空防守】：沪深300 预计偏低开（-0.43%，高开概率 21%），全天预期 -0.77%（收涨概率 25%），盘中形态指向「顺势偏弱承压」，风格偏向「大盘蓝筹/红利防御占优」。行业强弱：相对占优方向为「金融地产与红利底仓、医药与生物创新」，短期承压方向为「资源周期与黄金大宗、新能源、电力与汽车」。",
   "a50_barometer": {
     "price": 12824.2,
     "change_pct": -0.39,
     "trade_date": "2027-01-01",
-    "as_of": "2027-01-01T12:25:52+08:00"
+    "as_of": "2027-01-01T12:37:29+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -39,12 +39,12 @@
         "pred_pct": -0.77,
         "quant_pred_pct": -0.89,
         "event_overlay_pct": 0.12,
-        "prob_up_pct": 25.5,
+        "prob_up_pct": 25.4,
         "direction": "down",
         "dir_zh": "偏跌",
         "confidence": "high",
         "range_low_pct": -1.93,
-        "range_high_pct": 0.4
+        "range_high_pct": 0.39
       },
       "o2c": {
         "pred_pct": -0.46,
@@ -89,12 +89,12 @@
           "pred_pct": -0.77,
           "quant_pred_pct": -0.89,
           "event_overlay_pct": 0.12,
-          "prob_up_pct": 25.5,
+          "prob_up_pct": 25.4,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
           "range_low_pct": -1.93,
-          "range_high_pct": 0.4
+          "range_high_pct": 0.39
         },
         "o2c": {
           "pred_pct": -0.46,
@@ -138,7 +138,7 @@
           "pred_pct": -0.36,
           "quant_pred_pct": -0.47,
           "event_overlay_pct": 0.12,
-          "prob_up_pct": 36.0,
+          "prob_up_pct": 35.9,
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
@@ -240,7 +240,7 @@
           "direction": "down",
           "dir_zh": "偏跌",
           "confidence": "high",
-          "range_low_pct": -3.2,
+          "range_low_pct": -3.21,
           "range_high_pct": 1.27
         },
         "o2c": {
@@ -361,7 +361,7 @@
         "key": "pit_macro_events",
         "label": "隔夜宏观/政策消息面",
         "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 47.3,
+        "raw_pct": 47.1,
         "contrib_pct": 0.118
       },
       {
@@ -400,7 +400,7 @@
         "contrib_pct": -0.0
       }
     ],
-    "macro_sentiment_index": 47.3
+    "macro_sentiment_index": 47.1
   },
   "sectors": {
     "super_sectors": [
@@ -540,7 +540,7 @@
         "event_overlay_pct": 0.193,
         "final_score_pct": 0.346,
         "sentiment_index": 22.8,
-        "fresh_event_count": 150,
+        "fresh_event_count": 151,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -584,6 +584,65 @@
           "纺织服饰"
         ],
         "rank": 3
+      },
+      {
+        "id": "cn_tech_ai",
+        "icon": "💻",
+        "name": "硬科技与 AI 算力",
+        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.65,
+        "o2c_excess_pct": 0.09,
+        "c2c_excess_pct": -0.54,
+        "fwd3_excess_pct": -1.36,
+        "quant_score_pct": -0.282,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": -0.061,
+        "sentiment_index": 31.6,
+        "fresh_event_count": 438,
+        "pre_5d_ret_pct": -2.18,
+        "pos_60d_pct": 8.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 2.85,
+            "contrib_pct": -0.196
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.9,
+            "contrib_pct": 0.086
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.33,
+            "contrib_pct": 0.034
+          }
+        ],
+        "lead_event": "华为昇腾Atlas 650E适配DeepInfer算子库，DeepSeek-V4.1-Flash单卡解码突破5000 tokens/s，吞吐最高",
+        "lead_polarity": "positive",
+        "lead_url": "https://www.ithome.com/1/050/668.htm",
+        "sw_sectors": [
+          "电子",
+          "通信",
+          "计算机",
+          "传媒"
+        ],
+        "rank": 4
       },
       {
         "id": "cn_mfg_robot_defense",
@@ -640,65 +699,6 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 4
-      },
-      {
-        "id": "cn_tech_ai",
-        "icon": "💻",
-        "name": "硬科技与 AI 算力",
-        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.65,
-        "o2c_excess_pct": 0.09,
-        "c2c_excess_pct": -0.54,
-        "fwd3_excess_pct": -1.36,
-        "quant_score_pct": -0.282,
-        "event_overlay_pct": 0.22,
-        "final_score_pct": -0.062,
-        "sentiment_index": 31.3,
-        "fresh_event_count": 435,
-        "pre_5d_ret_pct": -2.18,
-        "pos_60d_pct": 8.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 2.85,
-            "contrib_pct": -0.196
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -0.9,
-            "contrib_pct": 0.086
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.33,
-            "contrib_pct": 0.034
-          }
-        ],
-        "lead_event": "华为昇腾Atlas 650E适配DeepInfer算子库，DeepSeek-V4.1-Flash单卡解码突破5000 tokens/s，吞吐最高",
-        "lead_polarity": "positive",
-        "lead_url": "https://www.ithome.com/1/050/668.htm",
-        "sw_sectors": [
-          "电子",
-          "通信",
-          "计算机",
-          "传媒"
-        ],
         "rank": 5
       },
       {
@@ -716,10 +716,10 @@
         "c2c_excess_pct": -0.56,
         "fwd3_excess_pct": -0.99,
         "quant_score_pct": -0.445,
-        "event_overlay_pct": 0.241,
-        "final_score_pct": -0.204,
-        "sentiment_index": 37.9,
-        "fresh_event_count": 252,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": -0.202,
+        "sentiment_index": 38.3,
+        "fresh_event_count": 257,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -775,16 +775,16 @@
         "c2c_excess_pct": -0.57,
         "fwd3_excess_pct": -1.29,
         "quant_score_pct": -0.409,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": -0.229,
-        "sentiment_index": 18.7,
-        "fresh_event_count": 200,
+        "event_overlay_pct": 0.095,
+        "final_score_pct": -0.314,
+        "sentiment_index": 17.3,
+        "fresh_event_count": 202,
         "pre_5d_ret_pct": 4.15,
         "pos_60d_pct": 33.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -958,7 +958,7 @@
         "event_overlay_pct": 0.193,
         "final_score_pct": 0.346,
         "sentiment_index": 22.8,
-        "fresh_event_count": 150,
+        "fresh_event_count": 151,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -1020,16 +1020,16 @@
         "c2c_excess_pct": -0.57,
         "fwd3_excess_pct": -1.29,
         "quant_score_pct": -0.409,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": -0.229,
-        "sentiment_index": 18.7,
-        "fresh_event_count": 200,
+        "event_overlay_pct": 0.095,
+        "final_score_pct": -0.314,
+        "sentiment_index": 17.3,
+        "fresh_event_count": 202,
         "pre_5d_ret_pct": 4.15,
         "pos_60d_pct": 33.1,
         "crowded_5d": false,
         "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
         "signal_code": "strong_bear",
         "signal_label": "🔴 短期承压",
         "signal_tone": "down",
@@ -1080,10 +1080,10 @@
         "c2c_excess_pct": -0.56,
         "fwd3_excess_pct": -0.99,
         "quant_score_pct": -0.445,
-        "event_overlay_pct": 0.241,
-        "final_score_pct": -0.204,
-        "sentiment_index": 37.9,
-        "fresh_event_count": 252,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": -0.202,
+        "sentiment_index": 38.3,
+        "fresh_event_count": 257,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -1259,10 +1259,10 @@
         "c2c_excess_pct": -0.54,
         "fwd3_excess_pct": -1.36,
         "quant_score_pct": -0.282,
-        "event_overlay_pct": 0.22,
-        "final_score_pct": -0.062,
-        "sentiment_index": 31.3,
-        "fresh_event_count": 435,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": -0.061,
+        "sentiment_index": 31.6,
+        "fresh_event_count": 438,
         "pre_5d_ret_pct": -2.18,
         "pos_60d_pct": 8.2,
         "crowded_5d": false,
@@ -1301,7 +1301,7 @@
           "计算机",
           "传媒"
         ],
-        "rank": 5
+        "rank": 4
       }
     ],
     "sw_sectors": [
@@ -1530,62 +1530,6 @@
         "rank": 4
       },
       {
-        "id": "石油石化",
-        "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.47,
-        "o2c_excess_pct": 0.18,
-        "c2c_excess_pct": 0.64,
-        "fwd3_excess_pct": 0.7,
-        "quant_score_pct": 0.354,
-        "event_overlay_pct": 0.17,
-        "final_score_pct": 0.524,
-        "sentiment_index": 15.6,
-        "fresh_event_count": 78,
-        "pre_5d_ret_pct": 3.88,
-        "pos_60d_pct": 47.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "resonant_bull",
-        "resonance_label": "🔥 外盘与消息共振偏强",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 2.85,
-            "contrib_pct": 0.14
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.33,
-            "contrib_pct": -0.073
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.37,
-            "contrib_pct": -0.028
-          }
-        ],
-        "lead_event": "国内商品期货收盘涨多跌少，PTA、瓶片主力合约涨停，沪铜、国际铜涨超8%，液化气涨超7%，短纤、PX涨超5%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2578378?os=web&sv=7.7.5",
-        "sw_sectors": [
-          "石油石化"
-        ],
-        "rank": 5
-      },
-      {
         "id": "农林牧渔",
         "icon": "📊",
         "name": "农林牧渔",
@@ -1639,7 +1583,7 @@
         "sw_sectors": [
           "农林牧渔"
         ],
-        "rank": 6
+        "rank": 5
       },
       {
         "id": "家用电器",
@@ -1695,7 +1639,7 @@
         "sw_sectors": [
           "家用电器"
         ],
-        "rank": 7
+        "rank": 6
       },
       {
         "id": "建筑装饰",
@@ -1750,6 +1694,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oaVR1bzItUVExV3JmQTNEQzRqdUo5WE1qM1hnenNDaFNjM2xTTWs2SzlPN1ZfeTdNaTZRRVZ4TnZHS2FaRExLbVVSc2ZNOUh0UFM3Tm1hSVBhV3pTckt6Y0oxX3lVV3VVNzVhV1hVWnNSdw?oc=5",
         "sw_sectors": [
           "建筑装饰"
+        ],
+        "rank": 7
+      },
+      {
+        "id": "石油石化",
+        "icon": "📊",
+        "name": "石油石化",
+        "plain": "石油ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "561360.SH",
+        "etf_name": "石油ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.47,
+        "o2c_excess_pct": 0.18,
+        "c2c_excess_pct": 0.64,
+        "fwd3_excess_pct": 0.7,
+        "quant_score_pct": 0.354,
+        "event_overlay_pct": 0.083,
+        "final_score_pct": 0.437,
+        "sentiment_index": 8.8,
+        "fresh_event_count": 79,
+        "pre_5d_ret_pct": 3.88,
+        "pos_60d_pct": 47.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 2.85,
+            "contrib_pct": 0.14
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.33,
+            "contrib_pct": -0.073
+          },
+          {
+            "key": "copper",
+            "label": "国际伦铜(LME_CU)",
+            "raw_pct": -0.37,
+            "contrib_pct": -0.028
+          }
+        ],
+        "lead_event": "国内商品期货收盘涨多跌少，PTA、瓶片主力合约涨停，沪铜、国际铜涨超8%，液化气涨超7%，短纤、PX涨超5%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://api3.cls.cn/share/article/2578378?os=web&sv=7.7.5",
+        "sw_sectors": [
+          "石油石化"
         ],
         "rank": 8
       },
@@ -1936,10 +1936,10 @@
         "c2c_excess_pct": 0.22,
         "fwd3_excess_pct": 0.26,
         "quant_score_pct": 0.117,
-        "event_overlay_pct": 0.175,
-        "final_score_pct": 0.293,
-        "sentiment_index": 17.2,
-        "fresh_event_count": 128,
+        "event_overlay_pct": 0.18,
+        "final_score_pct": 0.298,
+        "sentiment_index": 18.8,
+        "fresh_event_count": 132,
         "pre_5d_ret_pct": 1.3,
         "pos_60d_pct": 99.1,
         "crowded_5d": false,
@@ -2218,8 +2218,8 @@
         "quant_score_pct": -0.229,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.071,
-        "sentiment_index": 61.3,
-        "fresh_event_count": 180,
+        "sentiment_index": 62.4,
+        "fresh_event_count": 182,
         "pre_5d_ret_pct": 5.49,
         "pos_60d_pct": 82.9,
         "crowded_5d": false,
@@ -2275,7 +2275,7 @@
         "event_overlay_pct": 0.26,
         "final_score_pct": -0.022,
         "sentiment_index": 43.8,
-        "fresh_event_count": 172,
+        "fresh_event_count": 173,
         "pre_5d_ret_pct": -2.18,
         "pos_60d_pct": 8.2,
         "crowded_5d": false,
@@ -2386,8 +2386,8 @@
         "quant_score_pct": -0.445,
         "event_overlay_pct": 0.3,
         "final_score_pct": -0.145,
-        "sentiment_index": 76.4,
-        "fresh_event_count": 73,
+        "sentiment_index": 76.6,
+        "fresh_event_count": 74,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -2499,7 +2499,7 @@
         "event_overlay_pct": 0.148,
         "final_score_pct": -0.17,
         "sentiment_index": 37.3,
-        "fresh_event_count": 41,
+        "fresh_event_count": 42,
         "pre_5d_ret_pct": 2.62,
         "pos_60d_pct": 37.6,
         "crowded_5d": false,
@@ -3044,26 +3044,26 @@
         "rank": 4
       },
       {
-        "id": "石油石化",
+        "id": "农林牧渔",
         "icon": "📊",
-        "name": "石油石化",
-        "plain": "石油ETF",
+        "name": "农林牧渔",
+        "plain": "农业ETF",
         "style": "",
         "style_zh": "",
-        "etf_symbol": "561360.SH",
-        "etf_name": "石油ETF",
+        "etf_symbol": "159825.SZ",
+        "etf_name": "农业ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": 0.47,
-        "o2c_excess_pct": 0.18,
-        "c2c_excess_pct": 0.64,
-        "fwd3_excess_pct": 0.7,
-        "quant_score_pct": 0.354,
-        "event_overlay_pct": 0.17,
-        "final_score_pct": 0.524,
-        "sentiment_index": 15.6,
-        "fresh_event_count": 78,
-        "pre_5d_ret_pct": 3.88,
-        "pos_60d_pct": 47.0,
+        "gap_excess_pct": 0.05,
+        "o2c_excess_pct": 0.27,
+        "c2c_excess_pct": 0.32,
+        "fwd3_excess_pct": 0.57,
+        "quant_score_pct": 0.249,
+        "event_overlay_pct": 0.269,
+        "final_score_pct": 0.518,
+        "sentiment_index": 46.6,
+        "fresh_event_count": 26,
+        "pre_5d_ret_pct": -0.14,
+        "pos_60d_pct": 46.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "resonant_bull",
@@ -3076,26 +3076,26 @@
             "key": "us_rates",
             "label": "10Y美债利率",
             "raw_pct": 2.85,
-            "contrib_pct": 0.14
+            "contrib_pct": 0.124
+          },
+          {
+            "key": "gold",
+            "label": "国际黄金(XAU)",
+            "raw_pct": 0.04,
+            "contrib_pct": 0.026
           },
           {
             "key": "china_overnight",
             "label": "海外中国隔夜(ASHR+FXI盘中)",
             "raw_pct": -0.33,
-            "contrib_pct": -0.073
-          },
-          {
-            "key": "copper",
-            "label": "国际伦铜(LME_CU)",
-            "raw_pct": -0.37,
-            "contrib_pct": -0.028
+            "contrib_pct": -0.017
           }
         ],
-        "lead_event": "国内商品期货收盘涨多跌少，PTA、瓶片主力合约涨停，沪铜、国际铜涨超8%，液化气涨超7%，短纤、PX涨超5%。",
+        "lead_event": "红枣期货近月合约2701尾盘涨停，涨幅达7%。",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2578378?os=web&sv=7.7.5",
+        "lead_url": "https://api3.cls.cn/share/article/2578365?os=web&sv=7.7.5",
         "sw_sectors": [
-          "石油石化"
+          "农林牧渔"
         ],
         "rank": 5
       }
@@ -3666,6 +3666,65 @@
     ],
     "divergences": [
       {
+        "id": "cn_tech_ai",
+        "icon": "💻",
+        "name": "硬科技与 AI 算力",
+        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
+        "style": "offensive",
+        "style_zh": "进攻成长",
+        "etf_symbol": "159997.SZ",
+        "etf_name": "电子ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.65,
+        "o2c_excess_pct": 0.09,
+        "c2c_excess_pct": -0.54,
+        "fwd3_excess_pct": -1.36,
+        "quant_score_pct": -0.282,
+        "event_overlay_pct": 0.221,
+        "final_score_pct": -0.061,
+        "sentiment_index": 31.6,
+        "fresh_event_count": 438,
+        "pre_5d_ret_pct": -2.18,
+        "pos_60d_pct": 8.2,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "news_vs_quant_div",
+        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
+        "signal_code": "neutral",
+        "signal_label": "⚪ 中性轮动",
+        "signal_tone": "info",
+        "drivers": [
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 2.85,
+            "contrib_pct": -0.196
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.9,
+            "contrib_pct": 0.086
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.33,
+            "contrib_pct": 0.034
+          }
+        ],
+        "lead_event": "华为昇腾Atlas 650E适配DeepInfer算子库，DeepSeek-V4.1-Flash单卡解码突破5000 tokens/s，吞吐最高",
+        "lead_polarity": "positive",
+        "lead_url": "https://www.ithome.com/1/050/668.htm",
+        "sw_sectors": [
+          "电子",
+          "通信",
+          "计算机",
+          "传媒"
+        ],
+        "rank": 4
+      },
+      {
         "id": "cn_mfg_robot_defense",
         "icon": "🤖",
         "name": "高端制造、机器人与军工",
@@ -3720,65 +3779,6 @@
           "机械设备",
           "国防军工"
         ],
-        "rank": 4
-      },
-      {
-        "id": "cn_tech_ai",
-        "icon": "💻",
-        "name": "硬科技与 AI 算力",
-        "plain": "芯片半导体 · 光模块通信 · 软件算力 · 传媒AI应用",
-        "style": "offensive",
-        "style_zh": "进攻成长",
-        "etf_symbol": "159997.SZ",
-        "etf_name": "电子ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.65,
-        "o2c_excess_pct": 0.09,
-        "c2c_excess_pct": -0.54,
-        "fwd3_excess_pct": -1.36,
-        "quant_score_pct": -0.282,
-        "event_overlay_pct": 0.22,
-        "final_score_pct": -0.062,
-        "sentiment_index": 31.3,
-        "fresh_event_count": 435,
-        "pre_5d_ret_pct": -2.18,
-        "pos_60d_pct": 8.2,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "news_vs_quant_div",
-        "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "neutral",
-        "signal_label": "⚪ 中性轮动",
-        "signal_tone": "info",
-        "drivers": [
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 2.85,
-            "contrib_pct": -0.196
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -0.9,
-            "contrib_pct": 0.086
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.33,
-            "contrib_pct": 0.034
-          }
-        ],
-        "lead_event": "华为昇腾Atlas 650E适配DeepInfer算子库，DeepSeek-V4.1-Flash单卡解码突破5000 tokens/s，吞吐最高",
-        "lead_polarity": "positive",
-        "lead_url": "https://www.ithome.com/1/050/668.htm",
-        "sw_sectors": [
-          "电子",
-          "通信",
-          "计算机",
-          "传媒"
-        ],
         "rank": 5
       },
       {
@@ -3796,10 +3796,10 @@
         "c2c_excess_pct": -0.56,
         "fwd3_excess_pct": -0.99,
         "quant_score_pct": -0.445,
-        "event_overlay_pct": 0.241,
-        "final_score_pct": -0.204,
-        "sentiment_index": 37.9,
-        "fresh_event_count": 252,
+        "event_overlay_pct": 0.243,
+        "final_score_pct": -0.202,
+        "sentiment_index": 38.3,
+        "fresh_event_count": 257,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -3841,64 +3841,60 @@
         "rank": 6
       },
       {
-        "id": "cn_resources_commodities",
-        "icon": "⛏️",
-        "name": "资源周期与黄金大宗",
-        "plain": "铜铝贵金属 · 原油油服 · 煤炭 · 钢铁与化工原料",
-        "style": "cyclical",
-        "style_zh": "周期资源",
-        "etf_symbol": "512400.SH",
-        "etf_name": "有色金属ETF",
+        "id": "国防军工",
+        "icon": "📊",
+        "name": "国防军工",
+        "plain": "军工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512660.SH",
+        "etf_name": "军工ETF",
         "etf_is_proxy": false,
-        "gap_excess_pct": -0.26,
-        "o2c_excess_pct": -0.32,
-        "c2c_excess_pct": -0.57,
-        "fwd3_excess_pct": -1.29,
-        "quant_score_pct": -0.409,
-        "event_overlay_pct": 0.18,
-        "final_score_pct": -0.229,
-        "sentiment_index": 18.7,
-        "fresh_event_count": 200,
-        "pre_5d_ret_pct": 4.15,
-        "pos_60d_pct": 33.1,
+        "gap_excess_pct": -0.05,
+        "o2c_excess_pct": -0.2,
+        "c2c_excess_pct": -0.24,
+        "fwd3_excess_pct": -0.45,
+        "quant_score_pct": -0.186,
+        "event_overlay_pct": 0.29,
+        "final_score_pct": 0.104,
+        "sentiment_index": 53.1,
+        "fresh_event_count": 32,
+        "pre_5d_ret_pct": 3.29,
+        "pos_60d_pct": 45.8,
         "crowded_5d": false,
         "gap_fade_warning": false,
         "resonance_code": "news_vs_quant_div",
         "resonance_label": "⚡ 消息暖但外盘逆风（看早盘承接）",
-        "signal_code": "strong_bear",
-        "signal_label": "🔴 短期承压",
-        "signal_tone": "down",
+        "signal_code": "mild_bull",
+        "signal_label": "🌤️ 温和占优",
+        "signal_tone": "up",
         "drivers": [
           {
             "key": "us_rates",
             "label": "10Y美债利率",
             "raw_pct": 2.85,
-            "contrib_pct": -0.258
+            "contrib_pct": -0.072
           },
           {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.33,
-            "contrib_pct": -0.049
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.9,
+            "contrib_pct": -0.058
           },
           {
             "key": "us_tech_semi",
             "label": "美股半导体/科技(SMH+XLK)",
             "raw_pct": -1.38,
-            "contrib_pct": -0.038
+            "contrib_pct": -0.039
           }
         ],
-        "lead_event": "国内商品期货收盘涨多跌少，PTA、瓶片主力合约涨停，沪铜、国际铜涨超8%，液化气涨超7%，短纤、PX涨超5%。",
+        "lead_event": "2026年国产商用飞机C919累计承运旅客破千万人次并首飞国际航线，C909和C919累计载客超5000万人次",
         "lead_polarity": "positive",
-        "lead_url": "https://api3.cls.cn/share/article/2578378?os=web&sv=7.7.5",
+        "lead_url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzura0284440.d.html",
         "sw_sectors": [
-          "有色金属",
-          "石油石化",
-          "煤炭",
-          "钢铁",
-          "基础化工"
+          "国防军工"
         ],
-        "rank": 7
+        "rank": 15
       }
     ]
   },
