@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_open_forecast.v1",
   "rules_version": "pre-open-forecast-v1",
-  "generated_at": "2027-01-02T07:48:21+08:00",
-  "as_of_utc8": "2027-01-02T07:45:06+08:00",
+  "generated_at": "2027-01-02T08:00:22+08:00",
+  "as_of_utc8": "2027-01-02T07:55:17+08:00",
   "target_trade_date": "2027-01-04",
   "session_phase": "next_session_preview",
   "session_badge": "🗓️ 休市前瞻 · 下一交易日盘前初稿（待开盘前 08:30 刷新）",
@@ -16,7 +16,7 @@
     "price": 12824.2,
     "change_pct": -0.39,
     "trade_date": "2027-01-01",
-    "as_of": "2027-01-02T07:44:03+08:00"
+    "as_of": "2027-01-02T07:53:43+08:00"
   },
   "broad_market": {
     "primary_key": "CSI300",
@@ -358,18 +358,18 @@
         "contrib_pct": -0.122
       },
       {
-        "key": "pit_macro_events",
-        "label": "隔夜宏观/政策消息面",
-        "hint": "09:25 前归档官方与权威财经事件情绪合成",
-        "raw_pct": 35.7,
-        "contrib_pct": 0.089
-      },
-      {
         "key": "us_tech_growth",
         "label": "美股科技芯片隔夜",
         "hint": "费半SMH与纳指QQQ隔夜表现",
         "raw_pct": -1.23,
         "contrib_pct": -0.088
+      },
+      {
+        "key": "pit_macro_events",
+        "label": "隔夜宏观/政策消息面",
+        "hint": "09:25 前归档官方与权威财经事件情绪合成",
+        "raw_pct": 35.4,
+        "contrib_pct": 0.088
       },
       {
         "key": "cn_bond",
@@ -400,7 +400,7 @@
         "contrib_pct": -0.005
       }
     ],
-    "macro_sentiment_index": 35.7
+    "macro_sentiment_index": 35.4
   },
   "sectors": {
     "super_sectors": [
@@ -419,10 +419,10 @@
         "c2c_excess_pct": 1.34,
         "fwd3_excess_pct": 2.23,
         "quant_score_pct": 1.006,
-        "event_overlay_pct": 0.138,
-        "final_score_pct": 1.144,
-        "sentiment_index": 5.7,
-        "fresh_event_count": 326,
+        "event_overlay_pct": 0.137,
+        "final_score_pct": 1.143,
+        "sentiment_index": 5.3,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": 1.76,
         "pos_60d_pct": 82.4,
         "crowded_5d": false,
@@ -540,7 +540,7 @@
         "event_overlay_pct": 0.179,
         "final_score_pct": 0.364,
         "sentiment_index": 18.3,
-        "fresh_event_count": 204,
+        "fresh_event_count": 205,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -603,7 +603,7 @@
         "event_overlay_pct": 0.237,
         "final_score_pct": -0.108,
         "sentiment_index": 36.7,
-        "fresh_event_count": 642,
+        "fresh_event_count": 644,
         "pre_5d_ret_pct": -2.18,
         "pos_60d_pct": 8.2,
         "crowded_5d": false,
@@ -659,10 +659,10 @@
         "c2c_excess_pct": -0.37,
         "fwd3_excess_pct": -0.47,
         "quant_score_pct": -0.351,
-        "event_overlay_pct": 0.219,
-        "final_score_pct": -0.132,
-        "sentiment_index": 30.9,
-        "fresh_event_count": 96,
+        "event_overlay_pct": 0.217,
+        "final_score_pct": -0.134,
+        "sentiment_index": 30.4,
+        "fresh_event_count": 97,
         "pre_5d_ret_pct": 2.12,
         "pos_60d_pct": 32.5,
         "crowded_5d": false,
@@ -716,10 +716,10 @@
         "c2c_excess_pct": -0.55,
         "fwd3_excess_pct": -0.95,
         "quant_score_pct": -0.434,
-        "event_overlay_pct": 0.24,
+        "event_overlay_pct": 0.241,
         "final_score_pct": -0.193,
-        "sentiment_index": 37.6,
-        "fresh_event_count": 393,
+        "sentiment_index": 37.8,
+        "fresh_event_count": 394,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -837,10 +837,10 @@
         "c2c_excess_pct": 1.34,
         "fwd3_excess_pct": 2.23,
         "quant_score_pct": 1.006,
-        "event_overlay_pct": 0.138,
-        "final_score_pct": 1.144,
-        "sentiment_index": 5.7,
-        "fresh_event_count": 326,
+        "event_overlay_pct": 0.137,
+        "final_score_pct": 1.143,
+        "sentiment_index": 5.3,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": 1.76,
         "pos_60d_pct": 82.4,
         "crowded_5d": false,
@@ -958,7 +958,7 @@
         "event_overlay_pct": 0.179,
         "final_score_pct": 0.364,
         "sentiment_index": 18.3,
-        "fresh_event_count": 204,
+        "fresh_event_count": 205,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -1080,10 +1080,10 @@
         "c2c_excess_pct": -0.55,
         "fwd3_excess_pct": -0.95,
         "quant_score_pct": -0.434,
-        "event_overlay_pct": 0.24,
+        "event_overlay_pct": 0.241,
         "final_score_pct": -0.193,
-        "sentiment_index": 37.6,
-        "fresh_event_count": 393,
+        "sentiment_index": 37.8,
+        "fresh_event_count": 394,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -1141,10 +1141,10 @@
         "c2c_excess_pct": 1.34,
         "fwd3_excess_pct": 2.23,
         "quant_score_pct": 1.006,
-        "event_overlay_pct": 0.138,
-        "final_score_pct": 1.144,
-        "sentiment_index": 5.7,
-        "fresh_event_count": 326,
+        "event_overlay_pct": 0.137,
+        "final_score_pct": 1.143,
+        "sentiment_index": 5.3,
+        "fresh_event_count": 327,
         "pre_5d_ret_pct": 1.76,
         "pos_60d_pct": 82.4,
         "crowded_5d": false,
@@ -1262,7 +1262,7 @@
         "event_overlay_pct": 0.179,
         "final_score_pct": 0.364,
         "sentiment_index": 18.3,
-        "fresh_event_count": 204,
+        "fresh_event_count": 205,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -1702,62 +1702,6 @@
         "rank": 7
       },
       {
-        "id": "交通运输",
-        "icon": "📊",
-        "name": "交通运输",
-        "plain": "交通运输ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "159666.SZ",
-        "etf_name": "交通运输ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": 0.38,
-        "o2c_excess_pct": 0.33,
-        "c2c_excess_pct": 0.7,
-        "fwd3_excess_pct": 1.4,
-        "quant_score_pct": 0.473,
-        "event_overlay_pct": -0.063,
-        "final_score_pct": 0.41,
-        "sentiment_index": -14.4,
-        "fresh_event_count": 106,
-        "pre_5d_ret_pct": 2.5,
-        "pos_60d_pct": 93.0,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_tailwind",
-        "resonance_label": "🌐 跨市场传导顺风",
-        "signal_code": "strong_bull",
-        "signal_label": "🟢 重点看强",
-        "signal_tone": "up",
-        "drivers": [
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 2.85,
-            "contrib_pct": 0.368
-          },
-          {
-            "key": "fx_dollar",
-            "label": "美元/离岸人民币",
-            "raw_pct": -0.03,
-            "contrib_pct": 0.04
-          },
-          {
-            "key": "china_overnight",
-            "label": "海外中国隔夜(ASHR+FXI盘中)",
-            "raw_pct": -0.33,
-            "contrib_pct": -0.025
-          }
-        ],
-        "lead_event": "上海航交所：全球原油运输VLCC运价延续上涨，12月30日中国进口原油综合指数CTFI报10535.98点，较12月24日涨11.1%。",
-        "lead_polarity": "positive",
-        "lead_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcakh8464796.d.html",
-        "sw_sectors": [
-          "交通运输"
-        ],
-        "rank": 8
-      },
-      {
         "id": "非银金融",
         "icon": "📊",
         "name": "非银金融",
@@ -1811,7 +1755,7 @@
         "sw_sectors": [
           "非银金融"
         ],
-        "rank": 9
+        "rank": 8
       },
       {
         "id": "汽车",
@@ -1867,7 +1811,7 @@
         "sw_sectors": [
           "汽车"
         ],
-        "rank": 10
+        "rank": 9
       },
       {
         "id": "社会服务",
@@ -1923,6 +1867,62 @@
         "sw_sectors": [
           "社会服务"
         ],
+        "rank": 10
+      },
+      {
+        "id": "交通运输",
+        "icon": "📊",
+        "name": "交通运输",
+        "plain": "交通运输ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "159666.SZ",
+        "etf_name": "交通运输ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": 0.38,
+        "o2c_excess_pct": 0.33,
+        "c2c_excess_pct": 0.7,
+        "fwd3_excess_pct": 1.4,
+        "quant_score_pct": 0.473,
+        "event_overlay_pct": -0.163,
+        "final_score_pct": 0.31,
+        "sentiment_index": -17.4,
+        "fresh_event_count": 107,
+        "pre_5d_ret_pct": 2.5,
+        "pos_60d_pct": 93.0,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_tailwind",
+        "resonance_label": "🌐 跨市场传导顺风",
+        "signal_code": "strong_bull",
+        "signal_label": "🟢 重点看强",
+        "signal_tone": "up",
+        "drivers": [
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 2.85,
+            "contrib_pct": 0.368
+          },
+          {
+            "key": "fx_dollar",
+            "label": "美元/离岸人民币",
+            "raw_pct": -0.03,
+            "contrib_pct": 0.04
+          },
+          {
+            "key": "china_overnight",
+            "label": "海外中国隔夜(ASHR+FXI盘中)",
+            "raw_pct": -0.33,
+            "contrib_pct": -0.025
+          }
+        ],
+        "lead_event": "上海航交所：全球原油运输VLCC运价延续上涨，12月30日中国进口原油综合指数CTFI报10535.98点，较12月24日涨11.1%。",
+        "lead_polarity": "positive",
+        "lead_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcakh8464796.d.html",
+        "sw_sectors": [
+          "交通运输"
+        ],
         "rank": 11
       },
       {
@@ -1943,7 +1943,7 @@
         "event_overlay_pct": 0.12,
         "final_score_pct": 0.306,
         "sentiment_index": 13.9,
-        "fresh_event_count": 30,
+        "fresh_event_count": 31,
         "pre_5d_ret_pct": 1.57,
         "pos_60d_pct": 88.0,
         "crowded_5d": false,
@@ -2166,8 +2166,8 @@
         "quant_score_pct": -0.233,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.067,
-        "sentiment_index": 63.8,
-        "fresh_event_count": 265,
+        "sentiment_index": 63.9,
+        "fresh_event_count": 266,
         "pre_5d_ret_pct": 5.49,
         "pos_60d_pct": 82.9,
         "crowded_5d": false,
@@ -2335,7 +2335,7 @@
         "event_overlay_pct": 0.256,
         "final_score_pct": -0.089,
         "sentiment_index": 42.6,
-        "fresh_event_count": 262,
+        "fresh_event_count": 263,
         "pre_5d_ret_pct": -2.18,
         "pos_60d_pct": 8.2,
         "crowded_5d": false,
@@ -2390,8 +2390,8 @@
         "quant_score_pct": -0.434,
         "event_overlay_pct": 0.3,
         "final_score_pct": -0.134,
-        "sentiment_index": 79.6,
-        "fresh_event_count": 98,
+        "sentiment_index": 80.1,
+        "fresh_event_count": 99,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -2428,62 +2428,6 @@
           "电力设备"
         ],
         "rank": 20
-      },
-      {
-        "id": "国防军工",
-        "icon": "📊",
-        "name": "国防军工",
-        "plain": "军工ETF",
-        "style": "",
-        "style_zh": "",
-        "etf_symbol": "512660.SH",
-        "etf_name": "军工ETF",
-        "etf_is_proxy": false,
-        "gap_excess_pct": -0.05,
-        "o2c_excess_pct": -0.18,
-        "c2c_excess_pct": -0.23,
-        "fwd3_excess_pct": -0.43,
-        "quant_score_pct": -0.175,
-        "event_overlay_pct": 0.02,
-        "final_score_pct": -0.155,
-        "sentiment_index": -4.9,
-        "fresh_event_count": 50,
-        "pre_5d_ret_pct": 3.29,
-        "pos_60d_pct": 45.8,
-        "crowded_5d": false,
-        "gap_fade_warning": false,
-        "resonance_code": "quant_headwind",
-        "resonance_label": "🌬️ 跨市场传导承压",
-        "signal_code": "mild_bear",
-        "signal_label": "🌧️ 偏弱观察",
-        "signal_tone": "down",
-        "drivers": [
-          {
-            "key": "us_rates",
-            "label": "10Y美债利率",
-            "raw_pct": 2.85,
-            "contrib_pct": -0.072
-          },
-          {
-            "key": "us_broad",
-            "label": "标普500大盘(SPX)",
-            "raw_pct": -0.9,
-            "contrib_pct": -0.058
-          },
-          {
-            "key": "us_tech_semi",
-            "label": "美股半导体/科技(SMH+XLK)",
-            "raw_pct": -1.38,
-            "contrib_pct": -0.039
-          }
-        ],
-        "lead_event": "SpaceX称Grok 5使用22万块英伟达GPU训练11天，已打满火箭制导测试。",
-        "lead_polarity": "positive",
-        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMXdUZEFQY3hXNmpNQnFYQm91ZjhnRVVuR3VvTkNEakxWODFhX19rMHhFUmJVVUpvdDAxYVhWVlVXM3lxZUtFcEVaczk2aks0QXYwT0hndllVZTRxT2NRUA?oc=5",
-        "sw_sectors": [
-          "国防军工"
-        ],
-        "rank": 21
       },
       {
         "id": "传媒",
@@ -2538,6 +2482,62 @@
         "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlWk42RGxYVG9KWEoyTDBSeXhrTkNacFhPVHJ5T2hoMkFoc2h4WUxkaTNJMEtiVHVJSFc5dG5jNGpHMUhYbjlNTzdrZTVtVWJQbXlqN3FJZWFjekZlRldCVg?oc=5",
         "sw_sectors": [
           "传媒"
+        ],
+        "rank": 21
+      },
+      {
+        "id": "国防军工",
+        "icon": "📊",
+        "name": "国防军工",
+        "plain": "军工ETF",
+        "style": "",
+        "style_zh": "",
+        "etf_symbol": "512660.SH",
+        "etf_name": "军工ETF",
+        "etf_is_proxy": false,
+        "gap_excess_pct": -0.05,
+        "o2c_excess_pct": -0.18,
+        "c2c_excess_pct": -0.23,
+        "fwd3_excess_pct": -0.43,
+        "quant_score_pct": -0.175,
+        "event_overlay_pct": -0.004,
+        "final_score_pct": -0.179,
+        "sentiment_index": -6.0,
+        "fresh_event_count": 51,
+        "pre_5d_ret_pct": 3.29,
+        "pos_60d_pct": 45.8,
+        "crowded_5d": false,
+        "gap_fade_warning": false,
+        "resonance_code": "quant_headwind",
+        "resonance_label": "🌬️ 跨市场传导承压",
+        "signal_code": "mild_bear",
+        "signal_label": "🌧️ 偏弱观察",
+        "signal_tone": "down",
+        "drivers": [
+          {
+            "key": "us_rates",
+            "label": "10Y美债利率",
+            "raw_pct": 2.85,
+            "contrib_pct": -0.072
+          },
+          {
+            "key": "us_broad",
+            "label": "标普500大盘(SPX)",
+            "raw_pct": -0.9,
+            "contrib_pct": -0.058
+          },
+          {
+            "key": "us_tech_semi",
+            "label": "美股半导体/科技(SMH+XLK)",
+            "raw_pct": -1.38,
+            "contrib_pct": -0.039
+          }
+        ],
+        "lead_event": "SpaceX称Grok 5使用22万块英伟达GPU训练11天，已打满火箭制导测试。",
+        "lead_polarity": "positive",
+        "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMXdUZEFQY3hXNmpNQnFYQm91ZjhnRVVuR3VvTkNEakxWODFhX19rMHhFUmJVVUpvdDAxYVhWVlVXM3lxZUtFcEVaczk2aks0QXYwT0hndllVZTRxT2NRUA?oc=5",
+        "sw_sectors": [
+          "国防军工"
         ],
         "rank": 22
       },
@@ -3626,10 +3626,10 @@
         "c2c_excess_pct": 0.7,
         "fwd3_excess_pct": 1.4,
         "quant_score_pct": 0.473,
-        "event_overlay_pct": -0.063,
-        "final_score_pct": 0.41,
-        "sentiment_index": -14.4,
-        "fresh_event_count": 106,
+        "event_overlay_pct": -0.163,
+        "final_score_pct": 0.31,
+        "sentiment_index": -17.4,
+        "fresh_event_count": 107,
         "pre_5d_ret_pct": 2.5,
         "pos_60d_pct": 93.0,
         "crowded_5d": false,
@@ -3665,7 +3665,7 @@
         "sw_sectors": [
           "交通运输"
         ],
-        "rank": 8
+        "rank": 11
       }
     ],
     "divergences": [
@@ -3687,7 +3687,7 @@
         "event_overlay_pct": 0.237,
         "final_score_pct": -0.108,
         "sentiment_index": 36.7,
-        "fresh_event_count": 642,
+        "fresh_event_count": 644,
         "pre_5d_ret_pct": -2.18,
         "pos_60d_pct": 8.2,
         "crowded_5d": false,
@@ -3743,10 +3743,10 @@
         "c2c_excess_pct": -0.37,
         "fwd3_excess_pct": -0.47,
         "quant_score_pct": -0.351,
-        "event_overlay_pct": 0.219,
-        "final_score_pct": -0.132,
-        "sentiment_index": 30.9,
-        "fresh_event_count": 96,
+        "event_overlay_pct": 0.217,
+        "final_score_pct": -0.134,
+        "sentiment_index": 30.4,
+        "fresh_event_count": 97,
         "pre_5d_ret_pct": 2.12,
         "pos_60d_pct": 32.5,
         "crowded_5d": false,
@@ -3800,10 +3800,10 @@
         "c2c_excess_pct": -0.55,
         "fwd3_excess_pct": -0.95,
         "quant_score_pct": -0.434,
-        "event_overlay_pct": 0.24,
+        "event_overlay_pct": 0.241,
         "final_score_pct": -0.193,
-        "sentiment_index": 37.6,
-        "fresh_event_count": 393,
+        "sentiment_index": 37.8,
+        "fresh_event_count": 394,
         "pre_5d_ret_pct": 0.72,
         "pos_60d_pct": 12.4,
         "crowded_5d": false,
@@ -3861,8 +3861,8 @@
         "quant_score_pct": -0.233,
         "event_overlay_pct": 0.3,
         "final_score_pct": 0.067,
-        "sentiment_index": 63.8,
-        "fresh_event_count": 265,
+        "sentiment_index": 63.9,
+        "fresh_event_count": 266,
         "pre_5d_ret_pct": 5.49,
         "pos_60d_pct": 82.9,
         "crowded_5d": false,
