@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T16:09:50+08:00",
+  "generated_at": "2027-01-02T16:27:13+08:00",
   "pit_timestamp_field": "L0.captured_at",
   "disclaimer": "客观 PIT 实证验证统计：所有事件严格按 L0.captured_at 截断并与次一交易日行情对齐；原始规则情绪与新闻标签仅供事件研究、拥挤度监控与排雷参考，不构成直接追涨或买卖建议。",
   "impact_summary": {
-    "aligned_count": 25278,
-    "pending_or_unaligned_count": 2917,
-    "sample_count": 25278,
+    "aligned_count": 25276,
+    "pending_or_unaligned_count": 2934,
+    "sample_count": 25276,
     "hit_rate_pct": 48.5,
     "mean_gap_pct": -0.13,
     "mean_intraday_pct": 0.13,
@@ -47,9 +47,9 @@
       "key": "policy_macro"
     },
     {
-      "sample_count": 3997,
+      "sample_count": 3995,
       "pos_count": 3204,
-      "neg_count": 793,
+      "neg_count": 791,
       "mean_gap_pct": -0.11,
       "mean_intraday_pct": 0.1,
       "mean_t1_close_pct": -0.01,
@@ -189,9 +189,9 @@
       "key": "official"
     },
     {
-      "sample_count": 10370,
+      "sample_count": 10368,
       "pos_count": 5868,
-      "neg_count": 4502,
+      "neg_count": 4500,
       "mean_gap_pct": -0.15,
       "mean_intraday_pct": 0.12,
       "mean_t1_close_pct": -0.03,
@@ -279,17 +279,17 @@
       "label": "出口管制 / 关税制裁"
     },
     {
-      "sample_count": 278,
+      "sample_count": 276,
       "pos_count": 62,
-      "neg_count": 216,
+      "neg_count": 214,
       "mean_gap_pct": -0.14,
-      "mean_intraday_pct": 0.14,
-      "mean_t1_close_pct": -0.0,
+      "mean_intraday_pct": 0.13,
+      "mean_t1_close_pct": -0.01,
       "mean_pos_t1_pct": 0.05,
-      "mean_neg_t1_pct": -0.02,
+      "mean_neg_t1_pct": -0.03,
       "hit_rate_pct": 51.8,
       "high_open_fade_rate_pct": 37.5,
-      "mean_t3_pct": -0.5,
+      "mean_t3_pct": -0.51,
       "key": "supply_disruption",
       "label": "停产断供 / 项目暂停"
     },
@@ -337,7 +337,7 @@
       },
       "t1_gap_excess": {
         "n": 83890,
-        "ic": 0.0372,
+        "ic": 0.0371,
         "rank_ic": 0.023,
         "t_stat": 6.67
       },
@@ -556,13 +556,13 @@
       },
       {
         "event_type": "industry_supply",
-        "n_t1": 8868,
-        "n_t3": 7960,
-        "n_t5": 6603,
+        "n_t1": 8867,
+        "n_t3": 7959,
+        "n_t5": 6602,
         "dir_gap_pct": -0.012,
         "dir_t1_pct": 0.037,
-        "dir_t3_pct": -0.109,
-        "dir_t5_pct": -0.272,
+        "dir_t3_pct": -0.108,
+        "dir_t5_pct": -0.271,
         "drift_t1_to_t3_pct": -0.152,
         "drift_t3_to_t5_pct": -0.211,
         "suggested_gamma": 0.25,
